@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T13:10:21Z",
+ "updated": "2026-11-28T20:59:48Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -19,14 +19,14 @@
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   8,
+   7,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -99,10 +99,43 @@
  ],
  "headlines": [
   {
-   "title": "US blasts Tehran over ‘fabricated’ tanker, carrier, $2.5m Hormuz toll claims",
-   "source": "The Sun Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDVjSGNULWt0X19qZnJydjBUdzI0Z3RneE1jNTA0d3Jxejdabld6WGRHWjgtd0RfYWFpald4bHNvN1o3V0h6WGVNLXoydW5uV242S0JfdkZRaHNYUlFhaUU4a3FFemhadHJxMnpEUm1GMUNJZTBWUzdVeXE2ZUVfRGVDQkVUTktjRDlieTY0dXRscm9U?oc=5",
-   "utc": "2026-11-28T07:48:54Z",
+   "title": "FPL Gameweek 12: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXNpNHhVYjRUYVFtSTE0TVVPNVY1U2hsX3hWX1dXbzJMMm03OE1iRERFejcyVVJMYXlqclZwU0JNbHNOZ29icHlXeXlBUnN1RmhmeUtQTExlSUcwSHJJSmdZYlZIOTJQVzJQajJET2haUGtCM0doWnhSb0VyTWd4WXN2UnB1YlZ6TFkzbVJkMzJpR2JMVS1tUTA5cU1veTN6RFJJX1dFMUVpREZ3eldwVmN3?oc=5",
+   "utc": "2026-11-28T20:26:15Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "US Rejects Iran Claims of Carrier Strike and Hormuz Tolls",
+   "source": "cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pY0E3TGlXZmg1MjRaYV9NOWFQUy1CN2pTUTJiSzNEOXlQNk5rb1ZUWk1TRkN5RjBBTF9UVWtlNjVmUjItS2dxZTE2TXJVMkpTQjgyUXhSRkVjZEk2dTNjLWdB?oc=5",
+   "utc": "2026-11-28T19:49:00Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Iran Claims Navy Recovered Two Tankers and Threatens Hormuz Closure",
+   "source": "Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5lZmdDQ1VNNEJHeGJVVmJtRTlKU1hKWWM3MXI5c1dwWVNzNjZMRmVWQ1hHX3lwYlJNZE9rSjJCVVZIdFVLYTI1YXgzeUdvX2R5ZFd1bWg3YzZMakFnSDVRbUdfaWI?oc=5",
+   "utc": "2026-11-28T16:49:39Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees",
+   "source": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUdfV3hLaFgtOWZobzZqV3NBMDNVeUZoczBWM1kzNmlEemo5NDd5eV9ELWppMjB2NFJ5YncwYzBQVUdfVy1Ibmlka2laRGVpdmhyZTdDSzEwMUxGQWNCZVJIUzRPSTZnOWpkNE1PN0lpQ0NmQkw1QnBFVlZFSFdaNTZOQTNmZjIyb0xPV1dvTU0?oc=5",
+   "utc": "2026-11-28T15:21:21Z",
    "tags": [
     "MIL"
    ],
@@ -110,26 +143,27 @@
    "airspace": false
   },
   {
-   "title": "CENTCOM: Thousands of ships transited Strait of Hormuz under US protection",
-   "source": "Ammon News",
-   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55aG5BZ19fYTI2OTBrc1NVU2xLUDM1Rkx5ZEpaSmF4ZTVlMWtaU1VvcmVoeDBTVk1kRHpzRkZGSXk0eTQxV09aM3hxRGptYjA?oc=5",
-   "utc": "2026-11-28T06:28:31Z",
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-11-28T12:38:47Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 5.7,
    "airspace": false
   },
   {
-   "title": "Akasa Air to keep Saudi flights suspended until January 10",
-   "source": "NewsBytes",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVXJjak53NGthX3F1X3FoeHMtS2Ntb2tncG5aOWlESmZ6T0pmdFB3LXgxOG52aGVDMURmaFZ1NjFpRkpBRnd0cnpLSFZPLU95ZmYzU3JDNmJBay1MQzZ0aVdvcXVpZk01aU10OHVNUjY1NkVaWUhUYU9Uc3JZQWZiRnNhR0FXcHAwOXNXcGs5U0tYZ2c2N29GVjRrcnhQQkUwSmF1WDJJaW91RUFUbm55YThHeWg?oc=5",
-   "utc": "2026-11-28T06:20:41Z",
+   "title": "US blasts Tehran over ‘fabricated’ tanker, carrier, $2.5m Hormuz toll claims",
+   "source": "The Sun Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDVjSGNULWt0X19qZnJydjBUdzI0Z3RneE1jNTA0d3Jxejdabld6WGRHWjgtd0RfYWFpald4bHNvN1o3V0h6WGVNLXoydW5uV242S0JfdkZRaHNYUlFhaUU4a3FFemhadHJxMnpEUm1GMUNJZTBWUzdVeXE2ZUVfRGVDQkVUTktjRDlieTY0dXRscm9U?oc=5",
+   "utc": "2026-11-28T07:48:54Z",
    "tags": [
-    "AIRSPACE"
+    "HORMUZ",
+    "MIL"
    ],
-   "score": 4.7,
-   "airspace": true
+   "score": 7.5,
+   "airspace": false
   },
   {
    "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll",
@@ -140,7 +174,7 @@
     "HORMUZ",
     "MIL"
    ],
-   "score": 8.6,
+   "score": 8.2,
    "airspace": false
   },
   {
@@ -151,29 +185,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "Nairobi Airspace Closed for Military Activity Today and on 4 and 12 December, With Notice Reaching Public Only Hours Ahead",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9MVHBKem9LQmJ5eDBOOWtLZUdWMmZ3VGFCekxEalR6bW9nTXZDc3NqdDduUk41dm03YTZYeFRtTUNLYWRPM1lOVDhla2FlUnJWYmxDNHlocGxMQlhXSTBOOGlKckNjY2tIb0IyVDVfbTlNNHc?oc=5",
-   "utc": "2026-11-27T16:46:41Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.2,
-   "airspace": true
-  },
-  {
-   "title": "Kebbi Speaker appeals for calm as Sakaba LG chairman gives Fulani evacuation order",
-   "source": "Apex News Exclusive",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOekhjZVptR05nYi1OdlRiN3U0LWhidzFseEZMOGYwZWVuNGpXZVZzRlRUemZXUTRjQTVzNGdpZmhoMGdMV2lzYWdhbUhoSS1TNjJydlk2WUxPTVRGUlptdGNLV2dTc3VUT3d0a3JsY1JFMEZGVWdIbHlwZFR0a3BzWGEzWmhBSGJqMDYzaFpkcUhoOUxRcDFSMnVOZjhpajBCUFhJcVlFblF6bUI2ZEM4azZvVXpBbU5pcHVPUEZn?oc=5",
-   "utc": "2026-11-27T06:44:34Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.7,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -184,25 +196,14 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.5,
+   "score": 7.2,
    "airspace": false
   },
   {
-   "title": "Norse Atlantic facing bankruptcy as flights suspended amid Iran war gas prices",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE1fOGthYTF1UlozckVUVl9wbDJLMXZBMXRDaXh2dzBndjlNNHhqRTlncV9qMWhhZHh4UmFkRHU4NjN6aUdFa0FUU096c0JHM3c1V3hB?oc=5",
-   "utc": "2026-11-26T15:26:48Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.1,
-   "airspace": true
-  },
-  {
    "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNelVSdGZIMFMxelZ3SVpNZHYyYzRTZWN4S010bExkN0lmVVk5eng2VWp0VUszQXhGVDF5TUFxTDQzSXFuNmxHazV3d1VSR1BWMFRIeFBMQzJDeUM0RG5Cazhya0dpdDA2ZzJDSnd0WGVvVGItS0ttemdLUGhUbUwwbjBWbUk2VktZQUxsa0haX290d21lVFg5Ri1UZ0FkcFo1ZUpnSUNTd1ZudHJWYnQ5T0U4X0w2aExZRXBSOE9ETlEwa2ljRmxF?oc=5",
-   "utc": "2026-11-26T13:58:06Z",
+   "source": "BNN Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlI3YzUtdW9yRVJzV1FCZUQ1TEU5YkppdTBYbHY2NGpSMF9hNzBFcXEzRlRCRVFubWJtcEdaX2tyOHZxOS11RlkzWW9VMkxaT2JPYTF3RXVfdzVKWUZ0cXJJUlFZM1g4U0M4VHJHWUtNbWFHbzhTbFlvbnROeHE0YldfMU10NWhrRkpWRERKbjB2T0dsLUE5dktvQXlkLWxyQ0tqVGhmUXRIWnZhMHVUM0VkZHExRXJ1M1BrRzhHMWNuS19zX0E?oc=5",
+   "utc": "2026-11-26T21:43:52Z",
    "tags": [
     "AIRSPACE"
    ],
@@ -211,15 +212,11 @@
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 77,
+  "count": 0,
+  "global": 82,
   "baseline": 2.0,
   "samples": 26,
   "hist": [
-   [
-    "2026-10-23T07:38:45Z",
-    8
-   ],
    [
     "2026-10-23T13:32:26Z",
     5
@@ -887,6 +884,10 @@
    [
     "2026-11-28T13:10:21Z",
     1
+   ],
+   [
+    "2026-11-28T20:59:48Z",
+    0
    ]
   ],
   "box": [

@@ -1,175 +1,175 @@
 {
- "updated": "2026-11-28T13:10:07Z",
+ "updated": "2026-11-28T20:59:33Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (20)",
+  "Bloomberg": "ok (14)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (23)"
+  "Nikkei Asia": "ok (20)"
  },
  "items": [
-  {
-   "title": "Higher Prices Test Holiday Shoppers",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-28/higher-prices-test-holiday-shoppers-video",
-   "utc": "2026-11-28T13:04:58Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Bitcoin not delivering: The bear market has digital asset veteran questioning BTC's value",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/11/28/bitcoin-not-delivering-the-bear-market-has-digital-asset-veteran-questioning-btc-s-value",
-   "utc": "2026-11-28T13:02:18Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "utc": "2026-11-28T13:00:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "These tech stocks may let you play defense without giving up on AI",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/these-tech-stocks-may-let-you-play-defense-without-giving-up-on-ai-523ce26d?mod=mw_rss_topstories",
-   "utc": "2026-11-28T12:30:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "MSF charity condemns Israeli strike that killed two staff outside Gaza clinic",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-   "utc": "2026-11-28T12:29:10Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Armed group boards cargo ship off Yemen and takes control, UKMTO says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPSmJza0RDY1R0YmlvRDBuNkxHYkRHc012MDVlS0stTzcwTVZuNGpTZ3dHZFI4UlFXekZlek1VbE1rYTV2OXhJRUdkLWZDa0dUX0NxNWVUb3FCY3dBSlc0T1Y5d0NHdjhmeXVvSTA4Sk1EamlUaTdYMXJoMHRNWm5TQXJTcWYxRi1qTy1mNzk5NkxQNlhyTTlsYzJNVExXNHBoamlfNTVGbXlkbWwwTkZYcFVpOWVRdXJZZEE?oc=5",
-   "utc": "2026-11-28T12:07:09Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "India’s SEBI Weighs Exchange Platform for Pre-IPO Shares",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/india-s-sebi-weighs-exchange-platform-for-pre-ipo-shares",
-   "utc": "2026-11-28T11:56:38Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Years after Sandy Hook massacre, US Supreme Court case targets assault weapons ban",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYjNwZEJJU0hWWVZXTE45RjRVSEtvdmJ4MEVfaDRxZUhhcGNaQjBvVUlqZkxwRUNZRU1DckwtaENfWDJscm5IQndmUlpINmdacGFRazc5a3pKMUFWaUE2cG5jbjFJRFJpcGFHVnZCR1FpYWxJcE5udXBDekRCX0k0eW9vcnRic2RuRnVGb0lzc1RWNWVqOWFhaUt5MGdPbWRpWGhTZnNzcEM1UFpMWk9JUGtsOENMOWxSR3NwdmU5Y1gyeGtDUjc4ZHRR?oc=5",
-   "utc": "2026-11-28T11:07:44Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Conservatives set to win government in Australia's second-most populous state",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQOUp5SW1BR0dXaTY3Mmgwa2RyaHp5ODl3bENXUm1jaXhBQ3ZzUGIzTFlCVFhKdGJQUTczVXRZSXRXVmcwdUV6QTN5bGU0OEI3X1RkTW1GdjhrSHliN1BTSlMxQlFVclYzQlB0UUdBLXpXaklfRTl5M3NKUzBZUHAwUE1vdVJBV3A0MTBtU1l5Zm0xeGpERXlhMTdMUjVSOGFjenBfNWhVTXM0aHc0TnNDNnh1OWZiZjhfUXlXRXUtSGhKYkU?oc=5",
-   "utc": "2026-11-28T10:59:30Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Conservatives wipe out Labor in Australian state election",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOMVIwV3pPSm1SN1Y0OFFKdEZGYkUtWGNCMkVDbkpadzhUSXF6elJRUGdicXlPQ2txRy1XWmlKMWk4ZDlhdjQ0WG55Y3hmOFhDcUFtU21GUHBGcDlWQkdFTlc4RHBNbVZGbEtpb3FCcDlybnpMai1RcEZ6Qk1ZeVg3NU5veUVqNWh5Q1lfb19lcE82NUc2?oc=5",
-   "utc": "2026-11-28T10:52:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Musk says Google is interested in renting more computing capacity from SpaceX",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/28/musk-says-google-wants-to-rent-more-computing-capacity-from-spacex.html",
-   "utc": "2026-11-28T10:50:44Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-11-28T10:50:34Z",
+   "utc": "2026-11-28T20:52:03Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Binance preparing to establish Asia hub in Bhutan",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3362811/binance-preparing-to-establish-asia-hub-in-bhutan",
-   "utc": "2026-11-28T10:18:00Z",
-   "tag": "MARKETS",
-   "breaking": false
+   "title": "Who benefits most from Singapore's Saudi oil deal?",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlJGWThUMFUwVHpqMGNVWlNfVk1MTFl4NkZja3Y1cnpGS2c3bDQtVlEyRFpPWkxqYWt4WFpfcDlQV0Zmd0R0bjRrcFBseFJHWW5NUmxRZlMwRmZsbWNEUWIyVnJwSUpXX08xWEJHTF84UkxHRHA0MXRuNjhOT2t4WTFoeWtQczI5?oc=5",
+   "utc": "2026-11-28T20:05:00Z",
+   "tag": "OIL",
+   "breaking": true
   },
   {
-   "title": "Modi Nears Majority Needed to Increase India’s Parliament Seats",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/modi-nears-majority-needed-to-increase-india-s-parliament-seats",
-   "utc": "2026-11-28T10:17:39Z",
+   "title": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUk5oeHkxRjVyVHR4MFdjMDlmdDJRTGtCR3dSam1FV3NyWEZOR18wdjBRemJBcDBhbm5RX3BlOTVIT1RSZVVBQXdnSFdJLXlWeXkyTWdPSHZnMnlUcHB3cU1hblMyemNSLTZUekJ1S2pIbGJNV3BWRXplT3FxM3JHNFU3TmdRellxWXdBLXZ4cFBTS1h6X29DLW45cVRwZ0pxSUx5ZThpRHF2Zw?oc=5",
+   "utc": "2026-11-28T20:01:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Norway’s Wealth Fund Again Votes No to Musk’s Tesla Pay Package",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/norway-s-wealth-fund-again-votes-no-to-musk-s-tesla-pay-package",
-   "utc": "2026-11-28T10:15:53Z",
+   "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
+   "utc": "2026-11-28T20:00:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Afghanistan school blast kills 7 students, injures up to 99",
+   "title": "After Iowa lead azide blast, nervous residents still want answers",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcVRKa09nUTkyZHR6Tnp6aTFwNzFYOHd0WGRtWjFEU2Z4RmFvRzVETWJwbEF4WHROdnpCVU9NMVBYYUJtbVU5NzVqNEVkaEVhNUtmMHFrbFE0cW5OQmdXYkpiV0JvbGoteXRYamR6Mjl0clR1cmp2elB5LU9IOUFjZzcwSXFjTXVxcy1XbmJHdGQwbjZMREhfNzRwS29Jck8zbURsQkdoTXMtZw?oc=5",
-   "utc": "2026-11-28T10:12:52Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamZScEpwbGk0RzNhX0hlUzVESGw5WEZBSDNidlBSX2VBelBkcmVFX3pYVUJUTnhZdXZFa1U1eHNOZHhtMG85bE5TaktYM1ozYk9IZHp5aHFpUlc1RFVUT2JlX21pcWxYejk4RWdVRVMtUHAtTUtYQ2x3SUNtbFI2ZHB1Y3RDOFByU2dpSUZsNnU2V3hLSzVma1BtUW14TVduclVNbjhoM1lEV3U4X0dXM0pZMmhDWXYx?oc=5",
+   "utc": "2026-11-28T19:59:50Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Plunging Fuel Prices Bring Relief for Drivers and Central Banks",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/plunging-fuel-prices-bring-relief-for-drivers-and-central-banks",
-   "utc": "2026-11-28T10:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Ukraine's attack on Russian ship in Libya was not coordinated with partners, Zelenskiy says",
+   "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdTFCMEFWV3I5ZUdPS0xrdm5rTGFSTG5VZmhDdV9fSjFQeTI5bDFEdEg1RlozZF9xT0RKVTluVlh0bG1HTEgtLUVnSlNFelJfRUZXLW5nWU9PNzlTcTNDb0JTWXp2X3NQVFY1ek42RmJMTUdsWHdyMExFNVNLdzdKOENKRHphNld1WGg3UlE1eThvYTFINHl4czM4UWFnM3R0dUlBSGZOaEN3YjlBMjUwT09jWTdLWFZscUhKUXpBckU0WGFPV2c?oc=5",
-   "utc": "2026-11-28T09:38:10Z",
-   "tag": "WAR",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5",
+   "utc": "2026-11-28T19:49:32Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Trump-linked crypto token WLFI plunges 50% to record lows",
+   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
    "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/11/28/trump-linked-crypto-token-wlfi-plunges-over-50",
-   "utc": "2026-11-28T09:32:51Z",
+   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
+   "utc": "2026-11-28T19:06:11Z",
    "tag": "BTC",
    "breaking": false
   },
   {
-   "title": "Eisenkot Edging Closer to Leading Israel With Talks Progressing",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/eisenkot-edging-closer-to-leading-israel-with-talks-progressing",
-   "utc": "2026-11-28T09:00:00Z",
+   "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+   "utc": "2026-11-28T18:54:39Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Turnout down sharply at largely peaceful marches across France",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
+   "utc": "2026-11-28T18:50:53Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Indian police disperse protest outside Meta offices with water cannon",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
+   "utc": "2026-11-28T18:49:20Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+   "utc": "2026-11-28T18:16:09Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Live results: Spain 2026 General Election",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
+   "utc": "2026-11-28T18:15:45Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
+   "utc": "2026-11-28T18:15:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
+   "utc": "2026-11-28T18:03:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
+   "utc": "2026-11-28T18:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "EU set to delay plug-in hybrid emissions rating update until 2030",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5",
+   "utc": "2026-11-28T17:41:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
+   "utc": "2026-11-28T17:03:43Z",
    "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
+   "utc": "2026-11-28T17:02:37Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Student-led protest against government turns violent in Albania",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
+   "utc": "2026-11-28T16:48:01Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
+   "utc": "2026-11-28T16:46:13Z",
+   "tag": "BTC",
    "breaking": false
   }
  ]

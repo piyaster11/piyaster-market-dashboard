@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28T20:59:48Z",
+ "updated": "2026-11-28T23:56:15Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   33,
+   41,
    35,
    35,
    "1.5 pts per headline"
@@ -99,14 +99,14 @@
  ],
  "headlines": [
   {
-   "title": "FPL Gameweek 12: Saturday’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXNpNHhVYjRUYVFtSTE0TVVPNVY1U2hsX3hWX1dXbzJMMm03OE1iRERFejcyVVJMYXlqclZwU0JNbHNOZ29icHlXeXlBUnN1RmhmeUtQTExlSUcwSHJJSmdZYlZIOTJQVzJQajJET2haUGtCM0doWnhSb0VyTWd4WXN2UnB1YlZ6TFkzbVJkMzJpR2JMVS1tUTA5cU1veTN6RFJJX1dFMUVpREZ3eldwVmN3?oc=5",
-   "utc": "2026-11-28T20:26:15Z",
+   "title": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike",
+   "source": "upi",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGJXejZoYWdBcmF6SjRpZWxieHhRXzZOSERaZWZlbWVRaVd3cTJrZ1J6VDJmNUg3MzdSVVQ5UndXRVZNTHk1ak1QLTdTMG5oRm1iblZwTnZzTG01UV9MSl8xOGV6Y3pVblo1QWZraUVwZEhoLXRmbHdFbWxMYVV2TmE1dGd4d1RRVUp30gGQAUFVX3lxTE9ZUmFQU01OOHZweWtJWGs0LTJ3eUtDdUl2ZUpSQTZlMHlTVFlIcFdNaTdnNDk1c3F2TlF1V0lTM0ZSaV81bzBFR0loNkM3NXBzYWFBMWVWZWUzN2R3SUVrX2Q0Y3IwOF9BRXM3OUd5NVFadGVqaUsxUldaS2NaNVRfSDU0UTNrVlFIQmF1ZkZNQg?oc=5",
+   "utc": "2026-11-28T21:38:47Z",
    "tags": [
-    "NUKE"
+    "MIL"
    ],
-   "score": 5.0,
+   "score": 5.9,
    "airspace": false
   },
   {
@@ -117,7 +117,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 6.0,
+   "score": 7.8,
    "airspace": false
   },
   {
@@ -128,18 +128,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
-   "title": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees",
-   "source": "Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUdfV3hLaFgtOWZobzZqV3NBMDNVeUZoczBWM1kzNmlEemo5NDd5eV9ELWppMjB2NFJ5YncwYzBQVUdfVy1Ibmlka2laRGVpdmhyZTdDSzEwMUxGQWNCZVJIUzRPSTZnOWpkNE1PN0lpQ0NmQkw1QnBFVlZFSFdaNTZOQTNmZjIyb0xPV1dvTU0?oc=5",
-   "utc": "2026-11-28T15:21:21Z",
+   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
+   "utc": "2026-11-28T12:44:31Z",
    "tags": [
-    "MIL"
+    "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -150,7 +150,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.5,
+   "airspace": false
+  },
+  {
+   "title": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees",
+   "source": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUdfV3hLaFgtOWZobzZqV3NBMDNVeUZoczBWM1kzNmlEemo5NDd5eV9ELWppMjB2NFJ5YncwYzBQVUdfVy1Ibmlka2laRGVpdmhyZTdDSzEwMUxGQWNCZVJIUzRPSTZnOWpkNE1PN0lpQ0NmQkw1QnBFVlZFSFdaNTZOQTNmZjIyb0xPV1dvTU0?oc=5",
+   "utc": "2026-11-28T10:16:24Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -162,7 +173,18 @@
     "HORMUZ",
     "MIL"
    ],
-   "score": 7.5,
+   "score": 7.3,
+   "airspace": false
+  },
+  {
+   "title": "US military rejects Iranian claims of tanker seizures, carrier attack and Hormuz tolls",
+   "source": "thechronicle.com.ph",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNeHM3RXdLOFh1cWNhdHlUZHNiM0ZvTGdxZWhWVVlHUjRnQ2dtbWw3Y2VFdEkxMFlzczdqQW15QlpBVEV5MTRDTmt1dk5UYmZ5VnNQMG0zbi1lLXYtcnhqNy1lalQ1SklpczBPak9hWlR6SWc3T2syXy1INkRhVWhpd1pzUHBWMklEd2JsNXdkUUZFMGN3V1dVdnJJOGJDQTgxSDhzakpqRVhZbG83NGVlNU5fWkg?oc=5",
+   "utc": "2026-11-28T03:06:49Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -174,18 +196,7 @@
     "HORMUZ",
     "MIL"
    ],
-   "score": 8.2,
-   "airspace": false
-  },
-  {
-   "title": "Tehran Refuses to Reopen Hormuz as IRGC Reports Tanker Explosion",
-   "source": "Palestine Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOTEdwV3NtVHhNcmxjcjJ4b3ptc2hveENiNldWcC1jVHhWNHMtRmd4UGVCSGNjbFNNR0V1R0lTazY5SXhJQXZaZHJFZTBaUHhhcjQtTi1QaFZPaWFLYVZTbnZGU3Fwb3c2NmQtN29ZWnA5QXdwd0VWVVlRYk41TThDTlp5UVJ4MWxzRTNIU1BYdXVNa3M3ZzVYSTI5NGxxS05ia0E?oc=5",
-   "utc": "2026-11-27T19:59:44Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.0,
+   "score": 8.1,
    "airspace": false
   },
   {
@@ -196,31 +207,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.2,
+   "score": 7.1,
    "airspace": false
-  },
-  {
-   "title": "Airline Norse Atlantic flags bankruptcy risk as flights suspended",
-   "source": "BNN Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPYlI3YzUtdW9yRVJzV1FCZUQ1TEU5YkppdTBYbHY2NGpSMF9hNzBFcXEzRlRCRVFubWJtcEdaX2tyOHZxOS11RlkzWW9VMkxaT2JPYTF3RXVfdzVKWUZ0cXJJUlFZM1g4U0M4VHJHWUtNbWFHbzhTbFlvbnROeHE0YldfMU10NWhrRkpWRERKbjB2T0dsLUE5dktvQXlkLWxyQ0tqVGhmUXRIWnZhMHVUM0VkZHExRXJ1M1BrRzhHMWNuS19zX0E?oc=5",
-   "utc": "2026-11-26T21:43:52Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.0,
-   "airspace": true
   }
  ],
  "mil": {
   "count": 0,
-  "global": 82,
+  "global": 68,
   "baseline": 2.0,
-  "samples": 26,
+  "samples": 25,
   "hist": [
-   [
-    "2026-10-23T13:32:26Z",
-    5
-   ],
    [
     "2026-10-23T18:26:34Z",
     4
@@ -887,6 +883,10 @@
    ],
    [
     "2026-11-28T20:59:48Z",
+    0
+   ],
+   [
+    "2026-11-28T23:56:15Z",
     0
    ]
   ],

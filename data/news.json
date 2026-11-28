@@ -1,24 +1,168 @@
 {
- "updated": "2026-11-28T20:59:33Z",
+ "updated": "2026-11-28T23:55:52Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (14)",
+  "Bloomberg": "ok (11)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (20)"
+  "Nikkei Asia": "ok (12)"
  },
  "items": [
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-11-28T20:52:03Z",
+   "utc": "2026-11-28T23:48:40Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "From family noodle stall to three Michelin stars",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEJkWk5WUEFqVEJNbXhUOUZfaGl4WjlCWERYSmZqbnpMVks1a1hZeS1jcnl4RmJWcWdLbkttZm9VN3ZTaURmOElfRzFhYWd2cDZ1ZEc4UjEyX3FYUHZSLW1WUWQ2X2hfbnJBZzQyc3dNajQ4SXpaVjlZcE9UbDc0Nk5YbDl0MEFvd3Y5Zk1PaGZWbHR1RmxjOWhXZkVOZw?oc=5",
+   "utc": "2026-11-28T23:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
+   "utc": "2026-11-28T23:25:57Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNdFJJZFV6OVpvVUVSUTJKRkYySFFhV3VQU3FsNGtBQVF3NG5LMUlfS0VPMXl1d2U1eU9uN1lMclhvVlozWjl1bkNiY3UxQ1ZOT2l0ZzJMS1pEOWFUay1jbEdOUFdVaWZFSFZCTkFYd20yMVRSdDZMZVpXcXRDYkpLaFhqZGoyMHhyUHB3Q0FQOS1qeTYxSzU0M1ZqNlBNREhJSzNUQVA2UUZPWU1OWmRyeG5VNFdCLVJkN0dhbG9JTEZXR0lYV29Zd253?oc=5",
+   "utc": "2026-11-28T22:43:55Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Thailand has 24 steps left to join OECD",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3362904/thailand-has-24-steps-left-to-join-oecd",
+   "utc": "2026-11-28T22:43:00Z",
+   "tag": "THAI",
+   "breaking": false
+  },
+  {
+   "title": "Zelenskyy urges U.S. to pressure Putin, questions Trump calling Russian the president a 'friend'",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/28/zelenskyy-trump-putin-war.html",
+   "utc": "2026-11-28T22:40:57Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
+   "utc": "2026-11-28T22:35:16Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwajNiNkJsQ1RaazFOZUs5YjYwYmRtaHN4ZlcweE9pbVRjUnZCS3B6b2Y5eEFUeHhkUmhWV0pwNTIyU0JyTGJ6RlQ5b2ZPeTBPaG9NdFRBanQ?oc=5",
+   "utc": "2026-11-28T22:33:16Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
+   "utc": "2026-11-28T22:30:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
+   "utc": "2026-11-28T22:28:03Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
+   "utc": "2026-11-28T22:15:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html",
+   "utc": "2026-11-28T22:06:55Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
+   "utc": "2026-11-28T22:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "PM's note may have helped sway Trump over tariff exemptions",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions",
+   "utc": "2026-11-28T21:45:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
+   "utc": "2026-11-28T21:37:26Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
+   "utc": "2026-11-28T21:25:53Z",
+   "tag": "BTC",
+   "breaking": false
+  },
+  {
+   "title": "Govt targets EU trade deal by 2026",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3363049/govt-targets-eu-trade-deal-by-2026",
+   "utc": "2026-11-28T21:11:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
+   "utc": "2026-11-28T20:53:58Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
+   "utc": "2026-11-28T20:31:27Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Who benefits most from Singapore's Saudi oil deal?",
@@ -26,150 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlJGWThUMFUwVHpqMGNVWlNfVk1MTFl4NkZja3Y1cnpGS2c3bDQtVlEyRFpPWkxqYWt4WFpfcDlQV0Zmd0R0bjRrcFBseFJHWW5NUmxRZlMwRmZsbWNEUWIyVnJwSUpXX08xWEJHTF84UkxHRHA0MXRuNjhOT2t4WTFoeWtQczI5?oc=5",
    "utc": "2026-11-28T20:05:00Z",
    "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Japan's Workman to open 30 Taiwan stores by 2030 in overseas first",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPUk5oeHkxRjVyVHR4MFdjMDlmdDJRTGtCR3dSam1FV3NyWEZOR18wdjBRemJBcDBhbm5RX3BlOTVIT1RSZVVBQXdnSFdJLXlWeXkyTWdPSHZnMnlUcHB3cU1hblMyemNSLTZUekJ1S2pIbGJNV3BWRXplT3FxM3JHNFU3TmdRellxWXdBLXZ4cFBTS1h6X29DLW45cVRwZ0pxSUx5ZThpRHF2Zw?oc=5",
-   "utc": "2026-11-28T20:01:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "U.S. Deep-Sea Mining Plans Spark an Environmental and Legal Battle",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/US-Deep-Sea-Mining-Plans-Spark-an-Environmental-and-Legal-Battle.html",
-   "utc": "2026-11-28T20:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "After Iowa lead azide blast, nervous residents still want answers",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQamZScEpwbGk0RzNhX0hlUzVESGw5WEZBSDNidlBSX2VBelBkcmVFX3pYVUJUTnhZdXZFa1U1eHNOZHhtMG85bE5TaktYM1ozYk9IZHp5aHFpUlc1RFVUT2JlX21pcWxYejk4RWdVRVMtUHAtTUtYQ2x3SUNtbFI2ZHB1Y3RDOFByU2dpSUZsNnU2V3hLSzVma1BtUW14TVduclVNbjhoM1lEV3U4X0dXM0pZMmhDWXYx?oc=5",
-   "utc": "2026-11-28T19:59:50Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "EPA water tests after Iowa blast show no lead contamination of drinking supplies",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOUk5WSF91Y1FKT2dONlQxcUtLei1ZUFhBQzFJeFFnNWdpYnM1cVhhUUVJbzlHQm1LZ0JzUEdfVWp3WGlGRjF6djN0MFV6eWFWRVBUZ21TMmw4UUpDeGhvV0t6eFpHWUlSQjJNcFVSVVc3ZVFCQmdZT1RBUER6QmVVLWlPLVhpSVBFUWsyVllmWGFLelRNSm1EdS1fOVN5RjlDbkFsMU5pTkpWSWN4UW5PRlZlT2pRcm4tWE9MNUZjOV9uNDFhM2VwdlAweFNlQ0h1aVZF?oc=5",
-   "utc": "2026-11-28T19:49:32Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Latvia's central bank pushes back on bitcoin reserve plans, takes cautious line on tokenization",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/business/2026/11/28/latvia-s-central-bank-pushes-back-on-bitcoin-reserve-plans-takes-cautious-line-on-tokenization",
-   "utc": "2026-11-28T19:06:11Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "At risk of losing power, Netanyahu makes unity appeal to rival Eisenkot",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
-   "utc": "2026-11-28T18:54:39Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Turnout down sharply at largely peaceful marches across France",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNHZ0cXB1X2pldzlTQS1zX3BkMkM0V1hheTcxSHd6dnhzOEdxMG9OQXlWREl5dXY5cjRGLWVqZUxzS0hZWkRRUFdOU0t0U3JGdmpFSy1sQWNhaVplcDhqZk5MYkhaTHlSSEI1NENYNVNDZm1rWVduR0dBcm1EcV9PMWNkSkZiZVFCYi1BcEFnSjJ1ZzZELWZXc085U2p0UjV6WWgw?oc=5",
-   "utc": "2026-11-28T18:50:53Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Indian police disperse protest outside Meta offices with water cannon",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT1FMamFEdzdHVi1acTN1REVHV0NBNmwtTENMZm5rRmdPZHU5ekxQWDBldzZyVHdlRmVtMXEyY1RoWjRrWVRmQ3ZDTzRFeExQWVJ2WFZ4SEU2TDI5NWhrUTlmYXZHQTB3YVZtSlVOdzQ2Mko0VEdHZHlFa1JNYnlobG9EZTJpYUFabjhNd1M3V2lPOVNrSGF1RWxpOHVtR2QwT01TSmxycVQ4ZVFvM0ttVHVBQUt0ejJz?oc=5",
-   "utc": "2026-11-28T18:49:20Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
-   "utc": "2026-11-28T18:16:09Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Live results: Spain 2026 General Election",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5lRTNwQ09tSkFSMll0UG5DZGkzV0pzT1N1WFU3XzN5S3lCdFNiS29RR3VPZmpENVNlM2dyaVBzYm83TUV6cGNVeENLZVRUVW9jWlNBV09XZC1neWRac3VTZmIwR3JBQzBXdXQtNU9mU3EyWk01cnd3?oc=5",
-   "utc": "2026-11-28T18:15:45Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "My husband spent $80,000 on a boat, yet says my plans for a $100,000 pottery studio are irresponsible. Who’s right?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husband-spent-80-000-on-a-boat-yet-says-my-plans-for-a-100-000-pottery-studio-are-irresponsible-whos-right-1a69436a?mod=mw_rss_topstories",
-   "utc": "2026-11-28T18:15:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "utc": "2026-11-28T18:03:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Energy Fuels Shelves Rare Earths to Run a Million-Pound Uranium Campaign",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Energy-Fuels-Shelves-Rare-Earths-to-Run-a-Million-Pound-Uranium-Campaign.html",
-   "utc": "2026-11-28T18:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "EU set to delay plug-in hybrid emissions rating update until 2030",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWlVKTkJrRVR4S194MVVYeUFLNGs1WDIwTVlXVHRNTkYyTFVHcXY0VThlTnlMWkJWX2E1NzVYTVhMbEdIU055UlZoLThZOUgxSnZpVDU0T3BsSkp6YXh5ZHV2V3BFdUtXQ1U0MVZSOFdCaGZBUnVZZ3FyUDlkWmdpQlBwWEY1aGdwdFAzWkVfS21RYjFrT2RNSGFzM0xRN190d0FBQU5mSzhyQmIzTHVTWTlIb2l4NmUzeVk1V1A4MHNXVkp5QTA0?oc=5",
-   "utc": "2026-11-28T17:41:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Iran rial falls to near 3 million to US dollar as sanctions, blockade weigh",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
-   "utc": "2026-11-28T17:03:43Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "MSF charity condemns Israeli drone strike that killed two staff outside Gaza clinic",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNSlN6bWNCajEzSzJDU0o3Qk5qQnJiS3Zxb2VaUnFjM05vM0hkZ2E3NnJNeXlVdEVVMkNwdGRXcmRaTGF3bHI4emRsaVhaTHVtV3dmNDJlWUFGY1YzTTFxNlNkaFViN1FYdlo3WVM4SUJlaTZkc1AyVE9MdmZkMDdYeE1wR3RzRXFzeTVvY0lrczh4N1ZGXzM4NWR2MmF6NkRYeDBWNEtMOEswT3BxU2dxYllRcmM?oc=5",
-   "utc": "2026-11-28T17:02:37Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Student-led protest against government turns violent in Albania",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPbWR1RkhnZFQ4bkwtc0RrcGR1aE9Vbjd4LW1DMFNYN2RDbk81a3lkZ3lLWnl3d05BV2RLQjAtc1JwOTBoS09iVTA2RG1RR1RFczZVOFcyOFdHaTZsTkhCSW94SnNuQkFpcC1TbEhJMzFma2k0X2dad3FQZ1NaT3BRNkF3Q296Tm96SVU0?oc=5",
-   "utc": "2026-11-28T16:48:01Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump-backed World Liberty crypto token falls around 50% overnight",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZzJSS0dlMkZ1ODhVSENNVFU5bUg2a3hqNno0Zmk0RjVpZnIwcGkzU0tVV3h2dHlfR2xaZTZtMzB6R0Y1VGVVSjctYTg3LWhQMm5XNG8wblhOUlNsUWlmc1dxZFRBMzFXbUU1TFpNNlBkQWVvX1ZQRFVhNndpYWl3dzRERWNfLTFKOTNoUkg2NVFaRkY3MExLNl9Nb0J3YUVSRWtZTzNlTmdaTEFFQ2xLemw3ZHd0VEVfc1E?oc=5",
-   "utc": "2026-11-28T16:46:13Z",
-   "tag": "BTC",
    "breaking": false
   }
  ]

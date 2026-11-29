@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T10:35:29Z",
- "level": 60,
+ "updated": "2026-11-29T19:22:52Z",
+ "level": 50,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   43,
+   38,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   8,
+   7,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   4,
-   10,
+   0,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -99,14 +99,58 @@
  ],
  "headlines": [
   {
-   "title": "FPL Gameweek 12: Saturday’s goals, assists, bonus + DefCon points",
+   "title": "FPL Gameweek 12: Sunday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXNpNHhVYjRUYVFtSTE0TVVPNVY1U2hsX3hWX1dXbzJMMm03OE1iRERFejcyVVJMYXlqclZwU0JNbHNOZ29icHlXeXlBUnN1RmhmeUtQTExlSUcwSHJJSmdZYlZIOTJQVzJQajJET2haUGtCM0doWnhSb0VyTWd4WXN2UnB1YlZ6TFkzbVJkMzJpR2JMVS1tUTA5cU1veTN6RFJJX1dFMUVpREZ3eldwVmN3?oc=5",
-   "utc": "2026-11-29T09:33:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPREVhR2FXenJpdDBwakJQNm1YQVZySGNRMzdqODI3cHh3cVFfaS1tRDlfd2lyaHZKMDFOVXdPcmxEaDY3TXRGQ2RpTjBZWThlR2hOcnJpZHBoVUVOdE5DU3RhTEFIamRURFcwNk1JM1dUc3gybTR5VTRGMVh2SDdQTXVwRlNRYi1EMTd1NjkyQVIzSmZ0MGtjWTA5YUtuVmlhT0ozLWFlYS1US1U?oc=5",
+   "utc": "2026-11-29T18:56:42Z",
    "tags": [
     "NUKE"
    ],
    "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Saudi Coalition’s Yemen Port Evacuation Warning Prompts Houthi Attack Threats",
+   "source": "شبكة تواصل الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTGd3SzgxSGF5bEVsbWlHS0NPQWlLMjdKVnEtbDhsUTZNd2ZLTDVvQUx3eHB4U2VPS25FUlZSdzc4ei1URjZ0VlE2WldTTk8xZWg0?oc=5",
+   "utc": "2026-11-29T17:18:56Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Air India Saudi flights suspended until December 31: What affected passengers can do",
+   "source": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPUmZ3NVpJbG1DMTh6Vi1wZjA4d3l4QndoRUhmVEI4OGMtMkRyTGxTTUQ3eDdld1pCOXBCZ1dWV1hyMXljeDhHazJKR1QtZ0RzbjdnSUNRc3ZCc2NZaUIwUExtVThheVIzM0dLcGZjc29mbUZJZXhYeEgzZnFSYmEwbnE5YVB0R1JRb2EtX2tTWWw3Ry1wdTN4VXNRTmE5djhpNEVVa3JNVEtDZXFPQ3R1SzVBakNQVEFvb0E0REVDa0VCdXp1ckNjVHBwdHptUGV1RFQ0T2tYc2RhcjhVTnZBUzVudXpuTWvSAe4BQVVfeXFMTV9hN3BzekktVWZUcVJyb3lmX0R0NGxFUDdER1VheWxOeGlSNFh4aTRfZ1Z6X1pIXzM0YlkwR2pVWjM1Z0tTUkZGQUJKYmJjNndnVktIemVuNlB5T05MdUVWNlRFMnJpZzdkVjNHdHl6ekVDdGN1SFEybXVQSXVSRkFrWlJabGVmd2gwdmRvejZmNTRUYk9WTUdCaHF0LUZVaWlQdTBVeXlnZThFZE40VDlQRWNQc1Jncl9SUWNhRnQxblg4NjlKMjZlMXNFTm5CRnY4TUd6YXF2eEtHX3lPVE1JSFVMMXJxa2QyS01DQQ?oc=5",
+   "utc": "2026-11-29T14:11:46Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.8,
+   "airspace": true
+  },
+  {
+   "title": "Saudis issue dramatic Yemen evacuation warning in shocking escalation of violence",
+   "source": "TAG24 NEWS USA INC",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQU1oQktqS3J0R3luQTJ3WnRmSHZnYmk4V2ZCYXNBTGl5MXZPUUszeFBPZWdyR3FEcWdUMVZMS3dtd0NFWV9JUTRTZEVnMDRNbEZOdnB5UmVOZ0JlUHYyVUdLMGxhTV8zRHJFajNUclJDaEM1dU51dHpDNGs3WENMTXNfWkxjc3VYbjlJc3RXNnNLSWhJTVF1elJiamlSeVIzNkpKUnlJdGJ4cnJ2bXpvaWpSM21KUjE0U1RwTWY3WXlFUVJM0gHKAUFVX3lxTFBtNEZJc3lwa0hzQ1duY3k5TkFPVlU1Z1h0Y2pnY29jS2NsaHdxV1dUTU5pZjJ5Wlk2VWdkN2Q5MnlDVkhvcXVKSGcxUzUxTHMyU2xLZ2plQlBaNzBUdUM2STd4YzJJUmpmdXFKNnNVaDN5TG52d1dCSlM0dmc1Sy1RLXBacHZGdWNBWVd5YUVhbFNrM1Zpc0w1Q1J5bndBWUhLV2VJczltRHJpN214d3lWM3FmSkNOanBVV21mSGJyMV9MZk8wZXEtZ3c?oc=5",
+   "utc": "2026-11-29T13:02:15Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Iran war live: Saudi-led coalition urges civilians to evacuate Yemen’s Ras Isa port",
+   "source": "Arabian Business",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeGVzSjhrbUhOTTctX0ViTkJTRnFEZnkwNTJQR3gySTJRQlk3aXNwenJ2Qk1DejVYcF84dmF4WDFPd2xKRzEwazEtOEdOb05OOFhJaXZQVTd3R2lDRHdGbTgtM1JSSEMxeFN5OTlLc0tLNE55MHlHRDZNU3lOVFBDaTJwQQ?oc=5",
+   "utc": "2026-11-29T09:14:17Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -117,7 +161,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -128,7 +172,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 5.5,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -139,7 +183,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 7.4,
+   "score": 7.0,
    "airspace": false
   },
   {
@@ -150,77 +194,27 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
-   "utc": "2026-11-28T12:44:31Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-11-28T12:38:47Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "U.S. Central Command Rebuts Iran Navy Chief's Claims on Ship Seizures, Carrier Strike, and Hormuz Fees",
-   "source": "Briefs Finance",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNdUdfV3hLaFgtOWZobzZqV3NBMDNVeUZoczBWM1kzNmlEemo5NDd5eV9ELWppMjB2NFJ5YncwYzBQVUdfVy1Ibmlka2laRGVpdmhyZTdDSzEwMUxGQWNCZVJIUzRPSTZnOWpkNE1PN0lpQ0NmQkw1QnBFVlZFSFdaNTZOQTNmZjIyb0xPV1dvTU0?oc=5",
-   "utc": "2026-11-28T10:16:24Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 5.0,
-   "airspace": false
-  },
-  {
-   "title": "US blasts Tehran over ‘fabricated’ tanker, carrier, $2.5m Hormuz toll claims",
-   "source": "The Sun Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDVjSGNULWt0X19qZnJydjBUdzI0Z3RneE1jNTA0d3Jxejdabld6WGRHWjgtd0RfYWFpald4bHNvN1o3V0h6WGVNLXoydW5uV242S0JfdkZRaHNYUlFhaUU4a3FFemhadHJxMnpEUm1GMUNJZTBWUzdVeXE2ZUVfRGVDQkVUTktjRDlieTY0dXRscm9U?oc=5",
-   "utc": "2026-11-28T07:48:54Z",
-   "tags": [
-    "HORMUZ",
-    "MIL"
-   ],
-   "score": 6.9,
+   "score": 4.9,
    "airspace": false
   },
   {
    "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll",
    "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQU1FkSTVJaHdsVkRGRW9lV1JkMDA2SDNfUVVsTkRqSWZKUy1lUDJNY2M3bnU1M09XbXNqMS16aVJSYjFNVjJleUgzd1Y2ZEtQTVZaalppRXowOWhiU0Jld1NwcmlnS1hhalVFYU1NTl9Mb3FhU0gtUGVVbW1QdWc5UG1Ycm5fVjdsUnBqZ2x1eXo3d2t1WU01bTU4dEFYVEtEcHRNMWR6cXlXR3hRRDgzWU5KYkt6VVBXaTFQOGpQc0RZc1NYTzFXOFdjZ2YxOUxWUFZvSlRfSVJYUkxERkNxUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWXZKQ0RlYTBuUDAzbWRKMThZVlNvWWVYUDVnMkU2TE8xMkxXWGpKUHlTZXFRbW10eTZENnhDS3lDSC10Z1J3ZUo2SmZqZERVME5tOV9jM1Z5anFhWVFLV0RILWw1SmVOMnVNTVVpbF9XclF2T3JCUE9uLWFnVTF5M2hha2pqNEhvNEpoUFYwMXBPcGJvS0lTcmNLYlFtV2tjb0lFWFF4aHA0MnVwdjJXUkMyU3dEVlh5em01QWYtT1RXTVlFcUtPSWo4N0N0WjF1c0QyNHF6LXVjbURNREwzR05EY21kUQ?oc=5",
    "utc": "2026-11-28T02:54:54Z",
    "tags": [
-    "HORMUZ",
     "MIL"
    ],
-   "score": 7.7,
+   "score": 5.3,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 4,
-  "global": 82,
+  "count": 0,
+  "global": 87,
   "baseline": 1.8,
   "samples": 26,
   "hist": [
-   [
-    "2026-10-24T00:04:37Z",
-    6
-   ],
    [
     "2026-10-24T01:39:31Z",
     2
@@ -888,6 +882,10 @@
    [
     "2026-11-29T10:35:29Z",
     4
+   ],
+   [
+    "2026-11-29T19:22:52Z",
+    0
    ]
   ],
   "box": [

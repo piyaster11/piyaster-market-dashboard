@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T02:12:40Z",
- "level": 50,
+ "updated": "2026-11-29T10:35:29Z",
+ "level": 60,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   33,
+   43,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   7,
+   8,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
-   0,
+   4,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -99,6 +99,17 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 12: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXNpNHhVYjRUYVFtSTE0TVVPNVY1U2hsX3hWX1dXbzJMMm03OE1iRERFejcyVVJMYXlqclZwU0JNbHNOZ29icHlXeXlBUnN1RmhmeUtQTExlSUcwSHJJSmdZYlZIOTJQVzJQajJET2haUGtCM0doWnhSb0VyTWd4WXN2UnB1YlZ6TFkzbVJkMzJpR2JMVS1tUTA5cU1veTN6RFJJX1dFMUVpREZ3eldwVmN3?oc=5",
+   "utc": "2026-11-29T09:33:45Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
    "title": "Iran’s Navy Says 1 of 3 Tankers Hit Mine and Caught Fire in Hormuz",
    "source": "https://houseofsaud.com/",
    "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CbDdULTdhN0MzZEViRTVqYmR4cExFQXZSTEtXVGM1Z2t4eVRaMUdZMVFNUUN3a0Z4T0JMaTZ6MnlJSG5WUkIzNk9ZTElaMTZPSnpsWmFuQkNlV0Zzc1lMQWFCSHc0MGZnY2RR?oc=5",
@@ -106,29 +117,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.0,
-   "airspace": false
-  },
-  {
-   "title": "IndiGo Flight Update: Jeddah and Madinah Services Resume, Riyadh and Dammam Flights Cancelled Till December 7",
-   "source": "theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOQ3JfVXZTUWI0RndPdGt5cHBmUkdEenRTN1NweVREMF8zRURpQkFmV0JSWGM0dlhBc2R6YUc2YWR6cmtNWGh0OGJhZERwV0M0Y05ZZmFIZDlHd1ZSN2lKbFhJdFVKaWotTmpKXy00LS0takJWREFJaFBVWnFjNENxbXpwQi1nbjRnbUE?oc=5",
-   "utc": "2026-11-29T01:06:46Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.0,
-   "airspace": true
-  },
-  {
-   "title": "FPL Gameweek 12: Saturday’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOLXNpNHhVYjRUYVFtSTE0TVVPNVY1U2hsX3hWX1dXbzJMMm03OE1iRERFejcyVVJMYXlqclZwU0JNbHNOZ29icHlXeXlBUnN1RmhmeUtQTExlSUcwSHJJSmdZYlZIOTJQVzJQajJET2haUGtCM0doWnhSb0VyTWd4WXN2UnB1YlZ6TFkzbVJkMzJpR2JMVS1tUTA5cU1veTN6RFJJX1dFMUVpREZ3eldwVmN3?oc=5",
-   "utc": "2026-11-28T23:20:30Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.9,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -139,7 +128,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -150,7 +139,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 7.7,
+   "score": 7.4,
    "airspace": false
   },
   {
@@ -161,7 +150,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.3,
+   "airspace": false
+  },
+  {
+   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
+   "utc": "2026-11-28T12:44:31Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -172,7 +172,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -183,7 +183,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -195,7 +195,7 @@
     "HORMUZ",
     "MIL"
    ],
-   "score": 7.2,
+   "score": 6.9,
    "airspace": false
   },
   {
@@ -207,20 +207,16 @@
     "HORMUZ",
     "MIL"
    ],
-   "score": 8.0,
+   "score": 7.7,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 62,
-  "baseline": 1.9,
+  "count": 4,
+  "global": 82,
+  "baseline": 1.8,
   "samples": 26,
   "hist": [
-   [
-    "2026-10-23T22:17:28Z",
-    3
-   ],
    [
     "2026-10-24T00:04:37Z",
     6
@@ -888,6 +884,10 @@
    [
     "2026-11-29T02:12:40Z",
     0
+   ],
+   [
+    "2026-11-29T10:35:29Z",
+    4
    ]
   ],
   "box": [

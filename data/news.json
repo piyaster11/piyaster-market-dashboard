@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T19:22:30Z",
+ "updated": "2026-11-29T23:49:04Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (12)"
+  "Nikkei Asia": "ok (15)"
  },
  "items": [
-  {
-   "title": "I’ve been married for 58 years. It’s ‘our’ money, not ‘his’ and ‘hers.’ Why do so many couples keep their finances separate?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ive-been-married-for-58-years-its-our-money-not-his-and-hers-why-dont-others-feel-the-same-c5745889?mod=mw_rss_topstories",
-   "utc": "2026-11-29T19:15:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "I hate that Jensen Huang is back at Nvidia, but I love what it’s done for my 401(k). Am I a hypocrite?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-hate-that-jensen-huang-is-back-at-nvidia-but-i-love-what-its-done-for-my-401-k-am-i-a-hypocrite-f63c0303?mod=mw_rss_topstories",
-   "utc": "2026-11-29T19:00:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
   {
    "title": "Musk's SpaceX denies Post report Iran used Starlink against U.S. forces, demands retraction",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/11/29/elon-musk-spacex-starlink-iran-us-military.html",
-   "utc": "2026-11-29T18:46:46Z",
+   "utc": "2026-11-29T23:43:42Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Top cryptographers form review group as rumors swirl over AI breakthroughs in encryption",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/11/29/top-cryptographers-form-review-group-as-rumors-swirl-over-ai-breakthroughs-in-encryption",
-   "utc": "2026-11-29T18:27:05Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "After Flopping in Cars, Hydrogen Gets a Second Shot on German Farms",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/After-Flopping-in-Cars-Hydrogen-Gets-a-Second-Shot-on-German-Farms.html",
-   "utc": "2026-11-29T18:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "I’m a psychologist who studies couples: Stop saying ‘I’m sorry if that upset you’—how to apologize to your partner",
+   "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/make-it/2026/11/29/relationship-apology-mistakes.html",
-   "utc": "2026-11-29T17:54:57Z",
+   "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
+   "utc": "2026-11-29T23:41:02Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "COMMENTARY: OPEC+ fails to agree on how to handle an oil market that doesn't exist",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQMFRZSGEyS00tRF9OcEhxMlJnM3p0WUJudnRPM2NteExfTDd5ZnU4cjg5RDM4UGZKVE5vTzR3RlJiMnZhTkZwaDNlbFRPdW1JS25KdWxvN0k3WDlZOXl4emRYR3J3QnVLdzMzNW8wM3lzOHJra0NLdnpRdEtTaWduRi1ucXV3OEF0SFpIZU9rYVNycW42MTZNQlhJWWN0VG5JNEZmUTJody03WFBPSFlPX2hyeW0zYWhnaEpDQUM1Y044Y1J5eXY0?oc=5",
+   "utc": "2026-11-29T23:28:43Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Israel says it will allow an initial pilot of International Stabilization Force into Gaza",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/29/israel-international-stabilization-force-gaza.html",
+   "utc": "2026-11-29T23:17:06Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Rodrigo Duterte's trial to begin at ICC over drug war killings",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPV0xGTkxhLUg0bUoxckM2Y2hkdWl3QjNTcUJPaXlnWWVJay1fZmVBZldjdzU1a3k1aVpGNVY4SDRwTFJtdlVNR0lEOURPQmJtOENiTTNxNTRRQktPajdwNENObXNEMHdjbl9BUHlSX1I1WnFxZ2ZLTmxNZGt4MV9HX2F4WjMyZk1ZS2dmSWxsN3lPM1E3MHI5SW5sNA?oc=5",
+   "utc": "2026-11-29T23:11:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Nov. 30",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/latest-oil-market-news-and-analysis-for-nov-30",
+   "utc": "2026-11-29T23:08:36Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "China-U.S. AI gap could widen as Washington cracks down on chip access",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/us-chip-curbs-china-ai-models.html",
+   "utc": "2026-11-29T23:03:44Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Philippine Peso Support From Rate Hikes Is Fading, Analysts Say",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/philippine-peso-support-from-rate-hikes-is-fading-analysts-say",
+   "utc": "2026-11-29T23:00:00Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Thai Central Bank Plans Lower Loan Rate Caps to Ease Debt Burden",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/thai-central-bank-plans-lower-loan-rate-caps-to-ease-debt-burden",
+   "utc": "2026-11-29T23:00:00Z",
+   "tag": "THAI",
+   "breaking": true
+  },
+  {
+   "title": "Airlines Sell Their Own Jets to Survive the Fuel Shock",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Airlines-Sell-Their-Own-Jets-to-Survive-the-Fuel-Shock.html",
+   "utc": "2026-11-29T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Russia's crypto pivot shows sanctions work as evasion networks evolve, Latvia FIU says",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/policy/2026/11/28/russia-s-crypto-pivot-shows-sanctions-work-as-evasion-networks-evolve-latvia-fiu-says",
+   "utc": "2026-11-29T22:37:00Z",
+   "tag": "BTC",
+   "breaking": false
+  },
+  {
+   "title": "Low-income Thais hit hard by rising inflation",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3363459/lowincome-thais-hit-hard-by-rising-inflation",
+   "utc": "2026-11-29T22:33:00Z",
+   "tag": "THAI",
+   "breaking": false
+  },
+  {
+   "title": "Spain's Sanchez concedes defeat in election that could pull Madrid closer to Trump’s Washington",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/27/spain-election-trump-sanchez.html",
+   "utc": "2026-11-29T22:26:45Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Greece faces 'most difficult' migrant influx as hundreds rescued or arrive on Crete",
+   "title": "Russia says it struck a Philip Morris tobacco factory in Kharkiv",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZjFoNFlYVXRyMHA2czI5aWZzdUZmTE1jb24yTGtFUDdBQnhhVHVRd1A2c3FhOE56ODZLNEg0T0dpeDZ0TkpXNEJzQnhzSWhaazlMdGlEcTU3WWhZMXJFYmROV1VTM0FjWVBBX2N2dzhFQmI5OUJZdUR0MS1SN3lzUFNpdldXWXF5RkRxa1R5cVNPWllFdzdwZ1gxTUlJVUloRWFHMzY3dzdCb0diNEpRa1B3N0hiS192N1E?oc=5",
-   "utc": "2026-11-29T17:54:54Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Jordan's Court of Cassation upholds death sentences for perpetrators of deadly church attack",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMlR4dWVndlhrR3o0OVZzQ0VsVlhZZjB0RXQydC16Ym1fMTU5bnZBUVByQ1dsVzA2WVN4dHB2NkpFaHIzb3pydEM3NU9nZmR3Ql9wMWRhVDdFUGE5cTRBU3NpakZHa0R2dDFFdE9yNF9fM1psaGppWGloMm9rSnRhalZqazlzTUR4dVhLLVFvcjU1ams1ZjhzWDI0MUwwa05seDE5djVBcWg3SzVyZ3U1emZjTG1jelBkQmxaZnhRbHN3SzI0VU44?oc=5",
-   "utc": "2026-11-29T17:39:21Z",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPS3lLaDdlTVVPT3lBZTRudkdVUElpUzBqZkhhVEsyajVxMUF0ZVFHTHlyQWp1YkRMUU15SmVSR2luWVNCQkFOVlQtc0xnVkN1bkI0YUpKU3JrZEhjaWlta3pncGNEZGh2YjZTeTNmSGt0ZmtzQTAwSWpxT0kwN1hqLTYyUVRaZmdRMi02Tk12SVpETW4zWVktOUh6cDZLaWFlN1Fz?oc=5",
+   "utc": "2026-11-29T22:26:20Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Holiday Box Office, Leadership In Time of AI",
+   "title": "Prediction market court moves will take some time: State of Crypto",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/policy/2026/11/29/prediction-market-court-moves-will-take-some-time-state-of-crypto",
+   "utc": "2026-11-29T22:22:44Z",
+   "tag": "BTC",
+   "breaking": false
+  },
+  {
+   "title": "New name, same old challenges",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3363564/new-name-same-old-challenges",
+   "utc": "2026-11-29T22:22:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Italy close in on fourth consecutive Davis Cup title as Musetti wins opener",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPNjA2YmZ1WW1WOWc3RWxKb3k0ZEZteGNfOVlTRmdCdmN4R0gzdm04SWtiRGp1N25QVXE0NTlkTW04Y1cyZEZMWjFXc2NmUkhTUGxUaXhvZC1hb3ZMcUZ1Q05Qc0hDMHdjNnFJOXhtM1FXaFZOdWNRLTVXU0JGT1RrbUZOWVFiRnRoVWhWeGVyTThfR1dVdXR4RGVSM0lYTWZkYjRHZFlOalpDMXBpb3AwNjJQQldHTG8?oc=5",
+   "utc": "2026-11-29T22:21:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Italy beat Spain to win Davis Cup for fourth successive year",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRjlCTkxDRnMtVlNjRURlNkgzN2NmUU1oUDBKb2t6RkczTDZIbWxjZWhONHhQaGhqYWs2c0xpbkRFbWNvVDZzVXZnQkNxUnVIOElSWHN0MDhrZFBPNC1iVFJvdjBUSEpJN2xhbWI3TUdSSlRILWhtUzREcE1LaDZlR0paLW5leUdldHZENGZwSGt4ZkM4U29tazg2RjNZV18xTV96NWlB?oc=5",
+   "utc": "2026-11-29T22:03:44Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Asian Stocks Set to Gain With AI Rebound in Focus: Markets Wrap",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-29/bloomberg-this-weekend-11-29-2026-video",
-   "utc": "2026-11-29T17:36:43Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/stock-market-today-dow-s-p-live-updates",
+   "utc": "2026-11-29T22:03:00Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Israel's Eisenkot plays down unity government option after meeting Netanyahu",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZFNib0xiSGVaSTFjcV9tSlJueUc2YW1paTU2b1l3UmcwSW9XaERxWHRXX3JqWHA5Y1Uzb2hvZERJdVJVQm9XRk13azI0MkxlWHIwNFVWY1BnNVZBVk9LMTRSeXU0RnlUUlh2eWFkZWNOX2tJYkQ5bTgzMzdWOGpGbm1tMWUwdlczUmMyVDVweXVvdEtucThKSlktS3o0SUhGeUR1bldXNVRWWGE3ajN6NkVJdWhRc2wzeHQxQTMwMk1MRFFIQWNB?oc=5",
-   "utc": "2026-11-29T17:26:59Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "OPEC+ fails to make progress on key 2027 decisions as rifts emerge",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLVd0djVRVUhUenVMUUhzbUtiV1JDbEozenJyMTNwUHRuMFdQdi16bGVrT0Y4SFN2UmFIcG1YSC0tYWRTVWdKLThRUUY3dGFHano0XzlLeUNmelIxS0pGR0xHdVpKVXIwTVNPdTByQ3M5MjFGMDV2VngySXJzM3ZoTG1tOWFaeDdyRTJJcUtHMUxHNFNvcVhqa2hxZHZtaUNsZWRRcFRlbTlMVVgtUEQ5Sm9xRHpCYl92Ync?oc=5",
-   "utc": "2026-11-29T17:26:56Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Spanish voter turnout at 68% at 6 p.m. - higher than in 2023 election",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUll6WTRWUXlXX29fcFNYX0staU9keWpsWVZTWU5jMzBiNDhPczhmVV9vNnpUM0ZnQlVBR19hTWt1a3lZNjVtbHVUeDVKZ3UwLXlFZG9SM0hmSFVCWVpkYjRxeWlaX2pLSnJWOTllbU1fclZ6UFg1b1pNLTBLVUFlcU9Ud1RVc1ZmTUZkZEplOFc1RUdIVktoSGZRRUttY0lkMDZtcmROWQ?oc=5",
-   "utc": "2026-11-29T17:13:43Z",
+   "title": "New sea route speeds up exports to India",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3363411/new-sea-route-speeds-up-exports-to-india",
+   "utc": "2026-11-29T22:02:00Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Violence erupts in Albania on second day of anti-government protests",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSDZ3Wjd1M1QwT2kzaGVnVm5YX0gtS0tFdFZ0UmhneHYycVVpd3U2Q205SGpJTGhrc3c1MnBUQVA4QlM4bnZYcGJrWm80cnJDWVJxcFJxbEMzU2l2a2lVOGVNV3Q2ZXRMeXVsbzN4TndETVpsSEN1Z1l6SWY5cUFSU0JJX3Nvd25kN09TS1JpNkhMQi1LbTlOeVZVcFp3bVByamFJ?oc=5",
-   "utc": "2026-11-29T16:37:44Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "China's Shenzhou-23 spacecraft carrying Pakistani astronaut begins journey back to earth",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQazdOTy1xdWJWZ0hZVkUtc21uZG1YOFhQMVVNZ3c1VVgyRDJrWXNEWXR3R3gzYS1fOGk1RDNfeDZoMng5ODNuWG9fM1FPLUZuYmV4TVdlNkhpci16R2JwREdEMmhDcy1ZSWk5aEpkWGZYWVNMaTUxMmVza0JTU01ZN3JQT0RxTXotZVlSZmNKbUYwMzgybVJYQjI1V0U3YWd1eGdTQnFxOTh3YnlzbWlzZE5oZUFGQ3hNNzhGYjRTYw?oc=5",
-   "utc": "2026-11-29T16:25:43Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "I’m in my 70s and buying a new BMW X1. Should I put my only son on the title?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-in-my-70s-and-buying-a-new-bmw-x1-should-i-put-my-only-son-on-the-title-25731040?mod=mw_rss_topstories",
-   "utc": "2026-11-29T16:01:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "The World’s Energy Transition Is Outpacing Climate Diplomacy",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/The-Worlds-Energy-Transition-Is-Outpacing-Climate-Diplomacy.html",
-   "utc": "2026-11-29T16:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Approval of Japan's Takaichi slips to 60% but tops 50% for 14th month",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxObmwzSmFORThJcmFlQlUyeG1FclpkalQxdnRDNnkzWDE2b3Z0dXU2WTJuNVRIb1p3RGVrUmtuZ3VzdmRHVDR0a3kxWDJidXRpWWZEMnRrY0tubmtzY2NVRk5kNl9TY3ZoOVlZWDlNbjJoenVpUjhnY2YtR2RJSlhKbjV1NkthTU43Z0hkUmpmNmVxeGo0YmctTU8ySi1mTlVoUkE?oc=5",
-   "utc": "2026-11-29T15:52:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "4 big things we're watching in the stock market in the week ahead",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/11/29/4-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
-   "utc": "2026-11-29T15:49:19Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Gunmen kill 11 coal miners in Pakistan's Balochistan",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNQTdJbjhDN0EyQmNWM2dfNHltQzFiLUZCSTdXcW9udnJKLTJ1LXZHbmRrR0xqVGp5ZGhXTkdaQ18yLXJTQk5Ld2hZaTdRUXZLVVk2MHp0VTlTMXFUUVJVLW1VeTJ3NktoYmFpM2k1U3Y1ZkxCMXVLUXJnSWtDelREZ3ZZTVZJMnFyT0g5V2NCVHNwZGlLTW9TWExHbWwxbXFYMnlVa05R?oc=5",
-   "utc": "2026-11-29T15:46:57Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "A 66-year-old nurse is facing down retirement with just $500 saved. Who’s to blame?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/a-66-year-old-nurse-faces-retirement-with-just-500-saved-whos-to-blame-4249a0fd?mod=mw_rss_topstories",
-   "utc": "2026-11-29T15:45:00Z",
-   "tag": "STOCKS",
    "breaking": false
   }
  ]

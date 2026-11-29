@@ -1,10 +1,10 @@
 {
- "updated": "2026-11-28T23:55:52Z",
+ "updated": "2026-11-29T02:12:14Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (11)",
+  "Bloomberg": "ok (14)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
@@ -13,12 +13,100 @@
  },
  "items": [
   {
+   "title": "A school for North Korean defector children tests South Korean tolerance",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOTXplZUp5M3hsZFh3aC0tUGRzYWRkYXQ0aXVZQ2NHVHZMcU5id3NLUkM2eFpORll4cThidjJRam1rc2IwbE41QVJPcnJUWUZRanFNLVRQdlFXWG9nTmcxbmZyVFMzMlpEc1BTRnFMaE1YQXJmRDBuUFRvY2YyV0FoTmFiT1MzdjlYbVlKcnF5bWdZMjROa0hLNmlGQ0hXUXEtRTZ5bmI5Zk9BQVZXcl9FOExIaUVzQQ?oc=5",
+   "utc": "2026-11-29T02:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "China says 'reunification' cannot be stopped, after Taiwan election",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOY1B3al9sOUk4b18tX1BEcVM0T1VQVndkOFBhdU1YZ2hRQWU2SHJ2SllOaVpDd2YyMm9MTXN5ZzZKemtuV0JFUEZwb3Z2NXdlQ2tXMTJpRTVjaHpOUjlQYnV1ZTluenAycXZSRFBJMDFLN09tb242MXBzSUJ4WFE1MFhKWDhtbzZGREdMVV90SGI3cXJKcEljTVlEYjdyc1BWcXdUTV9ZbDBZTHNXVnhpMkhn?oc=5",
+   "utc": "2026-11-29T01:15:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Brazil police arrest former Banco Master CEO, sources say",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQTGpuamo3SW5sUWdGT3lmMndWbDlaaDRTazVhbF9ZcGh3MUc4b0h2dnpqMWV3U0RySklGdkptQ25yRC1zcDhpT2V0UGxaQmU5SGd2SVc1T0FsWWZxUjZhNTZZMU04NXo5UVhLWi1YUkVkTTZIRUhya1VKcC1wOTJpb19RRlhPX3dfaXdySVJOdkt0aHlDcEhuWloxckZrLXdISDktVjN0WFZMamxNOGc?oc=5",
+   "utc": "2026-11-29T01:06:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Options Show Skepticism in World’s Best Stock Market This Month",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/options-show-skepticism-in-world-s-best-stock-market-this-month",
+   "utc": "2026-11-29T01:00:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Reports: Mets, LHP Alex Vesia agree to 3-year deal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPWWxEUlZsQkRGbDVmOExCS0ZxVjVMNUg2NVBVcTFpa2FXcWlHRHZrNFZiRDdJVWV2WW9xTmNzcEkwSnhZZVhISE9fVTVVUGt5ZWFtdDYwXzVLbUxkSnFwczBGcDhtLW84TFVBOUZhQ3F6bGpJcGF6aThoQXg3cF9PZy1kVkpMZWZGMTJmdVJJcDBJUkxqVXp2Yw?oc=5",
+   "utc": "2026-11-29T00:39:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "India 206-8 in reply to New Zealand's 356 at lunch on day three of second test",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNbkpTaDFMYlVwOUVJdnNVZXV0QXA2RGcwRWVJU1dtNDVCSzJNakp2WmJWNE4xQlNaTERRTkxHSE45TENBalZ1NWJ1WDZ2Z3lXMWN6dzV0SXRoLThKNGJUVkhielBidGRKbnFBdks1YjNhdkhCZGpUVVlVQm5HVFhlZF8taDc4b3cwYjhHd2lNeGp4LXh5U2J5THBQR09TdEVkbndXMDVHaTBWZXg3bkJLN0VSdw?oc=5",
+   "utc": "2026-11-29T00:18:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Spain heads to polls with far right in sight of power",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMVpsWG5idjFMRmpndnFtbENyZFZHOFAwUGxtVU9RTG9nbjZJNXhnY2t5X1hVZV8wRDJ0cnlqMXJCZmxhM2NvMlVCRDQwc2JwWUxkZTl4TjJvYmNsd204NEQ5RmtpUDhZemZsSzVUcjdKRVd2Y3kxQ1g2LXF1V0N1emU3aGxNQnZWcHE4MXkxeEUxc1FqNXJJbg?oc=5",
+   "utc": "2026-11-29T00:05:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Korean Stocks’ 116% Run Gives Way to a Bust With Few Parallels",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-29/korean-stocks-116-run-gives-way-to-a-bust-with-few-parallels",
+   "utc": "2026-11-29T00:00:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "From King Bhumibol to Anutin, Thailand keeps playing the sax",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYU44T1hZSEdwNDVkM2sxMS1VNUdVRm9YMkV6THdiZHhOeXNfQXBTTV9HRnhoTXNvVmFOTVBodV9IQ2N6MklDUzZYdEZPSklOd2l5cU1ZS2hlVlVIakF2Z3ZZeHRRX3U3ZmJPRFFleS1OTHFWV2V2YjF5bHVCcVppSkwyb3BLeWx6SWhKaDVhWFpkLW81a0RvU3JvUEo4XzdXWmFaMElCRV82ajk5MXc?oc=5",
+   "utc": "2026-11-29T00:00:00Z",
+   "tag": "THAI",
+   "breaking": false
+  },
+  {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
    "utc": "2026-11-28T23:48:40Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "Brazil’s Police Arrest Banker With Ties to Banco Master Case",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-28/brazil-s-police-arrests-banker-with-ties-to-banco-master-case",
+   "utc": "2026-11-28T23:40:22Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Bondi Beach attack hero receives Australia's highest bravery award",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQa1hJRFd3OHFRdXN1VlluNVQ3MEFpbElTbl9hQzIxdjltcFIwU1JKdTY0S1EtVXItb1JVc2x4ZHRvcDAzQU94OWZFZjc3cUVhd29vMTF6UjUtcUdEem5uVHlJRjVmTzBsWEpWMHZqQXJmMEcxTjlxbkNyWFhraXhFejgwTmZzM2ltRFdaOFNwWWtYRVVNOWpxTTlhWk1DWFp5UVlHYXR0MWRoYWFzM2t6RjF3Y0hTWGttTE5uVg?oc=5",
+   "utc": "2026-11-28T23:34:13Z",
+   "tag": "WAR",
+   "breaking": false
   },
   {
    "title": "From family noodle stall to three Michelin stars",
@@ -26,7 +114,15 @@
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEJkWk5WUEFqVEJNbXhUOUZfaGl4WjlCWERYSmZqbnpMVks1a1hZeS1jcnl4RmJWcWdLbkttZm9VN3ZTaURmOElfRzFhYWd2cDZ1ZEc4UjEyX3FYUHZSLW1WUWQ2X2hfbnJBZzQyc3dNajQ4SXpaVjlZcE9UbDc0Nk5YbDl0MEFvd3Y5Zk1PaGZWbHR1RmxjOWhXZkVOZw?oc=5",
    "utc": "2026-11-28T23:30:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "Iran used Starlink in attacks on US forces, Washington Post reports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSWhOWHdINlBUX094WDdOdUVpSTF6LXEyUW5aZGt6bUtSMktOUlBzZWZQWjU1RHFLc0llSDlIMlV0WWhseVN1bnExQlROaUtFTndaUTAzenN0cFRTM0tyNW56aC1sTFAtQm5hb0RzZFFlOXBpcjh5dnlrcXQ1cTlOa2pLcklEd0JJX0dSZVlUakRYR1FvRUREUjhLekVtUEZYX3JXZHVvVEJkMWhyeHJZUDhPM1ExVzg2NkZj?oc=5",
+   "utc": "2026-11-28T23:27:00Z",
+   "tag": "WAR",
+   "breaking": false
   },
   {
    "title": "Iran used Elon Musk's Starlink in attacks on U.S. forces, Washington Post reports",
@@ -34,7 +130,15 @@
    "link": "https://www.cnbc.com/2026/11/28/elon-musk-starlink-us-iran-war.html",
    "utc": "2026-11-28T23:25:57Z",
    "tag": "WAR",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "Kabayel makes quick work of Hysa to retain WBC heavyweight belt",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNME16dkZreHR1dElTbTRJMnBjRElPTVBpTTY1dkMwNlJQZi1LTi1qNzViVDFfU3gzYzZNQnFCTExFYmVMWllvRDV4dGE0UE5RUDlrbEVfMW03a3V6WVFsSGVkOF9PZUloTG9QLXBaM1phUHlrOHd5UHQ4c1FKSWU1MmlPZ0IwaC1KalQwek9oSm9YVFg2Mko0N19tYTM5YU5jT1ZR?oc=5",
+   "utc": "2026-11-28T23:13:46Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Saudi Arabia intercepts missiles as Houthis claim attacks on Riyadh airport, energy sites",
@@ -66,110 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNldPM3Z2QVFKbkFuXzFyT29KandURVRPMzFEYXkyWkRaNWxXRTlXRGpsOTBsc3JOTXQ3WWtIcnhBSHM4bkRUVHBfMWFzVERwQUFBWHZ4MWFrME5IekZtMWpndXZZTERLYmc3NDY3LUx0Njh6Q3oyTHZRS0RTMUpLc0dyQm9DQUZfZG4yU0RVdkhuLTloeXpoODZqdXNWc0tMRTFMdlZLdzNTa2FZSktpd2RsbFJxZWJnWnR6Z3ZHbzZZRmc?oc=5",
    "utc": "2026-11-28T22:35:16Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "OneAscent International Equity ETF (OAIM.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAwajNiNkJsQ1RaazFOZUs5YjYwYmRtaHN4ZlcweE9pbVRjUnZCS3B6b2Y5eEFUeHhkUmhWV0pwNTIyU0JyTGJ6RlQ5b2ZPeTBPaG9NdFRBanQ?oc=5",
-   "utc": "2026-11-28T22:33:16Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "‘I’ve been a stay-at-home mom’: I’m 50 and have a chronic illness. My husband lost his job. Should he raid his 401(k)?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ive-been-a-stay-at-home-mom-im-50-and-have-a-chronic-illness-my-husband-lost-his-job-should-he-raid-his-401-k-63e59123?mod=mw_rss_topstories",
-   "utc": "2026-11-28T22:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "United Fidelity Bank seized in biggest U.S. bank failure since 2024",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/28/united-fidelity-bank-seized-in-biggest-us-bank-failure-since-2024.html",
-   "utc": "2026-11-28T22:28:03Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "I’m terrified of a market crash. Should I put $400,000 of my $1 million retirement savings into an annuity?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/were-in-our-50s-and-terrified-of-a-market-crash-should-we-put-400-000-of-our-1-million-retirement-savings-into-an-annuity-1943f240?mod=mw_rss_topstories",
-   "utc": "2026-11-28T22:15:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/28/california-magnitude-5-earthquake.html",
-   "utc": "2026-11-28T22:06:55Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "U.S. Builds Just 10% of Power Lines Needed to Meet Demand",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/US-Builds-Just-10-of-Power-Lines-Needed-to-Meet-Demand.html",
-   "utc": "2026-11-28T22:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "PM's note may have helped sway Trump over tariff exemptions",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3362879/pms-note-may-have-helped-sway-trump-over-tariff-exemptions",
-   "utc": "2026-11-28T21:45:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Israeli-Arab Leader Indicates He Sees Hamas as a Terrorist Group",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-28/israeli-arab-leader-indicates-he-sees-hamas-as-a-terrorist-group",
-   "utc": "2026-11-28T21:37:26Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Trump-backed World Liberty Financial blames Binance after crypto token falls more than 50%",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/28/trump-world-liberty-wlfi-token-binance.html",
-   "utc": "2026-11-28T21:25:53Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "Govt targets EU trade deal by 2026",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3363049/govt-targets-eu-trade-deal-by-2026",
-   "utc": "2026-11-28T21:11:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Argentina's bid to stop UK oil activity near Falklands rejected by international court",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNc3hjQTNoX2pxajBibUllQTZYdlRMUE5YUWt6bUpZZGxEOHdWRGxQcUV2cWJENHhzNVJUWmlWZWI2NHlJMG55SkZkaGl1c1hVbHhubHBsRkxlMWxHblJqdERKUHlxTTlJMmVOR0lhYzU5OHQweF9HMkp4a0s2R2tjUTR1bUZvRFl2djFINVIwd2hTRUdqdmRTUGZPOWpLdTVFMm4zS0RqaVo3U2xWN1YzSDg4TVgwLW92Y19tdVBhTW9tQQ?oc=5",
-   "utc": "2026-11-28T20:53:58Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "UN rapporteur Albanese arrives in Mexico after Costa Rica barred her entry",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNOEc2MTE4aHNhMGczT0FVRUtLLWRQYU5PMGJLeHJaRXM4c1B3emJqS0c5Y1VfQXlwZ2haOV92dl9sbEF3bTRRWXN4dWJjUkpOcUl2QXA4TXN6Vm01T0s1aTFYSVU2N05YZU1mZ0xSRjVTUkR2X2stYkFoY3F5bmd0NTNTemVRZFAxOHIwY1FVYWpsY21IMHpLdGd2UDFvS0FNVDdHaklDT3JSYWdzTkFhWURvNnpJdTh0T3lJTWxjOA?oc=5",
-   "utc": "2026-11-28T20:31:27Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Who benefits most from Singapore's Saudi oil deal?",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNSlJGWThUMFUwVHpqMGNVWlNfVk1MTFl4NkZja3Y1cnpGS2c3bDQtVlEyRFpPWkxqYWt4WFpfcDlQV0Zmd0R0bjRrcFBseFJHWW5NUmxRZlMwRmZsbWNEUWIyVnJwSUpXX08xWEJHTF84UkxHRHA0MXRuNjhOT2t4WTFoeWtQczI5?oc=5",
-   "utc": "2026-11-28T20:05:00Z",
-   "tag": "OIL",
    "breaking": false
   }
  ]

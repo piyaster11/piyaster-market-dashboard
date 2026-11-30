@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T23:49:27Z",
+ "updated": "2026-11-30T01:58:48Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   38,
+   50,
    35,
    35,
    "1.5 pts per headline"
@@ -99,25 +99,36 @@
  ],
  "headlines": [
   {
-   "title": "FPL Gameweek 12: Sunday’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQYmxvc0plWFd6Rl9nN0pHb1dOM3p0U0V3YXMxSnQ5U2hRSG9yZWthNjFJekV3SHRhUUpYRTJPZDlpdkQzRlp0NURvcm9SRmt3R2RKNkp2c3VfM0ZEUGJMaHAtN1RyVVJnOUE4SnphbzhpTlotdWZzVnNDMFFKXzVGdnB3c0JuWXZBaHNMR0ZWX0oyUzdGQUU4RW1ra3Q5blVHTFFWS2YxMnhvRnFv?oc=5",
-   "utc": "2026-11-29T23:37:30Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 5.0,
-   "airspace": false
-  },
-  {
-   "title": "Southeast Asia’s robust growth masks the costs of Hormuz",
-   "source": "East Asia Forum",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzBkWV81UkN0dUNFNWhqX0Zkb0d5cl90SVNFRjVWTlg5ck42ejgxRXpybWcwaXNlSWZkNFRlNmNSRkxtNHN3ZGNiRnBueWh2a295VUdYYkpyWndMV3otRFNaWVR5a21JVTRfRllWMS1vU1dBZDdVY0JIZ2dzSjJVRDBDajBmaGFWU3FLMVRLOVlqak9qempEXw?oc=5",
-   "utc": "2026-11-29T19:33:19Z",
+   "title": "Shafaq News..IRGC: Third oil tanker strikes mine in Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFVCd0ttbzNJNkdScVVBcHRGWUFJSm0wRDRnSzh0RmRMenJOQ1RvMXRJbE5rY2hlQW9qMVdyR1NNSUQtN0JiRGgtYzJtdHBZNHd2NWR5bzl5Y1VvRzF2UWJibE95OU5oUUVHZUJOT1JkSk5yQWhyVEFILU1QYU5FOFRUY0U?oc=5",
+   "utc": "2026-11-29T23:01:12Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Two Tankers Hit Mines in Hormuz as Tehran Keeps Peace Proposal Open",
+   "source": "Palestine Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc04wb1ZRZi01Sm5OUWJWemV3LTFGWG9MY0pNbGlYZTdJcjktMm1MU0lWU2daX2xmbTB4NDlaQ3d5bUdhVmF0TkdXX2taaGR4Tk9TZ2h4dkJuVUJPMzdzMHVFS2M3QWNDdUhfN1BmZFpEM2hWOW02b3hlREM2ZlY5V1hsaHBfR21MaFdSR0p1eTRZMDZWbGxTckdlcldfRGJLSFBuX2t3?oc=5",
+   "utc": "2026-11-29T19:06:34Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Iran's IRGC says two ‘violating’ oil tankers exploded after hitting mines in Hormuz Strait",
+   "source": "The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTTBDVVBvN1EwZEVMLXl2QXZyd3kzYTJMNXVTc3dsa3ROTjc1LWZTR2k3VlVqeDB5Y1B1X2JqZjI4Y1loUW9EM3g0dmhpdzIxeHlYMFI1WUltZ191NmgydnVvcHVTTjRKVlpUWVB0TzV2dmNYcngyWng0amZmRVd2eTVWVnIzT0NaT2ltdUJIYWZEdmR1QUh4NDQ2d2dTaVNOVjJlamQ5bm5qN2xoTkoyWjJJeDRINC1JTHJVNVUyeU5lcXpMWWFOZWw4QTZJZw?oc=5",
+   "utc": "2026-11-29T18:20:53Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -128,7 +139,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -139,7 +150,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.5,
+   "airspace": false
+  },
+  {
+   "title": "Iranian Navy Reports Two Oil Tankers Hit Mines in Strait of Hormuz",
+   "source": "Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOZHowaHc3TW1Nc0VuZlNtUUlYNDRWWnh0YTNRbEpzaFFEcnNTTTBFSl9IeENkSXlJOVMxV0xXOTRvSWZ2TDdUa1pGYmwzaHRiOW1Cam1SNnd0OGhiOWpsb2xESTJrbm0wVDJ0QnQ0OHY1ZWl1Y1dVWEpybjd6eS10QUxYTlo2UzdlWWhvbnZNRXNVRk91alUtSVNFWUJlN3hrVEE?oc=5",
+   "utc": "2026-11-29T11:56:52Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -150,40 +172,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
-   "title": "Iran’s Navy Says 1 of 3 Tankers Hit Mine and Caught Fire in Hormuz",
-   "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9CbDdULTdhN0MzZEViRTVqYmR4cExFQXZSTEtXVGM1Z2t4eVRaMUdZMVFNUUN3a0Z4T0JMaTZ6MnlJSG5WUkIzNk9ZTElaMTZPSnpsWmFuQkNlV0Zzc1lMQWFCSHc0MGZnY2RR?oc=5",
-   "utc": "2026-11-29T01:50:52Z",
+   "title": "Iran claims to have shot down a drone and an oil tanker struck a mine in the Strait of Hormuz.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOWV9zM0NybjFlRU5Qa2VSMlRNZV95S2hPMFZuM1pkWVZWeVBmZmF0NWVRQjBxMlJIeEJ1UkZGMWlONmhDVElub0M4YnQ1cGJkV2xoWG5uX0hwREt4R0s5UlpUZVlZZV82QkhOX1YzOFpyUmRNeWtPVUkwaXJScnhPZ3BPcy1nQkVQTUpyRTdVMHJMbTdpb3FnMlZGbTM1dw?oc=5",
+   "utc": "2026-11-29T09:10:59Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-11-28T22:16:48Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "U.S. denies Iranian claims over oil tankers, aircraft carrier strike",
-   "source": "upi",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPSGJXejZoYWdBcmF6SjRpZWxieHhRXzZOSERaZWZlbWVRaVd3cTJrZ1J6VDJmNUg3MzdSVVQ5UndXRVZNTHk1ak1QLTdTMG5oRm1iblZwTnZzTG01UV9MSl8xOGV6Y3pVblo1QWZraUVwZEhoLXRmbHdFbWxMYVV2TmE1dGd4d1RRVUp30gGQAUFVX3lxTE9ZUmFQU01OOHZweWtJWGs0LTJ3eUtDdUl2ZUpSQTZlMHlTVFlIcFdNaTdnNDk1c3F2TlF1V0lTM0ZSaV81bzBFR0loNkM3NXBzYWFBMWVWZWUzN2R3SUVrX2Q0Y3IwOF9BRXM3OUd5NVFadGVqaUsxUldaS2NaNVRfSDU0UTNrVlFIQmF1ZkZNQg?oc=5",
-   "utc": "2026-11-28T21:38:47Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.9,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -194,31 +194,28 @@
    "tags": [
     "MIL"
    ],
-   "score": 6.8,
+   "score": 6.7,
    "airspace": false
   },
   {
-   "title": "US Central Command denies Iranian commander's claims about seized tankers, carrier strike, Hormuz toll",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOWXZKQ0RlYTBuUDAzbWRKMThZVlNvWWVYUDVnMkU2TE8xMkxXWGpKUHlTZXFRbW10eTZENnhDS3lDSC10Z1J3ZUo2SmZqZERVME5tOV9jM1Z5anFhWVFLV0RILWw1SmVOMnVNTVVpbF9XclF2T3JCUE9uLWFnVTF5M2hha2pqNEhvNEpoUFYwMXBPcGJvS0lTcmNLYlFtV2tjb0lFWFF4aHA0MnVwdjJXUkMyU3dEVlh5em01QWYtT1RXTVlFcUtPSWo4N0N0WjF1c0QyNHF6LXVjbURNREwzR05EY21kUQ?oc=5",
-   "utc": "2026-11-28T02:54:54Z",
+   "title": "US blasts Tehran over ‘fabricated’ tanker, carrier, $2.5m Hormuz toll claims",
+   "source": "The Sun Nigeria",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNbDVjSGNULWt0X19qZnJydjBUdzI0Z3RneE1jNTA0d3Jxejdabld6WGRHWjgtd0RfYWFpald4bHNvN1o3V0h6WGVNLXoydW5uV242S0JfdkZRaHNYUlFhaUU4a3FFemhadHJxMnpEUm1GMUNJZTBWUzdVeXE2ZUVfRGVDQkVUTktjRDlieTY0dXRscm9U?oc=5",
+   "utc": "2026-11-28T07:48:54Z",
    "tags": [
+    "HORMUZ",
     "MIL"
    ],
-   "score": 5.1,
+   "score": 6.2,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 92,
-  "baseline": 1.9,
-  "samples": 25,
+  "global": 85,
+  "baseline": 1.8,
+  "samples": 26,
   "hist": [
-   [
-    "2026-10-24T07:22:30Z",
-    3
-   ],
    [
     "2026-10-24T12:44:34Z",
     6
@@ -885,6 +882,10 @@
    ],
    [
     "2026-11-29T23:49:27Z",
+    0
+   ],
+   [
+    "2026-11-30T01:58:48Z",
     0
    ]
   ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T01:58:33Z",
+ "updated": "2026-11-30T11:46:39Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (16)"
+  "Nikkei Asia": "ok (23)"
  },
  "items": [
   {
-   "title": "Bank of Japan flags monthly core inflation could exceed 3% in 2027",
+   "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/japan-inflation-boj-kazuo-ueda.html",
-   "utc": "2026-11-30T01:56:07Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nasdaq futures rise slightly as Wall Street tries to build on last week’s bounce: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/29/stock-market-today-live-updates.html",
-   "utc": "2026-11-30T01:51:05Z",
+   "link": "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
+   "utc": "2026-11-30T11:39:11Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Dollar hovers near 20-month high on AI rally, hawkish Fed bets",
+   "title": "Trump Warns Israel to Hold Off on Fresh Iran Strikes, Axios Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says",
+   "utc": "2026-11-30T11:36:08Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Africa’s Eurobond Issuers Face Tougher 2027 Debt Market, Fitch Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/africa-s-eurobond-issuers-face-tougher-2027-debt-market-fitch-says",
+   "utc": "2026-11-30T11:30:57Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+   "utc": "2026-11-30T11:30:00Z",
+   "tag": "BTC",
+   "breaking": true
+  },
+  {
+   "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
+   "utc": "2026-11-30T11:30:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "How South Korea Compares With Other Stock Bubbles",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/how-south-korea-compares-with-other-stock-bubbles",
+   "utc": "2026-11-30T11:28:28Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "South Africa Bonds Rally After S&P Restores Investment Grade",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/south-africa-bonds-rally-after-s-p-restores-investment-grade",
+   "utc": "2026-11-30T11:27:46Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
+   "utc": "2026-11-30T11:24:39Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms",
+   "utc": "2026-11-30T11:22:37Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik",
+   "utc": "2026-11-30T11:10:23Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRmVVWUZvcy1mZ0ptNVcwSlN4bDR3R19WRm9UeW9rMHhQcERDNXRlYVlCUkZ5V1RDSTVwcDZHX1RuTnF2NVIyMTFGX05kOXZoMTBSenlBMklNYlVLYWtudnVKcXdUNEFPVGZjLW1VWHpUR0xZTmc0dTh0RUFtMk1lcXh6VlRpalZSNmpYZnM4NkFpODJicnFnUmpJUVdwbWh4R190MC01Y3NmSW8?oc=5",
-   "utc": "2026-11-30T01:44:00Z",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWZSVDFvMEo0Ykl4RlpRSmFHMC1ZTGdaN252QzBDQVZncElWZGZSSGdEN1VCcm5GNTU4SlY2OEVScU1MS2t1UHVMd1BWUTFVc2tPWldEYThRbFdsUnNOb1VONllDeTZhcHRESGJFTWRGSlU5S2JCUmhGckNNcHFPSVdWam0xdkFSVXB2ZTJVTmwwZDMzQlp1MFhJMkhIR3JkMmNMQlhSTHVfSnRTYTB6anJ5SUhXRm1WSzg1N2hpN0VXSW5rOUR3?oc=5",
+   "utc": "2026-11-30T11:08:39Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
+   "utc": "2026-11-30T11:06:32Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Oil heads for first monthly loss in five on Middle East exports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaDBBUkQwaXVlNW5GMmZqOVZBWWZDX1pKNnBTdWRDSVA4RWtWUkQ5ZEZyU3ZsOWVSdlVIZkVnb2pFQ2Y0U3NVLU1SNzBPdWxFd1d2aXg4M1BZTUREYlBHTUhQVzg0U0hoRUtlcmd1OGtWeVBjRGJBMXNsTG1oM1N4Y1gwUl9LVV9FSVV1ekVmZzBmNWV3OUdzVGVERl9nTThVQmhvaFNLODg?oc=5",
-   "utc": "2026-11-30T01:43:00Z",
+   "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
+   "utc": "2026-11-30T11:01:14Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
+   "utc": "2026-11-30T11:00:01Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Chile’s Friendless Peso Leads Traders to Brace for Higher Yields",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/chile-s-friendless-peso-leads-traders-to-brace-for-higher-yields",
+   "utc": "2026-11-30T11:00:00Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Oil Heads for Its First Monthly Decline Since June",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video",
+   "utc": "2026-11-30T10:54:22Z",
    "tag": "OIL",
    "breaking": true
   },
   {
-   "title": "China's factory activity expectedly contracts for a second month in November",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/china-economy-pmi-october-.html",
-   "utc": "2026-11-30T01:40:44Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "China's factory activity remains in contraction in November",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQVXFpSy1QczVpei1MQXNXYVpSNzF4anpXVTh5SkhwcFo2QVh1VDdDVThaS0RHdHVHcDBoRG9RZDBad1B4eHVXR1ltbHNwZm1adEdPNElFUVpFd3BzYXJORkxIQ1R5LXFzT2hhclNRa3Vtd2FfRWRVeUQtVlRQelljODl0N284OWFObUxTaFlWa2E2VS1hZnR2QUNYZUhtenFJQnRZ?oc=5",
-   "utc": "2026-11-30T01:38:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "China’s Factory Activity Extends Decline as Economic Woes Mount",
+   "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/china-s-factory-activity-extends-decline-as-economic-woes-mount",
-   "utc": "2026-11-30T01:34:38Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "BOJ will make 'appropriate' rate decision including at next meeting, Ueda says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOSjhTY21VMDNRY3c3N2NlZGZRMkZ5UW0weldRM2g3Ukt0YjVEV2RDdFFiV3hFa0FSRC0tWTJMX1pLYVlIcEtxMjVYdG53MTBOaUM5bUhmV3NNbENUZGxCOEtFNl9nS2pRekpNdnJnT2I3R0RSdmhlT05wVDN3TUdJMGNncTVha3B2eHl1bk9Kd0NjZkNNc2gyUnRXLW16NGdrbEJxU3dfNEpNVzh4VGRoOTNnb2N5WDFYbGN3?oc=5",
-   "utc": "2026-11-30T01:26:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Apollo Tubes Calls Board Meeting After Pushback on Tata Deal",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/apollo-tubes-calls-board-meeting-after-pushback-on-tata-deal",
-   "utc": "2026-11-30T01:23:22Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Philippines tests Trump's 'historic' security pledges",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNdkhpSHpNaldEaUdGbUdnc0dqeGFoc2Z2azlDeVhIcHVaTkdhbE0xbWFDYjZaOG9feUEyYWVzeUlkcHBJUnVoUWpmQmRJemNTQmtGNG10d1NtNUJTaUNxUzNkVnZVREhXbkV1Y2FkdnpvSFVsRjh0MTdiVE1SVXZEV0xsU2NVODQ1LWQtM1VHR1dRRVpEb0pISA?oc=5",
-   "utc": "2026-11-30T01:22:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "North Korean leader Kim Jong Un will visit China, Xinhua reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPeXgyM0tqZ1lJTVVWUWZOeGlfX3Eya3FCcE9WajlFamhiM3d1V201cVpITDA0LW9DT2RBWktteDBBRGptSWt3ek5UMFhGc1M5d3R6MmY1Mmd5TTlQZkhIbk1tbktNRDJkOXZuYjZqTXBvV0JYWWhHRG1jN01MTkRzNjN0eVZ4SldZNmMwVTNfT01uWGJJTFV2ekhDenowS1pmcG1OX1UydE1Ra2EwVEpibA?oc=5",
-   "utc": "2026-11-30T01:12:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Regulator tightens controls for drones, humanoid robots",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3363534/regulator-tightens-controls-for-drones-humanoid-robots",
-   "utc": "2026-11-30T01:10:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "India Growth Seen Near 8% Again With More Rate Hikes Ahead",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/india-growth-seen-near-8-again-with-more-rate-hikes-ahead",
-   "utc": "2026-11-30T01:00:00Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Asia shares extend rally, Nvidia remains a risk",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNTkxmREhBQXU1TzhXLV8xUXB5bGhjZ0VfbVd4ZVlPbFRQWkdKTzdpV2U0c2ZocTVTWkZSUkpzSUYzZ3BZRWN5R0NGNVR3clJaOW5GSU1oRk9nbXl4OXNTMnI4bzBUOVgzY295SDhrd19DXzVWUnA5M1lHZjNoU25WQnhFaw?oc=5",
-   "utc": "2026-11-30T00:59:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Japan October factory output falls 1.6% month-on-month",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQMEpBTFFQcXZYTUx1QTVuQk1OcHRfNS1YOUk1bTNJc21IZHcxLUhJY0pyRnl6d0ZvaFJFOWQ3c2RUMGd5VnJibXllZkNic0VuZG4xclJnTHlCQmdsd0dxbjZyRmY1LTRxdjVnVFdYblFuUWhtMXdRdFZPVk5yLXI5b052WUVYNGFGNlFkR1BOS05jbk9HSkE5TWlONm9Xc2gwdEtF?oc=5",
-   "utc": "2026-11-30T00:43:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Taiwan's Gigabyte says it did not introduce Alice Huang to Nvidia CEO",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTERyVW5SQ2FCNVJFTE1qd09TUWNCd3hzMFVCVVlCeDJ4MWdLR2l1bjFiLW8wLXZkaXlSMUZXX1ZMYmsyUFNMRlkwU1VGckEwdEpta1pyYVUzOXlrZGRua1FUbUhYRndVeGUzVXRkcWdUVW1qNEF4dDhVOHRzOVppX1hMdHBMbnhLTEw5RHR0X0s3Q2wwS3docU8wSTZ4QjJZTXVxQjBTOHNSdWZSa0JGeDNNWkxwVHIzUXpMTQ?oc=5",
-   "utc": "2026-11-30T00:32:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "South Korean Stocks Climb on Potential Doubling of Rescue Fund",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/south-korean-stocks-climb-on-potential-doubling-of-rescue-fund",
-   "utc": "2026-11-30T00:09:43Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/indian-stocks-outperform-asian-rivals-by-most-since-1999",
+   "utc": "2026-11-30T10:48:05Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Rising cost pressures crimp UK business optimism, surveys show",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOOVdpQndFTUhGMFFBN2RKbkptSHItMXM3R3h2YnRYTWlVYXliVGhnSEdjbUxwYlVDaWZKdVZtdmNfYTQ2VzMyZDRzb2ctd3M5VWh2YUhzSUxwSTJENTc2UWdxSWFnOHNzVXlycm9JRUw5QlJmeXJubFRoUG9IQjdhZjV4bjF0cC1VWTJBS2tVdWR2Z3JHRHdCelFXLTdsLXZBRDlTR2xnS0dhdw?oc=5",
-   "utc": "2026-11-30T00:04:00Z",
+   "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
+   "utc": "2026-11-30T10:46:06Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Spain's conservatives win election, expected to rule with far right",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNRmNBRFQxUUJ4d0swaTB0ZUNaczNmWDg5d25KV2hsMXRzcEN6X0R5Tm1VbjJ6X2s3QktHQU1sSTJQSmZSbzFaUDhHNnN5WnpsTkR0a0pDUGNTQ0c4RTVrbmd1LU42eWNqWVNmbm9ZOEZCR1VyeDV2OERDY1o3VzEtRE1MVGxkOTZJRWFhZ3dSelo3eGRHTmxVMFB3NWw2TndC?oc=5",
-   "utc": "2026-11-30T00:03:00Z",
-   "tag": "MARKETS",
+   "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
+   "utc": "2026-11-30T10:45:26Z",
+   "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "TTAN.OQ",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQSm1NY29qZ01MaGlxNGNxOVBONVY5RnRyM0pPcldVcWFFNUJaVUh6ZG02c2lIN0VxRTk5TjZnLVhNNmpyc0xybzRTNUhmRVlKdlUySWQtempNd0ViclpVaHUxRVBNR2c2bHZPYzV2YUJrcGJXYnRIeVZwQ1JrOUxmM19GUG9uZw?oc=5",
-   "utc": "2026-11-30T00:02:18Z",
+   "title": "Feijóo se encamina a gobernar España tras victoria de PP y Vox",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-11-30/feijoo-se-encamina-a-gobernar-espana-tras-victoria-de-pp-y-vox",
+   "utc": "2026-11-30T10:45:03Z",
    "tag": "MARKETS",
    "breaking": false
   }

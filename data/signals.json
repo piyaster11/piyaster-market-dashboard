@@ -1,33 +1,33 @@
 {
- "updated": "2026-11-30T11:47:00Z",
- "level": 60,
+ "updated": "2026-11-30T23:49:11Z",
+ "level": 64,
  "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   0,
-   0,
+   1,
+   12,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   38,
+   64,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   7,
+   24,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   5,
-   10,
+   2,
+   2,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -41,6 +41,16 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+  },
+  {
+   "src": "UK FCDO",
+   "country": "Ethiopia",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-11-30T14:39:48Z",
+   "link": "https://www.gov.uk/foreign-travel-advice/ethiopia",
+   "note": "FCDO now advises against all travel to within 10km of the border with Kenya, including Moyale town, and advises against all but essential travel to all of Boren"
   },
   {
    "src": "US State",
@@ -102,7 +112,7 @@
    "title": "Southeast Asia’s robust growth masks the costs of Hormuz",
    "source": "East Asia Forum",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzBkWV81UkN0dUNFNWhqX0Zkb0d5cl90SVNFRjVWTlg5ck42ejgxRXpybWcwaXNlSWZkNFRlNmNSRkxtNHN3ZGNiRnBueWh2a295VUdYYkpyWndMV3otRFNaWVR5a21JVTRfRllWMS1vU1dBZDdVY0JIZ2dzSjJVRDBDajBmaGFWU3FLMVRLOVlqak9qempEXw?oc=5",
-   "utc": "2026-11-30T11:01:33Z",
+   "utc": "2026-11-30T23:01:33Z",
    "tags": [
     "HORMUZ"
    ],
@@ -113,45 +123,56 @@
    "title": "Srinagar Airport Flights Halted: IndiGo Jet Overshoots Runway in Fog, 11 Flights Cancelled",
    "source": "theopenpress.in",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFQ1MFVMYjd4QjJCLU05R1l1SUtMSzZGSERNTzIwZXMwUU5ZTnhLc0NYNTBxVjloU21IWnk1dVV2OFA5U1hWMmotQ2VnSHNEUkZKQWc0WDdocjBBMDVOZENXa2FZTnNBcW9TRG9aOGxfaWRfc0VXaHN1b2ZxUXN5Q2NkV0paMGdzUFlfdktxQlVlU3l1RkNXT3g3UWhZejJNRm1z?oc=5",
-   "utc": "2026-11-30T10:41:00Z",
+   "utc": "2026-11-30T22:29:59Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": true
   },
   {
-   "title": "Red Sea and Hormuz Erase India's Shipping Edge",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNWG1fSGVPV09MTzUtWF9LbGFPQnpCUXFJeEo0dElzN1p5OUdLYTlKNW1YWHlmZm85NTNmaERzamxuVnhtamxzb0FRU0ZHdHhZN0FQZXlQZzBCSU1fQmxLYkpUbVptY2k2ZmF2QXozZEU3Yk51RlhJeFlaNEdqejJFWjNzWGFoZw?oc=5",
-   "utc": "2026-11-30T10:24:26Z",
+   "title": "Flights suspended at Edinburgh Airport after landing plane incident",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jRkxJdTUtSDYtcGZNNjlhbXFHUWwyeXRuOVdORnJQRmR3MFc3bXBPVnhCXzRUTXAwS3hB?oc=5",
+   "utc": "2026-11-30T21:53:20Z",
    "tags": [
-    "HORMUZ"
+    "AIRSPACE"
    ],
-   "score": 4.9,
-   "airspace": false
+   "score": 8.9,
+   "airspace": true
   },
   {
-   "title": "CENTCOM Destroys IRGC Sea Drone in Strait of Hormuz Mine-Laying Attempt",
+   "title": "Projectiles Strike Saudi VLCC Dorra and Tug in Strait of Hormuz",
    "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UQ2ZVc3k1RWxQVlRlbnhHZHVWY3U2UlpZdldXS1c3dGtrWUpRQVB0c09UY0Z0N1B0REN2RDNWN2F4RTloNG4wckE5YVMwTlpJdlRmUnk3Wk9scnFMT2VmbmVtcFZUVjN1bThjNEliZXc?oc=5",
-   "utc": "2026-11-30T10:06:35Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Iran's last chance offer? Araghchi's huge 10-point plan claim amid Hormuz 'forever' closure threat | Videos",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQTjNYeFVmT1MzSkt4cVUyQW0tdjI2c1FVb0hrcVZBT0EzQnM5ZXRTS0hVT1hxbFd5NzM3dTR6SE52LWNMUHVEZXN5Nml1dXBtbU8tMGFzTlJxdzdlZDEyRGg2dHQ2YXNTNm9fMUZDeFJqLWhrbi1KWnQ1NFNZcnZ3REdxRHhGUGFLd01aak9kQ0t1MDNBOUV3eGZVSzJaRGQySXZuQ1pIcXJaVERfY0dRaGl6bWExRVBKTlpPdzNPaXk1cnZWdzVkSkozd0RwampBYTlGWUU4NHhLM0VHOGtVa0NOX0h6TUHSAewBQVVfeXFMTzhYR29JcjYyMmlaUklkcXdFY3JqampEZnJCQXBNay14S2JacWhJeXVwWk95UXA3RWMtNnhMaEdPaDlBa3pmVkpqSHNaZmR2RGdhYXdmQWNLU3hPdFVoWnNPWTNOTkowdlI4YTd6bllfU2pzd2Z0Z3M0UVNiTkhWdTZCVm5URDBIUFFOWTByREtTWEZ6Y3ItV2lBUFhDcDFoMzliVTEzUmxPMEN6UkRLMXdMeTNwN0JsY0ZESWNnNTlRVXF5SnU1cWtSVzh4WVRzMkQ0Q1VFdzhUV2JKRTVRZzlFb3N0Yks1aFVpV2E?oc=5",
-   "utc": "2026-11-30T09:34:14Z",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Gb25UNHhXWG9adzdNRzRNUE5wUjRVWTJ0Uy13dk1lUkhtWHF4WjZSYmMwQ3NqZm9Qd2ZXVWYzd0VaS2FjbEV1UlVmdk5DeWRuZlE4NFl4STBmX3Ff?oc=5",
+   "utc": "2026-11-30T17:56:29Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
+  },
+  {
+   "title": "Los Angeles braces for floods, evacuation risk",
+   "source": "The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzZmZGppcnc4WmU4Wl9tbnFETW9kUDM3Qjk2NnRiemRvNEdxQWo3ckVTYy1xUXdGb2ZLOUNSU3UzR3FVZXppUTJMenIyV1VkTkY0UG45cTdKTmtUQUN3UFBlaVJwUDZISDBjZlZ6VlA5alJHMGFTOUlTR1dNMXRPQzh3Yi13UVhONXV5RVFfdFE?oc=5",
+   "utc": "2026-11-30T17:35:48Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "All flights suspended and fire engines rush to Edinburgh Airport after plane left stranded on runway",
+   "source": "Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYm5ONGhlSXVJYlpJS0tTQnpYOG9yMENyS1dFMzF3aGhPV2U2b0U2WXUzN1Z0WTlibV9ROEVXNkJHRFppbUdJWUplejhrYjFQMTBuak40eGkwYVNTYkMwb3hIZ1ZObFdFcGV2VDhsSnBhM2g1Z01qWGc1aWVWWmJXeVVqYkM4QkdaeWFzUE5lemdLZ3NHSENQbXU1WjIwMU1DdHhzQWJRcjh0ZHltOFlRU2hjRm9IMEdKWFdhUzF0dVlLSjZydWtUZ3ZXRnhXaFBjQ3N5UzdtUkYxNlRj0gG4AUFVX3lxTE5DMmVZeGktVGd0cU1DcFliT2NCYjM2VnE0VU9IdkVCeFJlM2ZQcHFwYnFwTU1jTVJJNXI2bWRpSHRHS00zaExZcWt5ZkM1NXZjQy0ycmtoRWtlQW5lMmlZMFY2R3dmTk44TlpNeFpxRHlpeTRWVkx6NEY0MGdQMGF5RmFtNzJwbS1EYmtSbWZNZmhsMElXV2laRWRHREY3Yjg1WGJNQVVkVDEyckQ4QW5YcWk4dGcxbGQ?oc=5",
+   "utc": "2026-11-30T12:52:57Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 6.5,
+   "airspace": true
   },
   {
    "title": "Iran FM Reaffirms 2-Day Hormuz Plan as 3 Tankers Hit Mines",
@@ -161,7 +182,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -172,53 +193,38 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.7,
+   "score": 5.2,
    "airspace": true
   },
   {
-   "title": "Saudi Coalition’s Yemen Port Evacuation Warning Prompts Houthi Attack Threats",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTGd3SzgxSGF5bEVsbWlHS0NPQWlLMjdKVnEtbDhsUTZNd2ZLTDVvQUx3eHB4U2VPS25FUlZSdzc4ei1URjZ0VlE2WldTTk8xZWg0?oc=5",
-   "utc": "2026-11-29T17:18:56Z",
+   "title": "Shafaq News..IRGC: Third oil tanker strikes mine in Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFVCd0ttbzNJNkdScVVBcHRGWUFJSm0wRDRnSzh0RmRMenJOQ1RvMXRJbE5rY2hlQW9qMVdyR1NNSUQtN0JiRGgtYzJtdHBZNHd2NWR5bzl5Y1VvRzF2UWJibE95OU5oUUVHZUJOT1JkSk5yQWhyVEFILU1QYU5FOFRUY0U?oc=5",
+   "utc": "2026-11-29T23:01:12Z",
    "tags": [
-    "EVAC"
+    "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 5.0,
    "airspace": false
   },
   {
-   "title": "Saudis issue dramatic Yemen evacuation warning in shocking escalation of violence",
-   "source": "TAG24 NEWS USA INC",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQU1oQktqS3J0R3luQTJ3WnRmSHZnYmk4V2ZCYXNBTGl5MXZPUUszeFBPZWdyR3FEcWdUMVZMS3dtd0NFWV9JUTRTZEVnMDRNbEZOdnB5UmVOZ0JlUHYyVUdLMGxhTV8zRHJFajNUclJDaEM1dU51dHpDNGs3WENMTXNfWkxjc3VYbjlJc3RXNnNLSWhJTVF1elJiamlSeVIzNkpKUnlJdGJ4cnJ2bXpvaWpSM21KUjE0U1RwTWY3WXlFUVJM0gHKAUFVX3lxTFBtNEZJc3lwa0hzQ1duY3k5TkFPVlU1Z1h0Y2pnY29jS2NsaHdxV1dUTU5pZjJ5Wlk2VWdkN2Q5MnlDVkhvcXVKSGcxUzUxTHMyU2xLZ2plQlBaNzBUdUM2STd4YzJJUmpmdXFKNnNVaDN5TG52d1dCSlM0dmc1Sy1RLXBacHZGdWNBWVd5YUVhbFNrM1Zpc0w1Q1J5bndBWUhLV2VJczltRHJpN214d3lWM3FmSkNOanBVV21mSGJyMV9MZk8wZXEtZ3c?oc=5",
-   "utc": "2026-11-29T13:02:15Z",
+   "title": "Two Tankers Hit Mines in Hormuz as Tehran Keeps Peace Proposal Open",
+   "source": "Palestine Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQc04wb1ZRZi01Sm5OUWJWemV3LTFGWG9MY0pNbGlYZTdJcjktMm1MU0lWU2daX2xmbTB4NDlaQ3d5bUdhVmF0TkdXX2taaGR4Tk9TZ2h4dkJuVUJPMzdzMHVFS2M3QWNDdUhfN1BmZFpEM2hWOW02b3hlREM2ZlY5V1hsaHBfR21MaFdSR0p1eTRZMDZWbGxTckdlcldfRGJLSFBuX2t3?oc=5",
+   "utc": "2026-11-29T19:06:34Z",
    "tags": [
-    "EVAC"
+    "HORMUZ"
    ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "US Rejects Iran Claims of Carrier Strike and Hormuz Tolls",
-   "source": "cwibc.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5pY0E3TGlXZmg1MjRaYV9NOWFQUy1CN2pTUTJiSzNEOXlQNk5rb1ZUWk1TRkN5RjBBTF9UVWtlNjVmUjItS2dxZTE2TXJVMkpTQjgyUXhSRkVjZEk2dTNjLWdB?oc=5",
-   "utc": "2026-11-28T19:49:00Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 6.3,
+   "score": 4.8,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 5,
-  "global": 190,
+  "count": 2,
+  "global": 187,
   "baseline": 1.7,
   "samples": 26,
   "hist": [
-   [
-    "2026-10-24T16:39:52Z",
-    4
-   ],
    [
     "2026-10-24T19:32:15Z",
     6
@@ -886,6 +892,10 @@
    [
     "2026-11-30T11:47:00Z",
     5
+   ],
+   [
+    "2026-11-30T23:49:11Z",
+    2
    ]
   ],
   "box": [

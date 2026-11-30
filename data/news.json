@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T11:46:39Z",
+ "updated": "2026-11-30T23:48:57Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (23)"
+  "Nikkei Asia": "ok (40)"
  },
  "items": [
   {
-   "title": "This beaten-down payment stock has strong fundamentals. Buy it now, UBS says",
+   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/affirm-ubs-upgrade-buy.html",
-   "utc": "2026-11-30T11:39:11Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Trump Warns Israel to Hold Off on Fresh Iran Strikes, Axios Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/trump-warns-israel-to-hold-off-on-fresh-iran-strikes-axios-says",
-   "utc": "2026-11-30T11:36:08Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Africa’s Eurobond Issuers Face Tougher 2027 Debt Market, Fitch Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/africa-s-eurobond-issuers-face-tougher-2027-debt-market-fitch-says",
-   "utc": "2026-11-30T11:30:57Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Bitcoin set for November drop as stocks rebound, options traders turn to puts",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
-   "utc": "2026-11-30T11:30:00Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "Russia’s LNG Giant Pivots to Asia Ahead of EU Import Ban",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russias-LNG-Giant-Pivots-to-Asia-Ahead-of-EU-Import-Ban.html",
-   "utc": "2026-11-30T11:30:00Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "How South Korea Compares With Other Stock Bubbles",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-11-30/how-south-korea-compares-with-other-stock-bubbles",
-   "utc": "2026-11-30T11:28:28Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "South Africa Bonds Rally After S&P Restores Investment Grade",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/south-africa-bonds-rally-after-s-p-restores-investment-grade",
-   "utc": "2026-11-30T11:27:46Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Sánchez's defeat puts Spain on course for a rightward shift — and a reset with Trump",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/spain-election-feijoo-sanchez.html",
-   "utc": "2026-11-30T11:24:39Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Emerging Stocks Extend Gains on Tech Rebound, Rupee Outperforms",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/emerging-stocks-extend-gains-on-tech-rebound-rupee-outperforms",
-   "utc": "2026-11-30T11:22:37Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Targa Seals $13.3 Billion Deal for Pipeline Operator Kinetik",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/targa-agrees-to-buy-blackstone-backed-pipeline-operator-kinetik",
-   "utc": "2026-11-30T11:10:23Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "EXCLUSIVE: Rubio tells diplomats to defend US data access law as concern over American reach grows",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOLWZSVDFvMEo0Ykl4RlpRSmFHMC1ZTGdaN252QzBDQVZncElWZGZSSGdEN1VCcm5GNTU4SlY2OEVScU1MS2t1UHVMd1BWUTFVc2tPWldEYThRbFdsUnNOb1VONllDeTZhcHRESGJFTWRGSlU5S2JCUmhGckNNcHFPSVdWam0xdkFSVXB2ZTJVTmwwZDMzQlp1MFhJMkhIR3JkMmNMQlhSTHVfSnRTYTB6anJ5SUhXRm1WSzg1N2hpN0VXSW5rOUR3?oc=5",
-   "utc": "2026-11-30T11:08:39Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "India’s economy expands 7.9%, making room for a central bank rate hike",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/india-gdp-q2-growth-economy.html",
-   "utc": "2026-11-30T11:06:32Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "What Jensen Huang tells Congress is pivotal for the AI trade. Here's what's ahead",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/29/stock-market-next-week-outlook-for-nov-30-dec-4-2026.html",
-   "utc": "2026-11-30T11:01:14Z",
+   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
+   "utc": "2026-11-30T23:39:36Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Trump allies are battling over an ‘extinction-level event’ for U.S. hemp industry",
+   "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/trump-hemp-ban-lobbying.html",
-   "utc": "2026-11-30T11:00:01Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Chile’s Friendless Peso Leads Traders to Brace for Higher Yields",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/chile-s-friendless-peso-leads-traders-to-brace-for-higher-yields",
-   "utc": "2026-11-30T11:00:00Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Oil Heads for Its First Monthly Decline Since June",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/oil-heads-for-its-first-monthly-decline-since-june-video",
-   "utc": "2026-11-30T10:54:22Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Indian Stocks Outperform Asian Rivals By Most Since 1999",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/indian-stocks-outperform-asian-rivals-by-most-since-1999",
-   "utc": "2026-11-30T10:48:05Z",
+   "link": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
+   "utc": "2026-11-30T23:31:48Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Tata Sons Said to Approve Listing Undeterred by Legal Overhang",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/tata-sons-said-to-approve-going-public-amid-tata-trusts-lawsuit",
-   "utc": "2026-11-30T10:46:06Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Iran calls seized Starlink gear 'lawful spoils', does not address reported military use",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNMnFsX3MzWEtVQ0VvMFBlRkxoU3F2ZHJETkRERzloM1pKemYzd2htcXlVdTRVeFpGNEo4QzNfblJNaVRBMkZXYnpxY1pLZHUxLWc2SlJZTzVTaUJDa0ZaaDRKYl9GTV9uLUEtRFVDQ0hnUE1yV1pHSUZ5dFU3WlpTRGVUdVhpd3luT2RoUjRQUDVTU3JNSzBvbThVdlhrbVVLajdLRUdubk5VenVHd3lwLWZ5d2I3YzFaQUN0WXEtMFF0T3ZqaDloUW1XdzNWdkl4eEtBWDBB?oc=5",
-   "utc": "2026-11-30T10:45:26Z",
+   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+   "utc": "2026-11-30T23:29:27Z",
    "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "S&P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes",
+   "utc": "2026-11-30T23:19:31Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "U.S. Senate committee advances CFTC nominees to final vote",
+   "source": "CoinDesk",
+   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+   "utc": "2026-11-30T23:14:31Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
+   "utc": "2026-11-30T23:04:07Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 1",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
+   "utc": "2026-11-30T23:01:29Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Rest of the World",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMXFSX2EzTjlUb3I1VlJhVTVacGVabWFPVERQRU1peU5NRFNlY2ZaRWM2NmhBZkNNMTdod0dKVnlMc3JfcFEtUWNvT1lTRlRKRGVzUmtqaXJyTTJIVkxN?oc=5",
+   "utc": "2026-11-30T23:00:03Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "CNBC's The China Connection newsletter: World after Nvidia",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
+   "utc": "2026-11-30T23:00:01Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Big Oil Turns Electricity Supplier to Big Tech",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
+   "utc": "2026-11-30T23:00:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "TEPCO, Sekisui Chemical partner on Japan perovskite solar rollout",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM0pvSUk4dzhKT1ZacFVaZlB5UU5uU2ZYZFcxSkdpeXk2WWZZWC0wc1g5SWpQclRtS1BGMWdLaDh3Um45aHF4R0djWUN3QUl1QWs0bVpOd20xT0ZIVlZ0Z1BsbVcwNXNGS2tyNnFNbGlZeXlVYjZSaWtiX1BSTVhpXzFuR2Fsdk5XLURuN2w0d3pVNHRHc1J2S1pRNE5Uc3BhZkpRczc0NA?oc=5",
+   "utc": "2026-11-30T22:57:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "AI trade's wild November ride batters Nasdaq",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUFoX3BOa3ZyYzVrUVU1bjZ0bUFWNTJFMzdzX1VEcmRXTU1QSzJhMThTcWR2UHFfRlpPbW9RMlB4a1V6Vk81ZV9lZ2JkRmpUcjZRbjB2bV9KQjF5QmdhcnU5Zk16QzJlOTZCb3BLdnhvUXR0LUwxay05Z29MaUd4cXg4VXFUYmFzMDRudEdmQ3gtMEw0QktzOVJlV29jRVVy?oc=5",
+   "utc": "2026-11-30T22:45:54Z",
+   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Feijóo se encamina a gobernar España tras victoria de PP y Vox",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-11-30/feijoo-se-encamina-a-gobernar-espana-tras-victoria-de-pp-y-vox",
-   "utc": "2026-11-30T10:45:03Z",
+   "title": "Trump administration issues new warning to US companies on China risks",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPazR4eE5zeVl6dEdRdHg2R014NmFxNmdXUS1IZFNwMnc1UFJGSHV1aE9LQ3dlUkFaUk54SHF1MTFQUEtfVnpiQzAydWFweE14SW5qNEE4eFFlSkhwRWp0NlZybGxvUHM3QzdyclkwZzZBNXFtNHdfb001enlEQm1XMXhyZVYtY2NWT1FkY19Eekp5cENfcFFQRWRlZVRCYVA5STIySWJSOG5CdnlUTDNYa0JzRmNmSUs2eUhaTGVDR2ZjY3FkVUtKUFpEdlhiWjVKUjVPSll1S05CRWVNY3c?oc=5",
+   "utc": "2026-11-30T22:45:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Komatsu tech that lets 1 person operate multiple machines heads for US",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVEwU21wdWU3LTd5ZnUzY0VybWp0dS1kMWQ3bmY3VDA5bTRKS1hXZ1BOU1BvYTQ4bldOZl81MU1KalRGcEFZTjE4UnNWeHU3VTg0UTNUUWhtWVNsSXZwVllBejJCOV9tNlFWejVoYUFiQm9LLTVDSDdVdF92NHlaU2Q0YnhoS1liS2hhSVc4c2hfRjQ3d0xzQ3Nob0FlTXJPZGhtS2NJTzRDSm1UYndhZEo5ejBEa1k?oc=5",
+   "utc": "2026-11-30T22:44:00Z",
    "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Binance seeks Thai partners to develop",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3364109/binance-seeks-thai-partners-to-develop",
+   "utc": "2026-11-30T22:42:00Z",
+   "tag": "THAI",
+   "breaking": false
+  },
+  {
+   "title": "Airlines and hotels face stern challenges in 2027",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3364014/airlines-and-hotels-face-stern-challenges-in-2027",
+   "utc": "2026-11-30T22:40:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Regulator okays dual fuel tariff structure",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3364069/regulator-okays-dual-fuel-tariff-structure",
+   "utc": "2026-11-30T22:38:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China's Gotion reaches deal with Michigan over failed EV battery plant",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVk5zZ0dDMUhjOFNZY0dtOHRFUmQ1Sk1aV2I4blRkc203YVlQRGJYbmdBeUZ6MWVfNmlhVnJPY3FZNXpqZjNMbG9Rb0RuZHZvd3hQUkZhcTZPZUZKcW9xdzkwWGtfZ0lrLXpXNldGQ1lSZjRfQTh3bXlwc2NVODFfcnBKV2I0c1pXV2djQThkVllMbnRpZTROaHFLUkVfaDVZd3FFTzRiNFdfY3BNX2ZoNDcwTURVMEU5N01qQ05vZlI5ams0aFFLeldRa1NaSlBoanRqMVBXWTYtUUJuWWc?oc=5",
+   "utc": "2026-11-30T22:35:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
+   "utc": "2026-11-30T22:34:10Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US issues advisory saying China is riskier for business",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
+   "utc": "2026-11-30T22:32:24Z",
+   "tag": "CHINA",
    "breaking": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:23:50Z",
+ "updated": "2026-12-01T23:51:53Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   56,
+   55,
    35,
    35,
    "1.5 pts per headline"
@@ -108,14 +108,25 @@
  ],
  "headlines": [
   {
-   "title": "Iran Claims 3 Tankers Exploded On The Hormuz Bypass Route",
-   "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKN0VKRTJlbk5wVW5rX1RzVy14RDJtLVo0N2VQckxnVVI3SGtxWWh4UjlaVlZmMnB6Rk1pMWlDdjNrOXA2T05MZWNtLUo0MUo0bTV2ODVRNnBCcTlWem8zYy0xaVdjcjlMdUdQT1lkMklCVUxvZnh4Tm0yaFA3dw?oc=5",
-   "utc": "2026-12-01T16:07:11Z",
+   "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
+   "utc": "2026-12-01T21:46:11Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran says two tankers hit Hormuz mines off Oman’s Musandam",
+   "source": "DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5kWlR6RDdFYTVrQVplS1NYT3RCWVZHT0ZIMmZIU184MUl4Y0dIZUdoMmNDQU1DYTRtVFhhY0l4dzluRHZYZFRrVE9KMUtTMkVOUGQ3Wi01SjU5Sm44eVpIdV83N1F6c3JQV0Nja1NjbXRoYW1ZOWdwVQ?oc=5",
+   "utc": "2026-12-01T21:30:08Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.9,
    "airspace": false
   },
   {
@@ -126,18 +137,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "No Full Hormuz Flows Until First Half of 2027, UAE’s Oil Giant Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUx4My1Uam1oY19IejNpWlNKb0toQ0I4Y3RGeHhHcEptLXZLcGVKTVY0bDV6cTJ4ZXRuUi05MHZXc3o0SjU4aExEeWJpVDlFNjJEWnEzazNJenV3ZGZBWUdlc29wN3JSZ2NtTWp2SlJBWEhDLXNCUnNOeENua1B5dUdONXUwQlgtdTN6SFRRZHEwSWNNaFIxZUZwWjU?oc=5",
-   "utc": "2026-12-01T15:47:37Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -148,7 +148,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -159,7 +159,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -170,7 +170,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -181,7 +181,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.3,
+   "score": 5.2,
    "airspace": true
   },
   {
@@ -192,7 +192,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -203,7 +203,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": true
   }
  ],
  "mil": {
   "count": 0,
-  "global": 327,
-  "baseline": 1.5,
+  "global": 269,
+  "baseline": 1.4,
   "samples": 24,
   "hist": [
-   [
-    "2026-10-24T23:57:44Z",
-    2
-   ],
    [
     "2026-10-25T01:15:26Z",
     2
@@ -894,6 +890,10 @@
    ],
    [
     "2026-12-01T21:23:50Z",
+    0
+   ],
+   [
+    "2026-12-01T23:51:53Z",
     0
    ]
   ],

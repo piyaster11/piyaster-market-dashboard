@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:48:57Z",
+ "updated": "2026-12-01T02:26:17Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -13,163 +13,163 @@
  },
  "items": [
   {
-   "title": "Amazon unveils AI-powered word processor, spreadsheet apps to challenge Microsoft",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/aws-quick-docs-sheets-slides-microsoft.html",
-   "utc": "2026-11-30T23:39:36Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
    "title": "Stock futures rise after S&P 500 posts third straight monthly loss: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/11/30/stock-market-today-live-updates.html",
-   "utc": "2026-11-30T23:31:48Z",
+   "utc": "2026-12-01T02:13:42Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
-   "utc": "2026-11-30T23:29:27Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "S&P Dow Jones to Cut Tightly Held Indonesian Stocks From Indexes",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/s-p-dow-jones-to-cut-tightly-held-indonesian-stocks-from-indexes",
-   "utc": "2026-11-30T23:19:31Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "U.S. Senate committee advances CFTC nominees to final vote",
-   "source": "CoinDesk",
-   "link": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
-   "utc": "2026-11-30T23:14:31Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNV0RjN09DZkx5RUg0ZkNYUXM2NUc3U1d2SUJ6Zm9DWHlEczZhWk10SWhmN3RMT0JWX2c2c0hzdk1lRk9DVko2RkgwUEVsLS01UzVhQ0E0VXFZN1BqZWZnU2h0azZENkNNYjNRX01FOFd6NkZtR1hTRk1rQU1zLW0yNElUNkg2emVvUDRIMWNVX0xRdmdsSVJqRUJ6bw?oc=5",
-   "utc": "2026-11-30T23:04:07Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 1",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-11-30/latest-oil-market-news-and-analysis-for-dec-1",
-   "utc": "2026-11-30T23:01:29Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Rest of the World",
+   "title": "Japanese entertainment firm Asobisystem takes 'Harajuku culture' worldwide",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMXFSX2EzTjlUb3I1VlJhVTVacGVabWFPVERQRU1peU5NRFNlY2ZaRWM2NmhBZkNNMTdod0dKVnlMc3JfcFEtUWNvT1lTRlRKRGVzUmtqaXJyTTJIVkxN?oc=5",
-   "utc": "2026-11-30T23:00:03Z",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQX3N0ajNXd3ZlM3NVNXhtcl9scm1HTFBDRDN4VVF4dWRpUElQeUs5eXFfZlZneGU2aUpJYjNXX3dSMDJXTmZUcEdGZEtiX29GV2FjTm9teFVUbG9BbHZJWl9RUk9JSWtBLU5GSDItaGFmQjhweHVfN1BOaUl2bm9UblBRbkV4cENXd1I5NEJlUUxaTlh4OXR1WUJwbXRlbUEtTi1ycUFZeGhsV3QtV3JWY1o2Y2NrcXdzbHRFT0VINENfLU0?oc=5",
+   "utc": "2026-12-01T01:55:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "CNBC's The China Connection newsletter: World after Nvidia",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/cnbcs-the-china-connection-newsletter-world-after-nvidia.html",
-   "utc": "2026-11-30T23:00:01Z",
-   "tag": "AI",
+   "title": "Indonesian Dollar Bonds Lose Most in Asia as Headwinds Mount",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/indonesian-dollar-bonds-lose-most-in-asia-as-headwinds-mount",
+   "utc": "2026-12-01T01:51:58Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Big Oil Turns Electricity Supplier to Big Tech",
+   "title": "Japanese prosecutor elected International Criminal Court judge",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxONnVMeEpwa3ZHTVhqLXBLSGVMaG5wbXFsU0VQZGZjWkVVYkN6TnBuaDM5bzRTMTFwSzB2Vnd5Z0lrQTNUOWs3OTZpb1lyZlcyYWNBWnljQ2JVdURicW9JVTFtc1FXVm0xME5Pb3JESTFFdTlKeEVjVVBtQldMcTFicWVrRTU0eGgtYlhVUVdObW0tUndZZWlTMjdjeWJwS0pWb0JBaHhvRDBCUGJwVzdwdElJYVRQUlhnOWlr?oc=5",
+   "utc": "2026-12-01T01:45:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Barclays Weighs Hong Kong Wealth Return After Singapore Rebuild",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/barclays-weighs-hong-kong-wealth-return-after-singapore-rebuild",
+   "utc": "2026-12-01T01:24:59Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SUmhDNVlpb2JEM0UxSUxaY185clNiYTU2aDdVbkFKM3k1dTgyTm1FQWZiaTBPSUNaQjhxOFJ2UDZtaHYxV3kw?oc=5",
+   "utc": "2026-12-01T01:23:15Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Korea Swap Curve Inverts First Time in Two Years on Rate Bets",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/korea-swap-curve-inverts-first-time-in-two-years-on-rate-bets",
+   "utc": "2026-12-01T01:18:59Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China tightens grip on outbound investment as firms grow more cautious of going abroad",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/01/china-investment-trump-nvidia-business-risks-.html",
+   "utc": "2026-12-01T01:12:25Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Rejig of petroleum rules nears completion",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3363989/rejig-of-petroleum-rules-nears-completion",
+   "utc": "2026-12-01T01:12:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "India Rebound Sets IPO Market on Course for Record December Rush",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/india-rebound-sets-ipo-market-on-course-for-record-december-rush",
+   "utc": "2026-12-01T01:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Global Central Banks Hike Interest Rates Amid High Energy Prices",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Big-Oil-Turns-Electricity-Supplier-to-Big-Tech.html",
-   "utc": "2026-11-30T23:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "TEPCO, Sekisui Chemical partner on Japan perovskite solar rollout",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOM0pvSUk4dzhKT1ZacFVaZlB5UU5uU2ZYZFcxSkdpeXk2WWZZWC0wc1g5SWpQclRtS1BGMWdLaDh3Um45aHF4R0djWUN3QUl1QWs0bVpOd20xT0ZIVlZ0Z1BsbVcwNXNGS2tyNnFNbGlZeXlVYjZSaWtiX1BSTVhpXzFuR2Fsdk5XLURuN2w0d3pVNHRHc1J2S1pRNE5Uc3BhZkpRczc0NA?oc=5",
-   "utc": "2026-11-30T22:57:00Z",
+   "link": "https://oilprice.com/Energy/Oil-Prices/Global-Central-Banks-Hike-Interest-Rates-Amid-High-Energy-Prices.html",
+   "utc": "2026-12-01T01:00:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "AI trade's wild November ride batters Nasdaq",
+   "title": "How China Manages the Yuan: Exchange Rates, Currency Tools Explained",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/how-china-manages-the-yuan-exchange-rates-currency-tools-explained",
+   "utc": "2026-12-01T00:49:43Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "South Korea November exports double to record on chip boom",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMUFoX3BOa3ZyYzVrUVU1bjZ0bUFWNTJFMzdzX1VEcmRXTU1QSzJhMThTcWR2UHFfRlpPbW9RMlB4a1V6Vk81ZV9lZ2JkRmpUcjZRbjB2bV9KQjF5QmdhcnU5Zk16QzJlOTZCb3BLdnhvUXR0LUwxay05Z29MaUd4cXg4VXFUYmFzMDRudEdmQ3gtMEw0QktzOVJlV29jRVVy?oc=5",
-   "utc": "2026-11-30T22:45:54Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPN0FRR2Vqb3F3Z05IR09hNjZOYnRMM3BYZ1R4d3NhRWVVZllQYnJ2cUd2TTlVUzdHRGx6V0RtQzJtb1pyYm9MOGs2dl9KcVh1dGVOWm5LbmJLNmpHXy01aTlwRlItbjZKRWdpWlBhazdTTXVVdlY3VnJ4c0tMWHRhazJmWTZ6c3NNM1RiTnFwQTNHZmtmVW13V3VSOHp5NUc2b29zRmI2cHpyeGs?oc=5",
+   "utc": "2026-12-01T00:47:00Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Trump administration issues new warning to US companies on China risks",
+   "title": "MAYUKO KURIHARA",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPazR4eE5zeVl6dEdRdHg2R014NmFxNmdXUS1IZFNwMnc1UFJGSHV1aE9LQ3dlUkFaUk54SHF1MTFQUEtfVnpiQzAydWFweE14SW5qNEE4eFFlSkhwRWp0NlZybGxvUHM3QzdyclkwZzZBNXFtNHdfb001enlEQm1XMXhyZVYtY2NWT1FkY19Eekp5cENfcFFQRWRlZVRCYVA5STIySWJSOG5CdnlUTDNYa0JzRmNmSUs2eUhaTGVDR2ZjY3FkVUtKUFpEdlhiWjVKUjVPSll1S05CRWVNY3c?oc=5",
-   "utc": "2026-11-30T22:45:00Z",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBUM0NwWHJiU01rVnBVbWk2bjRBS3FOQTZvLXpENEFER2Roa21XNHFVZ1Z4VjZWbXhRNVVKRmtOWjhOczBIUnJ0ZDFhOTU4dWQ4YU03dVJUTWc5UFZYX1pLaXZUYllpa0lHU3RsdmNzLTI?oc=5",
+   "utc": "2026-12-01T00:46:24Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Nvidia chief faces Congress over Alice Huang and China chip flows",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNb0ItN01icnpEUlVEa3pwazk0VkRfT3BVODdUYWtGOFA2VmhkODF3Z21ydVpVdksxLUxkRExtSnJJOFlic3hJcXhjWnliQXhwRkdySFNyZldXNDB4Z1EteTZCalNkcXNBcXB5Snh2ZzBYb1BkWWRBS0piUmNpZkNNNjNsVUJoR1E0eHJPaHdrVjJ2OXVORDVwT1loazNCR0tzbDltQkxYUnNsWE5ZcDRUNHBaeWtBeDBRR0E?oc=5",
+   "utc": "2026-12-01T00:45:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "US-China Trade Tensions Simmer Ahead of G20 Summit",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-01/us-china-trade-tensions-simmer-ahead-of-g20-summit-video",
+   "utc": "2026-12-01T00:39:40Z",
    "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "Komatsu tech that lets 1 person operate multiple machines heads for US",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPMVEwU21wdWU3LTd5ZnUzY0VybWp0dS1kMWQ3bmY3VDA5bTRKS1hXZ1BOU1BvYTQ4bldOZl81MU1KalRGcEFZTjE4UnNWeHU3VTg0UTNUUWhtWVNsSXZwVllBejJCOV9tNlFWejVoYUFiQm9LLTVDSDdVdF92NHlaU2Q0YnhoS1liS2hhSVc4c2hfRjQ3d0xzQ3Nob0FlTXJPZGhtS2NJTzRDSm1UYndhZEo5ejBEa1k?oc=5",
-   "utc": "2026-11-30T22:44:00Z",
+   "title": "Danantara’s Report Leaves Some Analysts Seeking More Details",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/danantara-s-report-leaves-some-analysts-seeking-more-details",
+   "utc": "2026-12-01T00:35:12Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Binance seeks Thai partners to develop",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3364109/binance-seeks-thai-partners-to-develop",
-   "utc": "2026-11-30T22:42:00Z",
-   "tag": "THAI",
+   "title": "Trump’s Keystone XL Oil Pipeline Revival Dream is Up to the US, Canada Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/trump-s-keystone-xl-oil-pipeline-revival-dream-is-up-to-the-us-canada-says",
+   "utc": "2026-12-01T00:25:55Z",
+   "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "Airlines and hotels face stern challenges in 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3364014/airlines-and-hotels-face-stern-challenges-in-2027",
-   "utc": "2026-11-30T22:40:00Z",
+   "title": "Gold Holds Drop as Rate-Hike Bets Offset Equity-Driven Recovery",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/gold-holds-drop-as-rate-hike-bets-offset-equity-driven-recovery",
+   "utc": "2026-12-01T00:02:18Z",
+   "tag": "GOLD",
+   "breaking": false
+  },
+  {
+   "title": "Japan Strategist Smith Joins Barclays After Rejecting Macquarie",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-01/japan-strategist-smith-joins-barclays-after-rejecting-macquarie",
+   "utc": "2026-12-01T00:00:21Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Regulator okays dual fuel tariff structure",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3364069/regulator-okays-dual-fuel-tariff-structure",
-   "utc": "2026-11-30T22:38:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "China's Gotion reaches deal with Michigan over failed EV battery plant",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQVk5zZ0dDMUhjOFNZY0dtOHRFUmQ1Sk1aV2I4blRkc203YVlQRGJYbmdBeUZ6MWVfNmlhVnJPY3FZNXpqZjNMbG9Rb0RuZHZvd3hQUkZhcTZPZUZKcW9xdzkwWGtfZ0lrLXpXNldGQ1lSZjRfQTh3bXlwc2NVODFfcnBKV2I0c1pXV2djQThkVllMbnRpZTROaHFLUkVfaDVZd3FFTzRiNFdfY3BNX2ZoNDcwTURVMEU5N01qQ05vZlI5ams0aFFLeldRa1NaSlBoanRqMVBXWTYtUUJuWWc?oc=5",
-   "utc": "2026-11-30T22:35:00Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Democrats slam House intelligence panel leadership's exclusion from Huang interview",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/11/30/jensen-huang-nvidia-congress.html",
-   "utc": "2026-11-30T22:34:10Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US issues advisory saying China is riskier for business",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQU3BRc1Y5RG9TNHZ3bG1IMURGRnJVQVB2UWllX3JWeE9XUzNBTkFlakEwZUhzbmw2M294d280azF1TW41XzFlQnVKMUtMenlvOU9NZUIxTG1QTmFGSWxXbEZVdGhRY0JLenFtbVJzRDY5Zkh2UzJMMThtRGxUeXF2YnRWMVljaGJXRVVzVmxaTFZtTFZ6U002Rg?oc=5",
-   "utc": "2026-11-30T22:32:24Z",
-   "tag": "CHINA",
    "breaking": false
   }
  ]

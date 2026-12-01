@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T02:26:32Z",
+ "updated": "2026-12-01T21:23:50Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,21 +12,21 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   48,
+   56,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   23,
+   21,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -43,14 +43,13 @@
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
   },
   {
-   "src": "UK FCDO",
-   "country": "Ethiopia",
+   "src": "US State",
+   "country": "Haiti",
    "level": 4,
    "ordered": false,
    "authorized": false,
-   "date": "2026-11-30T14:39:48Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/ethiopia",
-   "note": "FCDO now advises against all travel to within 10km of the border with Kenya, including Moyale town, and advises against all but essential travel to all of Boren"
+   "date": "2026-12-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
   },
   {
    "src": "US State",
@@ -109,59 +108,103 @@
  ],
  "headlines": [
   {
-   "title": "Southeast Asia’s robust growth masks the costs of Hormuz",
-   "source": "East Asia Forum",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObzBkWV81UkN0dUNFNWhqX0Zkb0d5cl90SVNFRjVWTlg5ck42ejgxRXpybWcwaXNlSWZkNFRlNmNSRkxtNHN3ZGNiRnBueWh2a295VUdYYkpyWndMV3otRFNaWVR5a21JVTRfRllWMS1vU1dBZDdVY0JIZ2dzSjJVRDBDajBmaGFWU3FLMVRLOVlqak9qempEXw?oc=5",
-   "utc": "2026-11-30T23:42:34Z",
+   "title": "Iran Claims 3 Tankers Exploded On The Hormuz Bypass Route",
+   "source": "https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKN0VKRTJlbk5wVW5rX1RzVy14RDJtLVo0N2VQckxnVVI3SGtxWWh4UjlaVlZmMnB6Rk1pMWlDdjNrOXA2T05MZWNtLUo0MUo0bTV2ODVRNnBCcTlWem8zYy0xaVdjcjlMdUdQT1lkMklCVUxvZnh4Tm0yaFA3dw?oc=5",
+   "utc": "2026-12-01T16:07:11Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 5.8,
    "airspace": false
   },
   {
-   "title": "Srinagar Airport Flights Halted: IndiGo Jet Overshoots Runway in Fog, 11 Flights Cancelled",
-   "source": "theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOFQ1MFVMYjd4QjJCLU05R1l1SUtMSzZGSERNTzIwZXMwUU5ZTnhLc0NYNTBxVjloU21IWnk1dVV2OFA5U1hWMmotQ2VnSHNEUkZKQWc0WDdocjBBMDVOZENXa2FZTnNBcW9TRG9aOGxfaWRfc0VXaHN1b2ZxUXN5Q2NkV0paMGdzUFlfdktxQlVlU3l1RkNXT3g3UWhZejJNRm1z?oc=5",
-   "utc": "2026-11-30T22:29:59Z",
+   "title": "China’s Commodity Imports Show Hormuz Impact as Oil Slides, Metals Rise: Russell",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPWm04VEk5blptRlUwb2h2cnRURnFqTGEwZzVWb1hFZHJQOXVGcjEwOElkSXVKdGJpMllxNUY0ajE4YW1GSU41LUFiYzZjUHo0Ul8wdjAxT2UwM3BwZFRrbVh1MDhSRXpJLVBod1ZTakxpYnB1Sy1hRDhoZFpRWTZXNkthN0ZicWNwZ3FLY3J6UkNobnM5Zm5tMVhaTjdQeXFOdzBxb0dNRUtNTWNp?oc=5",
+   "utc": "2026-12-01T15:59:23Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "No Full Hormuz Flows Until First Half of 2027, UAE’s Oil Giant Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUx4My1Uam1oY19IejNpWlNKb0toQ0I4Y3RGeHhHcEptLXZLcGVKTVY0bDV6cTJ4ZXRuUi05MHZXc3o0SjU4aExEeWJpVDlFNjJEWnEzazNJenV3ZGZBWUdlc29wN3JSZ2NtTWp2SlJBWEhDLXNCUnNOeENua1B5dUdONXUwQlgtdTN6SFRRZHEwSWNNaFIxZUZwWjU?oc=5",
+   "utc": "2026-12-01T15:47:37Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "Iran Attacks The Boats That Rescue Tankers In Strait Of Hormuz",
+   "source": "https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1sbnBweU1Gd0YzX1djQ1dFTVZkV0xFTU9oRjVaYzFiQmVWYjZWbVpCYTdYemR1d1l6eWdjZ3NxMXVEajJ0aWlwXzRhcUxjSVRkbV9MUHprODlsUVlkR2paZm5LN2t3T3JQ?oc=5",
+   "utc": "2026-12-01T13:57:27Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
+   "utc": "2026-12-01T12:55:46Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Machar details Gen Majur’s death, UN evacuation refusal and rescue of Nasir survivors",
+   "source": "Eye Radio",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOZWRzYVg1MFlxRy0wTkJOQ3FDR3lfd2IyamZBTEVudjJMQkQ1UnJlbGV5aGxvbGkwX1dETkpyMFVqejQzemduVnN0cmVtNHhVLXZHRkc3SFJpREpGNWZFUFplVWNDdHBvX19PQXFzeG0wbGtJODY1X2FtaVNQTjdZM25qakhfckFHa1YzLWEyRGcwdWFGZnR5MzhHTUxqdXpXTFVia19RRnPSAa4BQVVfeXFMT09TQkp5VV9xSUJTZkhTb2tHblNHcmlXbmo1NEx5Rmc5QTd2bS1Qb2h0c1NCYXQ4S2RxMFNFZTRxUGhFSnhBcGwxcVN3MERKOXlGVHlWeUI4OUVta2hnMnk2Z1hCSTR6Znk5WktqbGJuSkNGclpMZXlyU2lnMnNsc19NbmZaTWQ4UFp6VFctQTU2TXV4a09CbzRsSTJqMFFNbTNqdWlwZUlBcGtsUEFn?oc=5",
+   "utc": "2026-12-01T08:24:47Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.5,
+   "airspace": false
+  },
+  {
+   "title": "NOTAM Management Software Market to Reach US$ 6.3 Billion by 2033, Growing at 10.6% CAGR",
+   "source": "openPR.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMVM0U1lXTC1iWjItbEhxTDhabEdrMXBwbnhJMzVwRFBhYVhzREhVem85SE9nR2NhOXFLREFyQmpaYWlndTdJX1F0ZUktMVRiaHBrbEFGZDdoMmh5bnNSaHNlRzIxMnpjd1o4LUNySXpzUm1wLWFDdTlXMmZqY194d2hqSElPNi1tMHk5VEV4WGY3eEJ2c1pr?oc=5",
+   "utc": "2026-12-01T05:17:08Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.8,
+   "score": 5.3,
    "airspace": true
+  },
+  {
+   "title": "Los Angeles braces for floods, evacuation risk",
+   "source": "The Hawk",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzZmZGppcnc4WmU4Wl9tbnFETW9kUDM3Qjk2NnRiemRvNEdxQWo3ckVTYy1xUXdGb2ZLOUNSU3UzR3FVZXppUTJMenIyV1VkTkY0UG45cTdKTmtUQUN3UFBlaVJwUDZISDBjZlZ6VlA5alJHMGFTOUlTR1dNMXRPQzh3Yi13UVhONXV5RVFfdFE?oc=5",
+   "utc": "2026-11-30T17:35:48Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 4.8,
+   "airspace": false
   },
   {
    "title": "Flights suspended at Edinburgh Airport after landing plane incident",
-   "source": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE9jRkxJdTUtSDYtcGZNNjlhbXFHUWwyeXRuOVdORnJQRmR3MFc3bXBPVnhCXzRUTXAwS3hB?oc=5",
-   "utc": "2026-11-30T21:53:20Z",
+   "source": "The Herald",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOaDU0bnpxNDlXWTFaM2ZZRFRUVVJMLVpNOTlETnN3QXN3R3hVUjZyNjF0blViTDh0UDhjN0N1RVo3MVYxcTVqZndIUGhVMVEyclZ4c1NhZl9sUzRHUEtscDlTbFhvXzZ1YWJmV0RxSGZzY0VXVVBkR1gwNG16eXdlcWJyem5vNzRLUjMzZ1UxOTRBR3JwQnhOWFZJRUk?oc=5",
+   "utc": "2026-11-30T16:15:30Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 8.8,
+   "score": 5.8,
    "airspace": true
-  },
-  {
-   "title": "Projectiles Strike Saudi VLCC Dorra and Tug in Strait of Hormuz",
-   "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5Gb25UNHhXWG9adzdNRzRNUE5wUjRVWTJ0Uy13dk1lUkhtWHF4WjZSYmMwQ3NqZm9Qd2ZXVWYzd0VaS2FjbEV1UlVmdk5DeWRuZlE4NFl4STBmX3Ff?oc=5",
-   "utc": "2026-11-30T17:56:29Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "George Washington Carrier Strike Group Now in the South China Sea",
-   "source": "USNI News",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQaGYwNTZOdHlPcmJ0Y1hmVjZERzlrVUEwc0QwbVBfVjZuZ0I5cFpoWlg4Vmw2OFQxekp1TGR2a0ppSC1feFctSG1sa0lKSmN2TE1wZjNKQVlIVFJBS1d1OWxCTF9UTHQwM0c4YUMtS05yRGZ2cExHU1hTT2xlNWFGUUhEZ3lFVmRqQy1VcVgySVpVMGd6OS1tdzJmVjhHcEE?oc=5",
-   "utc": "2026-11-30T16:48:00Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.6,
-   "airspace": false
   },
   {
    "title": "All flights suspended and fire engines rush to Edinburgh Airport after plane left stranded on runway",
@@ -171,64 +214,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.4,
+   "score": 5.6,
    "airspace": true
-  },
-  {
-   "title": "Iran FM Reaffirms 2-Day Hormuz Plan as 3 Tankers Hit Mines",
-   "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9NQ0tZQkFxdlZScVJOdlFGNGIxaFpUdnpCRVVibm80aC1Fd015TG5FREQ5STdTbi1hR1Z2QnhSV1dCRU5PY09FQlFuNXZHcDY2ZTlwMVB0UTBmSXNwc1hPQS1zdGpxc2ZWWHVrdXdtS1diM3dxMkh3Tk1mNA?oc=5",
-   "utc": "2026-11-30T05:57:12Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "India Issues NOTAM and Maritime Advisory for Experimental Flight Trials Off Odisha Coast, 1–3 December",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE95VVh0N1NfQWVIYXRrUDRZWld6aEZTNTV3SkZqV0FuY1F0VVM1SUJhblhncnJWZTB6QUVQMkZGY1JpV1F0VUJsNm5EbmgyR2RNWnhBT3Y1VkRjX0o4RG9SUGNhZzhGa1QydkhPVjVQb25lZkk?oc=5",
-   "utc": "2026-11-30T04:33:06Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.1,
-   "airspace": true
-  },
-  {
-   "title": "Shafaq News..IRGC: Third oil tanker strikes mine in Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQaFVCd0ttbzNJNkdScVVBcHRGWUFJSm0wRDRnSzh0RmRMenJOQ1RvMXRJbE5rY2hlQW9qMVdyR1NNSUQtN0JiRGgtYzJtdHBZNHd2NWR5bzl5Y1VvRzF2UWJibE95OU5oUUVHZUJOT1JkSk5yQWhyVEFILU1QYU5FOFRUY0U?oc=5",
-   "utc": "2026-11-29T23:01:12Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Saudi Coalition’s Yemen Port Evacuation Warning Prompts Houthi Attack Threats",
-   "source": "شبكة تواصل الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE9uTGd3SzgxSGF5bEVsbWlHS0NPQWlLMjdKVnEtbDhsUTZNd2ZLTDVvQUx3eHB4U2VPS25FUlZSdzc4ei1URjZ0VlE2WldTTk8xZWg0?oc=5",
-   "utc": "2026-11-29T17:18:56Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.6,
-   "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 196,
-  "baseline": 1.8,
-  "samples": 25,
+  "count": 0,
+  "global": 327,
+  "baseline": 1.5,
+  "samples": 24,
   "hist": [
-   [
-    "2026-10-24T22:32:42Z",
-    2
-   ],
    [
     "2026-10-24T23:57:44Z",
     2
@@ -896,6 +891,10 @@
    [
     "2026-12-01T02:26:32Z",
     1
+   ],
+   [
+    "2026-12-01T21:23:50Z",
+    0
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T17:31:36Z",
+ "updated": "2026-12-02T23:54:47Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (29)"
+  "Nikkei Asia": "ok (33)"
  },
  "items": [
   {
-   "title": "EU Moves to Scrap Its 90% Gas Storage Mandate",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/EU-Moves-to-Scrap-Its-90-Gas-Storage-Mandate.html",
-   "utc": "2026-12-02T17:30:00Z",
-   "tag": "MARKETS",
+   "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
+   "utc": "2026-12-02T23:52:34Z",
+   "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Huang Makes Surprise Appearance at Nvidia GTC",
+   "title": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/huang-makes-surprise-appearance-at-nvidia-gtc-video",
-   "utc": "2026-12-02T17:28:57Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Lutnick will sit for ‘transcribed interview’ about Nvidia before Senate banking on Dec. 17",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "utc": "2026-12-02T17:26:38Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Ford recalls 800,000 U.S. SUVs for carbon monoxide leaks following two deaths",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/ford-recalls-704000-us-suvs-for-carbon-monoxide-leaks.html",
-   "utc": "2026-12-02T17:24:28Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Senate unanimously passes expanded Epstein Transparency Act, sends it to Trump",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/senate-epstein-files-bill-trump.html",
-   "utc": "2026-12-02T17:20:34Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Dow jumps 300 points, but Nasdaq falls as Nvidia struggles: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/stock-market-today-live-updates.html",
-   "utc": "2026-12-02T17:18:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Huang jokes about his ouster on stage from GTC DC: ‘I missed Nvidia for like two weeks’",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-gtc.html",
-   "utc": "2026-12-02T17:14:33Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Mark Walter Insurer Downgraded by S&P as DOJ Probes His Empire",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/mark-walter-insurer-downgraded-by-s-p-as-doj-probes-his-empire",
-   "utc": "2026-12-02T17:13:27Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Toyota to slash cash pile by half to $43bn over 5 years",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQb0ZrQ3dZVGxOVFoxcldQdG9NdzZid2QxZndYNmdZQi1rRThsWURvRkh3X1F5SzJqa0k1Q0hzSkFvMDR4Z003X1JUR25qeEptaEJ6SkpRNEFvU0E2QjZRS1VCeFhSY1hVa2hSc3VZMFl6LWR3cmY4cEQwNUE4WTF2Vi0tNFhhVDZlTHRwdl8zUlJkWVg5Zlc5VVJCcnh2Z000?oc=5",
-   "utc": "2026-12-02T17:13:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "LeBron James and other sports superstars remember the lessons Warren Buffett taught them",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/lebron-james-and-alex-rodriguez-remember-warren-buffetts-lessons.html",
-   "utc": "2026-12-02T17:11:27Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nasdaq CEO Sees Busy 2027 After IPO Breather",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/nasdaq-ceo-sees-busy-2027-after-ipo-breather-video",
-   "utc": "2026-12-02T17:10:17Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Yen falls past 161 to dollar as strong US economy bolsters greenback-buying",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQVlhXUTNzVWpoRlNBdHlYUF9qbDlWVnkzZlN2UzJCUGlUUG92cnFwLWxfdzRLNHhPMXphdEwzM09vZW5TMHp6Y21WVEVOTUNDX25pbjZQZmNaUzd6VjgxUFdzNnJvQmJvSGFyd0x3YjV4NHBPWjdmWFlJSUxEbTNnd1AtUGxWbTRCMkNOUno5MDlqdVpUYnhsRm5QXzBUVHJacFNEQVFTMkhtTmx1YTNTb0xSZzAwa0xWWkhQQzRQN1NNMzVrWWc?oc=5",
-   "utc": "2026-12-02T17:10:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Remembering Warren Buffett: Kevin Warsh, Jamie Dimon and other leaders mourn investing legend: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/01/warren-buffett-death-live-updates.html",
-   "utc": "2026-12-02T17:03:04Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/pictet-says-us-10-year-yield-may-briefly-hit-5-5-before-sliding",
+   "utc": "2026-12-02T23:36:18Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Senate Democrats move to curb Iran war funds as oil slips past U.S. blockade",
+   "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/iran-trump-hormuz-oil-.html",
-   "utc": "2026-12-02T17:02:44Z",
+   "link": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
+   "utc": "2026-12-02T23:28:38Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "New growth forecast points to uneven Thai recovery",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3365319/new-growth-forecast-points-to-uneven-thai-recovery",
+   "utc": "2026-12-02T23:20:00Z",
+   "tag": "THAI",
+   "breaking": true
+  },
+  {
+   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
+   "utc": "2026-12-02T23:16:08Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Digital asset sector to see stronger growth in 2027",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/investment/3365509/digital-asset-sector-to-see-stronger-growth-in-2027",
+   "utc": "2026-12-02T23:12:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/rates-may-be-higher-than-needed-says-rbc-s-lascelles-video",
+   "utc": "2026-12-02T23:09:37Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
+   "utc": "2026-12-02T23:09:21Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Short selling and share rules to revive confidence",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/investment/3365459/short-selling-and-share-rules-to-revive-confidence",
+   "utc": "2026-12-02T23:09:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Hotel costs set to escalate as electricity bills increase",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3365349/hotel-costs-set-to-escalate-as-electricity-bills-increase",
+   "utc": "2026-12-02T23:07:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Japan's Yanmar buys Norwegian equipment maker in bid to grow fish farming",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllrVFBLT1FldTd2ck5YdjdaRGtfNHlYNGgwdkFFNkdXYk9yMGR0QzVIT1V3NHlsbEY3QW5oQjZZV3lQTmFyTW5XZEJMSjZDVEk3dHMxaUZOMkVWVDNobVF6c09MQmxoOHVsdm9OdHltVE9uQ1psZEUzaG5qOVRCX20yUkIyYUtaY1NKdXZwNEppSTRqbHdLLUd2ZEE1ekhKRUtsbk51cVdmdmNfN0JJUmdLVHk3SHdVQlFLT21n?oc=5",
+   "utc": "2026-12-02T23:07:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Exporters face wide range of tariff losses",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3365274/exporters-face-wide-range-of-tariff-losses",
+   "utc": "2026-12-02T23:04:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 3",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
+   "utc": "2026-12-02T23:03:31Z",
    "tag": "OIL",
    "breaking": true
   },
   {
-   "title": "Nigeria's Dangote refinery shares close 10% lower on second trading day after record IPO",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOWDF3S2c3dmR2c05xOWxWa3JJNEtrR1Q1aTdLamstRkFpWmY3Y1JDUHBITUE2ZFVucm10SzBPSGl5bVp3TUNsYUhObDliVUpwanVVSHdvU1N4U1ljUWwyMExVLUVVakxHTHQ5Y2dDV29yUDZMdF9mX3hKbTRqdXA3VWMzOTAySWxsZ0o2d0Q5VGNzWTdpdkt5SEI0bHdVUF9HeHdJYVYwQi1uNC04clJCdlZZTXZfZGpuVUFwWm43Q2RpcUFvSWg4?oc=5",
-   "utc": "2026-12-02T17:02:06Z",
+   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
+   "utc": "2026-12-02T23:03:00Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Russia says Ukraine used Albanian coast for attacks on Russian vessels off Libya",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNME9SSzY4TVZ5NG8tcTl2SmVTazdNRVdvR3dhNEVrNEFJQzEzeW9uYVMxV0VFLXk1YkNlTGkxSVRfbHVJcGVjel94UFBXVGtiaG9MVEtrU1A3YVZpVEgwR0VGUDRXc2lHNXZoZVg5SDFTRFZINzRFNWMzYW8zdVUydENSZzdfcXo1NGtPQzFwMW5WZzlSQTVGc3BzeGZTdk11Q3dnbEFhand4SXJOaGFnYVVKa2ZRUC1GSFZyMnV3UQ?oc=5",
-   "utc": "2026-12-02T17:00:38Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Stocks making the biggest moves Wednesday: Marvell Technology, Okta, Asana, Astera Labs & more",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/stocks-moving-the-most-today-live-updates.html",
-   "utc": "2026-12-02T17:00:27Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "EDF Sees Annual Investment Rising to €30 Billion on New French Nuclear Projects",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/edf-sees-annual-investment-rising-to-30-billion-on-new-french-nuclear-projects",
-   "utc": "2026-12-02T17:00:03Z",
+   "title": "Venezuela’s Opposition Vows to Attract $200 Billion Energy Investment",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Opposition-Vows-to-Attract-200-Billion-Energy-Investment.html",
+   "utc": "2026-12-02T23:00:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Iran War Energy Shock Threatens to Force Another UK Rate Hike",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Iran-War-Energy-Shock-Threatens-to-Force-Another-UK-Rate-Hike.html",
-   "utc": "2026-12-02T17:00:00Z",
-   "tag": "FED",
-   "breaking": true
+   "title": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-deals-12-2-2026-video",
+   "utc": "2026-12-02T22:49:34Z",
+   "tag": "STOCKS",
+   "breaking": false
   },
   {
-   "title": "Nvidia counsel Teter sits for Capitol Hill grilling as lawmakers probe Huang spy scandal",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/jensen-huang-nvidia-tim-teter-congress.html",
-   "utc": "2026-12-02T16:56:56Z",
+   "title": "Australia Watchdog Fines Broker Shaw and Partners for Deal Leaks",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks",
+   "utc": "2026-12-02T22:49:22Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Nissan Chemical to make materials in China for local chip production",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTZFLWp4Z0tJd2syb2NqOFg3QlE4ZHAyVkZKVWkxRnB1Z25YbUZ2NFUtY0xHS1ZTY3JEM19KS0ZGWTlMVU1tSWdIQWxVdi1ETVRvVTVOWld2M3ZnLWNmcWVtN0ROWEI4YUJCOTRqQUxtSzQ3U1hyNG5ydlItQllndGFJRWxjVUh2UFZZVU8wVTlfVXczdHhnUFBoSHMyUGl5SkZGNUVrZTZJU2FIRk9zbkRYckhBRFJJczQxTDBR?oc=5",
+   "utc": "2026-12-02T22:49:00Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUER3STcxNlN2WkIzSEJZQWFEX0htalRhdl95d3luNEIxRHlwSWdKTzJCRmVheHNrczhyVDFKYU9uU01Jc2ZhMllyTWtvZWR5Yl8tajB6V3hsT0F0cGVqZm1TVk5DSzFHMUNLTTF3eTlJYUdhdk9UQ1JieGpwTWpET3ljbF9LRmNBZ3Zfa2JleXFCNmRLRGxTTXVVaGhtSXZlMGdCTTk5RTYwUnU0dWROZFpRYUppV0dm?oc=5",
+   "utc": "2026-12-02T22:48:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Why Australia Doesn’t Have US-Style 30-Year Fixed-Rate Mortgages",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-02/why-australia-doesn-t-have-us-style-30-year-fixed-rate-mortgages",
+   "utc": "2026-12-02T22:41:54Z",
+   "tag": "MARKETS",
+   "breaking": false
   }
  ]
 }

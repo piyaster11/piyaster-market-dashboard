@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T17:32:02Z",
- "level": 59,
+ "updated": "2026-12-02T23:55:02Z",
+ "level": 62,
  "band": "Alert",
  "components": [
   [
@@ -12,21 +12,21 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   32,
+   38,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   4,
-   12,
+   5,
+   15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -108,10 +108,21 @@
  ],
  "headlines": [
   {
-   "title": "Can the GCC Railway reduce the Gulf’s dependence on Hormuz by 2030?",
-   "source": "Middle East Eye",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQQ2lhOUVEV3dQZnFpcFhyTmQ0bWNIMjRMekJLaTlsbWZicWM3aW5PNUVRVktncHZoWjJVX0Vpdm1Ydnc2dkNtWG1mcUNKUU5LZnQ5bU5tSFlRc2NFa3hFbW53Q3ctQTUxcU1TaFAzSnNPem5ERzZnQkxKTmEzR3prdW9HVUlpTWxfdm1OajROOA?oc=5",
-   "utc": "2026-12-02T15:51:00Z",
+   "title": "FPL Gameweek 13: Weds’ goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2JUdGJsYlFYNWVUOXBvTVFsMWg0S3dGMEtzaHYxUHNZaXd3Rl82UllZNXZGSkJ2dFpEUjBEc0xzZ0R0dmYtbmJWVW1xRU9xMXJXOVR1OTA3YzJqX1V1dHk3dWhuTFJBWlMzaGxlYW1CdnotVFJMbUxTUm1yeFdKX3pHa1lrVXlvTzZzQ1JXNENoQ1c2cGpWZXpLOVpKQmdNdk9TcXVZZFg?oc=5",
+   "utc": "2026-12-02T22:39:24Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran Threatens Gulf Oil Terminals So Strait Of Hormuz Won’t Matter",
+   "source": "https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DaExna1Q0QU1jNkhpanpqSHF0ZVVUTEVuSWRLaHptZjVCQk1HcmhYM2FXZm5FNXJLVU4yQk1iWjNmQzc1M05adGVtRE8zaVpLYkhLeGpPZFBnV3UzelRUMlNQd3RlYWRyYTJzczAzT2E1aFkzWjZuNzJmYWJtZw?oc=5",
+   "utc": "2026-12-02T22:03:38Z",
    "tags": [
     "HORMUZ"
    ],
@@ -119,58 +130,36 @@
    "airspace": false
   },
   {
-   "title": "Hormuz tanker attacked, Saudi Arabia intercepts drones: 9 key Middle East war updates",
-   "source": "Gulf News",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNUXlMaXlZYkJfVlI2R1d6YlBQTzJ6VDVFTUg5SVhhUTlpd1FjbDJTaVFFdDIwaDZvalFxV0tpZUk3YnVjRFJ4Wm1lSmp3Mnc2OTc0bkJxM3BmRTlvd0xHYk5OanJudl9OMUNsT2RHTXJJNVVsZDBQY1MyRjJYVVV1R3drTVowRVRWSldRbWxycmVwSmVVYzVLZXhtWnYxY25qMzRXbnl2TVk3dUU?oc=5",
-   "utc": "2026-12-02T14:21:28Z",
+   "title": "Susquehanna University professor examines how Hormuz closure hit Africa",
+   "source": "NorthcentralPA.com",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanZnZXpSMjJXWjdMWEJ1dHd4d3c3dXBrR1pxRk55ZlJ1NnY0U29pSG1zNHljX3lSWFh6QVoxbWxEMnFzYjhfTmZnYjVmU2pTd3pjaFFNT3p2eFdqaEYxTzVkeXlTYzlsdHJ6aEViSnFyT1FGNmxyZDBaenpaUGN5b1EtckJ6NWM0clpsUlNIaE9hdmktSnp6dHoyN3VjSm9TcWd6VzhMQV9KdlU3anE4YmlqVVhpX0JXbWNhUU9fZTJGalVxaDJYZW1Ebm5TUkQxSDJZRVNDTi1IS0RFOVdJaGIxcDh4eURmbDl2UmZQOFZKeFZq?oc=5",
+   "utc": "2026-12-02T21:00:00Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 4.9,
    "airspace": false
   },
   {
-   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
-   "utc": "2026-12-02T13:54:31Z",
+   "title": "Just One Family From Temporarily Occupied Oleshky Went Directly to Russia During Evacuation",
+   "source": "UNITED24 Media",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUk84X3JxcjNRc0FnZ0JyV1dFcUxXRE44ZmpjQ2xnNEc2ODN0WUpOUGZ6M0poRjY3cmtlZk1mZWtvZ2JCOG1xdnJMa2xjSG40ZXlqenBieVNoNk5Yb0R1eDA3cGc1aHNISWFyb1RmQjYwQmNqSE1QcTl0YlkzQW0zUkdVeVZrNEtyVldBblFXVUNwNVdFdFJmbFlrUWk2U2hmUWRtdF9kOXFpaEd5STJJS1VVU0FidkdCX0JQNy1tWjEtaDQtVldudmEtd0dBZGltZWpUTA?oc=5",
+   "utc": "2026-12-02T17:29:53Z",
    "tags": [
-    "HORMUZ"
+    "EVAC"
    ],
-   "score": 4.8,
+   "score": 5.7,
    "airspace": false
   },
   {
-   "title": "Iran Threatens Hormuz Escalation as Trump Rejects Peace Deal",
-   "source": "Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3ZzZDa25pTm1MZ0h0WkJfakdXR3R0cGdHc0JOTTdIV1NHSVdINFJrTkhUT2ZMVWZTakxHTXUxeXBzNmZ5dlJwb3dPYmRrbEpYWnY2WlNfRzZjMW1MTnZ6N2hKeEVzb3RKVC1F?oc=5",
-   "utc": "2026-12-02T11:39:45Z",
+   "title": "Iran Warns It Will Strike Regional Energy Infrastructure After LNG Tanker Hit in Strait of Hormuz: 11 outlets compared",
+   "source": "NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUUd3QUNfcVZEMWhtTEppMGVxZ3VQLU04NWFxNHh5WGp5dUpJUXZ3TjFtSnY4Z2NmbzhVal9qdVdoekNOejlnbnoxSTMyUHdYWTJHYndVY2FUdnA0UzNtcThZTVZVeVljbjB3Y2V1RFlqMHFFMFgwdXpNVklaYmFVVEFSZWNJNVBXSVdBT1BfdmZmcFl6bjhJZmdWalVNcFJyeFdkcmlDam5MY1I1RU1ERkdPWENBVmZ3SHJrNzFaYnpKM1BfTXJEQlN3TGlZY19yLVBBWFNmeFZOOVRTTWRzSXIxaEF6aThLYkE?oc=5",
+   "utc": "2026-12-02T17:28:43Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "SpiceJet flight cancellations: DGCA orders schedule cut; what passengers must know",
-   "source": "The Financial Express",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQQnpwTmRxYTcwVVAzNFc1TXV6MERKeHEybkJWaU9abkdWOHE3b2UtUnV2cnQzVXdVUnhFejh6RTVTMGdjek9DSmRWWVV2dWVnQ2FJWmM5Vk1TYjZ0U0ZTT2NyX2pjOWN6Um9XaEtrMlhBcGhNUW42aFBjNWp0OWtUaVhaNDJ6SnFLaEY4WmNVTl9GVUVBUmNZSU1MN1I4d0NpTXFBRUdCaEhyQmJSellOQVFPX1l0RW92RjdpUzZVdGQ0d25jdzhjOTMyYmxQdzQzVUtUSDc5RlU1bnFubDNhd1J1UdIB6gFBVV95cUxNQ1d5V2VuUXc4Q0hSaU4wSVFqNDJ4NGV6X25CQnh2akpyY3BPMC1yTnFuWnhIU3NVYU1NQzFTM2VMOE0xcUhhU1hDcy1vT0h4WURMRzM1NGVkV0pfSEJ2UXFjZzF0VVFxZ3A2TEgxRDJjSEtGM1ZLLXZkN3dYT09EbXQ2MHMyS1E1bi1BNXl0dUVZT2Jvd0wzSC1XRzhFdC13dmpBVmdfZURHTWpVOTFEclBNbHEtX0NEQ3VlRTQxY2ZXSGJKak5va2dWVjJjQnFBY0REMDh0MF9lS0ZWdkxVeHlfYTlFZ3g0LUE?oc=5",
-   "utc": "2026-12-02T11:00:37Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.7,
-   "airspace": true
-  },
-  {
-   "title": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFpxOE81X2xtUmRpYzlreEtocU9VY0ZkeVp5UE9BYlFpNmFEMzRKTVcxNHhPeXR2UmFhVThXRk5iVTgwaXc4R01JeVNCQkNVUzkxN1NDeXdCcHk2YW1xelpiUF9lcGpnT1prUzJWTzlxSkNPRHc4dXprWElreXNxeHdmUDFGLXJMRDE2c2VBc1JnSkQ2SmVuaV84VjZleVR6YWJHSnF0WjJUTmxTOThIUTFB?oc=5",
-   "utc": "2026-12-02T09:31:08Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -181,18 +170,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Oil prices rise about 1% on shipping attacks in Strait of Hormuz",
-   "source": "WTVB",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOTndreGVwV2hpLU5HcHU0NWZKVEtRNjE5RHlPRXRTNDBGTURITUI3Y01JVGZ5dWpTT1lOQTBqNTRqb21GcGJfbVZRUFMxUEEwZHRnbExWSHF5MXhVLWlxR1htMmdXMDA2OGVHeFpYdlZJYUtWd3NReDljcmFqYUhFeF9BUG9GLWRKMVJ5OE1VTENlQzNJd1ljalNB?oc=5",
-   "utc": "2026-12-02T03:31:23Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 6.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -203,31 +181,49 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.4,
+   "score": 6.1,
    "airspace": false
   },
   {
-   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
-   "utc": "2026-12-01T12:55:46Z",
+   "title": "Drone Attack Targets Tanker Carrying 10 Indian Sailors",
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01em5La0Z0VjZPLW85c242M0d1Xy12eXJFWlpBa1RFa1cxQ0RMQ1dndW5Mc2hKQXFWaVJGN3diM2FaRlQ3SXloQUpaZllUVEg0TUliRldmUEQ3RDg5aDJ2clQtbUg?oc=5",
+   "utc": "2026-12-02T01:09:10Z",
    "tags": [
-    "HORMUZ"
+    "EVAC"
    ],
-   "score": 4.8,
+   "score": 5.1,
+   "airspace": false
+  },
+  {
+   "title": "Drone Attack Targets Tanker Carrying 10 Indians in Hormuz",
+   "source": "bsinews.id",
+   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQzY3TWpTR05oaFdUSTU3WVlTZWtkbHZEczU4cE1kdHpMQnhoc3ZJUV9FTkwtcW5UeDRFTVlJb0ZaU3BtX1U0dzc2eUl0Y1ZBVkxhTnhkekNMNk1H?oc=5",
+   "utc": "2026-12-02T01:08:49Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.1,
+   "airspace": false
+  },
+  {
+   "title": "Drone Attack Targets Liberia Flagged Tanker in Strait of Hormuz",
+   "source": "Peradaban.id",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoczFWT0ZxZFEwUzRuTnctNTFWS2dEMUI3X2dYSjhMNHZ6TElXS3Y5Z2NGYVItUDhhX2dQWXh4VEZoLTlwSG16QTFHbTBTUjNHUUxnQlo3TGR3ZFdvcWNN?oc=5",
+   "utc": "2026-12-02T00:51:19Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 9.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 439,
+  "count": 1,
+  "global": 307,
   "baseline": 1.1,
   "samples": 23,
   "hist": [
-   [
-    "2026-10-25T06:17:05Z",
-    3
-   ],
    [
     "2026-10-25T11:47:55Z",
     4
@@ -895,6 +891,10 @@
    [
     "2026-12-02T17:32:02Z",
     0
+   ],
+   [
+    "2026-12-02T23:55:02Z",
+    1
    ]
   ],
   "box": [
@@ -907,11 +907,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "embassy evacuation: HTTP Error 429: Too Many Requests",
-   "\"military aircraft\" surge OR \"tanker aircraft\" deployment: HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (8/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

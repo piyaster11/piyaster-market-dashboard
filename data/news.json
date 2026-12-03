@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T23:54:47Z",
+ "updated": "2026-12-03T19:35:40Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "ok (25)",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (33)"
+  "Nikkei Asia": "ok (31)"
  },
  "items": [
   {
-   "title": "Nvidia lawyer Tim Teter contradicted CEO Jensen Huang in testimony, Rep. Mast says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/nvidia-tim-teter-jensen-huang-china-congress.html",
-   "utc": "2026-12-02T23:52:34Z",
-   "tag": "AI",
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "utc": "2026-12-03T19:30:00Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Pictet Says US 10-Year Yield May Briefly Hit 5.5% Before Sliding",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "utc": "2026-12-03T19:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "It’s Time to Send Us Your Questions",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/pictet-says-us-10-year-yield-may-briefly-hit-5-5-before-sliding",
-   "utc": "2026-12-02T23:36:18Z",
-   "tag": "FED",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-03/it-s-time-to-send-us-your-questions",
+   "utc": "2026-12-03T19:29:58Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Stock futures slide after Dow extends gains for a seventh day: Live updates",
+   "title": "Trump to sign permit reform law that speeds up energy projects, streamlines environmental reviews",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/trump-energy-permitting-bill.html",
+   "utc": "2026-12-03T19:29:45Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "S&P 500 seesaws, Nasdaq gains despite Senate grilling of Nvidia’s Huang: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/02/stock-market-today-live-updates.html",
-   "utc": "2026-12-02T23:28:38Z",
-   "tag": "STOCKS",
+   "utc": "2026-12-03T19:28:32Z",
+   "tag": "AI",
    "breaking": true
   },
   {
-   "title": "New growth forecast points to uneven Thai recovery",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3365319/new-growth-forecast-points-to-uneven-thai-recovery",
-   "utc": "2026-12-02T23:20:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "Lutnick says he’s OK with public Senate hearing on Dec. 17: ‘I have nothing to hide’",
+   "title": "Michael Saylor’s Strategy plummets as security scare sends bitcoin far below company's purchase levels",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/howard-lutnick-nvidia-china-senate-banking.html",
-   "utc": "2026-12-02T23:16:08Z",
-   "tag": "MARKETS",
+   "link": "https://www.cnbc.com/2026/12/03/strategy-bitcoin-quantum-security.html",
+   "utc": "2026-12-03T19:22:42Z",
+   "tag": "BTC",
    "breaking": true
   },
   {
-   "title": "Digital asset sector to see stronger growth in 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/investment/3365509/digital-asset-sector-to-see-stronger-growth-in-2027",
-   "utc": "2026-12-02T23:12:00Z",
-   "tag": "MARKETS",
+   "title": "Crypto market value plunges below $2 trillion after big tech encryption warning",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNSDNBNUxMNnZKR3NKa09zU0N6VndmOG80d1VOYi12WHA3cHhTbGxsRHVzRzMtQk95all3YXBSTWpYVVJoVmRmdERUZE1tN0dKWGs0YkFFdk1wSF9EaGpqMEc5cElGMTJQU0doaFlvX2hCSExtQ3JlOVUxek5NdUJaT0dlRDdOdFZIc2o5UGdKODU0cmhQckFibXZBOVFEVHBUaVhFOEtoYVZMMzFxWUJIcmItV0RuYmduM2c?oc=5",
+   "utc": "2026-12-03T19:22:06Z",
+   "tag": "BTC",
    "breaking": true
   },
   {
-   "title": "Interest Rates May Be Higher Than Needed, Says RBC's Lascelles",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/rates-may-be-higher-than-needed-says-rbc-s-lascelles-video",
-   "utc": "2026-12-02T23:09:37Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Salesforce stock sinks 10% on weak earnings and revenue forecast",
+   "title": "Bitcoin drops 13% as quantum security worries grow",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/02/salesforce-crm-q3-earnings-report-2027.html",
-   "utc": "2026-12-02T23:09:21Z",
-   "tag": "STOCKS",
+   "link": "https://www.cnbc.com/2026/12/03/bitcoin-btc-crypto-quantum-security-risks.html",
+   "utc": "2026-12-03T19:20:48Z",
+   "tag": "BTC",
    "breaking": true
   },
   {
-   "title": "Short selling and share rules to revive confidence",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/investment/3365459/short-selling-and-share-rules-to-revive-confidence",
-   "utc": "2026-12-02T23:09:00Z",
-   "tag": "MARKETS",
+   "title": "Jensen Huang testimony recap: Nvidia CEO’s grilling marks beginning of Congress inquiry",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/nvidia-ceo-jensen-huang-testimony-live-updates.html",
+   "utc": "2026-12-03T19:19:57Z",
+   "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Hotel costs set to escalate as electricity bills increase",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3365349/hotel-costs-set-to-escalate-as-electricity-bills-increase",
-   "utc": "2026-12-02T23:07:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Japan's Yanmar buys Norwegian equipment maker in bid to grow fish farming",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPQllrVFBLT1FldTd2ck5YdjdaRGtfNHlYNGgwdkFFNkdXYk9yMGR0QzVIT1V3NHlsbEY3QW5oQjZZV3lQTmFyTW5XZEJMSjZDVEk3dHMxaUZOMkVWVDNobVF6c09MQmxoOHVsdm9OdHltVE9uQ1psZEUzaG5qOVRCX20yUkIyYUtaY1NKdXZwNEppSTRqbHdLLUd2ZEE1ekhKRUtsbk51cVdmdmNfN0JJUmdLVHk3SHdVQlFLT21n?oc=5",
-   "utc": "2026-12-02T23:07:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Exporters face wide range of tariff losses",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3365274/exporters-face-wide-range-of-tariff-losses",
-   "utc": "2026-12-02T23:04:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 3",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/latest-oil-market-news-and-analysis-for-dec-3",
-   "utc": "2026-12-02T23:03:31Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Why Warren Buffett thought Berkshire Hathaway’s stock would rise when he died",
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf?mod=mw_rss_topstories",
-   "utc": "2026-12-02T23:03:00Z",
+   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "utc": "2026-12-03T19:15:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Tesla and SpaceX aiming to announce merger by Christmas, sources tell CNBC",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/tesla-spacex-merger-talk.html",
+   "utc": "2026-12-03T19:14:35Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Goldman’s Flood Says Stock Investors Are Ready to Reload on Risk",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/goldman-s-flood-says-stock-investors-are-ready-to-reload-on-risk",
+   "utc": "2026-12-03T19:11:56Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Venezuela’s Opposition Vows to Attract $200 Billion Energy Investment",
+   "title": "Amazon buys 120 satellite launches with Bezos’ Blue Origin amid rocket capacity crunch",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/amazon-blue-origin-new-glenn-launches.html",
+   "utc": "2026-12-03T19:11:22Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Big Tech sounds encryption alarm as AI fuels cryptosecurity fears",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQOGZzYmdnckFCalFGY2VzcTF6Wk1seEJPSWxXVUdPVHdYTUlJYjZmRWdCbnFiQ1BaWDBha09YUHlvVElVTWdQbU0wVzFrN3E4TzBZU3VwbXpQdlpoS0lJNi1DUFdtNVlYUUVnSWltZmVqam5pU2ljMUs2MWlaTTFmX1BYdloySkJmUUI3SFRGV0ZvTXBGNjdqVl9yY3l5QkdqN0pzNEowaDVxbTFtOHRKUDBYQTNwVmQtNUt4b2VHODE4SktjRy1FbVU0WS1RQQ?oc=5",
+   "utc": "2026-12-03T19:08:42Z",
+   "tag": "BTC",
+   "breaking": true
+  },
+  {
+   "title": "Regulator wants to rein in prediction markets' incentive programs, marketing practices",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/cftc-prediction-markets-incentives-marketing.html",
+   "utc": "2026-12-03T19:08:31Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Cable One Lays Groundwork for Possible Bankruptcy as Deal Stalls",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-03/cable-one-lays-groundwork-for-possible-bankruptcy-as-deal-stalls",
+   "utc": "2026-12-03T19:04:48Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Trump Expands U.S. Influence in the Caucasus With Landmark Deals",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Venezuelas-Opposition-Vows-to-Attract-200-Billion-Energy-Investment.html",
-   "utc": "2026-12-02T23:00:00Z",
+   "link": "https://oilprice.com/Geopolitics/Asia/Trump-Expands-US-Influence-in-the-Caucasus-With-Landmark-Deals.html",
+   "utc": "2026-12-03T19:00:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Nasdaq IPOs Eclipse NYSE, Shopping For Consumer M&A",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-02/bloomberg-deals-12-2-2026-video",
-   "utc": "2026-12-02T22:49:34Z",
-   "tag": "STOCKS",
-   "breaking": false
+   "title": "How to invest your retirement account like Warren Buffett",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-to-invest-your-retirement-account-like-warren-buffett-f8b1f469?mod=mw_rss_topstories",
+   "utc": "2026-12-03T18:54:00Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Australia Watchdog Fines Broker Shaw and Partners for Deal Leaks",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/australia-watchdog-fines-broker-shaw-and-partners-for-deal-leaks",
-   "utc": "2026-12-02T22:49:22Z",
+   "title": "Billionaire family offices bet on robotics startups outside the U.S.",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/03/billionaire-family-offices-bet-on-robotics-startups-outside-the-us.html",
+   "utc": "2026-12-03T18:33:23Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Nissan Chemical to make materials in China for local chip production",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQMTZFLWp4Z0tJd2syb2NqOFg3QlE4ZHAyVkZKVWkxRnB1Z25YbUZ2NFUtY0xHS1ZTY3JEM19KS0ZGWTlMVU1tSWdIQWxVdi1ETVRvVTVOWld2M3ZnLWNmcWVtN0ROWEI4YUJCOTRqQUxtSzQ3U1hyNG5ydlItQllndGFJRWxjVUh2UFZZVU8wVTlfVXczdHhnUFBoSHMyUGl5SkZGNUVrZTZJU2FIRk9zbkRYckhBRFJJczQxTDBR?oc=5",
-   "utc": "2026-12-02T22:49:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Japan's Rapidus to postpone mass production of high-end AI chips",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPUER3STcxNlN2WkIzSEJZQWFEX0htalRhdl95d3luNEIxRHlwSWdKTzJCRmVheHNrczhyVDFKYU9uU01Jc2ZhMllyTWtvZWR5Yl8tajB6V3hsT0F0cGVqZm1TVk5DSzFHMUNLTTF3eTlJYUdhdk9UQ1JieGpwTWpET3ljbF9LRmNBZ3Zfa2JleXFCNmRLRGxTTXVVaGhtSXZlMGdCTTk5RTYwUnU0dWROZFpRYUppV0dm?oc=5",
-   "utc": "2026-12-02T22:48:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Why Australia Doesn’t Have US-Style 30-Year Fixed-Rate Mortgages",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-02/why-australia-doesn-t-have-us-style-30-year-fixed-rate-mortgages",
-   "utc": "2026-12-02T22:41:54Z",
+   "title": "Dangote Eyes Third Megarefinery as European Refiners Retreat",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Eyes-Third-Megarefinery-as-European-Refiners-Retreat.html",
+   "utc": "2026-12-03T18:31:53Z",
    "tag": "MARKETS",
    "breaking": false
   }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-02T23:55:02Z",
- "level": 62,
+ "updated": "2026-12-03T19:35:54Z",
+ "level": 53,
  "band": "Alert",
  "components": [
   [
@@ -12,21 +12,21 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   38,
+   37,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   5,
-   15,
+   2,
+   6,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -108,21 +108,10 @@
  ],
  "headlines": [
   {
-   "title": "FPL Gameweek 13: Weds’ goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNd2JUdGJsYlFYNWVUOXBvTVFsMWg0S3dGMEtzaHYxUHNZaXd3Rl82UllZNXZGSkJ2dFpEUjBEc0xzZ0R0dmYtbmJWVW1xRU9xMXJXOVR1OTA3YzJqX1V1dHk3dWhuTFJBWlMzaGxlYW1CdnotVFJMbUxTUm1yeFdKX3pHa1lrVXlvTzZzQ1JXNENoQ1c2cGpWZXpLOVpKQmdNdk9TcXVZZFg?oc=5",
-   "utc": "2026-12-02T22:39:24Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Iran Threatens Gulf Oil Terminals So Strait Of Hormuz Won’t Matter",
+   "title": "Iran Claims 5 Hormuz Mine Strikes And Won’t Name A Single Ship",
    "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DaExna1Q0QU1jNkhpanpqSHF0ZVVUTEVuSWRLaHptZjVCQk1HcmhYM2FXZm5FNXJLVU4yQk1iWjNmQzc1M05adGVtRE8zaVpLYkhLeGpPZFBnV3UzelRUMlNQd3RlYWRyYTJzczAzT2E1aFkzWjZuNzJmYWJtZw?oc=5",
-   "utc": "2026-12-02T22:03:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYenk0TVBpMVVDY2lvYW1ubkU2czJobE8yczlrb1Q0cVFnWkstNnRlR05LZmJkN0NTWHJzWk5sX1RMbHRFaGFqSVRxX0trMWhSXzdzb2Iwc1hWVGF2YXJHZE5EOA?oc=5",
+   "utc": "2026-12-03T18:04:49Z",
    "tags": [
     "HORMUZ"
    ],
@@ -130,14 +119,47 @@
    "airspace": false
   },
   {
-   "title": "Susquehanna University professor examines how Hormuz closure hit Africa",
-   "source": "NorthcentralPA.com",
-   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQanZnZXpSMjJXWjdMWEJ1dHd4d3c3dXBrR1pxRk55ZlJ1NnY0U29pSG1zNHljX3lSWFh6QVoxbWxEMnFzYjhfTmZnYjVmU2pTd3pjaFFNT3p2eFdqaEYxTzVkeXlTYzlsdHJ6aEViSnFyT1FGNmxyZDBaenpaUGN5b1EtckJ6NWM0clpsUlNIaE9hdmktSnp6dHoyN3VjSm9TcWd6VzhMQV9KdlU3anE4YmlqVVhpX0JXbWNhUU9fZTJGalVxaDJYZW1Ebm5TUkQxSDJZRVNDTi1IS0RFOVdJaGIxcDh4eURmbDl2UmZQOFZKeFZq?oc=5",
-   "utc": "2026-12-02T21:00:00Z",
+   "title": "At least 150 vessels attacked near the Strait of Hormuz — Anadolu Agency",
+   "source": "UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNjhJTXo1Ni1jSE9wTWZwX1hZbGRwV3kwTnlqdnFLU2RUaUc4dnBuYk02eGpuektlQnVrSTR3RHZ0UW10LUJxd0lma1RtdFhSd2l3MFc1cGNnM0pGTEFhTVBXWmp0dFVfT09hekY2WnkyOTg3OTMyUGpKRUhtX1RNTVU5aEtmZFp6STNKWE8tX0VwMkxXN2dXM0R3X2FlWi1TRlpMaDctMThvemtpcFE?oc=5",
+   "utc": "2026-12-03T14:58:35Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "Five Killed and 25 Wounded in Russian Strike on Kyiv; Evacuations Ongoing",
+   "source": "Inkorr",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzNJRlJORUstUUxSS3dCVmFkOVFRVGZGdklaOUx6Ul9GZFRVUVRMSU5kbGkzaWpIbU4wTkZDN1ZrM3g5dm5kSkQ1MzJ3Z2RxckJwNHNwMTd6WGtXdE1XanhmMkVZeUd0RTJUM051RjN2WnZKQUZtLWNTTGoxbGc4Mm9tRGI1TUNOMER1dGV4bWJ5UmVnbVRTckVwcGphX1NEQXRkMFVsS1BlNnJnWHdnNDZvMlFDQdIBtgFBVV95cUxONzNJRlJORUstUUxSS3dCVmFkOVFRVGZGdklaOUx6Ul9GZFRVUVRMSU5kbGkzaWpIbU4wTkZDN1ZrM3g5dm5kSkQ1MzJ3Z2RxckJwNHNwMTd6WGtXdE1XanhmMkVZeUd0RTJUM051RjN2WnZKQUZtLWNTTGoxbGc4Mm9tRGI1TUNOMER1dGV4bWJ5UmVnbVRTckVwcGphX1NEQXRkMFVsS1BlNnJnWHdnNDZvMlFDQQ?oc=5",
+   "utc": "2026-12-03T13:48:20Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
+   "utc": "2026-12-03T06:51:43Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.5,
+   "airspace": true
+  },
+  {
+   "title": "Tanker Attacks in Strait of Hormuz Fail to Extend Oil Rally; Brent Holds Near $95",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04RWI1c0ZtTVRia0plNVgtcDVzWVBSQ3J5Q1VYZUgyM3NiMko3bXhRdWxTaXM3SGk0MHlDQzdRTGhIXzFKaUFUZkt6bHUxVFNJOUc4Z3B4UHVnV0cxbGVoVmkyQkVRb2ZaODNvZE53X3hjQ2tZNnc?oc=5",
+   "utc": "2026-12-03T00:57:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -148,7 +170,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -159,18 +181,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-02T06:16:15Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.3,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -181,18 +192,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.1,
-   "airspace": false
-  },
-  {
-   "title": "Drone Attack Targets Tanker Carrying 10 Indian Sailors",
-   "source": "Demokratis.co.id",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE01em5La0Z0VjZPLW85c242M0d1Xy12eXJFWlpBa1RFa1cxQ0RMQ1dndW5Mc2hKQXFWaVJGN3diM2FaRlQ3SXloQUpaZllUVEg0TUliRldmUEQ3RDg5aDJ2clQtbUg?oc=5",
-   "utc": "2026-12-02T01:09:10Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.1,
+   "score": 7.3,
    "airspace": false
   },
   {
@@ -203,7 +203,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.1,
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 9.0,
+   "score": 8.2,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 307,
-  "baseline": 1.1,
-  "samples": 23,
+  "count": 0,
+  "global": 376,
+  "baseline": 1.0,
+  "samples": 22,
   "hist": [
-   [
-    "2026-10-25T11:47:55Z",
-    4
-   ],
    [
     "2026-10-25T16:30:54Z",
     4
@@ -895,6 +891,10 @@
    [
     "2026-12-02T23:55:02Z",
     1
+   ],
+   [
+    "2026-12-03T19:35:54Z",
+    0
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T19:35:54Z",
+ "updated": "2026-12-03T23:55:03Z",
  "level": 53,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   37,
+   25,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -115,18 +115,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
-   "title": "At least 150 vessels attacked near the Strait of Hormuz — Anadolu Agency",
-   "source": "UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNjhJTXo1Ni1jSE9wTWZwX1hZbGRwV3kwTnlqdnFLU2RUaUc4dnBuYk02eGpuektlQnVrSTR3RHZ0UW10LUJxd0lma1RtdFhSd2l3MFc1cGNnM0pGTEFhTVBXWmp0dFVfT09hekY2WnkyOTg3OTMyUGpKRUhtX1RNTVU5aEtmZFp6STNKWE8tX0VwMkxXN2dXM0R3X2FlWi1TRlpMaDctMThvemtpcFE?oc=5",
-   "utc": "2026-12-03T14:58:35Z",
+   "title": "China's Exports To GCC Rise 3.6% To $11.4B In October As Hormuz Disruptions Drive Up Shipping Costs",
+   "source": "Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaHpHN0cyQTZBNzVPY2RHVGFwZ3NwbHNHZUhVd2RfeDg2NDhyb3YwTG1lN3kyeTZNT1ZTVEFLTEFyRFNEWEFhZFloekpudklFMERkVEpEN2h2bnVXbzlYM04wNjF3UVktNV9rTUpMMm55akU3QjVtR0dOMFpndHNnM2l1eEQ3S2pVNzBNN0lPNlBmQnVSaml3X1FFSDVfQi1wZ0RSZ1N0cVIzd2dRdEtqcmhwUkVIWks5R1duWWRxUlViRlEwUzJxQWRaSXVIcnVNNmNpZEdfbmZ4VXBEMGNMTQ?oc=5",
+   "utc": "2026-12-03T15:09:35Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -137,7 +137,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -148,18 +148,29 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.5,
+   "score": 4.3,
    "airspace": true
   },
   {
-   "title": "Tanker Attacks in Strait of Hormuz Fail to Extend Oil Rally; Brent Holds Near $95",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04RWI1c0ZtTVRia0plNVgtcDVzWVBSQ3J5Q1VYZUgyM3NiMko3bXhRdWxTaXM3SGk0MHlDQzdRTGhIXzFKaUFUZkt6bHUxVFNJOUc4Z3B4UHVnV0cxbGVoVmkyQkVRb2ZaODNvZE53X3hjQ2tZNnc?oc=5",
-   "utc": "2026-12-03T00:57:00Z",
+   "title": "Professor examines African impact of Strait of Hormuz closure",
+   "source": "standard-journal.com",
+   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWtnVzU0elRWMmEyckxETVJZakh6WnZKSUtsVWNaVXdYTkQ2SWRCbEw3SlJUcmRfV3ZSRzh6MGx3SGZPcUxkTVE1eGpFSi1pVUk2dGlLYVQ1U0pVSUg5LTl5V21JU1BBQVFMWUJDeDRkdGtoZk1WeUFELUQ1ZEZ1NGk4SWQzc2ZxNm9pMXNPbXZKdldtQktBQWtDanBjU2RDNXk4YXZmbTFjbEhFXzdxZlgyeEhoNnl1UVpQZnQzbmJVcjFnNnVlTXNGVU1QdDVDU3hyamZmVk14N2xrUm5nWVMxZGZ6RU1oWjNV?oc=5",
+   "utc": "2026-12-03T05:00:00Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 4.2,
+   "airspace": false
+  },
+  {
+   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
+   "utc": "2026-12-02T23:23:08Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -170,29 +181,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
-   "title": "Iran Warns It Will Strike Regional Energy Infrastructure After LNG Tanker Hit in Strait of Hormuz: 11 outlets compared",
-   "source": "NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUUd3QUNfcVZEMWhtTEppMGVxZ3VQLU04NWFxNHh5WGp5dUpJUXZ3TjFtSnY4Z2NmbzhVal9qdVdoekNOejlnbnoxSTMyUHdYWTJHYndVY2FUdnA0UzNtcThZTVZVeVljbjB3Y2V1RFlqMHFFMFgwdXpNVklaYmFVVEFSZWNJNVBXSVdBT1BfdmZmcFl6bjhJZmdWalVNcFJyeFdkcmlDam5MY1I1RU1ERkdPWENBVmZ3SHJrNzFaYnpKM1BfTXJEQlN3TGlZY19yLVBBWFNmeFZOOVRTTWRzSXIxaEF6aThLYkE?oc=5",
-   "utc": "2026-12-02T17:28:43Z",
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-02T06:16:15Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Oil prices extend gains on shipping attacks in Strait of Hormuz",
-   "source": "101 WIXX",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOckpqSzBkbjVsWUxaTUtpd0ltVlJCYXdlVkpFbk5QbDVfU0JNdTJCUnVNODgtUjZLb0VYeER0cm1tNWNQcllsVmVQQWV0Y3hjYWp0NmJqMENJNDMyY1huVGpRMzlsZzZ3OGVBNThUUzBQUE0xd1BHMUQxbndQYmdRR3NJTzI3RUxKdGRQTGx1b2UyZFp3Wjhr?oc=5",
-   "utc": "2026-12-02T03:00:10Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 7.3,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -203,7 +203,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.2,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.2,
+   "score": 8.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 376,
+  "count": 1,
+  "global": 257,
   "baseline": 1.0,
-  "samples": 22,
+  "samples": 21,
   "hist": [
-   [
-    "2026-10-25T16:30:54Z",
-    4
-   ],
    [
     "2026-10-25T19:42:54Z",
     0
@@ -895,6 +891,10 @@
    [
     "2026-12-03T19:35:54Z",
     0
+   ],
+   [
+    "2026-12-03T23:55:03Z",
+    1
    ]
   ],
   "box": [

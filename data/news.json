@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T19:45:05Z",
+ "updated": "2026-12-04T23:55:11Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (41)"
+  "Nikkei Asia": "ok (45)"
  },
  "items": [
   {
-   "title": "S&P 500 falls 1%, Nasdaq slides 2% as investors move out of Nvidia and other AI stocks: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
-   "utc": "2026-12-04T19:42:33Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Slow Wage Growth Driving Affordability Crisis, Economic Anxiety, Says Heather Boushey",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-04/slow-wage-growth-driving-affordability-crisis-boushey-video",
-   "utc": "2026-12-04T19:38:43Z",
+   "title": "Japanese fervor for fresh fish sees sushi speeding to cities on shinkansen",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQTzJBTnY0TTcta1FwT3RYd0FlMFBndzlmWGZTeVdPbDVtLUI2NXBIWllGbHNyNDRXY3NxcEJINlJ1MkNNX01IN0RGbWpteld6cXRkTGRfTVhuck54RVdMRGxwZEktQm5qOWNUNGZKXzh5MnR5QVRvZTkydy12Y2RaMlc3UFltMVAzLVVHc1I3bGc3Wk5vSkNLaS02NEdPVmZRNmlRV01DTWF3V2NPMUl0VXB2eTNzWUxERHBYMDdn?oc=5",
+   "utc": "2026-12-04T23:45:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "3 stocks of small-cap healthcare innovators selected by a five-star money manager",
+   "title": "The S&P 500 is shaking up its ranks, adding these stocks from the energy and healthcare sectors",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/3-stocks-of-small-cap-healthcare-innovators-selected-by-a-five-star-money-manager-4e6987d8?mod=mw_rss_topstories",
-   "utc": "2026-12-04T19:35:00Z",
+   "link": "https://www.marketwatch.com/story/the-s-p-500-is-shaking-up-its-ranks-adding-these-stocks-from-the-energy-and-healthcare-sectors-70dc83f4?mod=mw_rss_topstories",
+   "utc": "2026-12-04T23:38:00Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "The Liquidity Crunch Comes for the AI Trade",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-04/the-liquidity-crunch-comes-for-the-ai-trade",
-   "utc": "2026-12-04T19:30:01Z",
+   "title": "Nvidia probes Taiwan shipments, delays earnings filing",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNmY5bFlTREJoNzJFSVNPZnBsWFVOcWhvMmFFZWdpUTk0VWVUN3pkeE9QQTZWWEFfc1ZIczhSU1pOdC1DcXk4SFlwTUE5R1c1cFhIMi1hMDZib0NQOGhfTlVLTjFoVWpJREhCVDRGRGl1dzgwTGZJSXE2SkhndlgtcUZmWEpOaF9ZR0lDSXotZ2FlMGNHZHl2bFMyUUNfNFNpa2dCREROZ2tVbk03QTRVSHM4OWFJQmxJVTdJdElR?oc=5",
+   "utc": "2026-12-04T23:35:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Nvidia’s stock slides as report says the company may miss its 10-Q filing deadline",
+   "title": "Nvidia delays 10-Q report, investigates ex-sales chief for relationship with customer",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/nvidia-says-quarterly-earnings-filing-will-be-delayed.html",
+   "utc": "2026-12-04T23:31:11Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "utc": "2026-12-04T23:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "SK Hynix drops plans for $45 billion chip factory in New York",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPTHJZeEpsSFc5SUJiRmZ4aXNRTFNLbEdsV252MVhfZlp6NHFXVDU1TmE1dkNCTUVpMXo3ZzBLNHZMdlg0Yk1oWFBRaTZBNklmN2g4ZkRnNFlfN0s4ZDRiRHNuS3ltbEtqLTZCUmwzNFFJbzd6STJUME55eENPcngtUkRxc3hTei1hZG9fc0FXWnVUVm5wbUt5Qm9yTFVkXzd5ZjdOQWV3dWwxSjU3MVBrWHJlZGU4ZWVXemVfZUZLNGdNa3BhM1E?oc=5",
+   "utc": "2026-12-04T23:18:50Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia’s stock falls further as 10-Q filing is delayed due to ‘material weaknesses’ in its protocols",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/nvidias-stock-slides-as-report-says-the-company-may-miss-its-10-q-filing-deadline-2075860f?mod=mw_rss_topstories",
-   "utc": "2026-12-04T19:30:00Z",
+   "utc": "2026-12-04T23:08:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Carl Icahn's stock tumbles nearly 20% on report creditors seeking action",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/carl-icahns-stock-tumbles-on-credit-report.html",
-   "utc": "2026-12-04T19:28:52Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "John Bolton, former Trump advisor, sentenced to six months in prison for retaining defense info",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/john-bolton-sentencing-trump-defense-information.html",
-   "utc": "2026-12-04T19:25:08Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Vanguard developing target-date fund with private assets for 401(k) savers",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/vanguard-target-date-funds-private-equity-401k.html",
-   "utc": "2026-12-04T19:19:38Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "title": "Here’s what lies ahead for Berkshire Hathaway after the passing of Warren Buffett, legendary investor and MarketWatch fan",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
-   "utc": "2026-12-04T19:15:00Z",
+   "link": "https://www.marketwatch.com/story/heres-what-lies-ahead-for-berkshire-hathaway-after-the-passing-of-warren-buffett-legendary-investor-and-marketwatch-fan-302e0a6f?mod=mw_rss_topstories",
+   "utc": "2026-12-04T23:07:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Bunge Plans to Exit Sugar Trading After Prolonged Market Slump",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bunge-plans-to-exit-sugar-trading-after-prolonged-market-slump",
-   "utc": "2026-12-04T19:14:02Z",
+   "title": "‘He wants to play golf’: My husband broke his promise to retire by the ocean. Do I go to battle over this?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/he-wants-to-play-golf-my-husband-and-i-agreed-to-retire-to-a-condo-by-the-ocean-now-hes-changed-his-mind-6dde7a35?mod=mw_rss_topstories",
+   "utc": "2026-12-04T23:01:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "As bitcoin price falls, investors can get a tax break — but there are key things to know",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-tax-loss-harvesting-year-end.html",
-   "utc": "2026-12-04T19:12:11Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "Tim Cook, Lisa Su join Trump for TSMC groundbreaking at next phase of Arizona chip campus",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/tsmc-arizona-groundbreaking-trump-su.html",
-   "utc": "2026-12-04T19:08:29Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Jensen Huang had high-level security clearance until November: Rep. Meeks",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-security-clearance-meeks-nvidia.html",
-   "utc": "2026-12-04T19:08:18Z",
+   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
+   "utc": "2026-12-04T23:00:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "New US chip curbs prompt tighter bank scrutiny of Asia AI data centre financing",
+   "title": "MIT Lithium Method Tops 95% Extraction Across 17 Rock Types",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Metals/Commodities/MIT-Lithium-Method-Tops-95-Extraction-Across-17-Rock-Types.html",
+   "utc": "2026-12-04T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Indonesian punk band Dongker turns concerts into acts of solidarity",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNUTJoQWFHZFZSR192b19pRXhFRU9YS2VsX2lmeUJWaUhQYkNhQjlNcUxrMnNrM21EQUs4VG1ibXZMUjIxblBTeGtPMHFlMVFaSFFZTWRfYkhsMlV6dWtHWWVUMlNiaTNlaTNYZFY5SGRLTlQxRUx5aGNQenMzZWhGSDhUQVB0ZHNpalZfcGVPOHpoTXpSRnFURk5zMVd1NDZsTGtqWi1ZN2NQQQ?oc=5",
+   "utc": "2026-12-04T22:59:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Jensen Huang to testify at closed-door House Intelligence hearing Dec. 10, committee says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/jensen-huang-nvidia-testimony-congress-intelligence.html",
+   "utc": "2026-12-04T22:49:55Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Militants take hostages at Barrick mining project in Pakistan",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMUI3WHFYX0pvTFJkaC1pcmkwSF9Kd25LX09DdVdlb2tCMG5abjhKYnFHbUJaS3pRSnJoejVxUi0xM3lMU3c0VzFmbW5tZnlhQVpyMFFDVllVdFlfUUxoM25ycnVUWU11djRoWVJXWjRLNTVQOHpfOEcyVnZvcC1MNjE4bGtUZXZ1cm9pdnZ3WkxzOW43TlpQSjFwNk1iY19PWjdZWTUxWlp4WVh0TV8tLVdJbGpSWXZJTDMwYm5lZ0dUdENqNFpEVg?oc=5",
-   "utc": "2026-12-04T19:03:01Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Potential government shutdown could derail holiday travel",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/government-shutdown-holiday-travel.html",
-   "utc": "2026-12-04T18:59:00Z",
-   "tag": "STOCKS",
-   "breaking": true
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+   "utc": "2026-12-04T22:49:55Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Odds that Jensen Huang departs Nvidia again rise after congressional testimony",
-   "source": "CNBC",
+   "source": "CNBC Markets",
    "link": "https://www.cnbc.com/2026/12/04/odds-jensen-huang-departs-nvidia-again-rise-after-testimony.html",
-   "utc": "2026-12-04T18:58:12Z",
+   "utc": "2026-12-04T22:49:18Z",
    "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Bitcoin faces a race against time to prepare for quantum threat",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/04/bitcoin-faces-a-race-against-time-to-prepare-for-quantum-threat.html",
-   "utc": "2026-12-04T18:42:58Z",
-   "tag": "BTC",
    "breaking": false
   },
   {
-   "title": "Why has the stock market’s most famous predictor failed?",
+   "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
+   "utc": "2026-12-04T22:45:58Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "BoT seeks to enhance small firms' access to loans with alternative data",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3366755/bot-seeks-to-enhance-small-firms-access-to-loans-with-alternative-data",
+   "utc": "2026-12-04T22:37:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
-   "utc": "2026-12-04T18:35:00Z",
-   "tag": "STOCKS",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "utc": "2026-12-04T22:30:00Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
-   "utc": "2026-12-04T18:33:00Z",
-   "tag": "FED",
+   "title": "Thailand may speed up quantum transition",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3366685/thailand-may-speed-up-quantum-transition",
+   "utc": "2026-12-04T22:28:00Z",
+   "tag": "THAI",
    "breaking": false
   },
   {
-   "title": "U.S. Oil, Gas Rig Count Still Stuck in the Mud",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/US-Oil-Gas-Rig-Count-Still-Stuck-in-the-Mud.html",
-   "utc": "2026-12-04T18:32:00Z",
-   "tag": "OIL",
+   "title": "Rest of the World",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMXFSX2EzTjlUb3I1VlJhVTVacGVabWFPVERQRU1peU5NRFNlY2ZaRWM2NmhBZkNNMTdod0dKVnlMc3JfcFEtUWNvT1lTRlRKRGVzUmtqaXJyTTJIVkxN?oc=5",
+   "utc": "2026-12-04T22:19:58Z",
+   "tag": "MARKETS",
    "breaking": false
   }
  ]

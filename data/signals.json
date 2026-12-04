@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-03T23:55:03Z",
- "level": 53,
- "band": "Alert",
+ "updated": "2026-12-04T10:18:37Z",
+ "level": 41,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   1,
-   12,
+   0,
+   0,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   25,
+   26,
    35,
    35,
    "1.5 pts per headline"
@@ -108,6 +108,28 @@
  ],
  "headlines": [
   {
+   "title": "Shafaq News..Iran's Rezaei rejects concessions on Strait of Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMG9tZVdIZkVFNWMtTjJoa0NIckNFWmpXZkNPcW90a3AxOGZTdnFITWpCbE5tNS1TMG9SV0llc0l1M2RKYU9FMDBpNU5kaGZHWkhqWmJhcG5YNlZUbkJZSTI0WGdJYWZhaHdGTmNlQmdncHNBelpHTFB4U0xUYmN1cE13OHJvckZRWDIweWNvSEw?oc=5",
+   "utc": "2026-12-04T09:13:31Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Global Private Jet Departures Fall 3% Year on Year in Week 48, Fifth Straight Weekly Decline",
+   "source": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mUTJ3TUM3bHZadUdQSVlBUDFBRWdKTUF1dDhDVmlNRWsyd04yY2F0YTE0bGgxb0lMWURhMjRMdTVZRmNSa0NCNlpyc1ZsREZ2MnltVlRkOTZ2T1pyV2hHNjQ5R1ExdldxY243b1l0c3pFdTg?oc=5",
+   "utc": "2026-12-04T04:58:45Z",
+   "tags": [
+    "JETS"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
    "title": "Iran Claims 5 Hormuz Mine Strikes And Won’t Name A Single Ship",
    "source": "https://houseofsaud.com/",
    "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYenk0TVBpMVVDY2lvYW1ubkU2czJobE8yczlrb1Q0cVFnWkstNnRlR05LZmJkN0NTWHJzWk5sX1RMbHRFaGFqSVRxX0trMWhSXzdzb2Iwc1hWVGF2YXJHZE5EOA?oc=5",
@@ -115,7 +137,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.3,
+   "airspace": false
+  },
+  {
+   "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
+   "source": "gCaptain",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3FZRTlmQVhXZU9IS0ZkVHNjUVJSSnRBeUVNcmV6cGhpUndESmlnZmk4TG5tQklEdVZLQjRGTlZZMF85d21QWU5XNGUwVnN5eUhJV0VOTFRYS1J2eDJUWldQQXJ3OGV6V0hCcWIyblphd2RYSnNlSWF4eng3QUJVVDF6NlFsaXRLVk9GVF9zcjZINnFvNmswSHA3aDRwcGh2bTdJMA?oc=5",
+   "utc": "2026-12-03T17:23:57Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -126,7 +159,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.2,
    "airspace": false
   },
   {
@@ -137,7 +170,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -148,19 +181,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.3,
+   "score": 3.9,
    "airspace": true
-  },
-  {
-   "title": "Professor examines African impact of Strait of Hormuz closure",
-   "source": "standard-journal.com",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOcWtnVzU0elRWMmEyckxETVJZakh6WnZKSUtsVWNaVXdYTkQ2SWRCbEw3SlJUcmRfV3ZSRzh6MGx3SGZPcUxkTVE1eGpFSi1pVUk2dGlLYVQ1U0pVSUg5LTl5V21JU1BBQVFMWUJDeDRkdGtoZk1WeUFELUQ1ZEZ1NGk4SWQzc2ZxNm9pMXNPbXZKdldtQktBQWtDanBjU2RDNXk4YXZmbTFjbEhFXzdxZlgyeEhoNnl1UVpQZnQzbmJVcjFnNnVlTXNGVU1QdDVDU3hyamZmVk14N2xrUm5nWVMxZGZ6RU1oWjNV?oc=5",
-   "utc": "2026-12-03T05:00:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.2,
-   "airspace": false
   },
   {
    "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
@@ -170,7 +192,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -181,53 +203,27 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.7,
+   "score": 4.3,
    "airspace": false
   },
   {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-02T06:16:15Z",
+   "title": "Iran Warns It Will Strike Regional Energy Infrastructure After LNG Tanker Hit in Strait of Hormuz: 11 outlets compared",
+   "source": "NewsCord",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUUd3QUNfcVZEMWhtTEppMGVxZ3VQLU04NWFxNHh5WGp5dUpJUXZ3TjFtSnY4Z2NmbzhVal9qdVdoekNOejlnbnoxSTMyUHdYWTJHYndVY2FUdnA0UzNtcThZTVZVeVljbjB3Y2V1RFlqMHFFMFgwdXpNVklaYmFVVEFSZWNJNVBXSVdBT1BfdmZmcFl6bjhJZmdWalVNcFJyeFdkcmlDam5MY1I1RU1ERkdPWENBVmZ3SHJrNzFaYnpKM1BfTXJEQlN3TGlZY19yLVBBWFNmeFZOOVRTTWRzSXIxaEF6aThLYkE?oc=5",
+   "utc": "2026-12-02T17:28:43Z",
    "tags": [
     "HORMUZ"
    ],
    "score": 4.3,
    "airspace": false
-  },
-  {
-   "title": "Drone Attack Targets Tanker Carrying 10 Indians in Hormuz",
-   "source": "bsinews.id",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5WQzY3TWpTR05oaFdUSTU3WVlTZWtkbHZEczU4cE1kdHpMQnhoc3ZJUV9FTkwtcW5UeDRFTVlJb0ZaU3BtX1U0dzc2eUl0Y1ZBVkxhTnhkekNMNk1H?oc=5",
-   "utc": "2026-12-02T01:08:49Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "Drone Attack Targets Liberia Flagged Tanker in Strait of Hormuz",
-   "source": "Peradaban.id",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBoczFWT0ZxZFEwUzRuTnctNTFWS2dEMUI3X2dYSjhMNHZ6TElXS3Y5Z2NGYVItUDhhX2dQWXh4VEZoLTlwSG16QTFHbTBTUjNHUUxnQlo3TGR3ZFdvcWNN?oc=5",
-   "utc": "2026-12-02T00:51:19Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 8.0,
-   "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 257,
+  "global": 166,
   "baseline": 1.0,
   "samples": 21,
   "hist": [
-   [
-    "2026-10-25T19:42:54Z",
-    0
-   ],
    [
     "2026-10-25T22:37:25Z",
     3
@@ -894,6 +890,10 @@
    ],
    [
     "2026-12-03T23:55:03Z",
+    1
+   ],
+   [
+    "2026-12-04T10:18:37Z",
     1
    ]
   ],

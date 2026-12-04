@@ -1,175 +1,175 @@
 {
- "updated": "2026-12-03T23:54:39Z",
+ "updated": "2026-12-04T10:18:25Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
   "Bloomberg": "ok (20)",
   "MarketWatch": "ok (10)",
-  "CoinDesk": "ok (25)",
+  "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (33)"
+  "Nikkei Asia": "ok (43)"
  },
  "items": [
   {
-   "title": "AI is fueling a cyberattack explosion. The cryptography finding is a 'major earthquake'",
+   "title": "Nasdaq futures drop 2.2% as OpenAI reportedly struggles to meet revenue targets: Live updates",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/ai-cybersecurity-post-quantum-encryption.html",
-   "utc": "2026-12-03T23:47:56Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia Fallout Hastens Global Investor Exodus From TSMC Shares",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/nvidia-fallout-hastens-global-investor-exodus-from-tsmc-shares",
-   "utc": "2026-12-03T23:30:36Z",
+   "link": "https://www.cnbc.com/2026/12/03/stock-market-today-live-updates.html",
+   "utc": "2026-12-04T10:02:26Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Tesla’s annual meeting covers everything under the sun — except what investors care about most",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/teslas-annual-meeting-covers-everything-under-the-sun-except-what-investors-care-about-most-867e9c4c?mod=mw_rss_topstories",
-   "utc": "2026-12-03T23:23:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "utc": "2026-12-03T23:15:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "I sat behind Jensen Huang. Today, he was the loneliest man in Washington",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/jensen-huang-loneliest-man-washington-hearing.html",
-   "utc": "2026-12-03T23:12:17Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 4",
+   "title": "How 23/5 Stock Market Trading Could Reshape Financial Markets",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/latest-oil-market-news-and-analysis-for-dec-4",
-   "utc": "2026-12-03T23:02:34Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Hotels say bribery measures ineffective",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3366035/hotels-say-bribery-measures-ineffective",
-   "utc": "2026-12-03T23:02:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "I used air miles to purchase flights for my partner and me. He insists that’s free money. Who’s right?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-used-air-miles-to-purchase-flights-for-my-partner-and-me-he-insists-thats-free-money-whos-right-63d753d0?mod=mw_rss_topstories",
-   "utc": "2026-12-03T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Britain Moves to Ban New North Sea Oil Licenses",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Britain-Moves-to-Ban-New-North-Sea-Oil-Licenses.html",
-   "utc": "2026-12-03T23:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Trump says he received phone call from Warsh ahead of Fed meeting",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/trump-says-he-received-phone-call-from-warsh-ahead-of-fed-meeting.html",
-   "utc": "2026-12-03T22:50:01Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Stocks making the biggest moves Thursday: SentinelOne, Guidewire, Veeva Systems, PagerDuty & more",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/stocks-moving-the-most-today-live-updates.html",
-   "utc": "2026-12-03T22:49:53Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/how-23-5-stock-market-trading-could-reshape-financial-markets",
+   "utc": "2026-12-04T10:00:27Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "‘I’m appalled’: Why were people so mean to this 66-year-old nurse with just $500 to her name?",
+   "title": "Escaping mold, humidity and toxic metals: 6 celebrities talk about moving to save their health",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-appalled-why-were-people-so-mean-to-this-66-year-old-nurse-with-just-500-to-her-name-e6feaf1b?mod=mw_rss_topstories",
-   "utc": "2026-12-03T22:46:00Z",
+   "link": "https://www.marketwatch.com/story/escaping-mold-humidity-and-toxic-metals-6-celebrities-talk-about-moving-to-save-their-health-2ba814bf?mod=mw_rss_topstories",
+   "utc": "2026-12-04T09:58:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Rubio says Russia not serious about Ukraine peace deal, sources say",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZ1VsaGllRFRHQmhDYzQwM2VjQ282bzU5Z2puUXZUbmU0NkoydV9OUHRxWnJVLVdjbkdmakhpQ0thWDJHcHlvcmNOd0NHa0dxU0xxOUx2MnBMSG94V09oZ1BWeU5RMV9wU3pPV2pSemlYU2g0Vmhub2lycWJ6V1dwbDV6bXRudjkwbnJQRFBHUm1FQ2FEdXVIRGVHTnU1RjYzZkNtOE5VZE5Sc20wcHJKa2pZdFg4UQ?oc=5",
-   "utc": "2026-12-03T22:45:51Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "GameStop is auctioning off ‘the most important videogame collection in history’ — and critics are angry",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/gamestop-is-auctioning-off-the-most-important-videogame-collection-in-history-and-critics-are-angry-e4ffabf0?mod=mw_rss_topstories",
-   "utc": "2026-12-03T22:45:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Mexico arrests four mayors as cartel probe extends to wealthy resort town",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNFVlNEhFQnF1bzJQWmU4VTlCclR1SFA4SlppamlJdk53SE5NVi1EVVBWYy1uYlI4cno1UUFVeFdScUFCZkFBQTUtUWM4TW1rNGltcXFuTGR4WTExRTZ6N2NWZFpuSzZHUTdZdW9QR2ZjcEhteERrX3JUMDZidUdwS2dXdF92YWwxaERMaHp6VG9fNWJHQzhJSDJnd2tJYTZZcVl2b1cwOGRVNjVGUXBNTXoxVQ?oc=5",
-   "utc": "2026-12-03T22:42:45Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Robot startup Foundation CEO fires co-founder Mike LeBlanc after dispute over $4.6M loan",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/03/foundation-mike-leblanc-loan-dispute.html",
-   "utc": "2026-12-03T22:41:35Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Smith & Wesson Ups Target on Higher Demand As Gun Debate Unfolds",
+   "title": "Bridgewater China Mulls New Tools as Macro Funds Post Losses",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/smith-wesson-ups-target-on-higher-demand-as-gun-debate-unfolds",
-   "utc": "2026-12-03T22:40:56Z",
-   "tag": "MARKETS",
-   "breaking": false
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/bridgewater-china-mulls-new-tools-as-macro-funds-post-losses",
+   "utc": "2026-12-04T09:57:53Z",
+   "tag": "CHINA",
+   "breaking": true
   },
   {
-   "title": "Japan hotel rates reach new high as visitors explore country",
+   "title": "The Mishal Husain Show: Brand’s Trial Reveals Lack Of Progress Since MeToo",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/brand-s-trial-reveals-lack-of-progress-since-metoo-video",
+   "utc": "2026-12-04T09:55:19Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Treasury yields move lower as investors await jobs data",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/04/treasury-yields-bonds-fed.html",
+   "utc": "2026-12-04T09:51:03Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Rupee gets immediate lift from RBI's rate surprise, traders look beyond initial reaction",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxON1pCVVN1Rm1pZG9KaVRKODM5UzN6Ti13Wmppdldtd010blRQQTlWMURGTEFoVzhrXzNYNGNDUm03SlB5VUNUT2Qtb1k2aG5TQlk1OWJZUUthd2FpbnVuQzRmM0FUUVdEZWJPdEZoSFNEN3FIaW1qTHRTOGZET1MtanhPOS1CbzJNSmFHblpqenBKQkFhMkk2YW9IVnFxcUJTM0JaenpKTncwdUU0Z3BFcGNMTTRXa2JVRGc?oc=5",
+   "utc": "2026-12-04T09:50:26Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Gold slips as sturdy dollar reinforces pressure ahead of US jobs data",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZk9fOU9MUW5IZkt5OFhKb01WTkZ0M192aXFUOEc5aWZSQkNpNG9DTm5ENjFOTWhkWEpVeVd0UTBmT0p0a1NfQlVDTE1Wa0p3Mm1qYkxtLXBRTkJ0VnZxQnlULUVZMmxOY3JNUUpyLTBTWWxwaTlIdi1ObGNEbmxZZW0zN2VjY2xKaWhjU3hYWkRidlRRMm95cVpn?oc=5",
+   "utc": "2026-12-04T09:45:57Z",
+   "tag": "GOLD",
+   "breaking": true
+  },
+  {
+   "title": "Groups in Biggest EU Party Seek to Delay Vote on Carbon Reform",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/groups-in-biggest-eu-party-seek-to-delay-vote-on-carbon-reform",
+   "utc": "2026-12-04T09:44:18Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Dollar set for sixth weekly gain as AI jitters, Fed outlook drive demand",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOMl91X3NXYy1fdUJPQllpcmVoOEJQUjJad2paX1ktMDNNSDFGeGVhcmxPTjJGSVFqb1Z6OEY3bkJRS3p5UlZJWG11V0lvdEdxX2NjOUNxYmFtNmdSN3ZLRFZrR1VhbS1LbHZYU2dEUFVHNVFuWG5QbXp3QVQ3RXR6dE9qcWFLR2pISzZ3RFBjRlJIUGVKazZ1WkRWNWEwQS14VmE4SkZENA?oc=5",
+   "utc": "2026-12-04T09:42:03Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "RBI Delivers Surprise Jumbo Rate Hike as Inflation Bites",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-04/insight-with-haslinda-amin-12-4-2026-video",
+   "utc": "2026-12-04T09:40:36Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Stocks drop as AI jitters return, bitcoin extends fall on encryption fear",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNeklocFRRaDlZUFI2VEVGNDNEallYUWEyMGQ5ZXRqd1hrWWlNUEEyYVlpdDduXzJZRFozQ2oyU0NiSm1Oa2Z5cE9ESXNYel9zSUFQSm8zN0lRV1pNb1A0aExQWXVaX0NRd0hJLXdQVXNlNTlkQ0JmdkNNZndZSlJBTkhPNA?oc=5",
+   "utc": "2026-12-04T09:38:33Z",
+   "tag": "BTC",
+   "breaking": true
+  },
+  {
+   "title": "Faxes and analogue phones: Europe's largest fund manager readies for cyber risks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPa0stZGswdzRZMmJBc1dHVldabzRtOG02aXJyZGIxS1BzNWh4R2FEWC1uclVpeDFfdGxUdmdSVjRLTk5GWDdwQ3ZBLXVZclFVT3dNLW5DV3RoRmo3bEJSM2VMVVZ4eml3N3NqUTJwVTdqODFyS0l5Rmhwdm1GRlRGLVJiWnJvczJWTklYeDJmYU5kQTAzeUhodUdMYmhVZzFLZVZvT2ItUnNGS2U2U0o3T2Z3NVg3TnhnQW5KcW42a3Y?oc=5",
+   "utc": "2026-12-04T09:34:35Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "UK Housebuilding Posts Sharpest Drop in Almost a Year, PMI Shows",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/uk-housebuilding-posts-sharpest-drop-in-almost-a-year-pmi-shows",
+   "utc": "2026-12-04T09:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "India’s RBI Backs Listing of Large Shadow Lenders to Cut Risks",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-04/india-s-rbi-backs-listing-of-large-shadow-lenders-to-cut-risks",
+   "utc": "2026-12-04T09:26:49Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "South Korea court reduces Yoon's jail sentence in North Korea drone case to 23 years",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOc01FeDZtNGJrWkc3UENVYUZXcm5JUHFNc3ZpY0UyX1NuNWJodTZzUjFyZlZQUXZJdzIzQ1hTU2thQTBMeGZjUGZmUVNoYjY2Z09pNzlfY2psSkx2U3FNZkhaQW43ajdXdHlndkpTcENDYWtjTGVpQ3YzUGpITUpiWDZqemN5NWtHVmFCYmZnUklzMm43WTVQNzlFcFdtWjNjbDdTZXNqS1Z6Mnkwdm9scEJvVlJOUVdDY2dzOTVaVl8xTzBBdVZyUW5BM08?oc=5",
+   "utc": "2026-12-04T09:25:44Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Markets",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOTGtNNW1URlVWRWRsc0N1WFhORXVKMXg5dEVaMEl5NkotdmdwamctN2ZiR2JEQWh4NVNLT05DZE9uTExXWVR3UmV5TjJpN3ZaN3FjREd0dmtuQk93Z3NZNzZ0bllydXRQS1FtSjYwc0ZuMkFUUlh5ODE0Nlh4NjVqNlZ3WjlYS21iRTJHUEpCYWQ2dC11SFJ4Q0JjMjdoa2dRRGYwd2NWeGVtU0hx?oc=5",
-   "utc": "2026-12-03T22:39:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9fR2N1WmtKeWxUU1dzaXA0UGE5WUJWamJPdW9ZTTNWM1Q0VnMtNzF0X3JsN0RYcm5Qa0dpcEVDXzhXSmpQRWN4c2VlY2FvbnFZWGc?oc=5",
+   "utc": "2026-12-04T09:24:03Z",
    "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "At least 62 killed in Indonesia's Papua riots, police say",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPQ205RmNEdkVFZ1c5SDVOMUQwajVqZkgtUDlrRnQ5eWc5Zi1pRGtTZmszMXFiazZrcVFpQmhWZ2lydnpCR2lpZ01UZUwxc1p6ZE5kOVNQY2tQTUZPamZKRjd0bHkxcmVQOXdKVUFBVzg1ZC1Sa0NxTGlLRmRteEtIVDZUXzZ0VlBfc21UdVM1cGRUcmExZkIwZnJZOGhvd3M?oc=5",
+   "utc": "2026-12-04T09:24:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Bitcoin slides towards $50,000 as AI threat to encryption sends investors into quantum-safe assets",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPWEVabDRsbER2a3VzWDZEYldjZVRUYll4U2xLUEtGZFpSaEhXNVgzT0F1SHVINW5RcWxOVXpYOWY2ZFNsWWNjSmdDc0JBa1B0enh2YVZORE5oMlQxY3ZJdUhQRkF6dVZhazhha05PVDgwR0Nuck04VGhjUWthOXhUaTh2X0ZnTVRKMklFMmwwV19XYk1leExORWFuWGQ0TmJjVGpOYjlLRktidWwyNDBzajFDZl81dXNDbFFqcWpkR2owNTlVUnc?oc=5",
+   "utc": "2026-12-04T09:08:34Z",
+   "tag": "BTC",
    "breaking": false
   },
   {
-   "title": "Jensen Huang Testimony Analysis",
+   "title": "AI jitters are giving this 'Victorian' market an edge over U.S. stocks this year",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/jensen-huang-testimony-analysis/",
-   "utc": "2026-12-03T22:37:36Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "LNG Producers Bet on Floating Export Plants in Rush to Market",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-03/lng-producers-bet-on-floating-export-plants-in-rush-to-market",
-   "utc": "2026-12-03T22:36:13Z",
-   "tag": "MARKETS",
+   "link": "https://www.cnbc.com/2026/12/04/ftse-100-ai-volatility-uk-stocks.html",
+   "utc": "2026-12-04T09:07:43Z",
+   "tag": "AI",
    "breaking": false
   }
  ]

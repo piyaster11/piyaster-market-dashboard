@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-04T10:18:37Z",
- "level": 41,
- "band": "Watch",
+ "updated": "2026-12-04T19:45:27Z",
+ "level": 51,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   2,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -108,6 +108,83 @@
  ],
  "headlines": [
   {
+   "title": "Crude Oil Prices 4 Dec 2026: Hormuz Mine Strikes vs Surplus",
+   "source": "CMB News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEwtenhFenhBXzFheVBSdGRvWWNUa1h4ejhsM2Z1eDBidTMwU1FhXzNQdjN2T2FVSnBwZFZ6R29JS1Awd2thS1czckhtQS1pMUU5T0ZKanNseDFZWWpGY1J4M3haaEJOM0Q5R2dYSkxwTXczSFk1eTR3am51QWNjQVNFS0NkOHpuNnlwQQ?oc=5",
+   "utc": "2026-12-04T16:12:08Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "SpiceJet scheduled flights suspended from December 5 to 10",
+   "source": "urbanacres.in",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vUXQ4am0waWgwakNpbTVpWnN5X3pIc3NBWDItV1JwOEx6RzdlR2g2NjBsY0c4YWhpX3VFdHQ1VkxZeFJkX0FWSW5VVm50N0VTamxXeFNndFhMOUVyN1pGTDEzbEswMkZqcmFrb2lMT2JVZVZtZHNKVEln?oc=5",
+   "utc": "2026-12-04T16:07:35Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.8,
+   "airspace": true
+  },
+  {
+   "title": "Iran Keeps Strait of Hormuz Closed Pending Conditions",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXdFZWpoTVljQUZlUmJueHloLUpQMmRNeDVzU0xnRElXcTFhZVc5dWlUbXFwNEc1cDVXZTdqckE0VzJfQVlONVNXdzZiVnpQdXRydDFKMGVhaC1HYTdHOEFBWWZEOWNGbTVhZGZRVHVZMUdJbkJuYXp6OHpsb3ZhdlIwWFc0aGVU?oc=5",
+   "utc": "2026-12-04T15:22:02Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
+   "utc": "2026-12-04T11:52:35Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+   "utc": "2026-12-04T11:34:59Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Shafaq News..Three tankers hit mines in Hormuz overnight",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tdHpOSTk1d3NBeHh6MTNuaWVSdUcwT3FvdFl3b3pZSGpfT202Um9PZ2l2Z21iS1M0dHhKX0pVbnA3RzE5UjZpSk5PNllWS3Yta1JhX2cwX3RYUXZ1MktJekxIRFJfR2JrRmpMRkZPMmNZYzRpVnNtY2RERQ?oc=5",
+   "utc": "2026-12-04T11:27:46Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "FPL Gameweek 14: Players with the best chance of DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQaWpWcEtoTVhVMy04dW03Mm5LU0N5ZzBTb2JDOFhocm5VaUs4SkJRVXhaRVM4WUdXUjFpTVRibkJmR2RPS2xQVXlPWUdoZ2YxemhxQUtQclpBejVhV3NCWFQ3cE5yMzJ6Wjk0OFNQeFdoeFRoQ3d0Q2Z6UnNaa0NvblVMUWFRT3lJQm9tYlFsQmQxZjFQSmdnLXNvSnZBOVNXTVJoVEJFSEJPZHJfeUlIR0p3?oc=5",
+   "utc": "2026-12-04T11:04:58Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.6,
+   "airspace": false
+  },
+  {
    "title": "Shafaq News..Iran's Rezaei rejects concessions on Strait of Hormuz",
    "source": "شفق نيوز",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMG9tZVdIZkVFNWMtTjJoa0NIckNFWmpXZkNPcW90a3AxOGZTdnFITWpCbE5tNS1TMG9SV0llc0l1M2RKYU9FMDBpNU5kaGZHWkhqWmJhcG5YNlZUbkJZSTI0WGdJYWZhaHdGTmNlQmdncHNBelpHTFB4U0xUYmN1cE13OHJvckZRWDIweWNvSEw?oc=5",
@@ -115,51 +192,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.6,
    "airspace": false
   },
   {
-   "title": "Global Private Jet Departures Fall 3% Year on Year in Week 48, Fifth Straight Weekly Decline",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9mUTJ3TUM3bHZadUdQSVlBUDFBRWdKTUF1dDhDVmlNRWsyd04yY2F0YTE0bGgxb0lMWURhMjRMdTVZRmNSa0NCNlpyc1ZsREZ2MnltVlRkOTZ2T1pyV2hHNjQ5R1ExdldxY243b1l0c3pFdTg?oc=5",
-   "utc": "2026-12-04T04:58:45Z",
-   "tags": [
-    "JETS"
-   ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Iran Claims 5 Hormuz Mine Strikes And Won’t Name A Single Ship",
-   "source": "https://houseofsaud.com/",
-   "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBYenk0TVBpMVVDY2lvYW1ubkU2czJobE8yczlrb1Q0cVFnWkstNnRlR05LZmJkN0NTWHJzWk5sX1RMbHRFaGFqSVRxX0trMWhSXzdzb2Iwc1hWVGF2YXJHZE5EOA?oc=5",
-   "utc": "2026-12-03T18:04:49Z",
+   "title": "Iran security chief: Trump lacks courage to admit defeat as Hormuz closure holds",
+   "source": "نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOOHNkR0NjZDNrcVc0ZXhQb0tGSnhQa0swYmcyUXdwd3pLdmVuYzQ0YjFsX2N4dTYzSHluSWR1R1pLQnBZS2Q5dmxucFl4TTNJUGlCUVB3Q3Iyb1BqRThsREtoa0E0aHVxVWxaRmphdHZiWFdsNlBUNDlWZDdGdTluaGdvRFpIQVpxdnNfcVJpYkRELUVJbEs3VjBoaHhQNTc1ZDNaTkVwNlNCdDNYUTJPemtzOEs?oc=5",
+   "utc": "2026-12-04T09:09:40Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "Growing Ship Traffic Signals Acceptance of Iran’s Hormuz Toll Scheme",
-   "source": "gCaptain",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQX3FZRTlmQVhXZU9IS0ZkVHNjUVJSSnRBeUVNcmV6cGhpUndESmlnZmk4TG5tQklEdVZLQjRGTlZZMF85d21QWU5XNGUwVnN5eUhJV0VOTFRYS1J2eDJUWldQQXJ3OGV6V0hCcWIyblphd2RYSnNlSWF4eng3QUJVVDF6NlFsaXRLVk9GVF9zcjZINnFvNmswSHA3aDRwcGh2bTdJMA?oc=5",
-   "utc": "2026-12-03T17:23:57Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "China's Exports To GCC Rise 3.6% To $11.4B In October As Hormuz Disruptions Drive Up Shipping Costs",
-   "source": "Forbes Middle East",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPaHpHN0cyQTZBNzVPY2RHVGFwZ3NwbHNHZUhVd2RfeDg2NDhyb3YwTG1lN3kyeTZNT1ZTVEFLTEFyRFNEWEFhZFloekpudklFMERkVEpEN2h2bnVXbzlYM04wNjF3UVktNV9rTUpMMm55akU3QjVtR0dOMFpndHNnM2l1eEQ3S2pVNzBNN0lPNlBmQnVSaml3X1FFSDVfQi1wZ0RSZ1N0cVIzd2dRdEtqcmhwUkVIWks5R1duWWRxUlViRlEwUzJxQWRaSXVIcnVNNmNpZEdfbmZ4VXBEMGNMTQ?oc=5",
-   "utc": "2026-12-03T15:09:35Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.2,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -170,64 +214,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-   "utc": "2026-12-03T06:51:43Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 3.9,
-   "airspace": true
-  },
-  {
-   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
-   "utc": "2026-12-02T23:23:08Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Just One Family From Temporarily Occupied Oleshky Went Directly to Russia During Evacuation",
-   "source": "UNITED24 Media",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPUk84X3JxcjNRc0FnZ0JyV1dFcUxXRE44ZmpjQ2xnNEc2ODN0WUpOUGZ6M0poRjY3cmtlZk1mZWtvZ2JCOG1xdnJMa2xjSG40ZXlqenBieVNoNk5Yb0R1eDA3cGc1aHNISWFyb1RmQjYwQmNqSE1QcTl0YlkzQW0zUkdVeVZrNEtyVldBblFXVUNwNVdFdFJmbFlrUWk2U2hmUWRtdF9kOXFpaEd5STJJS1VVU0FidkdCX0JQNy1tWjEtaDQtVldudmEtd0dBZGltZWpUTA?oc=5",
-   "utc": "2026-12-02T17:29:53Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "Iran Warns It Will Strike Regional Energy Infrastructure After LNG Tanker Hit in Strait of Hormuz: 11 outlets compared",
-   "source": "NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPUUd3QUNfcVZEMWhtTEppMGVxZ3VQLU04NWFxNHh5WGp5dUpJUXZ3TjFtSnY4Z2NmbzhVal9qdVdoekNOejlnbnoxSTMyUHdYWTJHYndVY2FUdnA0UzNtcThZTVZVeVljbjB3Y2V1RFlqMHFFMFgwdXpNVklaYmFVVEFSZWNJNVBXSVdBT1BfdmZmcFl6bjhJZmdWalVNcFJyeFdkcmlDam5MY1I1RU1ERkdPWENBVmZ3SHJrNzFaYnpKM1BfTXJEQlN3TGlZY19yLVBBWFNmeFZOOVRTTWRzSXIxaEF6aThLYkE?oc=5",
-   "utc": "2026-12-02T17:28:43Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
+   "score": 4.8,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 166,
+  "count": 2,
+  "global": 311,
   "baseline": 1.0,
   "samples": 21,
   "hist": [
-   [
-    "2026-10-25T22:37:25Z",
-    3
-   ],
    [
     "2026-10-26T00:06:22Z",
     4
@@ -895,6 +891,10 @@
    [
     "2026-12-04T10:18:37Z",
     1
+   ],
+   [
+    "2026-12-04T19:45:27Z",
+    2
    ]
   ],
   "box": [

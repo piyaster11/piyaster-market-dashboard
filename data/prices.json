@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:55:25Z",
+ "updated": "2026-12-05T12:09:52Z",
  "ok": 9,
  "q": {
   "spx": {
@@ -35,24 +35,24 @@
    "stale": false
   },
   "wti": {
-   "v": 83.07,
-   "chg": -1.53,
+   "v": 83.15,
+   "chg": -1.43,
    "t": "2026-12-04T21:59:58Z",
    "prev": 84.36,
    "src": "Yahoo Finance CL=F",
    "stale": false
   },
   "brent": {
-   "v": 91.44,
-   "chg": -1.61,
+   "v": 91.63,
+   "chg": -1.41,
    "t": "2026-12-04T21:59:30Z",
    "prev": 92.94,
    "src": "Yahoo Finance BZ=F",
    "stale": false
   },
   "gold": {
-   "v": 3820.1,
-   "chg": 1.3,
+   "v": 3783.3,
+   "chg": 0.33,
    "t": "2026-12-04T21:59:58Z",
    "prev": 3770.8999,
    "src": "Yahoo Finance GC=F",

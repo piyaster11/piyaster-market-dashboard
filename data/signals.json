@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T02:29:57Z",
+ "updated": "2026-12-05T12:09:52Z",
  "level": 41,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   29,
+   34,
    35,
    35,
    "1.5 pts per headline"
@@ -108,10 +108,43 @@
  ],
  "headlines": [
   {
-   "title": "F-16 goes down over Strait of Hormuz; drone boat helps rescue pilot, official says",
-   "source": "WTVA",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjd1a3ZJdmRKRFdzZldpLUNEQ01RQ0JoZUV6VjJYcHVhOE5wWVhRRG9CWWJhUTlkLWNlVWw2NHA3VlYtRHJoWTVKR0JVdzN0dXlZUURoLTh0VnJhRTRWOGk0ay1YT0ZSYUNoeWllUWZxV19lMloxOGVmM2h2bVltNFFmU3pua093aWh3R3Z5OVhDS3JHTDZKRG9fREh2dnYtcTllWjZKaVVtZXFSWjJjcFo2cTdnSHhMczB4bWc4TjhjeDjSAcMBQVVfeXFMUDY3dWt2SXZkSkRXc2ZXaS1DRENNUUNCaGVFelYyWHB1YThOcFlYUURvQlliYVE5ZC1jZVVsNjRwN1ZWLURyaFk1SkdCVXczdHV5WVFEaC04dFZyYUU0VjhpNGstWE9GUmFDaHlpZVFmcVdfZTJaMThlZjNodm1ZbTRRZlN6bmtPd2lod0d2eTlYQ0tyR0w2SkRvX0RIdnZ2LXE5ZVo2SmlVbWVxUloyY3BaNnE3Z0h4THMweG1nOE44Y3g4?oc=5",
-   "utc": "2026-12-04T23:56:00Z",
+   "title": "🇶🇦🇮🇷 Qatar's Energy Minister confirms massive Hormuz disruption: \"We've lost billions and billions of dollars because of the closure of the Strait of Hormuz. It's a loss all the way through. It's billions and billions of dollars that we've lost, whether it's opportunity l",
+   "source": "X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RWTJQY0JjVFdxTFF4VFhHbFFBV2cwN3ZMZHprcHJremxIbTBCLUhGVVRVZWFRQlJXRHhZQnZPalBJWGtJVC1QNmY5UHJHWUM4bjdEWnctZHNyeWlMdVNSNGVaaDUteXY5bWxTWA?oc=5",
+   "utc": "2026-12-05T11:45:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Qatar says Strait of Hormuz closure has cost it billions of dollars",
+   "source": "AzerNews",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1oMEdOY09WREE4aHpKd3VMNEUwWWxTdWkwNG92YlV4YkNJdDBIaXlXZzJVM2FuamFSajFHWndIelZyaUZ2ZC1jNlNVMFI2VVFqY1FWag?oc=5",
+   "utc": "2026-12-05T11:33:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "From the Doha Forum: Qatari Energy Minister reveals the scale of losses from a potential closure of the Strait of Hormuz, along with expansion plans",
+   "source": "صوت الإمارات",
+   "link": "https://news.google.com/rss/articles/CBMiqgJBVV95cUxNME9RR3lXUnByU1pUS2FkZU5kdkFSMEtiUWI5c2pVakZySm5rYzdOSjluc294ZnVsaTZUU3dZUUpoY090bkZjc0hhcUFYdV9XdmhSVWJaMHUyQjU5TXlqZ0hOSmxPYU9jVzEyaE54RElyVktFdjBYaElZejZrS2o0anVrM2xGNF9XSHM0N3BGOWoxY1dZNjEyZmU2b3pfaWdHZ0VISGlPelpOZGV4UTNCWE9uMXJBMV9LbGlzYjJtaVBqM1pqUkRIZm81MmVsZ1ppWGhNX1EyR3pPWjBzQ0lwamtWLUZSYjROV1JtUTIweGdTU2lwSFhrLURGYXo1S2RtcEVvRlBMS0Z5TEVYR01IVklvWU9kN3c0dFZRV0x3UnJYaVl4VEVZUF9B?oc=5",
+   "utc": "2026-12-05T11:02:53Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Guterres: The Palestinian cause is a central issue that affects the entire region, and the Strait of Hormuz must also be reopened, as its closure has negative consequences for everyone",
+   "source": "MTV Lebanon",
+   "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE9lR2k0aC1vNS1pU19ZUXdVN2R1M0xzVld5ZnAzVUFzWjluWGFJLXUxQWQzQWVreHduMFM5R2JQWlFjNDl6OFRKajBOYTQwLVE?oc=5",
+   "utc": "2026-12-05T10:49:34Z",
    "tags": [
     "HORMUZ"
    ],
@@ -119,69 +152,47 @@
    "airspace": false
   },
   {
-   "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEZWa3hUdzJCZmZPTGQ4RnE1VldxaTdaTTZxMEZXSF9rSnhaUDVlRUVnLTJHY2xZRml0QV9RSEkzcTNWXzFLaUZZNjYwODVBd1F0T3lpVmZEVjRHSG1VUGdXdUplQWhEUFA1SlE0d21lckJWYXhNcXhFd2NlSC1Wb0ZhcU1CeHk4VnlKN19wUkN2VHh0UzMwcndiemdRWmRheUhEMlQ2ONIBpwFBVV95cUxQcEZWa3hUdzJCZmZPTGQ4RnE1VldxaTdaTTZxMEZXSF9rSnhaUDVlRUVnLTJHY2xZRml0QV9RSEkzcTNWXzFLaUZZNjYwODVBd1F0T3lpVmZEVjRHSG1VUGdXdUplQWhEUFA1SlE0d21lckJWYXhNcXhFd2NlSC1Wb0ZhcU1CeHk4VnlKN19wUkN2VHh0UzMwcndiemdRWmRheUhEMlQ2OA?oc=5",
-   "utc": "2026-12-04T16:44:00Z",
+   "title": "North Field delay: Hormuz blocks key equipment",
+   "source": "DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15VUJ6aDhma2FwLUVzQ1g3R1BQVmpHTDVXMUFpZTR2YmpIS1FzdWtmalMxbHpKTjlEcXFLejB0MzRCUHd5Ry1TZVdycGFpazBqc2hJTHd5NjFjQjVVeDh1ZGJ1cXJWOE9nR0E?oc=5",
+   "utc": "2026-12-05T10:41:00Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.9,
    "airspace": false
   },
   {
-   "title": "Crude Oil Prices 4 Dec 2026: Hormuz Mine Strikes vs Surplus",
-   "source": "CMB News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUEwtenhFenhBXzFheVBSdGRvWWNUa1h4ejhsM2Z1eDBidTMwU1FhXzNQdjN2T2FVSnBwZFZ6R29JS1Awd2thS1czckhtQS1pMUU5T0ZKanNseDFZWWpGY1J4M3haaEJOM0Q5R2dYSkxwTXczSFk1eTR3am51QWNjQVNFS0NkOHpuNnlwQQ?oc=5",
-   "utc": "2026-12-04T16:12:08Z",
+   "title": "US F-16s shoots down one of their own in Hormuz Strait: spox",
+   "source": "نورنیوز",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcHRSNDBZMkU1d0xJWFFJM3Z0MWxnNVZpX1llNVUtMnlveVI3bndYem5sOEdGcmhfeHZNUDFORGdIeFh6b1gydnBmMHk1MC1sVDQ0ejhIbWhnMG50N3JELTkwM3I5djRtdlh6QU5CN1ZNVzhtdlBra013czJPTnNmYXdrR3ZtamZKdXBZTGRzb2xrdw?oc=5",
+   "utc": "2026-12-05T10:14:19Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.9,
    "airspace": false
   },
   {
-   "title": "SpiceJet scheduled flights suspended from December 5 to 10",
-   "source": "Urban Acres",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5vUXQ4am0waWgwakNpbTVpWnN5X3pIc3NBWDItV1JwOEx6RzdlR2g2NjBsY0c4YWhpX3VFdHQ1VkxZeFJkX0FWSW5VVm50N0VTamxXeFNndFhMOUVyN1pGTDEzbEswMkZqcmFrb2lMT2JVZVZtZHNKVEln?oc=5",
-   "utc": "2026-12-04T16:07:35Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.6,
-   "airspace": true
-  },
-  {
-   "title": "Iran Keeps Strait of Hormuz Closed Pending Conditions",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPdXdFZWpoTVljQUZlUmJueHloLUpQMmRNeDVzU0xnRElXcTFhZVc5dWlUbXFwNEc1cDVXZTdqckE0VzJfQVlONVNXdzZiVnpQdXRydDFKMGVhaC1HYTdHOEFBWWZEOWNGbTVhZGZRVHVZMUdJbkJuYXp6OHpsb3ZhdlIwWFc0aGVU?oc=5",
-   "utc": "2026-12-04T15:17:00Z",
+   "title": "US F-16 crashes near Strait of Hormuz, pilot rescued by drone boat",
+   "source": "The Eastleigh Voice",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZVhkS1o1ZWpRYTJMZ05CeWJFdDlVWDVsdTJxVC1TczE0blVMSnhjR19xQUtuRWFSWTIyNXhwcnlIeFNEazQyX19UUkt4OU44UUtJV1VrLUVfOC1HdHMtWTI4UWRxdGh5RlRucXZwWkhPZEp2ZXFsNC0tdzlGazhmTFlQV21PdEx3QnlpYmtrTUZzY0poNXlGT3BmTlR1bExZM1Jvci1TNlhFd0k?oc=5",
+   "utc": "2026-12-05T09:00:07Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.9,
    "airspace": false
   },
   {
-   "title": "Why unrest in the Strait of Hormuz is leading to rising oil and gasoline prices",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQYV9hZVVCdEgxZVc0S1QzNGtXQmYxN25zTGp2eWFPQU5JNHFMZ3dDTENuYkQwRE1EUm9VRnVPTi1QN2hyU240YnZyeHd6allSczV2WUpIdlAzTHBTNkg3aDJmejc0Z2wycGZYRkZ2aEIxYnY1VlYtdTFxTExRNTBrTWtRWEtMWUo4VkxDRjVJUVBVWVNhektsaHpqcnZvTjJkSndLR1lR0gGrAUFVX3lxTE9aZDdiY0E0V1NsYjdYQlZaY3ZQdjR0QVA5QVoxa0tNTTlvMEE2QTJFRTU3X2lwVklxSXdJUGxEVl9iaU9VLW1PdW4xa0FoeHEwbXFVelVJcTBiU0lRd3N3NG82Y01PRFNmb1MtbDk3REdQOFhUSnFCZ1RqRDc0cEtpX0kzbmtiWTFUeDRjaTNDRzd5TWdQWGJIUXJLZnByTlJHYUg4YlRuUnUzUQ?oc=5",
-   "utc": "2026-12-04T11:52:35Z",
+   "title": "Trump says 'it could have been hit' after US fighter jet downed in Strait of Hormuz",
+   "source": "The Mirror",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Rek1OWDJSZlBfUXp6ajFnN2tBWF9CUzdudkJyOE1FTVZTeGh0c3lQX1hIOU81YW1tMVVmLUdxUkZKQVA1SV9WQUZTbzBGTWt0YTNfRGVsNWZ5aDRacGgzc09TQzg5eEJvSW81N21SeXhBZ3ZRckJhbEtfclc4ZnPSAYQBQVVfeXFMTXgzWHFoRW9HLVVnUDQyajk1M0lEOWpyekRlTkd5blFKbEN2d1pTU0ltTGtXQXRqWDFabkpDWFFic0RIM1VtN3NUYUphMVFZdVI0N0NrcFJpVUYyUmZGQlAtbDhEc2NsTU9oeDByNmFWb2xkR3RBZFgxNUpmQ01hRmZBR0dr?oc=5",
+   "utc": "2026-12-05T07:59:00Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
-   "utc": "2026-12-04T11:34:59Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -192,42 +203,27 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.0,
    "airspace": false
   },
   {
-   "title": "Five Killed and 25 Wounded in Russian Strike on Kyiv; Evacuations Ongoing",
-   "source": "Inkorr",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONzNJRlJORUstUUxSS3dCVmFkOVFRVGZGdklaOUx6Ul9GZFRVUVRMSU5kbGkzaWpIbU4wTkZDN1ZrM3g5dm5kSkQ1MzJ3Z2RxckJwNHNwMTd6WGtXdE1XanhmMkVZeUd0RTJUM051RjN2WnZKQUZtLWNTTGoxbGc4Mm9tRGI1TUNOMER1dGV4bWJ5UmVnbVRTckVwcGphX1NEQXRkMFVsS1BlNnJnWHdnNDZvMlFDQdIBtgFBVV95cUxONzNJRlJORUstUUxSS3dCVmFkOVFRVGZGdklaOUx6Ul9GZFRVUVRMSU5kbGkzaWpIbU4wTkZDN1ZrM3g5dm5kSkQ1MzJ3Z2RxckJwNHNwMTd6WGtXdE1XanhmMkVZeUd0RTJUM051RjN2WnZKQUZtLWNTTGoxbGc4Mm9tRGI1TUNOMER1dGV4bWJ5UmVnbVRTckVwcGphX1NEQXRkMFVsS1BlNnJnWHdnNDZvMlFDQQ?oc=5",
-   "utc": "2026-12-03T13:48:20Z",
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-04T01:48:26Z",
    "tags": [
     "EVAC"
    ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran Said Three Tankers Struck Mines Near the Strait of Hormuz",
-   "source": "Vocal",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcm9RTXBVMU5aUVhTelBiWnRzY0FxTkVlSjh6QkJ2cXZmdXV1akFMRmdiSjdEdkZueGMtTF90TG56QzBFbU5kZXNWOGJaRm5vZGxPa3NreEFGTXpFM2IxNjFjSzZWeGtlZVRfMmMxekM5X0ZIUm15TXhEeUsxM0dBYzN0MWE1ZFk4Q3Y0NGtCUQ?oc=5",
-   "utc": "2026-12-03T13:32:19Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
+   "score": 7.6,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 98,
-  "baseline": 1.0,
+  "global": 85,
+  "baseline": 0.9,
   "samples": 21,
   "hist": [
-   [
-    "2026-10-26T06:26:24Z",
-    4
-   ],
    [
     "2026-10-26T14:22:21Z",
     2
@@ -894,6 +890,10 @@
    ],
    [
     "2026-12-05T02:29:57Z",
+    0
+   ],
+   [
+    "2026-12-05T12:09:52Z",
     0
    ]
   ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T12:09:36Z",
+ "updated": "2026-12-05T20:38:06Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (28)"
+  "Nikkei Asia": "ok (20)"
  },
  "items": [
   {
-   "title": "Trump names Michael Waltz as White House press secretary",
+   "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+   "utc": "2026-12-05T20:22:24Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Business: News & Insights",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ncUFnMEJ0Y29ab19mc1JEakRxYjl0OE96RzlJbTlOZXVDZUNPVkczSUNJdjc2N050cXh0V3B1bzRxT2JTMTZB?oc=5",
+   "utc": "2026-12-05T20:06:09Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSE10WC1odW9vWFhWMVF5cnFsUzBLcmpXdlJoZ2twaklWN2hhMFVHQ0prcE0xVGNzMjAydUdLWXNhR2ZhaGRLeDliWFFyOExVTzFkYWpXZ09ZS1R6VGx3MEtFTl80U1BCS3Y2U1IwTEF2YUVWQ3lRNjZ0VVp3b3BVNHJIMEVTNndndHVRcUIxV3hmZVQxRGZTS3dUWVdvQWRJdUt5R2pn?oc=5",
+   "utc": "2026-12-05T20:05:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Japanese sake brewer Dassai targets US heartland with production boost",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmtBMHNWa1B2clMzeWEzOUN0N25jVXdnLXZmTXpVV1ZPUVVZYUFwQzNQYlRMMHA2NFdUTXpmOUtvUE14VF9iOVhYd2l6bUxUTHVwV3pkQzdfZ0phcXp1UDU2VTRkbllrZFhwVnlmb1E0SmJDWkl2RHhOeURwRE1LNWpDVW0zcTN2YWpuNzZ5Wjdtd3N6QkJNdnBqSEtlZXBEZEtwRElhc3dZR2pIaDBEbEJIeFR3Mm1o?oc=5",
+   "utc": "2026-12-05T20:03:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Japan's Watami bets on Subway expansion in pivot away from pubs",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVFsWjZTenNYSEJPNVA5ZnpNODVLOTFrd25VckpDTExiOEdGYnNFZnZPcFpWM3JoTEd1UW95bnZRSTRRR1psWERhNG5WbTh3aUdfRnE2Smtub21CVzA5M3ZONnhCU1pwdUZyaWVaQmlQV2cxNGt4OUV6bFM4ZEVOY3dSRFBERzl2amYxYzB1ektvY0M3U0ZhODZnUjhsRmNZUnZiTV9LZ3MzNVVDYks0?oc=5",
+   "utc": "2026-12-05T20:03:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+   "utc": "2026-12-05T20:00:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "utc": "2026-12-05T20:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
+   "utc": "2026-12-05T20:00:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
+   "utc": "2026-12-05T19:58:12Z",
+   "tag": "BTC",
+   "breaking": true
+  },
+  {
+   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/05/trump-names-michael-waltz-as-white-house-press-secretary.html",
-   "utc": "2026-12-05T12:01:15Z",
+   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+   "utc": "2026-12-05T19:53:50Z",
    "tag": "MARKETS",
    "breaking": true
-  },
-  {
-   "title": "Trump Media transfers $25 million to cover Blockchain.com margin call, source says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3JaU29MMTFiaktTRk5fMVlQZXF4dHVhLS1Mc3BhQ0MwZ2VndlJPVXc3OG9vVGhCNXZJbTRNUHp4T2pMVk8xcnQtcVhtRXpKLWlrWDJfYXZkVHphQWRmY2pZOXF2RDlZSC1ZMUZadHVvYzFiOV96dEV0T0MzR0R3dWRGeUtJcFpENEdqa0ZXNXBpc2kyaF8zMjF5NVRpZFh1NUt1Z19QN1d0ZlROR2pOdHlCVjFkWEhEUEE?oc=5",
-   "utc": "2026-12-05T11:41:33Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "UK MI6 spy chief warns of AI peril, says conflict with Russia not 'inexorable'",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObkg0cHZNSmtDckdTejkzM1lNU1ZUOGtaME0yOXRGcmlGRVpldDlBU1FmVzJfaGMzMG8wZE56N2NGSWR4b1d3ZGVNWklnNVljMmpTRnY1VXp0QU1VMlNDZDBJT09KNmo2Z3BHdHFvN0JvQmE1UDRBOGVpRUVTanZkUEFrbFhZUS00b1lYbmFOcDU5ZXVEOU9LY2VlVXRwMUhWdXIyeEU3V0YwMmJFZ0djekdOdi1YLUMt?oc=5",
-   "utc": "2026-12-05T11:18:31Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Keeping the UK’s Lights On Is Getting Harder and Costlier",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/keeping-the-uk-s-lights-on-is-getting-harder-and-costlier",
-   "utc": "2026-12-05T10:59:54Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Indian-Flagged Tanker Attacked Off UAE Port, Crew Safe",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/indian-flagged-tanker-attacked-off-uae-port-crew-safe",
-   "utc": "2026-12-05T10:35:45Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Singapore, Malaysia Airlines to introduce enhanced fare arrangement",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQWHFiVEhMWXV1TGdST3VxZE83WllUTGg1MkptWkF6VkZqdVZZMmE5b0dQcGhqU042RlgtWHBqaXV6QlVNNmVaRXlkX1oxRFh6ZFp0aC1vSEFGV3d1aE1uWUtvTmZzSlEzaHdWTi1rN3o3WkRnSS1oYXQ0OHJsNV9nRFA2Y292Nkg0X2xOZ3lRYmNHRGpEbnRJRmU0Z055S2l4eE1qN0FXMkc?oc=5",
-   "utc": "2026-12-05T10:19:21Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Nvidia's Huang to appear before US House intelligence panel on December 10",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbzVFMmp3QTJtanFhWTA1V0hyam9weGVwQUdfNGVpV0Nhc0dZOEo4OEt6UEpReGtFYi15LTNHeV9JVDcwR1VZR2dyTGNhSkFqM3NBZXE1LVZfcWFRTmlRRjFBRTNQUG9BeGRLelNKMVFrVDVmQVp2UWRmUDdTcDBtREdZN1J0cXFQMlNpUkV1TF8tQ012TEd2S1RObXpEME0wMHQ5OGhEdnhPcEZWM2NtajVpODY?oc=5",
-   "utc": "2026-12-05T10:16:22Z",
-   "tag": "AI",
-   "breaking": false
   },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-05T10:11:19Z",
+   "utc": "2026-12-05T19:17:17Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Philippines Central Bank Says May Raise Benchmark Rate Further",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/philippines-central-bank-says-may-raise-benchmark-rate-further",
-   "utc": "2026-12-05T09:45:02Z",
+   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
+   "utc": "2026-12-05T19:16:29Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
+   "utc": "2026-12-05T19:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Binance launches $10 million program to help crypto prepare for AI-driven encryption threats",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLTdwcDJiNUNpYTk4VTMyLURob2pDS1BhT0RlUkFiRENvNFNpQU5mN2RXQTUtbk9vN2x1YVJWZ1dqTEd5NkhPUW9LUzNCMVpfanZJQlNjd3FlbmhOMGhVc2F2dmhuUDVlVUdWd3pIRndDNkFRR2FEeTJ4WEdHT1FJOW9DV09MWUVhYzFGQ1hVbGZ5Qy1XVXo2RVBFbnZYOTFMMm44T3hFOHBTdWhJeEZPTWpOcUxmc2o4Q3FIS1RWdWdYaTE4WUNfUA?oc=5",
-   "utc": "2026-12-05T09:35:43Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "Militants kill 5 at Barrick's Pakistan gold mine, foreign hostages held, 950 rescued",
+   "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-   "utc": "2026-12-05T09:34:39Z",
+   "utc": "2026-12-05T18:58:12Z",
    "tag": "GOLD",
    "breaking": false
   },
   {
-   "title": "Binance commits $10m to encryption research",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3366999/binance-commits-10m-to-encryption-research",
-   "utc": "2026-12-05T09:04:00Z",
+   "title": "As crisis bites, Cuba`s endangered sea turtles fend for themselves",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDhOQlQ0TDl0UVR1ajZVc1lMR1p0Wk16VUZKXzZYVXVIUE1DdXZtN2lmVjJKcm9EaHdNNXJEN1JYMm1VbVJaQmpEbERxZjNQLVNPaUhzTmNQcWlUM3FtMVdlSE5PUjRoX3Q5Sm5jSzBDTElhQUotQ2J2SFZKVWxhZ1RHVWYwUkEwVFV6dWdlSFNpUGFvbl9MOGJDU1dfcUI5dDlWWDVUcVFxbnZRSzdXVzk5TGk?oc=5",
+   "utc": "2026-12-05T18:32:56Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Investors Ditched Bullish European Stocks Call and Got Burned",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/investors-ditched-bullish-european-stocks-call-and-got-burned",
-   "utc": "2026-12-05T09:00:00Z",
-   "tag": "STOCKS",
+   "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
+   "utc": "2026-12-05T18:01:00Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Italy urges firms to map encryption systems as AI, quantum threats grow",
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "utc": "2026-12-05T18:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
+   "utc": "2026-12-05T18:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOcXlBSjJLYVI0MWtYMmhFQXQ3dGs0aWxHNG94a2t1VmxLQmxtcjVWc3FlOGhtV1ZrTTVYeFR5UGtvZGRlaHNNSmUxVmlXQlIwUkdQMWJLRHZqTlRJMmNWU2pvUzBoNVdBNENWTEI1QTR2NjJWQTByb2w3YXVSelYyNWZiVkRDc3E0ZWQ3WTRZSzM3cGlkZUIzUnM3VUtZa1VFc29BU0s3LTRrYVFzRXp3UXJ0WjZHSmkw?oc=5",
-   "utc": "2026-12-05T08:58:37Z",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
+   "utc": "2026-12-05T17:53:31Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Militants attack Barrick gold mine in Pakistan, take foreign hostages",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbkdXQWZhTW1wRFIxTXVULTBVS2wyWFhvWm1ZMnhZbl9FZjZfQkNGX2RVMWVrVERsVUVBeFNHRUxTZzRScGwzeDY3VjNReUdmSi14LWduX1ZLRWpWazZXT1BhUDVfVnZkMllJUlA0N2NXX2tPOXZJZ2JzNTEybS1HcWZSNE14MjVDcTZPX2RDdXFxLUt2MnZpcy00UEJnV0NFSDM0?oc=5",
-   "utc": "2026-12-05T08:25:00Z",
-   "tag": "GOLD",
-   "breaking": false
-  },
-  {
-   "title": "Saudi Arabia Cuts All Oil Prices to Asia for January 2027",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/saudi-arabia-cuts-all-oil-prices-to-asia-for-january-2027",
-   "utc": "2026-12-05T08:22:43Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "U.S. F-16 pilot in good condition after fighter downed near Iran, U.S. military says",
+   "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/05/us-pilot-in-good-condition-after-jet-downed-near-iran-us-military.html",
-   "utc": "2026-12-05T08:21:56Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Nvidia delays 10-Q, admits management failings as scrutiny over Huang mounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPWkxIOEZzWXlvM1g1bDFmWGZjUVNDeVFJNXJfeEF0blY3LVIyYjMxRnFXLS1Bd21KVXBwQU5JcW4zSkR0OFFtekMtT3B5Umd6a3RoSFNQTm15YzBDbkNFV09HWkVzUndURWp6OWVmWUdkODFEUmtybEpka2E3dW8zLUVuVXp1emFrMjQydDE0SDIyVjdXN3BWQ3FmXzAxX2tJdlhJX3Y2ejdGSGdVci1UV2JHeVc?oc=5",
-   "utc": "2026-12-05T07:52:43Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "TSMC says it has not increased investment in Arizona factory",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPaWZaWndQbDNHem5HaGxkUzMwd2FVcnNwcldiY0ZkM2hLVjBTVy1mS09wcEdfczFRVFdTMGtWMV9ocE1UQWlpUkNuQzVLdGNDV2p3UkE3V3U3UTRXVTU1OGxUbEM4dWRWUlFaM1hIVVRQVjkzNWRnQkhMY2JoVU9YU2xNTzBzQ3lTLXkwYWFPTkRja3V1b2d3QUdJWjhrM1FWNWdneVFjWnBNTVhaZE5Lay13?oc=5",
-   "utc": "2026-12-05T06:35:13Z",
+   "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
+   "utc": "2026-12-05T17:47:58Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Truck fire in China kills 26 in Fujian highway tunnel, CCTV reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQWGF5YWIwZkM4anVSVjZTVWx0eS15UF9PX0hwT3QtUlR4bHFjQXJrdlNWSkhtejNLMWxraHpPZF9pMEpqQ2tLY2VET2VWTjVPMllVZWQ3ZURPaWxBMWZBY0M5RUFncVdqeXJmWUJTcVJFSm1WTTlRM09jdXZ4c3RDWVI2M2dTWGRhNmREancydVVrckxSVGZyWlFWNC13VW1LcmZGRHFlQ1VZQkhISWZoaWFFdFFFYXM?oc=5",
-   "utc": "2026-12-05T06:07:22Z",
-   "tag": "CHINA",
    "breaking": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T23:55:26Z",
+ "updated": "2026-12-05T02:29:57Z",
  "level": 41,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   33,
+   29,
    35,
    35,
    "1.5 pts per headline"
@@ -108,6 +108,17 @@
  ],
  "headlines": [
   {
+   "title": "F-16 goes down over Strait of Hormuz; drone boat helps rescue pilot, official says",
+   "source": "WTVA",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNjd1a3ZJdmRKRFdzZldpLUNEQ01RQ0JoZUV6VjJYcHVhOE5wWVhRRG9CWWJhUTlkLWNlVWw2NHA3VlYtRHJoWTVKR0JVdzN0dXlZUURoLTh0VnJhRTRWOGk0ay1YT0ZSYUNoeWllUWZxV19lMloxOGVmM2h2bVltNFFmU3pua093aWh3R3Z5OVhDS3JHTDZKRG9fREh2dnYtcTllWjZKaVVtZXFSWjJjcFo2cTdnSHhMczB4bWc4TjhjeDjSAcMBQVVfeXFMUDY3dWt2SXZkSkRXc2ZXaS1DRENNUUNCaGVFelYyWHB1YThOcFlYUURvQlliYVE5ZC1jZVVsNjRwN1ZWLURyaFk1SkdCVXczdHV5WVFEaC04dFZyYUU0VjhpNGstWE9GUmFDaHlpZVFmcVdfZTJaMThlZjNodm1ZbTRRZlN6bmtPd2lod0d2eTlYQ0tyR0w2SkRvX0RIdnZ2LXE5ZVo2SmlVbWVxUloyY3BaNnE3Z0h4THMweG1nOE44Y3g4?oc=5",
+   "utc": "2026-12-04T23:56:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "Oil Prices Tumble as Demand Fears Overshadow Hormuz Risks",
    "source": "Crude Oil Prices Today | OilPrice.com",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQcEZWa3hUdzJCZmZPTGQ4RnE1VldxaTdaTTZxMEZXSF9rSnhaUDVlRUVnLTJHY2xZRml0QV9RSEkzcTNWXzFLaUZZNjYwODVBd1F0T3lpVmZEVjRHSG1VUGdXdUplQWhEUFA1SlE0d21lckJWYXhNcXhFd2NlSC1Wb0ZhcU1CeHk4VnlKN19wUkN2VHh0UzMwcndiemdRWmRheUhEMlQ2ONIBpwFBVV95cUxQcEZWa3hUdzJCZmZPTGQ4RnE1VldxaTdaTTZxMEZXSF9rSnhaUDVlRUVnLTJHY2xZRml0QV9RSEkzcTNWXzFLaUZZNjYwODVBd1F0T3lpVmZEVjRHSG1VUGdXdUplQWhEUFA1SlE0d21lckJWYXhNcXhFd2NlSC1Wb0ZhcU1CeHk4VnlKN19wUkN2VHh0UzMwcndiemdRWmRheUhEMlQ2OA?oc=5",
@@ -115,7 +126,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -126,7 +137,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -137,7 +148,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": true
   },
   {
@@ -148,7 +159,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -159,7 +170,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -170,7 +181,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -178,17 +189,6 @@
    "source": "شفق نيوز",
    "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tdHpOSTk1d3NBeHh6MTNuaWVSdUcwT3FvdFl3b3pZSGpfT202Um9PZ2l2Z21iS1M0dHhKX0pVbnA3RzE5UjZpSk5PNllWS3Yta1JhX2cwX3RYUXZ1MktJekxIRFJfR2JrRmpMRkZPMmNZYzRpVnNtY2RERQ?oc=5",
    "utc": "2026-12-04T11:27:46Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran says three tankers suffered explosions and fires due to mines in the Strait of Hormuz",
-   "source": "Demócrata",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPR0trTlp2NlRwU1RnOXN4SXpJNGdfRHZYM0FnZnhsSzZvWU1fUWhJNTlSRVRZZVVSa3UxdmVCYWMzTDVWMzRhV2M3dWt3aTNvWWhNMG5JR3NlU2NOU0pEODhhc1NYYmU4ZGNhRXhRV2tDSVVERzNvWnJRMDhxbWVTY25XOHBsejlnM2NpRVBBTUxMbG5OcEg2VlN3dTQ5aDZib3dDS0N2YTBPOVdfNDFFYzBPYnMwelB5TWVVTjBEbldRendsUkJwb3hLRFRsamE4VU5F0gHTAUFVX3lxTE9HS2tOWnY2VHBTVGc5c3hJekk0Z19EdlgzQWdmeGxLNm9ZTV9RaEk1OVJFVFllVVJrdTF2ZUJhYzNMNVYzNGFXYzd1a3dpM29ZaE0wbklHc2VTY05TSkQ4OGFzU1hiZThkY2FFeFFXa0NJVURHM29aclEwOHFtZVNjblc4cGx6OWczY2lFUEFNTExsbk5wSDZWU3d1NDloNmJvd0NLQ3ZhME85V180MUVjME9iczB6UHlNZVVOMERuV1F6d2xSQnBveEtEVGxqYThVTkU?oc=5",
-   "utc": "2026-12-04T10:10:29Z",
    "tags": [
     "HORMUZ"
    ],
@@ -203,7 +203,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.6,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.5,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 138,
+  "global": 98,
   "baseline": 1.0,
   "samples": 21,
   "hist": [
-   [
-    "2026-10-26T01:16:35Z",
-    7
-   ],
    [
     "2026-10-26T06:26:24Z",
     4
@@ -894,6 +890,10 @@
    ],
    [
     "2026-12-04T23:55:26Z",
+    0
+   ],
+   [
+    "2026-12-05T02:29:57Z",
     0
    ]
   ],

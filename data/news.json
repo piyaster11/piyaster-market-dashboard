@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:38:06Z",
+ "updated": "2026-12-05T23:53:13Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,126 +9,46 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (20)"
+  "Nikkei Asia": "ok (16)"
  },
  "items": [
   {
-   "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
-   "utc": "2026-12-05T20:22:24Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Business: News & Insights",
+   "title": "Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5ncUFnMEJ0Y29ab19mc1JEakRxYjl0OE96RzlJbTlOZXVDZUNPVkczSUNJdjc2N050cXh0V3B1bzRxT2JTMTZB?oc=5",
-   "utc": "2026-12-05T20:06:09Z",
+   "utc": "2026-12-05T23:34:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
+   "title": "South Korea's Coupang rushes to gain on Taiwan's e-commerce leaders",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSE10WC1odW9vWFhWMVF5cnFsUzBLcmpXdlJoZ2twaklWN2hhMFVHQ0prcE0xVGNzMjAydUdLWXNhR2ZhaGRLeDliWFFyOExVTzFkYWpXZ09ZS1R6VGx3MEtFTl80U1BCS3Y2U1IwTEF2YUVWQ3lRNjZ0VVp3b3BVNHJIMEVTNndndHVRcUIxV3hmZVQxRGZTS3dUWVdvQWRJdUt5R2pn?oc=5",
-   "utc": "2026-12-05T20:05:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPS1dHUDVQMHp0UmlVOEgya2hwLVF5TEdwMW5pY2tKdlM5SzU5b2pXVjI2ODMtX0dadFR2Q1RoYmN4MENfMWRNaXpFRGcwNjVEclgtcWVLV0xiYVJNdUlaVzlROFVYQV9teU1HRmlYU0hxcUNvcUt6UTBtbVlBckQyUFZWYkl6Qm9jZ2NjUE5mdG9pcFlibVJ4Q2xiSlRBTERSdlp5cUE4VzZmdk0?oc=5",
+   "utc": "2026-12-05T23:14:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Japanese sake brewer Dassai targets US heartland with production boost",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmtBMHNWa1B2clMzeWEzOUN0N25jVXdnLXZmTXpVV1ZPUVVZYUFwQzNQYlRMMHA2NFdUTXpmOUtvUE14VF9iOVhYd2l6bUxUTHVwV3pkQzdfZ0phcXp1UDU2VTRkbllrZFhwVnlmb1E0SmJDWkl2RHhOeURwRE1LNWpDVW0zcTN2YWpuNzZ5Wjdtd3N6QkJNdnBqSEtlZXBEZEtwRElhc3dZR2pIaDBEbEJIeFR3Mm1o?oc=5",
-   "utc": "2026-12-05T20:03:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Japan's Watami bets on Subway expansion in pivot away from pubs",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVFsWjZTenNYSEJPNVA5ZnpNODVLOTFrd25VckpDTExiOEdGYnNFZnZPcFpWM3JoTEd1UW95bnZRSTRRR1psWERhNG5WbTh3aUdfRnE2Smtub21CVzA5M3ZONnhCU1pwdUZyaWVaQmlQV2cxNGt4OUV6bFM4ZEVOY3dSRFBERzl2amYxYzB1ektvY0M3U0ZhODZnUjhsRmNZUnZiTV9LZ3MzNVVDYks0?oc=5",
-   "utc": "2026-12-05T20:03:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
-   "utc": "2026-12-05T20:00:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
-   "utc": "2026-12-05T20:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Iran Braces for a Winter of Blackouts and Gas Shortages",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Iran-Braces-for-a-Winter-of-Blackouts-and-Gas-Shortages.html",
-   "utc": "2026-12-05T20:00:00Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "OpenAI, Anthropic speed up efforts to prevent cryptography attacks",
+   "title": "Man Utd end winless run after protest delays kickoff, Man City and Liverpool slip up",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPME5pTzFVbGRlbmdiSUNuMjFiX0N6WE0zTVRxUnVlTFFDX2dwYUQtU1Zab3pPb1hXYjFZZG5uUF9oczFnWmQyUG80Tk9XX2hvemZ2dXVQbHdxWjRNZ0ItZm13VktPRmxJdk0tZksxU2RDYXpFRm5US3ktQmQyQmFWMEVTM19kWkt1RGNkMXZsT2Z5RW9pNEQyZHZ2clN6QUNFTktXRE8wXzFrcktjaEE?oc=5",
-   "utc": "2026-12-05T19:58:12Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
-   "utc": "2026-12-05T19:53:50Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNc0NWOGp4RXIxSnVnQ2N5UU91a0EwTDlVejZ5UWJHeXJVS1RzeVpqcUxCbnJ0dnp3UVJ5U0ZWYUFMTFYzQVo1bHBJVGVIYWw2c0FubFVCS3FZX2g0UVFkOXR4VUlibGZhWWtZYUttN1NtaTlhSkdmbGVtTUN2WC1GWWtHSk1Ua0ctd0x2UFU1QlNrQkJqaFU5NDI0Z3ZWQlJJQ3p6V1NDYw?oc=5",
+   "utc": "2026-12-05T22:39:44Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-05T19:17:17Z",
+   "utc": "2026-12-05T22:17:54Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Cybersecurity stocks surge, Nvidia sinks, and Salesforce fails to impress",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/05/cybersecurity-stocks-surge-nvidia-sinks-and-salesforce-fails-to-impress.html",
-   "utc": "2026-12-05T19:16:29Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "My husband covers his dad’s housing costs while his sister lives there rent-free. Can we evict her when their father dies?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husband-60-maintains-his-dads-house-his-sister-lives-there-for-free-can-we-evict-her-when-their-father-dies-e8c33053?mod=mw_rss_topstories",
-   "utc": "2026-12-05T19:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
-   "utc": "2026-12-05T18:58:12Z",
-   "tag": "GOLD",
-   "breaking": false
-  },
-  {
-   "title": "As crisis bites, Cuba`s endangered sea turtles fend for themselves",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUDhOQlQ0TDl0UVR1ajZVc1lMR1p0Wk16VUZKXzZYVXVIUE1DdXZtN2lmVjJKcm9EaHdNNXJEN1JYMm1VbVJaQmpEbERxZjNQLVNPaUhzTmNQcWlUM3FtMVdlSE5PUjRoX3Q5Sm5jSzBDTElhQUotQ2J2SFZKVWxhZ1RHVWYwUkEwVFV6dWdlSFNpUGFvbl9MOGJDU1dfcUI5dDlWWDVUcVFxbnZRSzdXVzk5TGk?oc=5",
-   "utc": "2026-12-05T18:32:56Z",
+   "title": "Discovering art and history in Melbourne's outer suburbs",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQN0FHVGMtQ203bDVJdHpYUlFzajVfOXU3cnR2X0l2SEtodFQ3bGNkN3k0ZEhHSElwTm1RUEUycW92WTEtZzQ0eXFQbEhoNi1qaWJnODNCSHpuS2RpYVN3ZnQzc1lON1hoOURMWmtTMXpKN0RTQXJuQy0ydHNGZ1d1NTYxMl84cVBqMVMycWpuTjlqa2VsNG5nM3ZjVQ?oc=5",
+   "utc": "2026-12-05T22:07:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
@@ -136,39 +56,119 @@
    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-   "utc": "2026-12-05T18:01:00Z",
+   "utc": "2026-12-05T22:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "utc": "2026-12-05T18:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Can an Underwater Kite Finally Make Tidal Power Commercially Viable?",
+   "title": "Trump Officials Claim U.S. Could Get $3.5B from Bizarre Lukoil Deal",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Can-an-Underwater-Kite-Finally-Make-Tidal-Power-Commercially-Viable.html",
-   "utc": "2026-12-05T18:00:00Z",
+   "link": "https://oilprice.com/Energy/Energy-General/Trump-Officials-Claim-US-Could-Get-35B-from-Bizarre-Lukoil-Deal.html",
+   "utc": "2026-12-05T22:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "China-linked hackers behind AI-powered breaches at US agencies, NYT reports",
+   "title": "Convoy of Venezuelan opposition leader Machado targeted with stones, bottles",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQN2hOY2VaZ2lTelNBeEY2UW9VY2tBUEttVU9Mal9mdmFvTVdJaUdTaS01Z1dmZnhabmluc2JNcDNWQVpWb2VBWkVTS044SGRyeEpheHBFazJEbThvejZfZGxhWG56RDlEeXB2cWo5Ty1XS2x2eDluSXZFOFJ2cVhCazBJalk2a3VLMWFkTERHRFZFbUw2ZHF6TEhvUlZiTnl3SEszRFFPOGZSbGNtdmVibk91NmJKS3h0NUNPUDBR?oc=5",
-   "utc": "2026-12-05T17:53:31Z",
-   "tag": "AI",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNdXFxLUNvcG5SNnFIM1dwekRNVDVKajc0OExkamQwdk9PR1hSZFRvMG41T2tULTVDbUdGb2tHd090LURUc1pJNm5ReGNyc1ZSdVJXLTNfcTFsSlFpM3FtcHdtdngwaHBDbGd5c1BTODlyVVNqdTdyWnpFSjBUcXRlaWVnb0dtc1BiVkY5REtOaDE0NzA5ZWlERmotN1BXZGI4YW0yRlJLczNDSmVDWjhPMlNHSmtoZ3RxNFBwTGdxdWRBbmpoMGlMcFp5dw?oc=5",
+   "utc": "2026-12-05T21:42:29Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Warren Buffett buried in 'small ceremony,' according to the AP",
+   "title": "Former Army Maj. Nidal Hasan executed by firing squad at Fort Hood, where he killed 13 people",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/05/warren-buffett-buried-in-small-ceremony-according-to-the-ap.html",
-   "utc": "2026-12-05T17:47:58Z",
+   "link": "https://www.cnbc.com/2026/12/05/nidal-hasan-executed-firing-squad-fort-hood.html",
+   "utc": "2026-12-05T21:33:46Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "News By Location",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwd1EyVXpkV0JqMFlrSjIzSFVMOGsySmFfR2dyM0k5MDNUeWF2MFNCb21LRmw1cXZQWXZZU1NFdk9vMEplQ200?oc=5",
+   "utc": "2026-12-05T21:21:48Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US Army executes Fort Hood shooter Nidal Hasan by firing squad",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZEJoNFlvd3Z4Sll6elBVcDRnYmZiSzdFend3ejdmX0l6NTRqdk9WU25MRHgzTXpxcEZqY3JWX3d1endKR0RiVEZFSVVQU0ZwdTVWRTBzTjAxZXVzeWMzQmhwLXJWbVpqNXVzMXE4S3hjZzJmaTMzc29qckloRWtaYzNoNC1YZ2xTUzdPOUFUUVhxS1o1RVRLbml1U283endD?oc=5",
+   "utc": "2026-12-05T21:18:05Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Ghanaian woman's ordeal shows stakes of US Supreme Court deportation clash",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOVThxMndkRTVrZFczWXNDU1l5VjlFQVZyNUJrODZ6Tk9nczNLVGJmNThLY1kzSlZMQkFEcWhCUFpnbldLS1V0LXlCS2kyWG93MENCTzV3MDdjWUJHTUlDM3AzQzFIN09LSERELXF2d0ZJWkFiLWhDMnRWaVJaOG14bWVaTnhlZ2YzMXVZQW9wQW9RVVFRNTVwQmF1VGl2SzdQaFRGc1ctVHRxMTU0eTVwUG5JTEQwLWZybUlRaGtaaHY?oc=5",
+   "utc": "2026-12-05T20:55:02Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Man arrested, two officers injured in Man United protest that delayed match",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPbTB4ZXdrU1daeDdUaVlTYjBsN18wUFVEWlEyY0cxSnJUQ3VqUTFwdzJHaDhUQ00ybldQRDJPQ3l1UW44Z2pYcUtKRHptdHFUc1I5bmlnX3JON0VVQVFyS0JOaHQ3S04tdjVSNDVSZW1XZERWSjh6SXVwU1lUNG1tQUNnVGpobDNwQ0lERnVnMmx4WkVwYmhoaFk1Q2hFNWVLWFF3S29BX3lidEx2Tmo2UmdYelRFVmVz?oc=5",
+   "utc": "2026-12-05T20:46:49Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Meloni Pledges Energy Aid Igniting 2027 Reelection Campaign",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/meloni-pledges-energy-aid-igniting-2027-reelection-campaign",
+   "utc": "2026-12-05T20:22:24Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Australian, South African nationals among eight killed in Pakistan's Barrick's gold mine attack",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVWhiWXlnV1RSUGppTkFRSDEteUdMeGJhWkhSaHlqWUwwSE5pdGtFeUdlM3E5X0tnVkE4alpGMTBCWG1qZEFfRW9sMGxHUlZqU2E2Ty1pdW1NdFNVbnc3elc3NE53cTNoQzdDM29sdndfMy1OcEV3QnZJUXJXeVVRWDl6Mlk3YVplM1BXbkFVWkFHZVRvZEJwdEtQWlNSRWlyYjBXS25IRHl0dW1WVmdoWHZ6SUZJbW5Vd3I2WQ?oc=5",
+   "utc": "2026-12-05T20:19:59Z",
+   "tag": "GOLD",
+   "breaking": false
+  },
+  {
+   "title": "Nintendo and other Japanese game makers have a way to go to beat GTA VI",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNSE10WC1odW9vWFhWMVF5cnFsUzBLcmpXdlJoZ2twaklWN2hhMFVHQ0prcE0xVGNzMjAydUdLWXNhR2ZhaGRLeDliWFFyOExVTzFkYWpXZ09ZS1R6VGx3MEtFTl80U1BCS3Y2U1IwTEF2YUVWQ3lRNjZ0VVp3b3BVNHJIMEVTNndndHVRcUIxV3hmZVQxRGZTS3dUWVdvQWRJdUt5R2pn?oc=5",
+   "utc": "2026-12-05T20:05:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Japanese sake brewer Dassai targets US heartland with production boost",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWmtBMHNWa1B2clMzeWEzOUN0N25jVXdnLXZmTXpVV1ZPUVVZYUFwQzNQYlRMMHA2NFdUTXpmOUtvUE14VF9iOVhYd2l6bUxUTHVwV3pkQzdfZ0phcXp1UDU2VTRkbllrZFhwVnlmb1E0SmJDWkl2RHhOeURwRE1LNWpDVW0zcTN2YWpuNzZ5Wjdtd3N6QkJNdnBqSEtlZXBEZEtwRElhc3dZR2pIaDBEbEJIeFR3Mm1o?oc=5",
+   "utc": "2026-12-05T20:03:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Japan's Watami bets on Subway expansion in pivot away from pubs",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNOVFsWjZTenNYSEJPNVA5ZnpNODVLOTFrd25VckpDTExiOEdGYnNFZnZPcFpWM3JoTEd1UW95bnZRSTRRR1psWERhNG5WbTh3aUdfRnE2Smtub21CVzA5M3ZONnhCU1pwdUZyaWVaQmlQV2cxNGt4OUV6bFM4ZEVOY3dSRFBERzl2amYxYzB1ektvY0M3U0ZhODZnUjhsRmNZUnZiTV9LZ3MzNVVDYks0?oc=5",
+   "utc": "2026-12-05T20:03:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Big Tech’s Borrowing Slowdown Offers Relief to US Bond Investors",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-05/in-ai-tug-of-war-us-bond-investors-gain-ground-credit-weekly",
+   "utc": "2026-12-05T20:00:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "utc": "2026-12-05T20:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   }

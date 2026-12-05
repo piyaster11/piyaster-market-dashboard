@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T20:38:22Z",
+ "updated": "2026-12-05T23:53:37Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   35,
+   36,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -108,6 +108,17 @@
  ],
  "headlines": [
   {
+   "title": "Shafaq News..Iran reports blasts on five tankers near Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUktIbkM0UUZoVkRrVENaYS0wSEM0ZWduZ0ttcHByMnZ6OFhyd0xudTNDMnE4eWE1bXgxSmJodGdvcEhQNFJjYXlMN1RLMUx1RHQxSFZyRkJORDdfNHFlZkluR1ZXQlExaEVLMHkxV3RFb0o0bXNFSk8yQ185WXZRXw?oc=5",
+   "utc": "2026-12-05T22:29:47Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "Saudi Missile Strikes, Hormuz Attacks and Record El Nino Constrain Charter Routing Into 2027",
    "source": "Avi-Go",
    "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByS3lGMV8tWDNaSHN4NU1hSW1jZVlTU0ltV0dkNHhhSmNUUGM4SFlyTzBxV0lkaEFMWFVtSFJJblFjR3B3QXZVUm85SzVaa20xSFppNWEzTUNxZkgwd1BuZTUxVGFUbW8wWTdYR01fRVNBQ3M?oc=5",
@@ -115,7 +126,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -126,7 +137,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": true
   },
   {
@@ -137,18 +148,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "North Field delay: Hormuz blocks key equipment",
-   "source": "DNE Africa",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE15VUJ6aDhma2FwLUVzQ1g3R1BQVmpHTDVXMUFpZTR2YmpIS1FzdWtmalMxbHpKTjlEcXFLejB0MzRCUHd5Ry1TZVdycGFpazBqc2hJTHd5NjFjQjVVeDh1ZGJ1cXJWOE9nR0E?oc=5",
-   "utc": "2026-12-05T16:27:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -159,18 +159,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
    "title": "Karachi Airport’s Key Runway faces Shutdown until January 2027 as NOTAM issued",
    "source": "Daily Pakistan",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNazVBUWVwcWZadTBNS2xvcnlhS0dQYmJBS1pnLTN6eW1kcVY1Y1c3S3AyR2J5WHhYaEJyVzBPZmswTk9YbnVzMVBXdDBMYndHRi1GNDc1RDlzQkZIRVhoa3daT0Q3OXVDbS1SWWp3OW5SZHR4cXBHZDRQZ0JQNlVvTlFWMF9iN3ZrbVM1YXBGX253c2prODFiNlVRNmhlYThQekIzNlNEZ1FDUk1TQUJrTE9oUzhyRFBCQ3lRajV3?oc=5",
-   "utc": "2026-12-05T15:14:47Z",
+   "utc": "2026-12-05T15:19:38Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": true
   },
   {
@@ -181,18 +181,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
-   "title": "Tanker attacked near Fujairah port",
-   "source": "TodayPress.tv",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5sMlVINTVfalhldlRYY3l5aGlYYl9BUU9ENmdzNWVjXzdhOXp0SzJhb1hpMEU5VTd6RnJlNEIzQmVHbkh0NE42QzRkbDdxQlE5RmFDS0JiOXpnQXZoQTNQXzBrMXZCU3MzNHU5eU5yV3F6d2M?oc=5",
-   "utc": "2026-12-05T14:51:39Z",
+   "title": "Iraq, Kuwait Ministers Discuss Ties, Hormuz Impact",
+   "source": "Wisevoter",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3BuMVZJMmZWRDk4U2VCZkN3MWs0SGtIN0I5bTg2c0dfSUFydXk5c3RQdENYMHVKbV9oMnZvZ3B2WGRTejRPSmgwOUpXbUo5VWNvSUVhai1sNkoyNTI1cXVNOFVqUVRwTkFBSFlMTG5NWmpzV25BbFFlMTZucmRTVGtneEwyUWZOYld3Q3h3?oc=5",
+   "utc": "2026-12-05T13:26:00Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -203,7 +203,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.0,
+   "score": 7.8,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 116,
+  "count": 1,
+  "global": 90,
   "baseline": 0.8,
   "samples": 21,
   "hist": [
-   [
-    "2026-10-26T20:34:13Z",
-    2
-   ],
    [
     "2026-10-27T00:07:42Z",
     1
@@ -895,6 +891,10 @@
    [
     "2026-12-05T20:38:22Z",
     0
+   ],
+   [
+    "2026-12-05T23:53:37Z",
+    1
    ]
   ],
   "box": [

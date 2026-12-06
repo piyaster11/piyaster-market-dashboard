@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-06T02:24:46Z",
- "level": 47,
- "band": "Watch",
+ "updated": "2026-12-06T12:06:47Z",
+ "level": 60,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   37,
+   38,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   4,
-   12,
+   6,
+   15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
-   0,
+   2,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -108,6 +108,61 @@
  ],
  "headlines": [
   {
+   "title": "Saudi-Led coalition attacks kill civilians in Yemen, Dammam Airport flights suspended",
+   "source": "www.taghribnews.com",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZzNCT292d1dXSkJxR1VlVndtR1g5N1I1UWZNTG5rU1F6dGZtZVhOZm5COWZ2dVd0NGhQazNaSHhLd0tIMW9ib1NQLTctVkU3UmZ2dTBGVnJBUE1EeEZ5LU5oSF92aVNrUVJrbllUc3pBS2FSbHc4LXROTnN5V3h4eVZkcGJVZ0RZV2V5MVVYeEJ1M1ktaFl4aUM4eDJmWDhqcUF5enJLa3IxUnhES3JzZ29HWHh0RlVmRk5PT1BBY1JUYlFmbVN3?oc=5",
+   "utc": "2026-12-06T09:14:03Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.9,
+   "airspace": true
+  },
+  {
+   "title": "Iran: Five oil tankers explode, catch fire east of the Strait of Hormuz",
+   "source": "Al-Bawaba",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSGVsSFhFbS1lcVplU1ZweENaVEdKMmR2RER6YVpzZWZxN1JHeGkxUk1ZcXozbEZNeTNCOFFpOHBENHFEcmNaWjk0SFhXUVE5TG0yYV9UNUQxRENrYmVaaHQ4WnpMVTBjTzJVdEdfMTN1d3VWYl9PZW5rTy1kZWJLNEpUb04?oc=5",
+   "utc": "2026-12-06T07:45:33Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "UAE owns one of the world’s biggest fleets as Hormuz closure redraws global shipping",
+   "source": "Khaleej Times",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZU9NWlk2aXp0WWVzSDBEeC1iVzBxUXR6cFpOVGFEeHlPVWZOand5aXM1eWNRUUtZWnREcnlCN0RoM1Rma0hNMEhlcmpkQUQ1azBoOHpQdlZtb1RNSnY2a2lrc25GeUdmNmJzX1JoeTNRTDhkYWZmQk5FbElnbS1Na28yWFJiQjlEeWFSMncyMkNaN29waHVMQ3pKa3p6VGtyTFI5SFgwREc3dEtpZ01LQTk2MS1DdDZsQTdTcVlR0gHGAUFVX3lxTE5XOWYtNVNYQnU1YzlQenlkTVAwMXRGNF9aU01rcHdvQW9jWUNVbkNWYUR2MkVHT211OTZNQjRZT1BfbU04VmZfUGxFeEVVY2hoS2tvLWhZZ0piWjhlQjl3MjdXSXhMQjRtc0Y5OTZFRnFCTjE4SVNlS3pwN3VMeWpJZnQyVWdxWWI1S3lIMWxSa3FRN0VVM1o3Q3B3UHJFQ3RoQzVBeGRRN0FXeUZid3JXRGNhZ3p1bDdXQlpwczJFUXVuck1LUQ?oc=5",
+   "utc": "2026-12-06T05:48:36Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Qatar’s Energy Minister announces billions in losses and delays in LNG projects due to the war and blockages in the Strait of Hormuz",
+   "source": "Informat.ro",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUU1dlJpbVhCeXMydk00ai1velRIek5LS001UHNwbkp4M1pYZ3VNa0tUNFU3MTBQR0R0NXJ2bTlEbV96elAtTURWak4xUmV1bnR4Q3RQZk1TVDZJd0pNYkRLRWFSbVpuUDgtQ2FLSXgyRXdIZTNCZk1pdFdXQWRVQTZDTHpMWkhWcERUMjZqZGVWb2pCVXA3MWxNREF0WUlNeEpWOHhlTGI?oc=5",
+   "utc": "2026-12-06T05:17:30Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Drone strike near Dubai International Airport triggers fire, flights suspended",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYkVleWdmeDNxOUdjSkZwZVFOXzFfMDJKQ0lxNVFKT21TMmdHVHk3OFJlUXVSMHR6TmZDY2RMNzh3UjV3ZlNwUC1MdXVDZTNwVTRhT1R2OE9CekNuS1ZQSTF5SmcxY0pRaWR5Z1pJOXdCeGVLNVd3TW1ScWdkV1dXZ1RHYmNMX3NBeHRWVjlKbVhBN215QlRoaXM4LTd4Qi1kSUJNaG5n?oc=5",
+   "utc": "2026-12-06T01:09:15Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.5,
+   "airspace": true
+  },
+  {
    "title": "FPL Gameweek 14: Saturday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
    "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2NQSUwwUXdCb3VxM0Y3c0FEMGV5M3BJN3dFZmxZT1lQcGtXVU1ianVVM2c4Y0I1aklQc2lXLWstSDM4c2M0MWlhYkxhRnhEdlo5d1JXUUpERUcwQlBJc0VsVUo3N2lvUDJkSzh1bnd1a0pzRm42YnRjQkhhdWcxM00zWENLNVhEU0NhWlZCanpSNDU0LV9aQnpUS3lnc2Rlck9sa1NoeGN3Qm54M3lJ?oc=5",
@@ -115,7 +170,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.8,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -126,7 +181,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -137,51 +192,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Saudi Missile Strikes, Hormuz Attacks and Record El Nino Constrain Charter Routing Into 2027",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFByS3lGMV8tWDNaSHN4NU1hSW1jZVlTU0ltV0dkNHhhSmNUUGM4SFlyTzBxV0lkaEFMWFVtSFJJblFjR3B3QXZVUm85SzVaa20xSFppNWEzTUNxZkgwd1BuZTUxVGFUbW8wWTdYR01fRVNBQ3M?oc=5",
-   "utc": "2026-12-05T20:13:27Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "SpiceJet Crisis Deepens: Scheduled Flights Suspended For 6 Days As Cash Crunch Grounds Airline | NH9",
-   "source": "Times Now",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPU2FYWWI5QTROWHU4U3BXS3V3bk56TjFQNU1HNVF5UWtzYkNFWTlGTWJWc1VsWHR5WHJoQ1NfN3FWZkVCOEhrZ3Q4YWVUME03N0RuMlUxWXBGMjFpSmthMGdfNnJWZF9uQ3ZtWHJmNGpERk1IVEJzR3VqMnVuaXhJSXktMld0eUZmUUpoVjBla0hZMDE1Z29TblctaE15Z3R5XzVnZ3cwWHRndlBpQnZNeTJJQkR6d3dYZDdaLWxTMXVpZnYx?oc=5",
-   "utc": "2026-12-05T17:42:48Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.6,
-   "airspace": true
-  },
-  {
-   "title": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFpxOE81X2xtUmRpYzlreEtocU9VY0ZkeVp5UE9BYlFpNmFEMzRKTVcxNHhPeXR2UmFhVThXRk5iVTgwaXc4R01JeVNCQkNVUzkxN1NDeXdCcHk2YW1xelpiUF9lcGpnT1prUzJWTzlxSkNPRHc4dXprWElreXNxeHdmUDFGLXJMRDE2c2VBc1JnSkQ2SmVuaV84VjZleVR6YWJHSnF0WjJUTmxTOThIUTFB?oc=5",
-   "utc": "2026-12-05T17:22:54Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Hormuz closure cost Qatar ‘billions and billions of dollars,’ says Energy Minister",
-   "source": "The Peninsula Qatar",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOZlVkbk9fb0JMZmI3VXJKREYxS3U3UDRkdE9FZ0JaYXBBVE1XWWVQcDhSOGVLNHNZVkQ1aGo5VUd5d2lHaUtybUpETlpNNTA3bVRHUXl1QnV2aWwydnc1WnZBbnJ0cUtTVmhMUUwzS3BER1YtZ2xGeDQtdnRMdFJRbXViZmxMWEI5Ykc0OUxoR0hLTmJ6OVAwZFV0LS1VNlRzcEx1UmZmN25hRHlaLTlrek9EX2Uxd2FMSG5wS0ZyQUM2VFB3QWNN?oc=5",
-   "utc": "2026-12-05T16:05:35Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -192,19 +203,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.5,
+   "score": 5.1,
    "airspace": true
-  },
-  {
-   "title": "🇶🇦🇮🇷 Qatar's Energy Minister confirms massive Hormuz disruption: \"We've lost billions and billions of dollars because of the closure of the Strait of Hormuz. It's a loss all the way through. It's billions and billions of dollars that we've lost, whether it's opportunity l",
-   "source": "X",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9RWTJQY0JjVFdxTFF4VFhHbFFBV2cwN3ZMZHprcHJremxIbTBCLUhGVVRVZWFRQlJXRHhZQnZPalBJWGtJVC1QNmY5UHJHWUM4bjdEWnctZHNyeWlMdVNSNGVaaDUteXY5bWxTWA?oc=5",
-   "utc": "2026-12-05T11:45:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
-   "airspace": false
   },
   {
    "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
@@ -214,20 +214,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.7,
+   "score": 7.3,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 63,
-  "baseline": 0.9,
+  "count": 2,
+  "global": 100,
+  "baseline": 0.7,
   "samples": 20,
   "hist": [
-   [
-    "2026-10-27T00:31:50Z",
-    2
-   ],
    [
     "2026-10-27T06:22:54Z",
     4
@@ -895,6 +891,10 @@
    [
     "2026-12-06T02:24:46Z",
     0
+   ],
+   [
+    "2026-12-06T12:06:47Z",
+    2
    ]
   ],
   "box": [

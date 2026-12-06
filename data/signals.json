@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-06T12:06:47Z",
- "level": 60,
+ "updated": "2026-12-06T20:39:41Z",
+ "level": 50,
  "band": "Alert",
  "components": [
   [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   38,
+   35,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   10,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -108,6 +108,50 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 14: Sunday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWJrUGQ4UFoxVHI2NnlUYXpsckVOWUZoWmd4VWprOTJRSEJtdkwwMGQxdjNudjIyQUtjX0UzY2Jha3M4M1l5LWJVVHdnUDJMa2lkRGNSNnM5eXZ1NXlaRTB2N2w0eHcybTBYWHhXUzM2MnhEajRVcjRkalR3dUplVGRfcFhKOWltbFZMbXREWmRLLVFjQ0lBSFpXa2xoenFYdlh0MVdsT1pJR3FD?oc=5",
+   "utc": "2026-12-06T19:12:45Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Strait of Hormuz closure sends ripples across region",
+   "source": "Tehran Times",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNTliX3JUeWJPSGxBNWVyYWlval9yZ091R0dlZXhNbEo5bHVoTkVPbENkMW90Zzk1M0ltSkRzQWx4TXlzVUhrZ0R6OTFYVGVFNkhVYXNlRjJIaEU4Mmh4X1YwUlpicXQxbHBLMDBfb3ctQmxva0tzYm9RajBtUUd3cXNsWG5JajVLa25RZlZZVEQzYU9rdUZ3?oc=5",
+   "utc": "2026-12-06T17:25:01Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Goldman Lowers Oil Price Forecasts on Deal to Reopen Strait of Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQYjhVM2FKUElUMkRPM2ZESFZ6ZTFrMnYxSy1Qc3VyU2Y2VmcydXF2NDM4Vk11RjNJVnpqVGNDYzdJWVR0VjM0REQ2eWF3ZkJSZXpwMTcyOHN4VDdLMlJuUVdJbElRZXlFRmlWSEZDMjdmdmp1andOMFl2ekE3U2ZuUVFOM0JBbjhDRlB2b2dtMkhFMUVSVVNFdzFGSWY5c1YwdHc?oc=5",
+   "utc": "2026-12-06T13:37:04Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "SpiceJet records ₹1,842 crore loss in financial year 2026: Flights suspended from 5 to 10 December; auditor...",
+   "source": "Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcjN3bVJWTEJGbUxGT1hBUFdxcEszSkVQZTVYcFFqTlowa1FZWS1mLUhKNEF6RkdsSjUxZU4wZmN6NmVZd0loVWJyZkJWeEtTcEg3Rkgtd0V6WTdiSDlsTXJwTm9OekQ2RUZBeWZnNExteDc0SWNfMXcwVnJpNW5tMmJ3TlZpZENiSExPQ3ZtT3VqaXlyNHV1SjZ2enJ1Q3U5dnN1SmN0dXMwdDdpZEVLZFVzdW1aVFBQdzIxUzdXTdIBxAFBVV95cUxPekszQ244Wm1GMGptUnhobTJqbER0bkVrd1QyMEc5YnBMd0hQU0VCZFVKLVlneDJjWk9wbUVGbkExY2lXbFc0Zm1fSS1ISDRaQW4wVHJ0VWFUcnU5a09qRzBVR1dNbEN1MlFUS1NydFNPSnpOUUhJbVZ0d1F0cy1qYnUtNGRaMzZKUzBWRUFWUHlXUnhDUWJSVU5IVUQ0TWwwZV96TFFMcWUzM3FTNUdkYU9oMm4yYmVXLUs1VlZPcy1WVHY0?oc=5",
+   "utc": "2026-12-06T11:06:14Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.6,
+   "airspace": true
+  },
+  {
    "title": "Saudi-Led coalition attacks kill civilians in Yemen, Dammam Airport flights suspended",
    "source": "www.taghribnews.com",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZzNCT292d1dXSkJxR1VlVndtR1g5N1I1UWZNTG5rU1F6dGZtZVhOZm5COWZ2dVd0NGhQazNaSHhLd0tIMW9ib1NQLTctVkU3UmZ2dTBGVnJBUE1EeEZ5LU5oSF92aVNrUVJrbllUc3pBS2FSbHc4LXROTnN5V3h4eVZkcGJVZ0RZV2V5MVVYeEJ1M1ktaFl4aUM4eDJmWDhqcUF5enJLa3IxUnhES3JzZ29HWHh0RlVmRk5PT1BBY1JUYlFmbVN3?oc=5",
@@ -115,7 +159,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.5,
    "airspace": true
   },
   {
@@ -126,7 +170,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -136,39 +180,6 @@
    "utc": "2026-12-06T05:48:36Z",
    "tags": [
     "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Qatar’s Energy Minister announces billions in losses and delays in LNG projects due to the war and blockages in the Strait of Hormuz",
-   "source": "Informat.ro",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaUU1dlJpbVhCeXMydk00ai1velRIek5LS001UHNwbkp4M1pYZ3VNa0tUNFU3MTBQR0R0NXJ2bTlEbV96elAtTURWak4xUmV1bnR4Q3RQZk1TVDZJd0pNYkRLRWFSbVpuUDgtQ2FLSXgyRXdIZTNCZk1pdFdXQWRVQTZDTHpMWkhWcERUMjZqZGVWb2pCVXA3MWxNREF0WUlNeEpWOHhlTGI?oc=5",
-   "utc": "2026-12-06T05:17:30Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Drone strike near Dubai International Airport triggers fire, flights suspended",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYkVleWdmeDNxOUdjSkZwZVFOXzFfMDJKQ0lxNVFKT21TMmdHVHk3OFJlUXVSMHR6TmZDY2RMNzh3UjV3ZlNwUC1MdXVDZTNwVTRhT1R2OE9CekNuS1ZQSTF5SmcxY0pRaWR5Z1pJOXdCeGVLNVd3TW1ScWdkV1dXZ1RHYmNMX3NBeHRWVjlKbVhBN215QlRoaXM4LTd4Qi1kSUJNaG5n?oc=5",
-   "utc": "2026-12-06T01:09:15Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.5,
-   "airspace": true
-  },
-  {
-   "title": "FPL Gameweek 14: Saturday’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2NQSUwwUXdCb3VxM0Y3c0FEMGV5M3BJN3dFZmxZT1lQcGtXVU1ianVVM2c4Y0I1aklQc2lXLWstSDM4c2M0MWlhYkxhRnhEdlo5d1JXUUpERUcwQlBJc0VsVUo3N2lvUDJkSzh1bnd1a0pzRm42YnRjQkhhdWcxM00zWENLNVhEU0NhWlZCanpSNDU0LV9aQnpUS3lnc2Rlck9sa1NoeGN3Qm54M3lJ?oc=5",
-   "utc": "2026-12-05T22:33:26Z",
-   "tags": [
-    "NUKE"
    ],
    "score": 4.4,
    "airspace": false
@@ -181,18 +192,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
-   "title": "Woman Is On Her Drive Home. Then She Receives An Urgent Warning From Her Cybertruck: ‘On A Dark Road... Full DEFCON 1'",
-   "source": "Motor1.com",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGNqNVZIcGEyYklXYTZXcHNWTDVUTFY0Z25WX1ZGVnZJdTNJM3hYYXhzOWkzM0F3OGJkM2ZjTVdZMm5KVVRObFE2M0pMYUVYRUhXSVpBWWlyeTAxbllkOEprYUxZSFo2dW1FOVdOOXRMZXRPY0tvcWJnZEVET1BoVjdhdk9odw?oc=5",
-   "utc": "2026-12-05T20:17:49Z",
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-05T16:51:52Z",
    "tags": [
-    "NUKE"
+    "EVAC"
    ],
-   "score": 4.3,
+   "score": 7.8,
    "airspace": false
   },
   {
@@ -203,31 +214,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.1,
+   "score": 4.8,
    "airspace": true
-  },
-  {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-04T19:26:40Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 7.3,
-   "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 100,
-  "baseline": 0.7,
+  "count": 1,
+  "global": 131,
+  "baseline": 0.8,
   "samples": 20,
   "hist": [
-   [
-    "2026-10-27T06:22:54Z",
-    4
-   ],
    [
     "2026-10-27T13:18:54Z",
     0
@@ -895,6 +891,10 @@
    [
     "2026-12-06T12:06:47Z",
     2
+   ],
+   [
+    "2026-12-06T20:39:41Z",
+    1
    ]
   ],
   "box": [

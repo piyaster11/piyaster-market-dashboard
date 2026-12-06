@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T23:53:37Z",
+ "updated": "2026-12-06T02:24:46Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   36,
+   37,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -108,6 +108,17 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 14: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPM2NQSUwwUXdCb3VxM0Y3c0FEMGV5M3BJN3dFZmxZT1lQcGtXVU1ianVVM2c4Y0I1aklQc2lXLWstSDM4c2M0MWlhYkxhRnhEdlo5d1JXUUpERUcwQlBJc0VsVUo3N2lvUDJkSzh1bnd1a0pzRm42YnRjQkhhdWcxM00zWENLNVhEU0NhWlZCanpSNDU0LV9aQnpUS3lnc2Rlck9sa1NoeGN3Qm54M3lJ?oc=5",
+   "utc": "2026-12-05T22:33:26Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
    "title": "Shafaq News..Iran reports blasts on five tankers near Hormuz",
    "source": "شفق نيوز",
    "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOUktIbkM0UUZoVkRrVENaYS0wSEM0ZWduZ0ttcHByMnZ6OFhyd0xudTNDMnE4eWE1bXgxSmJodGdvcEhQNFJjYXlMN1RLMUx1RHQxSFZyRkJORDdfNHFlZkluR1ZXQlExaEVLMHkxV3RFb0o0bXNFSk8yQ185WXZRXw?oc=5",
@@ -115,7 +126,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "Woman Is On Her Drive Home. Then She Receives An Urgent Warning From Her Cybertruck: ‘On A Dark Road... Full DEFCON 1'",
+   "source": "Motor1.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGNqNVZIcGEyYklXYTZXcHNWTDVUTFY0Z25WX1ZGVnZJdTNJM3hYYXhzOWkzM0F3OGJkM2ZjTVdZMm5KVVRObFE2M0pMYUVYRUhXSVpBWWlyeTAxbllkOEprYUxZSFo2dW1FOVdOOXRMZXRPY0tvcWJnZEVET1BoVjdhdk9odw?oc=5",
+   "utc": "2026-12-05T20:17:49Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -126,7 +148,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -137,7 +159,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": true
   },
   {
@@ -148,7 +170,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -159,7 +181,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -170,30 +192,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": true
-  },
-  {
-   "title": "Closure of the Strait of Hormuz costs Qatar BILLIONS of dollars",
-   "source": "TodayPress.tv",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOY1RfM0xGYnU3WHhSSXZBS3FYYU5TUDJfX2JHWEFDWG1EX1hkckhZb1lZX3E3S2MyZXZQZmpDQzh1c2NkQnBja0huNEtoMGJhR1owdFdZVW5PNmRzV2g3c2NvYnk5M0ZwVXk5V2Jla3JwWlo2SlY0Skx5YmF5S2JPR1BUcHFGWHlxREJFSmhsb1M4YlFmcHp4WFVB?oc=5",
-   "utc": "2026-12-05T15:06:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Iraq, Kuwait Ministers Discuss Ties, Hormuz Impact",
-   "source": "Wisevoter",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQT3BuMVZJMmZWRDk4U2VCZkN3MWs0SGtIN0I5bTg2c0dfSUFydXk5c3RQdENYMHVKbV9oMnZvZ3B2WGRTejRPSmgwOUpXbUo5VWNvSUVhai1sNkoyNTI1cXVNOFVqUVRwTkFBSFlMTG5NWmpzV25BbFFlMTZucmRTVGtneEwyUWZOYld3Q3h3?oc=5",
-   "utc": "2026-12-05T13:26:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
   },
   {
    "title": "🇶🇦🇮🇷 Qatar's Energy Minister confirms massive Hormuz disruption: \"We've lost billions and billions of dollars because of the closure of the Strait of Hormuz. It's a loss all the way through. It's billions and billions of dollars that we've lost, whether it's opportunity l",
@@ -203,7 +203,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.8,
+   "score": 7.7,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 90,
-  "baseline": 0.8,
-  "samples": 21,
+  "count": 0,
+  "global": 63,
+  "baseline": 0.9,
+  "samples": 20,
   "hist": [
-   [
-    "2026-10-27T00:07:42Z",
-    1
-   ],
    [
     "2026-10-27T00:31:50Z",
     2
@@ -895,6 +891,10 @@
    [
     "2026-12-05T23:53:37Z",
     1
+   ],
+   [
+    "2026-12-06T02:24:46Z",
+    0
    ]
   ],
   "box": [

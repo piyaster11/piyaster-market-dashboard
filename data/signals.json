@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:39:41Z",
+ "updated": "2026-12-06T23:55:42Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   35,
+   36,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -110,12 +110,12 @@
   {
    "title": "FPL Gameweek 14: Sunday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOVWJrUGQ4UFoxVHI2NnlUYXpsckVOWUZoWmd4VWprOTJRSEJtdkwwMGQxdjNudjIyQUtjX0UzY2Jha3M4M1l5LWJVVHdnUDJMa2lkRGNSNnM5eXZ1NXlaRTB2N2w0eHcybTBYWHhXUzM2MnhEajRVcjRkalR3dUplVGRfcFhKOWltbFZMbXREWmRLLVFjQ0lBSFpXa2xoenFYdlh0MVdsT1pJR3FD?oc=5",
-   "utc": "2026-12-06T19:12:45Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPWk5OUzNDZGU2d3gwbWJXZmg1aWNSd3VyOU14RWlqNndOeGEzUGxQMzFUcHF1UmdkdWNkTWxSb28wSlQybUI1aHkwOUNxTlBRQjQ1ZEx0T0lQdWhpWmU2b1h1TFVVVlYtdmowZUltTXIzaHBTLVRMbHlZYXFzMl9uNWo1YVAyeXBJQmNDUV9Mckp1SkhRRVNnbk9QcnZhbGFLdGRUTFZDczgtdHVGdE04V1k5dHlNaVI2?oc=5",
+   "utc": "2026-12-06T23:13:59Z",
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -126,7 +126,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Araghchi Doha Forum: Iran offers 1 path to reopen Hormuz",
+   "source": "DNE Africa",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE45MDNrS19lN01sWTBhdkxDZXdtUnNjelR3U0dZT0ZQSkRhRVUzQkxXLW1nSTNzS3AtZDJNNk40Qnk4dEc2akFKREMxQzJCMHpidm9fY0xleF9WbldQVlJrVDdNblkyX3dEQUk1X2JR?oc=5",
+   "utc": "2026-12-06T14:48:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -137,30 +148,30 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
-   "title": "SpiceJet records ₹1,842 crore loss in financial year 2026: Flights suspended from 5 to 10 December; auditor...",
-   "source": "Bhaskar English",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNcjN3bVJWTEJGbUxGT1hBUFdxcEszSkVQZTVYcFFqTlowa1FZWS1mLUhKNEF6RkdsSjUxZU4wZmN6NmVZd0loVWJyZkJWeEtTcEg3Rkgtd0V6WTdiSDlsTXJwTm9OekQ2RUZBeWZnNExteDc0SWNfMXcwVnJpNW5tMmJ3TlZpZENiSExPQ3ZtT3VqaXlyNHV1SjZ2enJ1Q3U5dnN1SmN0dXMwdDdpZEVLZFVzdW1aVFBQdzIxUzdXTdIBxAFBVV95cUxPekszQ244Wm1GMGptUnhobTJqbER0bkVrd1QyMEc5YnBMd0hQU0VCZFVKLVlneDJjWk9wbUVGbkExY2lXbFc0Zm1fSS1ISDRaQW4wVHJ0VWFUcnU5a09qRzBVR1dNbEN1MlFUS1NydFNPSnpOUUhJbVZ0d1F0cy1qYnUtNGRaMzZKUzBWRUFWUHlXUnhDUWJSVU5IVUQ0TWwwZV96TFFMcWUzM3FTNUdkYU9oMm4yYmVXLUs1VlZPcy1WVHY0?oc=5",
-   "utc": "2026-12-06T11:06:14Z",
+   "title": "UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2k4RHBPd0V4OEFXVEw5T2hxMy1UaDZOU1dfcXluNnM0NzY4RlZjSzhNekFzWUNCUFJYY0pBT0FWOXBtQzZ3VXRBYjdEeXlRMm1Na0hyRkZQUnNZdTNRYTdxMWItS0h6ZnB3Ny1sTFhGQWRCd0xvSktGcGp1NHJZTzV4czZxZkprQnVWMHRmcmxqM3hIMENydDd5R1ViLS0ySGM1c2tkMVI?oc=5",
+   "utc": "2026-12-06T13:19:00Z",
    "tags": [
-    "AIRSPACE"
+    "HORMUZ"
    ],
    "score": 4.6,
-   "airspace": true
+   "airspace": false
   },
   {
-   "title": "Saudi-Led coalition attacks kill civilians in Yemen, Dammam Airport flights suspended",
-   "source": "www.taghribnews.com",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZzNCT292d1dXSkJxR1VlVndtR1g5N1I1UWZNTG5rU1F6dGZtZVhOZm5COWZ2dVd0NGhQazNaSHhLd0tIMW9ib1NQLTctVkU3UmZ2dTBGVnJBUE1EeEZ5LU5oSF92aVNrUVJrbllUc3pBS2FSbHc4LXROTnN5V3h4eVZkcGJVZ0RZV2V5MVVYeEJ1M1ktaFl4aUM4eDJmWDhqcUF5enJLa3IxUnhES3JzZ29HWHh0RlVmRk5PT1BBY1JUYlFmbVN3?oc=5",
-   "utc": "2026-12-06T09:14:03Z",
+   "title": "Oil Prices Up Over 3% Over Concerns About Prolonged Hormuz Disruption",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWU1mb2RuUzdVRV81T2J1UnFkcUNwVlpVT1Y2YzJma2RueGZxbHowQmJJSWg2a2ItWC1IUUpxUEMzNW5xS0RiWlZGMklDVUotczE2RmFrUUZIRE1PMDRuTVI5eHlRRkZNQlY3TFM3cXYzM3FleGk5cW1ZbF9NbHFEbmlfTEt6R0lmOU5hYmlscGpzYW9oUkRIT290MjVidzc1?oc=5",
+   "utc": "2026-12-06T13:13:07Z",
    "tags": [
-    "AIRSPACE"
+    "HORMUZ"
    ],
-   "score": 4.5,
-   "airspace": true
+   "score": 4.6,
+   "airspace": false
   },
   {
    "title": "Iran: Five oil tankers explode, catch fire east of the Strait of Hormuz",
@@ -170,18 +181,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "UAE owns one of the world’s biggest fleets as Hormuz closure redraws global shipping",
-   "source": "Khaleej Times",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPZU9NWlk2aXp0WWVzSDBEeC1iVzBxUXR6cFpOVGFEeHlPVWZOand5aXM1eWNRUUtZWnREcnlCN0RoM1Rma0hNMEhlcmpkQUQ1azBoOHpQdlZtb1RNSnY2a2lrc25GeUdmNmJzX1JoeTNRTDhkYWZmQk5FbElnbS1Na28yWFJiQjlEeWFSMncyMkNaN29waHVMQ3pKa3p6VGtyTFI5SFgwREc3dEtpZ01LQTk2MS1DdDZsQTdTcVlR0gHGAUFVX3lxTE5XOWYtNVNYQnU1YzlQenlkTVAwMXRGNF9aU01rcHdvQW9jWUNVbkNWYUR2MkVHT211OTZNQjRZT1BfbU04VmZfUGxFeEVVY2hoS2tvLWhZZ0piWjhlQjl3MjdXSXhMQjRtc0Y5OTZFRnFCTjE4SVNlS3pwN3VMeWpJZnQyVWdxWWI1S3lIMWxSa3FRN0VVM1o3Q3B3UHJFQ3RoQzVBeGRRN0FXeUZid3JXRGNhZ3p1bDdXQlpwczJFUXVuck1LUQ?oc=5",
-   "utc": "2026-12-06T05:48:36Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -192,7 +192,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -203,7 +203,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.8,
+   "score": 7.7,
    "airspace": false
   },
   {
@@ -214,20 +214,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": true
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 131,
+  "count": 0,
+  "global": 105,
   "baseline": 0.8,
   "samples": 20,
   "hist": [
-   [
-    "2026-10-27T13:18:54Z",
-    0
-   ],
    [
     "2026-10-27T19:28:01Z",
     1
@@ -895,6 +891,10 @@
    [
     "2026-12-06T20:39:41Z",
     1
+   ],
+   [
+    "2026-12-06T23:55:42Z",
+    0
    ]
   ],
   "box": [

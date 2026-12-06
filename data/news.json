@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T20:39:15Z",
+ "updated": "2026-12-06T23:55:14Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (12)"
+  "Nikkei Asia": "ok (14)"
  },
  "items": [
   {
-   "title": "Jensen Huang’s congressional testimony deepens the Nvidia quandary. This is my plan for the stock",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/06/jim-cramer-jensen-huang-trump.html",
-   "utc": "2026-12-06T20:36:32Z",
-   "tag": "AI",
+   "title": "US stocks step toward era of endless trade",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNSjNrUmhFM3BNZmhxLU51THZNZl9DckdMbzB0YUF0QlN6N0F2WklrRU56Y2I4RUc5cFhRRzNMQlVaQU1lZmczNDd1UEk2LXUwS0ZQeVdJZFNHeFZhNzBXTEo0OHQ0b2x2SkxncGJBNDQybTg4UUZyTS1Ta3NIWEFPZDB0RGk5SmlNMTBncQ?oc=5",
+   "utc": "2026-12-06T23:48:17Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
-   "utc": "2026-12-06T20:23:06Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "AI must not be a race: China and the US should pump the brakes together",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNUXNBQlBzMjRRSi1pN1QzUmh6QnBJQzNyeTcwR0ItRjFBbUF5RlJ0OEFidkJneDVLN0R5eUhEaWlOZUpVWkJEWXVpYWFKWFc3bWdDQ29CUHhKblo1eVJLcUN2ZVVSWDRHY3hnM0xIR2JUSjNoMUJhZjJFSDJUU202aTUtQkc4YWhYeDB3TmZUUzZ5RklKVFdXWkZ5MUZQejc5akJQMQ?oc=5",
-   "utc": "2026-12-06T20:05:00Z",
+   "title": "Monex Group CEO on Opportunities in Crypto, AI",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-06/monex-group-ceo-on-opportunities-in-crypto-ai-video",
+   "utc": "2026-12-06T23:41:11Z",
    "tag": "BTC",
    "breaking": true
   },
   {
-   "title": "Australia Set to Pause World’s Most Aggressive Rate-Hiking Cycle",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/australia-set-to-pause-world-s-most-aggressive-rate-hiking-cycle",
-   "utc": "2026-12-06T20:00:00Z",
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "utc": "2026-12-06T23:30:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Europe Faces Its Toughest Winter Energy Test Since 2022",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Europe-Faces-Its-Toughest-Winter-Energy-Test-Since-2022.html",
-   "utc": "2026-12-06T20:00:00Z",
+   "title": "‘We live on a pension and Social Security’: My wife and I are financially secure, but we’re afraid to touch our nest egg. What’s wrong with us?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-have-4-000-a-month-in-interest-we-dont-even-touch-im-66-and-financially-secure-why-is-it-so-hard-to-spend-money-af7e04f1?mod=mw_rss_topstories",
+   "utc": "2026-12-06T23:15:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Slovenians Vote Against Plan to Ease Tax Burden on Richest",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-06/slovenians-reject-plan-to-ease-tax-burden-on-richest-citizens",
-   "utc": "2026-12-06T19:26:14Z",
+   "title": "Gambia's Barrow holds off six challengers to win third term as president",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNTUMyOHBLaFFZZTZwbUFNTVFVc3lRd284RV8yVDVONEZjRFk5YzN1MmlwYXlZZG52THMySnV4dENBcGZsbXlaODdpWC1HVXk1d3dhck5VLVo2TS1tRmVFaGhFbGMtbWVaTEJwYnBEVnZDMHQzU2pKUDRIdWhMQVRPdnVhMkVLLW5kV0NWdG5TTEFTRktydHlCVl9LeldDbWpaRFhVcGprTlg1Z2VVXzBmY2ViOTk?oc=5",
+   "utc": "2026-12-06T23:10:09Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
+  },
+  {
+   "title": "EV Tax Hike in Thailand Spurs Rush to Buy Before Prices Rise",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/ev-tax-hike-in-thailand-spurs-rush-to-buy-before-prices-rise",
+   "utc": "2026-12-06T23:07:48Z",
+   "tag": "THAI",
+   "breaking": true
+  },
+  {
+   "title": "COMMENTARY: Asian equities are priced for disaster",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPbk9QSzRuUS10c0dhUVVaS00xWWxjWWdMd0VDX2t0ZTVIVzZmU1pzZ3JVR2VaQlNQU0VSQ0FtUGdQbTZDeG5ZVUg2UHdZMmRQWEJMa3FpUkhkQ0dOSWJBTUVPb01zRGcwSzcxX2lyem9vVHM2eGt3NkNhMldNNTI4dHhfNXFTV2c0ZmtsM21kNHNLZ3BmbWI1cm9rdlZOWDBOZTBKd2lOaUNoTEFTZ19uWk9ya2tiT2lTX2hyTk94dzlRdw?oc=5",
+   "utc": "2026-12-06T23:03:54Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 7",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/latest-oil-market-news-and-analysis-for-dec-7",
+   "utc": "2026-12-06T23:03:02Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Lack of clarity on data centre rules risks an exodus",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3367785/lack-of-clarity-on-data-centre-rules-risks-an-exodus",
+   "utc": "2026-12-06T23:03:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Hedge Funds Turn Bearish on Aussie for First Time Since 2025",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/hedge-funds-turn-bearish-on-aussie-for-first-time-since-2025",
+   "utc": "2026-12-06T23:02:29Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Wall Street’s New Trading Day Begins Monday Morning in Asia",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/wall-street-s-new-trading-day-begins-monday-morning-in-asia",
+   "utc": "2026-12-06T23:00:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Offshore Yuan Traders Boost Hedges as Rally Faces Reversal Risk",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/offshore-yuan-traders-boost-hedges-as-rally-faces-reversal-risk",
+   "utc": "2026-12-06T23:00:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "I have a $700,000 investment account. My adviser wants me to sell my mutual funds and start tax-loss harvesting. Is that wise?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-have-a-700-000-investment-account-my-adviser-wants-me-to-sell-my-mutual-funds-and-start-tax-loss-harvesting-is-that-wise-16ee8191?mod=mw_rss_topstories",
+   "utc": "2026-12-06T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
    "title": "Israel's Eisenkot announces new government, set to unseat Netanyahu",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQVzNtZ3AteEFjWHJkMERQX2ZVbHR3UHlYNTFVSU1yUlQ0dHM1RHNjZzdQYVE3TGg4V2dQQ3VuZmFUNzJzTVFCQzc3SUVrbmdPR200RG5FVk1XUEZlOGdrazNtMHBzdWZPSzk2Y0dPWXJMdEtDZ3hMcnRyc3VGOW5ycnI0UGZvVHlWYlR2ZnA5d1ZuUUM5MHAyVDNnaHU1RlBfbVJRdVlpTzBzdTZwd29fVEtIV2pSb3M?oc=5",
-   "utc": "2026-12-06T19:23:02Z",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOc1ZMWVhENGRqTlRLM0VlY29PUnRDUmw1YlRlTFVCZlpJbVhCYXhxSUNQWEloRGJiT2NHUEh2MzdDSmh4UnNaNDMxM0J6Y3FqdmpsV2EwMW4xRDhVMC05ZDJsemxZREZjNTdvWE13N3Z5WG93bnRnNmI0VnBDRDMzUlFHcmNiUmpOb2R6X3ZwNmtjd1dDLVBQT0pyQmtucmho?oc=5",
+   "utc": "2026-12-06T22:54:00Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "US-registered government plane leaves Moscow after brief stop, flight data show",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOOE1fdF84bDZXUXNwMnVTZURVaTl5Z3RXeVliN1JHbTBqSS1ocEFmNGxCUXBpdWhrbEdkb01GOWVHZDBCbnFsYkQwa2drSEp5UXpqRGtFal9Oai14azFWSzVIUkl0em12ekxHS0V0RFhMdTl0OGFoZ1hQOFVLLWNmX24yTXBGbWcxb0RKUXcxbElpZmNlMnNHaWJ4RVE5cVFIQTVSTS1feFY4Wi1fZVBZbUVpQl9HaGh3WlhlQm9OMlpkSjBULXN4U2lPSmoxdzVMT1dydlJSZ0tJZw?oc=5",
-   "utc": "2026-12-06T19:17:22Z",
-   "tag": "MARKETS",
+   "title": "NSA is weighing restrictions on AI-powered cryptography work",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/06/nsa-ai-restrictions-cryptography.html",
+   "utc": "2026-12-06T22:50:16Z",
+   "tag": "BTC",
+   "breaking": false
+  },
+  {
+   "title": "Ingenia Shares Sink as Warburg Pincus Drops Takeover Plan",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/warburg-pincus-drops-out-of-ingenia-takeover-as-avid-bid-remains",
+   "utc": "2026-12-06T22:46:08Z",
+   "tag": "STOCKS",
    "breaking": false
   },
   {
    "title": "Jensen Huang’s Senate performance was revealing — but not because of his answers",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/jensen-huangs-senate-performance-was-revealing-but-not-because-of-his-answers-f7c74bd3?mod=mw_rss_topstories",
-   "utc": "2026-12-06T19:15:00Z",
+   "utc": "2026-12-06T22:46:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "China's trend inflation turns negative, IMF research shows",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOc2hGbTh3UFAzT25ndy15bW15eXJKSFIyOU95bmxuVVBFS3BMY1VQVnJmaERGUHBDT2loSHVtWG0zdC1uNXprd2lUcDNsR2J3WWhyZUpKNWhiWEEtRzNqU2o0MlRMb1g3TnEyYjd3amVSdnBCUmsxNGJYUnVmaUhwbEROVEhaRGtEdThleHlfMUxUeDg?oc=5",
-   "utc": "2026-12-06T18:58:00Z",
-   "tag": "CHINA",
+   "title": "US Stock Futures Edge Higher, Bitcoin Fluctuates: Markets Wrap",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-06/asia-stocks-may-track-us-peers-lower-on-ai-worries-markets-wrap",
+   "utc": "2026-12-06T22:12:43Z",
+   "tag": "BTC",
    "breaking": false
   },
   {
-   "title": "Moderate drinkers live longer, a new study shows. But it might have more to do with wealth than wine.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/moderate-drinkers-live-longer-a-new-study-shows-but-it-might-have-more-to-do-with-wealth-than-wine-6a13dd58?mod=mw_rss_topstories",
-   "utc": "2026-12-06T18:41:00Z",
+   "title": "Asia Turns to Coal as Europe Is Forced to Buy Expensive LNG",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Natural-Gas/Asia-Turns-to-Coal-as-Europe-Is-Forced-to-Buy-Expensive-LNG.html",
+   "utc": "2026-12-06T22:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "The U.S. proposed the first definition of ultraprocessed foods. And it puts most whole-grain breads in the same category as soda.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-u-s-proposed-a-definition-of-ultraprocessed-foods-and-it-puts-most-whole-grain-breads-in-the-same-category-as-soda-473873de?mod=mw_rss_topstories",
-   "utc": "2026-12-06T18:39:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Huge car bomb was used in Pakistan gold mine attack, regional minister says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPdFlrRlRZZ0lXNWVldzNSR3JuOFZESWpCcnp4OHBReGpnQjlXYW1HcmU5VTlfRDg5aDdXYzFjSG0ybktZN1gwaUdXRjRmOEdUUmVqUUxoTmliT3gybS1YVlc5ckpqLUxRRmtEQlV0LWdUc25uc25EY0xnV21JM25CV2ZHVERTVm1oczNOdWJrSGUyNGVFMmEwRHdLU0tqeEF4cl9yNlZidWZxWXRFRmNjSWVIUFBGeF9ISlFHenRibk1GUHpM?oc=5",
-   "utc": "2026-12-06T18:35:20Z",
-   "tag": "GOLD",
-   "breaking": false
-  },
-  {
-   "title": "My wealthy brother and I split a $6,000 bill for our parents’ Christmas flights and hotel 50/50. Is that fair?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-wealthy-brother-and-i-split-a-6-000-bill-to-host-our-parents-for-christmas-50-50-is-that-fair-6064feca?mod=mw_rss_topstories",
-   "utc": "2026-12-06T18:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US Senate Democratic leader Chuck Schumer to retire in 2028",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNWVZUMmlqNlFOcVJFcUVZS3RKQmdCSFJuaVNib3pkc0hOMVZFVkxHT3F0VWZmZ2JlVGdJdEc0cHNGbXlIdklDcWJDVjJrdVRmaHdDTVdiNV9IdzJlZHA3VVp5UEVlV3kxLTRJcWhtYUgzNW9NNkd5TmZhR3lBUkJnTUJMd1l1T0Nha3JDZ3FtOC1Falk5?oc=5",
-   "utc": "2026-12-06T18:28:57Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Verstappen passes Piastri on penultimate lap to seal Abu Dhabi thriller",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNelc1ZEg1LUtyTU5oWkhTVkZmaEVMcnVFSkNOa3l1UnE0cnRNSEhRRVJNY213SW1lelh0MlA5LTNPMlpmc2d0YlJHdjB1VFQtc2ptS19BT0R0V29TbGtIZEF1dnhXc3V2RFdmUVhFT0xkRlNmOWxfT3BKcUNfUThHOHBQRFNmZldHUHR2MUViMjFDNUs1SlV4UGFSMjV6djZ3Sm50Wnp3NG1JS0E?oc=5",
-   "utc": "2026-12-06T18:26:02Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Authentic Brands lines up banks for New York IPO, Sky News reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVUhfblpfZF8tSVVaYjBlNzgtNndKN3ctakNGRTJ6VkxmUGFHMW1XMGMzTDZ6TzRScFlNV2hsd1M5UXhzMVBjODg2Umc0NUN4U0RidUFONEI0WWZtMW0xNFlDTXJ4VnpKek0wVlBTMDl6dVg4RkFOV1RxV0NrejlhdWVqa2dPa2F5ZHo0WEJURmFfSktPTFNwNlFIci1lTTJNWDJ0V29uQVVFZTFTeE5VWTdXcWtXUlpq?oc=5",
-   "utc": "2026-12-06T18:14:55Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Commission says Man City officials misled inquiry into club finances",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPQ3lhbGRZZmphRVlfSEd5djQ4OWFMQnhwWTJqYkJ1UVBQdEhtZ0RILUdGLXRMU2FIMDFsUzlEV0Y4dEROaUFWMDRMV2NlTlEtMVBfWGEzTU1LUE5raXQ4bzNLRmdtOUo0NVk2VlFLUEpYSlVmNGdUU0x2bkJ0VHA4bzA2NjYzeTlQalZ5dWhWRlRoQlJPZzdmemhqZ1cyWXRWTjNtTG9lU09SWmduMlQ5UzBKSENkWXJkbFhR?oc=5",
-   "utc": "2026-12-06T18:12:29Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Meloni and Le Pen meet to mend ties as Europe's right seeks gains",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYW1XMVAzbVB3UHNLeE53cTF0WlRCWXExb1VHMWdWb3hQYlZqRFdkTE1ZSnZTN0VJcVVlSzlHV1dDS3BNNVNxWXRtNndmVGJjOFg1SlZDQWhIbnNpTzhYYmRRSnNpTTFNYm51cVRpUTdDU2ZiYl94WEN3cW5NLUNKU1BvU0NxWHZ5OThWVDJQVkpYbkJiTXBMSnlDZ3huM0JtSXRibXJJQnE?oc=5",
-   "utc": "2026-12-06T18:08:25Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
-   "utc": "2026-12-06T18:00:00Z",
+   "title": "I’ve studied over 200 kids—these 6 parenting habits add to school stress: 'Good intentions can turn into pressure'",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/make-it/2026/12/06/parents-school-stress-reem-raouda.html",
+   "utc": "2026-12-06T21:51:06Z",
    "tag": "MARKETS",
    "breaking": false
   }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:49:55Z",
+ "updated": "2026-12-08T03:36:13Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (36)"
+  "Nikkei Asia": "ok (41)"
  },
  "items": [
   {
-   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "utc": "2026-12-07T23:49:47Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Uncle Nearest whiskey founders charged in $250 million fraud",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/uncle-nearest-whiskey-fraud-fawn-weaver.html",
-   "utc": "2026-12-07T23:43:32Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Australia Sues China-Linked Rare Earth Firm Investors",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/australia-sues-china-linked-rare-earth-firm-investors",
-   "utc": "2026-12-07T23:35:22Z",
+   "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
+   "utc": "2026-12-08T03:33:40Z",
    "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "Gold Steadies as Focus Turns to Federal Reserve’s Rate-Hike Path",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/gold-steadies-as-focus-turns-to-federal-reserve-s-rate-hike-path",
-   "utc": "2026-12-07T23:30:12Z",
-   "tag": "FED",
+   "title": "Australia charges man over alleged China foreign interference",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
+   "utc": "2026-12-08T03:23:27Z",
+   "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "utc": "2026-12-07T23:15:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia lawyer says Megaspeed raised no 'red flags' during customer review",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOOWdaZS1hdlZUWUNLdG1lTnpJbXUxV1FXWXJ6YTNLQUNYWHoyY2lEa1JpalFzSGQyLUVTY0s0WnA1ZHhMTXQ0U3hKQUtJZ2N3WGYzUTZKVF9jT2FKV21jREpzRHZvN0x4STFxc2k4OHR2bXF5czZ5RE1QbUtoaXA0NTk3LU5FTV9IR09YeG9vM1JldTVfbTZqSlAzRm9qV1FJMERJZDVhT3laeC1uaXdqdDNiM2d2bUVPbDVZ?oc=5",
-   "utc": "2026-12-07T23:11:50Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "US activist fund ValueAct responds to sake brewer on board member dispute",
+   "title": "China nears record trade surplus as exports power through headwinds",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQeklUYXplRGdzSzNlVDRPc2NITFQ1R3poa3gyemJ4bG41a3BwdkxkNjY0VWItZDFrRnE4QnFzN2dmVWJUWEpfUWQtaUYzOE9zeTZtcGNCWEp4OXZxZ0JkRVVBRk1Dbm1ORzlGdzk4akVEWGZIMUJCaXRjcW8wTlN0VVl4ajI2S3k3b29QZ09TRGFwY25tTnd0LUV1R2VfZFJfM0ZXNFV5c1ZUVUxCMTZXRDJDQmZWTmpHVjRSLQ?oc=5",
-   "utc": "2026-12-07T23:11:00Z",
-   "tag": "MARKETS",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXJWZHJ4UW9aNTNVanJOS05qVW8zSTdCVzN4OHE0MHY2cnpTa3VvWVBETHFvVEx5djE5bzZxSVBzcGVYX3h5S3BpbVVuNGxWZGFsd244c1VHZkdOM2ZXQ2J3MnRTdlRzdHpxeG5JSElraGIwSXpvLVptNjhLX0w5bWdDT1RrVjVoQlJTWVFON1Z0d3poY1NHczg1MFRHcC1zRGhuZGdiY1U?oc=5",
+   "utc": "2026-12-08T02:55:00Z",
+   "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "TikTok's $300 million settlement reportedly used for Trump's DC makeover, NYT says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/tiktok-settlement-trump-dc-makeover.html",
-   "utc": "2026-12-07T23:10:17Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Thammasat University Hospital lifts bed capacity",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3368324/thammasat-university-hospital-lifts-bed-capacity",
-   "utc": "2026-12-07T23:10:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Major 401(k) provider faces multiday outage: How to protect your retirement savings from cyber threats",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/principal-outage-401k-cybersecurity.html",
-   "utc": "2026-12-07T23:07:17Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "How 23/5 stock trading is going as Nasdaq and NYSE Arca launch overnight hours",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-23-5-stock-trading-is-going-as-nasdaq-and-nyse-arca-launch-overnight-hours-d10ad8aa?mod=mw_rss_topstories",
-   "utc": "2026-12-07T23:06:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Coke bristles at stricter food health rules",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3368394/coke-bristles-at-stricter-food-health-rules",
-   "utc": "2026-12-07T23:05:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 8",
+   "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/latest-oil-market-news-and-analysis-for-dec-8",
-   "utc": "2026-12-07T23:03:28Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
+   "utc": "2026-12-08T02:52:08Z",
    "tag": "OIL",
    "breaking": true
   },
   {
-   "title": "Ecuador Traces Drugs to Containers of President's Family's Company",
+   "title": "Albemarle Takes $2.6 Billion Hit After Australia Plant Shutdown",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-07/ecuador-finds-drugs-in-containers-owned-by-president-s-family-company",
-   "utc": "2026-12-07T23:01:05Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/albemarle-takes-2-6-billion-hit-after-australia-plant-shutdown",
+   "utc": "2026-12-08T02:42:34Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
+   "utc": "2026-12-08T02:40:54Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Spotlight",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jM3FjbU1NSG5MUmtGVnJDbFBVbGpZTjZqejFhSlppR1pobzQxQ1dpTEZRU3hHWmlFRXZQd3JqamxVZFRFUVRkNQ?oc=5",
+   "utc": "2026-12-08T02:38:10Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "China Uses AI Weather Forecasts to Cut Data Center Power Costs",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/China-Uses-AI-Weather-Forecasts-to-Cut-Data-Center-Power-Costs.html",
-   "utc": "2026-12-07T23:00:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Council forecasts 2027 exports of up to $440bn",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3368319/council-forecasts-2027-exports-of-up-to-440bn",
-   "utc": "2026-12-07T22:57:00Z",
+   "title": "Japan's robots don't need to dance",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekdQblduNTZNaVY0bDdMUkFJX3ZYQVo0Ujk0NGhyVDdXZDRtb3B3MWxTblg0YjJXZUpGU20tdU1SWHlzWWNVY09RTlZGSDhIa19NVEgwXzN0b3QycGtnUjMwUzNUQlN4QVZhbE9XdHhWNFAtUDI2emgyeXJPa0VNZUJTTklhbXNKdk9Eb2l2YTZXZ0pTZ0dMOVAzeFVTdw?oc=5",
+   "utc": "2026-12-08T02:35:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Nvidia lawyer Tim Teter contradicted Jensen Huang on Megaspeed sales block: Transcript",
+   "title": "U.S. State Department payment system hacked, shut down: NBC",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/nvidia-tim-teter-congress-jensen-huang.html",
-   "utc": "2026-12-07T22:55:00Z",
-   "tag": "AI",
-   "breaking": true
+   "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
+   "utc": "2026-12-08T02:33:29Z",
+   "tag": "STOCKS",
+   "breaking": false
   },
   {
-   "title": "Big Take: How Bad Was the Jobs Report, Really?",
+   "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-07/big-take-how-bad-was-the-jobs-report-really-video",
-   "utc": "2026-12-07T22:47:33Z",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
+   "utc": "2026-12-08T02:31:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
+   "utc": "2026-12-08T02:16:27Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Trentmann: 23-Hour Trading May Expand Access, but CFOs Expect Most Trading to Stay in Core Hours",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-07/trentmann-cfos-expect-trading-to-stay-in-core-hours-video",
-   "utc": "2026-12-07T22:46:26Z",
-   "tag": "MARKETS",
+   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
+   "utc": "2026-12-08T02:14:58Z",
+   "tag": "BTC",
    "breaking": false
   },
   {
-   "title": "Stocks fall with Tesla, Nvidia; US yields and dollar ease ahead of Fed",
+   "title": "Gold holds steady as markets await Fed decision",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQRjl1dU1ObkZRWVdHZ1VuZkNpU3NJeW5JS1BtSU95X3lXS01yXzY0MHBNWGZWbzItZTYwYUZBNzY2ZHMxUlMtWm5yUGUwMTduMjFkVWhCd2Y2QmhpaThLNG9hUVRXQ3ZyZnE4WGNPQUw4bko2eGFrdl8xeG14REJkdExaOA?oc=5",
-   "utc": "2026-12-07T22:39:54Z",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
+   "utc": "2026-12-08T02:12:46Z",
    "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
+   "utc": "2026-12-08T02:08:51Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
+   "utc": "2026-12-08T02:03:44Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
+   "utc": "2026-12-08T02:01:09Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
+   "utc": "2026-12-08T01:54:55Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "New York teen charged with murder in Chinese chef's beating death",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVVpbzZfZ1EwRTIwVFFrT3RlNVMzSDhHTnNUQ3J4Q1lhcFBhelYwT0VmQ1ZwazRISzE2NEZoNW1ZRzBnN3pjUXpsLUlFejZieXRHMmdNbFlMazBZZlp2SDBYWmZCZ3NmU3I5RnliTzRsUnlKMEk0N3I3bWZrRENxbzVSMlFXN0RNalRwRjhiQVhIcDE0aFJGQ0VyM2h1WVNNWWR5bWUtMWVQZHVqSGg5X0J3dw?oc=5",
+   "utc": "2026-12-08T01:52:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
+   "utc": "2026-12-08T01:46:07Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xkcllLMnExV2hZeVVtMEY0S1JFcXJTRDZPd1QzaTNQb0szQWZ4V25jb082UUdvNnFXSkhwa1ZlVUZRellvS2h2WlNyRnBoYlhPZnN0SmdzeXVCMElDOVFHOGJBNGdqemZoejlUOXF2bTR3REJZQ0NENFY4SHNwbGdDaHRCQVJuTktWZDlQaTZXNnROQmlraTRPYU5lbVk4bUNTQzlfQ1h6T3hKYTNNYmM2Rm9YM2ZQc2tIVkxzd2VfUmlOS3dHRzQzcWtzRTcwMVdBX1NB?oc=5",
+   "utc": "2026-12-08T01:36:00Z",
+   "tag": "AI",
    "breaking": false
   }
  ]

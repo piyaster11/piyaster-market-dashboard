@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07T23:50:19Z",
+ "updated": "2026-12-08T03:36:36Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   34,
+   36,
    35,
    35,
    "1.5 pts per headline"
@@ -63,6 +63,50 @@
  ],
  "headlines": [
   {
+   "title": "International commerce head urges Japan action on Hormuz to avert food crisis",
+   "source": "The Japan Times",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNLThXbFV2bC1KbVBQUV9nYy1HdXpxSWN6UUV6ZFFrNEdPaFd1SS1yYkQxY1g2NTBtcGtTOFV6REpBSmw0SWM3T0NOSDNXbHRwZnNIMUNqSE5TczhaX3BQSEV4X2lIR0R0VzhfdVhucm1JbFRCVHRtdjFzNVFyRkphU25uR19KdlZKRDczUnBvSHJ2UXM?oc=5",
+   "utc": "2026-12-08T03:06:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Navy Reports 14 Suicide Deaths Across Carrier Strike Groups",
+   "source": "SuaraGarut.ID",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE55bTQxTk13bTdPSlFETHA0Vl9vMXFrU2p2QW1XZHY0YUwzbmtWTzRkVERHUWtTT01BWGN3b1dZQTFWdGhIQkhqZWctd0hPSU9CR25reVU3bGFZaUlfcXNhUFRCUHdxRy1OaUtN?oc=5",
+   "utc": "2026-12-08T01:56:31Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Navy Reports 14 Suicides Across Carrier Strike Groups Since Iran War",
+   "source": "Demokratis.co.id",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE03aV9NVDV1Z0RYeUo1TWNzckk2eFZXUWZkVHVpai0wMXB4WnFDaXpiWXJhMFBOelBXODRhSTFLMnJtVzVGbVFLMmZnSXgzY0l4cUpybWZoaTBHQjlWc2wyYmdfZHNSU0RMV3VPM09SWVo?oc=5",
+   "utc": "2026-12-08T01:54:30Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "US Navy discloses 14 suicide deaths and 124 suicide attempts across carrier strike groups since start of Iran war | Hindustan Times",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQWlpOWVhCYTNDc3pBWnVaUXZRcy01dERwYVhlMVhPXzZhZ1V2SE8waGFlbEZkX21CZ0NUdXBJRnAtenpnZUVfLVFkaTRkTHBaR0UzX2xvYmlJZUtqZHU5eUlHTGZjZC0ySE1nOXNqclZXY1dLVU4zVEdPZm5GRlJhYU5NQmt5emNqemVtcmJneWJHSzdoQ2VrRlI1OGlPcFJfZ01RdmI0M2ExV3ZrYWJQM0lrUnRRMXUyT0xiWmdrTVZrbkxQaDhFd1gxTjJmLXJJOFZnUGo0MzFILWgxQ3lqUmZIZkNhLVNpZERVWXZtT2ZQUWIzcjBhMG8xZlFnWU8xaHQ4bzhmdUFoYmhmVUZsM3VR0gGXAkFVX3lxTE9SeDI2OUVUeERzQVZBV0t2OGNoSm56OVB1cF95UWJrRGpod3JkVVQ5UTdJQm1XV2E5a0tCRTBnbmpyNHBXc1liREdhOXBIQ3RvcWRQT2pIdjNER0JkLWg1TEZTZWo3VDI3WHRGYWU3aEk1YmRBaGN1Y3VsZ1hGOGRLYkl5MUZvSGh2aGhUZHRyMjFDYllodXMwQlpiLWtvbkhKRE5fOGo5bVlIN09Bazh6ZUd4cmg4U0ZmZVVmY3hSM2hwTmtKYkpoMGp4UXI0Sl9EMk1xbkkxRUtQZVlyTURtelVrc2FRTVZUZFBtNmVsX2o0TXJHMVk0eDc3Ym9NR3prUkZ3SktBTWZRWFBCaTJNYmZVQzlFbw?oc=5",
+   "utc": "2026-12-08T00:03:22Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "Fourteen sailors have died by suicide across Navy’s nine carrier strike groups since Iran war began",
    "source": "Washington Examiner",
    "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxOU0tRWVNiQ0lQNXlhdDdnTEZRZ013R3NlUWNmZlJFdEY3TmZEYkNRanVlZXZ0RlhabjR5aThBbkhRWkpvVkNNY0p3Rk8tZFFrUnRTektMYi1QM1pyTDVvUGxkTDNJNXhOUnBMLXhHTkdnTHpsMGhFaG9EcUd0dVp6TURMZm11eF9oSThSS1hnbW5GUWNabFUxY2UwYmdtSjl1djAwUlY5MkZsNGdIeXJzaVN3MXc3RThRVWV0VjZKaG9icS05X19NQ042MkJiSGhvdlhnZnBVTXpOcWFoMTJKTFlxYWtlVDIxa2c?oc=5",
@@ -70,7 +114,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 5.0,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -81,7 +125,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -92,51 +136,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Hormuz can reopen swiftly if US meets Iran's demands, Araghchi insists",
-   "source": "NewsCord",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9Fd2xhTnhFX0dzQUFjRk9VdGZpNWpVeXM4Wm1samxVV1ZVVG52TlJVME9HVDRuLWZVbTNqREtPb29ITFM5VHBYWFNfSzh3QjFPMFc2MWVSOUtvWklWTC1wOXZydkxBdEhtMUQ3WEFhdHg3ODBDaFlTZFVIYzBBVG8?oc=5",
-   "utc": "2026-12-07T20:11:11Z",
-   "tags": [
-    "HORMUZ"
-   ],
    "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Strait of Hormuz Closure Fears Push Global Oil Prices Higher, Crude Gains Around 1%",
-   "source": "Aik News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5CZHRGV0lXYWhIM2E3NTdBSlY2VjJqTmhrNTc2Q0pTYmthNjZIVUUyRE9aMzhCQW5RMk5lRWgwRnRBSldOZ3A1aXFFemhoa0FY?oc=5",
-   "utc": "2026-12-07T16:53:17Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Hormuz tanker struck: 2 incidents hit Gulf shipping",
-   "source": "DNE Africa",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QUUY2R195VmRGOFRhRHlTU0VpdGg0aVgtcS16bmZSaXl4dHJoaXZ3VXQxcHNWeWp4X3RtMHZkT2x1QjVuM3htWEtWUFZISnhkZUVveTNBLUMwZlRCRFRnTVRZTDNIZGpzNmhHZUdDSTV2eEU4aEU5NA?oc=5",
-   "utc": "2026-12-07T16:20:54Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Qatar LNG and Hormuz: energy minister says disruption cost billions, two trains out until 2029",
-   "source": "Mereja",
-   "link": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1pMEdRT3lqTDVXVFhPUk5qeUFTVkNyZDQ5OE04WXNQazVScE12TUdtUEFyWDVMeTUwY2ZRdUFmVzIwbkxQNmc?oc=5",
-   "utc": "2026-12-07T15:30:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
    "airspace": false
   },
   {
@@ -147,7 +147,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.2,
+   "score": 6.0,
    "airspace": true
   },
   {
@@ -158,7 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -169,20 +169,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.6,
+   "score": 7.4,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 204,
+  "global": 176,
   "baseline": 0.6,
   "samples": 20,
   "hist": [
-   [
-    "2026-10-28T05:51:51Z",
-    2
-   ],
    [
     "2026-10-28T13:06:41Z",
     4
@@ -849,6 +845,10 @@
    ],
    [
     "2026-12-07T23:50:19Z",
+    1
+   ],
+   [
+    "2026-12-08T03:36:36Z",
     1
    ]
   ],

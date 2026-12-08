@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T15:37:15Z",
+ "updated": "2026-12-08T23:48:08Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (34)"
+  "Nikkei Asia": "ok (33)"
  },
  "items": [
   {
-   "title": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html",
-   "utc": "2026-12-08T15:30:00Z",
-   "tag": "WAR",
+   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
+   "utc": "2026-12-08T23:41:07Z",
+   "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
-   "utc": "2026-12-08T15:27:32Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "utc": "2026-12-08T15:22:10Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says",
+   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-us-seek-to-wrap-up-trade-talks-in-days-diplomat-says",
-   "utc": "2026-12-08T15:21:19Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
-   "utc": "2026-12-08T15:18:00Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
+   "utc": "2026-12-08T23:26:45Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "We're taking more profits in one of the market's biggest winners this year",
+   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
-   "utc": "2026-12-08T15:16:54Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
-   "utc": "2026-12-08T15:16:12Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
-   "utc": "2026-12-08T15:15:01Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
-   "utc": "2026-12-08T15:12:30Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Stock market risks are still plentiful. What would lessen them",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/jpmorgan-stock-market-risks-ai-fed.html",
-   "utc": "2026-12-08T15:09:55Z",
+   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
+   "utc": "2026-12-08T23:26:02Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
-   "utc": "2026-12-08T15:07:35Z",
+   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
+   "utc": "2026-12-08T23:24:53Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Dollar Tree Evolves at 40",
+   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
+   "utc": "2026-12-08T23:19:51Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Congress scrambles to avoid government shutdown looming days away",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
+   "utc": "2026-12-08T23:16:52Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
+   "utc": "2026-12-08T23:15:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 9",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video",
-   "utc": "2026-12-08T15:04:58Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
+   "utc": "2026-12-08T23:05:14Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Japan’s Corporate Law Overhaul Risks Foreign Investor Backlash",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash",
+   "utc": "2026-12-08T23:00:05Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "This safety equipment stock is trading at a discount. But, it’s unlikely to remain this cheap, Baird says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/msa-safety-trades-at-a-discount-soon-it-wont-be-so-cheap-baird-says.html",
-   "utc": "2026-12-08T15:04:41Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "utc": "2026-12-08T15:01:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
-   "utc": "2026-12-08T15:01:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
-   "utc": "2026-12-08T15:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
-   "utc": "2026-12-08T15:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Why the Collapse of COP31 Won’t Derail the Energy Transition",
+   "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Why-the-Collapse-of-COP31-Wont-Derail-the-Energy-Transition.html",
-   "utc": "2026-12-08T15:00:00Z",
+   "link": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
+   "utc": "2026-12-08T23:00:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Why AT&T’s stock is falling in the wake of new financial projections",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
-   "utc": "2026-12-08T14:59:00Z",
-   "tag": "STOCKS",
+   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
+   "utc": "2026-12-08T22:56:25Z",
+   "tag": "AI",
    "breaking": true
   },
   {
-   "title": "GFL Environmental’s Dovigi Faces Questioning Under Oath in Secure Probe",
+   "title": "Schroders’ Boyden on Investor Demand for Alts in 401(K)S",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe",
-   "utc": "2026-12-08T14:54:18Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
+   "utc": "2026-12-08T22:49:48Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "US soldier's Maduro bets drew on public information, defense lawyer says at trial",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEJrOUd1bWlHZ29wYjlraVNBVVdJa0tZZ2lkc0NSZTNTMWJxT2lHOWNBQU94ek82WF9OeGpWc3JpWkI3UlNuVGpnZ2FhYXlsazVxaVBaSms4Vl9kWUoxZDR1bEVsMExtcWRvMS1HUnRNX2hscEdBMXJidmk3NFdaQmtOWUtGQmJwQ29wd3lVWDZiNHprdmltYkVXbzZkQWFLcE9ZbVE3bVFrZVc0VnVEemp4LVAxZG41cUo2YjVyZTNiUVE?oc=5",
+   "utc": "2026-12-08T22:41:30Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
+   "utc": "2026-12-08T22:40:14Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
+   "utc": "2026-12-08T22:40:08Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
+   "utc": "2026-12-08T22:38:45Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
+   "utc": "2026-12-08T22:28:35Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
+   "utc": "2026-12-08T22:26:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
+   "utc": "2026-12-08T22:24:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
+   "utc": "2026-12-08T22:20:00Z",
+   "tag": "AI",
+   "breaking": false
   }
  ]
 }

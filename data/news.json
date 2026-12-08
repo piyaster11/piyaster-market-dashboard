@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T03:36:13Z",
+ "updated": "2026-12-08T15:37:15Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (41)"
+  "Nikkei Asia": "ok (34)"
  },
  "items": [
   {
-   "title": "China’s November imports grow at fastest pace in over five years, outpacing exports for second month",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/china-trade-november-export-import.html",
-   "utc": "2026-12-08T03:33:40Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Australia charges man over alleged China foreign interference",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/australian-china-foreign-interference.html",
-   "utc": "2026-12-08T03:23:27Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "China nears record trade surplus as exports power through headwinds",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaXJWZHJ4UW9aNTNVanJOS05qVW8zSTdCVzN4OHE0MHY2cnpTa3VvWVBETHFvVEx5djE5bzZxSVBzcGVYX3h5S3BpbVVuNGxWZGFsd244c1VHZkdOM2ZXQ2J3MnRTdlRzdHpxeG5JSElraGIwSXpvLVptNjhLX0w5bWdDT1RrVjVoQlJTWVFON1Z0d3poY1NHczg1MFRHcC1zRGhuZGdiY1U?oc=5",
-   "utc": "2026-12-08T02:55:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "China Rebuilds Oil Stocks as Imports Top Pre-War Levels",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/china-rebuilds-oil-stocks-as-imports-jump-above-pre-war-levels",
-   "utc": "2026-12-08T02:52:08Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Albemarle Takes $2.6 Billion Hit After Australia Plant Shutdown",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/albemarle-takes-2-6-billion-hit-after-australia-plant-shutdown",
-   "utc": "2026-12-08T02:42:34Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Qatari LNG Tanker Caught Fire in Strait of Hormuz After Attack",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/qatari-lng-tanker-caught-fire-in-strait-of-hormuz-after-attack",
-   "utc": "2026-12-08T02:40:54Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Spotlight",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jM3FjbU1NSG5MUmtGVnJDbFBVbGpZTjZqejFhSlppR1pobzQxQ1dpTEZRU3hHWmlFRXZQd3JqamxVZFRFUVRkNQ?oc=5",
-   "utc": "2026-12-08T02:38:10Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Japan's robots don't need to dance",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNekdQblduNTZNaVY0bDdMUkFJX3ZYQVo0Ujk0NGhyVDdXZDRtb3B3MWxTblg0YjJXZUpGU20tdU1SWHlzWWNVY09RTlZGSDhIa19NVEgwXzN0b3QycGtnUjMwUzNUQlN4QVZhbE9XdHhWNFAtUDI2emgyeXJPa0VNZUJTTklhbXNKdk9Eb2l2YTZXZ0pTZ0dMOVAzeFVTdw?oc=5",
-   "utc": "2026-12-08T02:35:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "U.S. State Department payment system hacked, shut down: NBC",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/state-department-cybersecurity-hack.html",
-   "utc": "2026-12-08T02:33:29Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "India Stock Rally Fuels Record Leveraged Bets by Retail Traders",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-08/india-stock-rally-fuels-record-leveraged-bets-by-retail-traders",
-   "utc": "2026-12-08T02:31:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Japan Investors Buy Most German Sovereign Bonds in 20 Months",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-investors-buy-most-german-sovereign-bonds-in-20-months",
-   "utc": "2026-12-08T02:16:27Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Binance moves $15 billion in bitcoin, early miner shifts $714 million as quantum fears grow",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/binance-bitcoin-quantum-fears.html",
-   "utc": "2026-12-08T02:14:58Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "Gold holds steady as markets await Fed decision",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQOXoyVDMweDgyOVNVUzNvV3dlVDRFMFBIb2w1ZEZveWw3eTdidzBrSWJubHBtQWNZZVRaOFdhTEZ6M2k0al9DZWxQUkpRd09VMF9RZWZuVDk1M004Z3QyZnlaX1lhZ1ZMMk1DMGpMOFRmRXljLXNUTWx6WlpjcVQ5RjRzbjk3U0tFbHdvX0tnbWlmMW1DRGVJ?oc=5",
-   "utc": "2026-12-08T02:12:46Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Copper Climbs After Two-Day Drop Ahead of Fed Decision on Rates",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/copper-climbs-after-two-day-drop-ahead-of-fed-decision-on-rates",
-   "utc": "2026-12-08T02:08:51Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Pentagon readies Ukraine aid halt, European troop drawdown if no budget deal in Congress, memo says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSndyRHM2VllvM1VBNGFHSHJELTNHTDBmSENlUENreUJSRHl5QTFzdXliUFFmNDFVeTJ5ZW5IY3V1WjVLNVgxZXRfU0ZUYU5yWEJFUzYyQkN0V0Z6eW01RUJGa2dUU3JlOXZxTU1ldjFYdFNyQ3pMQkxQT3RNcmUxcUFrRXc2ajZJa19vbkdBMUt4U1lyVlJaakxBMkY0MXpQd1lpRGZUM2UyWnVlUVZMUVFyOE90Z3FVb1ltRTlsVDRBdw?oc=5",
-   "utc": "2026-12-08T02:03:44Z",
+   "title": "Russia Earned $525 Million from Fuel Sales in Europe Even After 2026 Ban",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Earned-525-Million-from-Fuel-Sales-in-Europe-Even-After-2026-Ban.html",
+   "utc": "2026-12-08T15:30:00Z",
    "tag": "WAR",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Oil extends decline as surplus concern outweighs Hormuz shipping risk",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOMmNEeHY1a2F2X2d6SWcwYVp3N1lBZk0xdDFabHBPYzI5Y1JNdlFFUEpXQXVoTmdFT3h1N1lua0hhVmNRdm5wLWhSRHdDSDRxUFdnbzlDUUM1bWM2SUVmUDVaalRzVUxxalltRlBHVmRLNWd6VG5QQ0JxREVTRFMtdUFxRllfeDhKejJaMmpPVnNmc0IwY3FMWjNPdmxGNGo3Z2tqdHo2TnZIMXkzTVFtVFdzb05Gam9GR1E?oc=5",
-   "utc": "2026-12-08T02:01:09Z",
-   "tag": "OIL",
-   "breaking": false
+   "title": "Trafigura to pay $8 billion to 1,400 traders, executives on Iran war windfall",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/trafigura-earnings-oil-iran-war.html",
+   "utc": "2026-12-08T15:27:32Z",
+   "tag": "WAR",
+   "breaking": true
   },
   {
-   "title": "Stock futures slip after S&P 500 posts back-to-back losses due to tech sell-off: Live updates",
+   "title": "Stocks rise as Dow tries to snap three-day losing streak: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/07/stock-market-today-live-updates.html",
-   "utc": "2026-12-08T01:54:55Z",
+   "utc": "2026-12-08T15:22:10Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "New York teen charged with murder in Chinese chef's beating death",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPeVVpbzZfZ1EwRTIwVFFrT3RlNVMzSDhHTnNUQ3J4Q1lhcFBhelYwT0VmQ1ZwazRISzE2NEZoNW1ZRzBnN3pjUXpsLUlFejZieXRHMmdNbFlMazBZZlp2SDBYWmZCZ3NmU3I5RnliTzRsUnlKMEk0N3I3bWZrRENxbzVSMlFXN0RNalRwRjhiQVhIcDE0aFJGQ0VyM2h1WVNNWWR5bWUtMWVQZHVqSGg5X0J3dw?oc=5",
-   "utc": "2026-12-08T01:52:00Z",
-   "tag": "CHINA",
-   "breaking": false
+   "title": "India, US Seek to Wrap Up Trade Talks in Days, Diplomat Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/india-us-seek-to-wrap-up-trade-talks-in-days-diplomat-says",
+   "utc": "2026-12-08T15:21:19Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "CNBC's The China Connection newsletter: The rising dilemma for global companies",
+   "title": "It feels like December 2018 in the stock market ahead of the Fed decision — and investors should be worried",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/it-feels-like-december-2018-in-the-stock-market-ahead-of-the-fed-decision-and-investors-should-be-worried-26d2d682?mod=mw_rss_topstories",
+   "utc": "2026-12-08T15:18:00Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "We're taking more profits in one of the market's biggest winners this year",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/07/china-business-dilemma-global-companies.html",
-   "utc": "2026-12-08T01:46:07Z",
-   "tag": "CHINA",
-   "breaking": false
+   "link": "https://www.cnbc.com/investingclub/2026/12/08/were-taking-more-profits-in-one-of-the-markets-biggest-winners-this-year-.html",
+   "utc": "2026-12-08T15:16:54Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "AI could cut car crash simulations to seconds, OpenAI rival Mistral says",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNZ2xkcllLMnExV2hZeVVtMEY0S1JFcXJTRDZPd1QzaTNQb0szQWZ4V25jb082UUdvNnFXSkhwa1ZlVUZRellvS2h2WlNyRnBoYlhPZnN0SmdzeXVCMElDOVFHOGJBNGdqemZoejlUOXF2bTR3REJZQ0NENFY4SHNwbGdDaHRCQVJuTktWZDlQaTZXNnROQmlraTRPYU5lbVk4bUNTQzlfQ1h6T3hKYTNNYmM2Rm9YM2ZQc2tIVkxzd2VfUmlOS3dHRzQzcWtzRTcwMVdBX1NB?oc=5",
-   "utc": "2026-12-08T01:36:00Z",
+   "title": "Trump faced up to $104 million in Nvidia-linked stock losses before helping reinstate Jensen Huang",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/trump-nvidia-stock-investments-jensen-huang.html",
+   "utc": "2026-12-08T15:16:12Z",
    "tag": "AI",
-   "breaking": false
+   "breaking": true
+  },
+  {
+   "title": "How automating retirement savings can help you stay on track: It's like a 'cheat code,' says CFP",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/make-it/2026/12/08/how-automating-retirement-savings-can-help-you-stay-on-track.html",
+   "utc": "2026-12-08T15:15:01Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "401(k) alternative asset rule issued by Labor Department to ease litigation risk for employers",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/401k-alts-rule-labor-department.html",
+   "utc": "2026-12-08T15:12:30Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Stock market risks are still plentiful. What would lessen them",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/jpmorgan-stock-market-risks-ai-fed.html",
+   "utc": "2026-12-08T15:09:55Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Microsoft president says AI is 'slipping beyond our control,' calls for safety regulation",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/microsoft-president-asks-congress-to-pass-ai-safety-regulation-in-2027.html",
+   "utc": "2026-12-08T15:07:35Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Dollar Tree Evolves at 40",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-08/dollar-tree-evolves-at-40-video",
+   "utc": "2026-12-08T15:04:58Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "This safety equipment stock is trading at a discount. But, it’s unlikely to remain this cheap, Baird says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/08/msa-safety-trades-at-a-discount-soon-it-wont-be-so-cheap-baird-says.html",
+   "utc": "2026-12-08T15:04:41Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "utc": "2026-12-08T15:01:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Watch out: That letter warning you’re about to lose Medicare coverage may not be a scam",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/watch-out-that-letter-warning-youre-about-to-lose-medicare-coverage-may-not-be-a-scam-ddfad3f0?mod=mw_rss_topstories",
+   "utc": "2026-12-08T15:01:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "A growing share of retirees say they saved far too little — and rising costs are hitting hard",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/standard-of-living-drops-in-retirement-as-emergency-savings-lag-and-costs-climb-a45e37da?mod=mw_rss_topstories",
+   "utc": "2026-12-08T15:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "I’m 70, on Social Security and working some, but it isn’t enough. What now?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-70-on-social-security-and-working-some-but-it-isnt-enough-what-now-e49c2074?mod=mw_rss_topstories",
+   "utc": "2026-12-08T15:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Why the Collapse of COP31 Won’t Derail the Energy Transition",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Why-the-Collapse-of-COP31-Wont-Derail-the-Energy-Transition.html",
+   "utc": "2026-12-08T15:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Why AT&T’s stock is falling in the wake of new financial projections",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/why-at-ts-stock-is-falling-in-the-wake-of-new-financial-projections-ab156f39?mod=mw_rss_topstories",
+   "utc": "2026-12-08T14:59:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "GFL Environmental’s Dovigi Faces Questioning Under Oath in Secure Probe",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-08/gfl-environmental-s-dovigi-faces-questioning-under-oath-in-secure-probe",
+   "utc": "2026-12-08T14:54:18Z",
+   "tag": "MARKETS",
+   "breaking": true
   }
  ]
 }

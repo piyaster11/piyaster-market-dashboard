@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T14:59:19Z",
+ "updated": "2026-12-09T23:47:55Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (31)"
+  "Nikkei Asia": "ok (39)"
  },
  "items": [
   {
-   "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:56:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Women's Sports Hit a Pitch, Not a Fever Pitch: Lavielle",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-hit-a-pitch-not-a-fever-pitch-lavielle-video",
-   "utc": "2026-12-09T14:55:02Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
+   "title": "Baseball super-agent Scott Boras: It's good business when major market teams acquire star players",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/goldman-sp-500-fed-dot-plot-2027.html",
-   "utc": "2026-12-09T14:53:17Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:51:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:50:00Z",
+   "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "utc": "2026-12-09T23:44:08Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "title": "Broadcom’s stock rises as the chip maker expects revenue to double",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:50:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/ubs-joins-morgan-stanley-in-call-for-review-of-fx-capital-rules",
-   "utc": "2026-12-09T14:46:24Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Bank of Canada Hikes Rates, Sees Neutral Stance Appropriate",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
-   "utc": "2026-12-09T14:45:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Has inflation peaked? This bond giant says yes.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:41:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:41:00Z",
+   "link": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb?mod=mw_rss_topstories",
+   "utc": "2026-12-09T23:41:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Wall St opens lower after tech recovery; Fed awaited",
+   "title": "Nvidia says in delayed 10-Q that SEC, DOJ and Commerce are investigating matters related to Megaspeed and others",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/nvidia-files-delayed-10-q-after-jensen-huang-return.html",
+   "utc": "2026-12-09T23:40:32Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia cuts Jensen Huang's salary to $1 after reinstatement",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQd0tCaTZKaEFodVNNdjBpX2d4TEo2Y3YxUUJXTTFOTGtFVW9mR1dvdUpucnAwbGVULUdldEE2NHh5MHo1X29TdjQ1WksyMzlJVFhXS0xaOTFHTjRrMnB6WDhMR2JFdkJEWWFZczR6TWJ1QzV4N29ZN25neGtOTy0ydUFnRVFlX21JX1F2STY0MXlOY3ozbjdZd0NoamZCaUxTODByY0FjeGxBRG1jdUd0VA?oc=5",
+   "utc": "2026-12-09T23:30:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Fed raises rates, sees more hikes coming; Warsh says inflation is too high",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
-   "utc": "2026-12-09T14:38:58Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNa0RHcS00ZkNJeWRWMlpTN1kzUnpYT1U1WHJtLWtmdDVKcEpyVXl0dk1xUllKajVtMjNhbmI1ZGlWX1RIVEpYQmppWGpVaThGaXQ1aEtKVTdnWG1ONDR0UGJfYmhick56NmZXdHd0OTBCbDFLZnU0aS1ZUDZ4OG1PMnFKUjZqMTFzR3oxdU1saU5mOFJZS1cwWnhFd2liVUhtQXBZT3EzQQ?oc=5",
+   "utc": "2026-12-09T23:28:23Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
+   "title": "House advances bill to curb congressional stock trading, with few legislative days left",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
-   "utc": "2026-12-09T14:37:50Z",
+   "link": "https://www.cnbc.com/2026/12/09/congressional-stock-trading-ban-vote.html",
+   "utc": "2026-12-09T23:24:29Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "House passes bill to ban Chinese vehicles in the U.S. through at least 2042",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/connected-vehicle-security-act-china-cars.html",
+   "utc": "2026-12-09T23:24:09Z",
    "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
-   "utc": "2026-12-09T14:36:38Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
-   "utc": "2026-12-09T14:35:51Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
-   "utc": "2026-12-09T14:35:28Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
-   "utc": "2026-12-09T14:31:10Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "title": "Coinbase CFO plays down encryption scare, says most of its stored bitcoins are already ‘postquantum resilient’",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
-   "utc": "2026-12-09T14:30:00Z",
-   "tag": "MARKETS",
+   "link": "https://www.marketwatch.com/story/coinbase-cfo-plays-down-encryption-scare-says-most-of-its-stored-bitcoins-are-already-postquantum-resilient-19635b6b?mod=mw_rss_topstories",
+   "utc": "2026-12-09T23:24:00Z",
+   "tag": "BTC",
    "breaking": true
   },
   {
-   "title": "Dangote Group Plans $68-Billion Expansion in Africa",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Group-Plans-68-Billion-Expansion-in-Africa.html",
-   "utc": "2026-12-09T14:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
-   "utc": "2026-12-09T14:24:02Z",
+   "title": "Nvidia flags probes, lawsuits, possible export penalties in delayed filing",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPUDZCY2lJcjQ2ckh0RWRMaS1LZU1xSG5lX2JwQjk4VE1XWjk3WFNkNFREc2VTWHlrOXNNOW4zS3lMdG1IQmtTcEQtUTllX09CZHZLaHZJdHV4YlpaaHpSWHN6ZnBWd1VhZFloS25EVy1YVThfS09FbDFiMEJsSjU1bDFlRkhCUGZrSk5lZkRUZk5xeUFsVFhQRWNwcVo3bGJjWGM3emhlU0N0N3ktQlVnS0FXSWo5OFluMi1sc2EycUI?oc=5",
+   "utc": "2026-12-09T23:21:07Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Denmark’s Creative Bond Strategy Set to Save $490 Million a Year",
+   "title": "Thai growth set to slow amid uneven recovery",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3369639/thai-growth-set-to-slow-amid-uneven-recovery",
+   "utc": "2026-12-09T23:16:00Z",
+   "tag": "THAI",
+   "breaking": true
+  },
+  {
+   "title": "Broadcom beats on earnings and issues strong guidance as AI chip sales soar 245%",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "utc": "2026-12-09T23:12:12Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "US Stock Futures Rise After Fed Hike, Nvidia Gains: Markets Wrap",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/denmark-s-creative-bond-strategy-set-to-save-490-million-a-year",
-   "utc": "2026-12-09T14:19:49Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/stock-market-today-dow-s-p-live-updates",
+   "utc": "2026-12-09T23:05:36Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667?mod=mw_rss_topstories",
+   "utc": "2026-12-09T23:03:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Minister wants duty-free shops at Suvarnabhumi arrivals",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3369729/minister-wants-dutyfree-shops-at-suvarnabhumi-arrivals",
+   "utc": "2026-12-09T23:03:00Z",
    "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 10",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/latest-oil-market-news-and-analysis-for-dec-10",
+   "utc": "2026-12-09T23:02:18Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "China’s Biggest Credit Selloff in Years Sparks Contagion Fears",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/china-s-biggest-credit-selloff-in-years-sparks-contagion-fears",
+   "utc": "2026-12-09T23:00:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "U.S. Turns to Oil Traders to Keep Middle East Crude Flowing",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/US-Turns-to-Oil-Traders-to-Keep-Middle-East-Crude-Flowing.html",
+   "utc": "2026-12-09T23:00:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Peterson: Kevin Warsh isn't riding to Wall Street's rescue — or doing Trump any favors",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/kevin-warsh-isnt-riding-to-wall-streets-rescue-or-doing-trump-any-favors.html",
+   "utc": "2026-12-09T22:59:12Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia shares rise after it files its delayed quarterly report, slashes CEO Huang's pay",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3gzVjhzakNFVUhXYnEweWdoQWhXc2RESXU5SUFSLWtaOHBfYV9Lazh4Ymw1MXdxaFMyZTIybHhjdnNFYWdnOXhoUEdnREFmN2o2ZDR0ckhsMXhCbG55NnVjRVU1UWV5REtwUzExeTkwSTQ5MVdPNWVHS3hUM200cTZ1Z19yUHFYdGNhelh2VGhCdlZ3RTdReDdmNnE1Mk1XbUZQaWRxMUVuTDJ3MXRXd1RsMDItMl9DS2RheS1SaG5jQW5zN0E?oc=5",
+   "utc": "2026-12-09T22:57:10Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Fed Raises Interest Rates and Signals More To Come",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/bloomberg-surveillance-the-fed-decides-12-9-2026-video",
+   "utc": "2026-12-09T22:53:35Z",
+   "tag": "FED",
    "breaking": true
   }
  ]

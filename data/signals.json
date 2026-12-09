@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:54:48Z",
+ "updated": "2026-12-09T14:59:34Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   45,
+   53,
    35,
    35,
    "1.5 pts per headline"
@@ -63,25 +63,80 @@
  ],
  "headlines": [
   {
-   "title": "Navy says aircraft carrier strike groups reported 14 suicides this year",
-   "source": "Bozeman Daily Chronicle",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNdk8xSEktMlBYSmhZN1ZvS01GLXcydW51bVB6b0NIblhpajNwTDVuYzRvZktKNmFZcy1BanBhdmVObENWRlM0U01lMEJRZEhmZkZQbjM5aW5vZkdfOEVUdFRHbGVPajVOUjBFSGppZmgyci14X0FOTnRxdW1PTE8yeXZ0bUtSVVp1OFVRNXB4M0VVNDBIMk9IR3VwbDlxdl9mdFlBd0VVcmlEZndPZGZhdVJva29fdnFXRy12Z2pMRThDZXI4aVVZUl9veHM4SElXenJ0U2dhMmhqSzE4MzFoYUFINUw0Y2xmTWpEdm5FclI3YUV6SE1Vd0M5MENDc21BcE80?oc=5",
-   "utc": "2026-12-08T23:54:09Z",
+   "title": "Shafaq News..Mine ignited oil tanker near Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiUkxOUVBleGY0YXdnYlhkdWhwSFFvRTFRRTA4V1V2cUhadkUyS1BrY1pnMEt1YWRFcmExbGlXdWE1Z3Z5LXJ6SEx0djR3aTFNUHY3Z1RSQnFpZnRGV3d6NU52RHNVcUpGeXRxMGg0NnVRZ1hRV25fNg?oc=5",
+   "utc": "2026-12-09T14:52:57Z",
    "tags": [
-    "MIL"
+    "HORMUZ"
    ],
-   "score": 6.9,
+   "score": 6.0,
    "airspace": false
   },
   {
-   "title": "US Navy Reports 14 Suicides, 124 Attempts Across Carrier Strike Groups Since Iran War Began",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNV1Z2azE0Mzhod1lhRDVMWHpyZHZRNW9PSWFLa2dCZC14WVhCRlBkdjhBNWw5ODV3T0Z0eG5WQTZPRGRJOTVKNm1CZlhPSEI0WHdzZWdUdXE4aHNIWXdNRjNxRzh6ejhRdXN3RnItOU90OGlKVHJ1cjFBUzNPaXBWYnk0LXlhRHpSMmtFSWdDX1pnZ1hvUmN3MlhOdFFaSElJek9iQzlLV1lMX3BVMWdJZmJ3N3hoQ3NHblBsRGtIbXJ2OWdjSjYwMnBqRUtaalZnTVJqdkdEX0Rwc1g1WVlPSkdaVXROUkxaeXFkeHpDSXh5cWhfOGZQVVZLMU1mZVFR0gGGAkFVX3lxTFBLR1RaSVFzYUY5SUVBajNHcnl1RVp6SjJvdXlXSXAwOFRlbVRsSHltdTVuMExwbllxaVZCeVJYSE5vX0U4VlBfNTl2b25qQkI3U1lUZUE3aS13d1JXYnA3UlVoeUd5aFU0Y3ZCVE9JTDhraHFycTZfRW05enpWc2l4bDN6R2I1Q0FITEV1QXZ3a2h6LXdfTzVaLWpVbGhuUDBxcGFmMEZJbmlveC1qeEFYWktWM1JpZXZrcXB1TVVNeDlTNjZaTTFfR28yUDFXV203d2s5MS04RTB2MFJKbkhzbjJyOUgxcUdsY0pfa0ttX2JiVW45YkZWWWxmZHdlaV94a2VEZkE?oc=5",
-   "utc": "2026-12-08T23:47:01Z",
+   "title": "IndiGo Riyadh Dammam Flights Suspended Until December 31",
+   "source": "https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MS0xISml0X21ZaEpIbEtjTjRMOU10ZEJrZWNoc09VTDZFWXNGbzRiNmJUWnc2TGphcDlFWkNqOURVWjJCR1RsU3FKNjk3dDVyTExwV0JDRmhsOVBYUnZVMWtGUUtXczdV?oc=5",
+   "utc": "2026-12-09T14:04:00Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.0,
+   "airspace": true
+  },
+  {
+   "title": "Navy says aircraft carrier strike groups reported 14 suicides this year",
+   "source": "cbs19.tv",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPdlBBQ1hsRmNjbHo0dE55TW5TOXBNbFc0T3RnSlRwdFpSVzdSRGc2SlFYNDBXTWJsbWQ4NHlJb1d6dG5hYkJ2YlV3NVNvSE9yWUo4U2NydVJ3ZmU5VU1meFE1WnhSdDFYMzE1SmFkZW91TWtlOUtDbnU4eW9rUFZrbUd4MUpqNk8xTUhxNkdNZFNiWWR3eGliemRIeXVaM2FwQU1mTjk4Z19JZkZkcEhoelR2aXM3eHhYT3J5bU9pd0ZQZGlTZ0R4T1R1Z3ZNM1B0MTl6UFJmTDUzV3hwU09QQlFBZw?oc=5",
+   "utc": "2026-12-09T12:54:29Z",
    "tags": [
     "MIL"
    ],
-   "score": 4.9,
+   "score": 8.9,
+   "airspace": false
+  },
+  {
+   "title": "IATA Study Reveals How Middle East Airspace Closures Reshaped Global Flight Routes",
+   "source": "FTN news",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNNDZadHQ1RjZfcWhvV09CcS1HNU1KR0FzWEx4dUNTRUtlRjI3QmFRMkhuZ0duSkV4Zmk5OFRUYmV5NUhxSm5pN21PZ3FvT0FsaVdFRUczOUJhc012b093dlptcjZpOEt5T0dIbVN0dHk0bmpfOTdyVnR4V0JROXd0VnJUX3JoSlZTV1RnQkZoNmhpeGh3enlpTDZTTWNUUHF2TnJEcThQTDNTYWVIcjRvNUVXN1NwdUJzQVh3aDQ5OVFHZw?oc=5",
+   "utc": "2026-12-09T11:40:10Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "Iran war airspace closures added 73.3 million km and 68,605 flight hours for airlines, IATA study finds",
+   "source": "i24NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNNGVENEhCOHpKX1lmZzZqamo2X2l4bTNBY2xIcnl6WnluRmxYS1RUNzU3N0EzUmVjYVFyRVFESkRMODBYbk1EQmZGS0ZEYVhuYjJ1ZEhWT0w1b3hSTXA2eUZValVBWVJXZjhsREpEcEUyR1hySVRjRjJ0XzQ2SExXZUxJSXNSY0hMYXlFYUNMU0tIcHNsdEJDdTZoaFF2NFJMaTFUa29YZGRXaHpjQzFQWUp3ZjBqTmo1SHUwQjFZNDRRS2FOQkZwcU1uQ3puVU4zaWxCeUZvOW85UlJXLUJhRTBOX1I?oc=5",
+   "utc": "2026-12-09T05:49:00Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.6,
+   "airspace": true
+  },
+  {
+   "title": "Riyadh’s Kingdom Tower Damaged in Houthi Missile Attack Hours After Evacuation Warning; Indian Embassy Issues Advisory",
+   "source": "Patrika News",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOT3ZuVFhtR0FPblFLV3QtcHBMamZ1RHJkYWJfaG5qaXRLNU5OaDhrTm9Falhmcks4UEp4ZmNpNXEwRzhQbUV2akZaclZzWHlKMnVXV1dSRlhqa2JhY180aXhndDZjMC1SSGRLTlNTTHpqZ3c4aG1GYl9XQVNOYk5DNDVId3I4b3ZvTWVETGxsR2czeDR5aEotZXE4c2oxcm1CQmd5MXVuOTYxRndLR0NZcVpvR0t0ZHduRjVZSFpuRy1DcVVI0gHKAUFVX3lxTE11bHN3RG5YM3d2MVFxMDlSYUgtLVhtSGNmVTA4YU9NUlRwd01FUy1MNlVBOUY4R2R6cnhHb1pjWWxmVDdnV044VURYQnliUXZncjBYclBOLWxtblhib3FTb1dDSkg4bmNQRzYweVpiV0VRUlBIakRTeC00VXJxX1RYd0gwUXJtTXBDMl93eVdVQTQ5MWxLVktpNGpzTzRoekMtMjZWQ1VZM3JfdG04eFcyRGt3OFdwVWRtQ3JhcHc0UUxYZkxGNVFPUkE?oc=5",
+   "utc": "2026-12-09T03:45:55Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.5,
+   "airspace": false
+  },
+  {
+   "title": "U.S. Navy says aircraft carrier strike groups reported 14 suicides this year",
+   "source": "CTV News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTGNzRXVTWHBuSVVzQzZiVzhhZ3ZfdzJOQ0h3TVFISkFFRVNqTXFFdjhUaXozSEVOeDBIZVBoc1ZhbTdGS0lzdnJRWUxPaWNlMjhhX2NEeDlaVk5sd3hsTHNpZnNjZUtqY0FKRHRrNkdUQUxXamp4c3FDMldPQlQ0cmpPQjNwa0EzSklQQXNlZHJwWGpJY0FsQ183MG44aWp3X0duazdUNVpBN0FkZVhLcXBR?oc=5",
+   "utc": "2026-12-09T01:11:00Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 6.4,
    "airspace": false
   },
   {
@@ -92,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -103,86 +158,27 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "News A family business now in danger, thanks to the Hormuz closure",
-   "source": "The Loadstar",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQXBrbDRET1VEUHY4MmEtenpHd01IU2NvYU50TXl0cUdoSlNjRC1mVkMyaVhwUWhCUXAzMnZwRTE0S25ZV0RrSGlpaTc1eFFic0hXUWx2bTh0Q1BsMlNabXZRTHBjcVZWbzIyaWt6MzNLZnYxMG4xcVp5TDdLZ1VkMU5ia2lvNENaODhRVnR3?oc=5",
-   "utc": "2026-12-08T13:45:54Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran and Oman edge toward joint Hormuz navigation framework",
-   "source": "https://www.thetraveler.org/",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQV1hYUElWdndGRDM2NmptSTNGWjlXbGNLeTI0YjI5NVZELW1sT3Y2ckZ2OFhtaU8ycWVaZkVaRFR6WDA2aU1yU25oVlZyMHBPUWZaaFhEbXVyZktKMWlGZTdueUI5ZlpCQkJCVUxJWWNZaHZlaGFfWDA2OFlMX1M5MkdKQnQ4Zjd3NTZ6QndqMndHZw?oc=5",
-   "utc": "2026-12-08T13:35:45Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Several notable developments have occurred around the Strait of Hormuz.",
-   "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBpbVBIWlZsV0E1UDVHbWJ0QWZYRHg5elBUQ1VfaHp0N3VIY1VuVTNBQ2wtaWkzSWJWb2F2Z3VhNC00ZkV6WEd3NlhaV3Y1QnlvQjNOYXdTeXoxWFFLYllHdmd3ZVJiT2pER3pwOFJGdmpuQmcwdTY0VG84SV8wQQ?oc=5",
-   "utc": "2026-12-08T03:40:02Z",
-   "tags": [
-    "AIRSPACE"
-   ],
    "score": 5.1,
    "airspace": false
   },
   {
-   "title": "Hormuz tanker struck: 2 incidents hit Gulf shipping",
-   "source": "DNE Africa",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9QUUY2R195VmRGOFRhRHlTU0VpdGg0aVgtcS16bmZSaXl4dHJoaXZ3VXQxcHNWeWp4X3RtMHZkT2x1QjVuM3htWEtWUFZISnhkZUVveTNBLUMwZlRCRFRnTVRZTDNIZGpzNmhHZUdDSTV2eEU4aEU5NA?oc=5",
-   "utc": "2026-12-07T16:20:54Z",
+   "title": "US Navy reports 14 sailor suicides, 124 attempts across 9 carrier strike groups in 2026",
+   "source": "Anadolu Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1dfSlJvek1KVEM0WVpDc1huSGJvUU9FR0Vabk1saW1aZGJ5RFF2bDdjLUtFVE1Gbmc5RENmdmRGNU1Sd3JhNkt1Tjl4WTdtbkNiTVpvLUVsWUVVUFJraUhpZUJ1LXd6aE5USXYwZ3dHQTFfcHR3czU5UC1hdWd1TW96ZUd1QnZHREI2RFVtVFlBMHVYdnJhaGVkYTZldlRQU2xJbVUtT1FISFVqWDVEay1hVVM4Qk11cHR6d2JnRVBudUdicUZV?oc=5",
+   "utc": "2026-12-08T02:33:50Z",
    "tags": [
-    "HORMUZ"
+    "MIL"
    ],
-   "score": 4.6,
+   "score": 5.5,
    "airspace": false
-  },
-  {
-   "title": "Airspace blockade in the Emirates, Kosovo Embassy in Abu Dhabi announces evacuation measures",
-   "source": "Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQMGI0cUg0Qk1pLWpjNTB0cmo1anhTa3F0aVU0OHNPQlFmU1RmbHZOY1ZyU1ZVU2JqVWJOM0tFbHBsMFpCR1pKTXIzZkRseE1ndkpRTVgwamFLSWpLOUYzaVFsN01BUkFobzY1c2M1Qml2cHo3RG9Vem9DTVVxYjlTMFhfSWhPcDhUQlp5M29JR1BTZTM2UTZjMU9LWmFURmRyQ2JheklrSmgzQlJmRWtTMFp0SWxmbkkyUVc0b1kwajY3c2tRcTBEb1ZublFrM0ladmJtdjF6T0xzcVExREU4cg?oc=5",
-   "utc": "2026-12-07T15:00:44Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.5,
-   "airspace": true
-  },
-  {
-   "title": "Iran Issues NOTAM Warning of Civil Aircraft Misidentification Near Strait of Hormuz as IRGC Unveils Upgraded Paveh Cruise Missile",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5QWVVTbGU2ZXRrVndyZmJmNHJfT1R2bTdaZjl0LUx5elJTRGRkaEJoRlhNcDh0eG9qRG5QV3BFQnRvNlRrMzM3ZHNzWFlZcVNkdnN5SGNTNmVnOTV3RVh1VkNYNmVaUHp4Mk9UbkdvUVU3eDA?oc=5",
-   "utc": "2026-12-07T04:42:14Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.1,
-   "airspace": true
   }
  ],
  "mil": {
   "count": 0,
-  "global": 341,
-  "baseline": 0.7,
-  "samples": 21,
+  "global": 441,
+  "baseline": 0.6,
+  "samples": 22,
   "hist": [
-   [
-    "2026-10-28T23:58:43Z",
-    0
-   ],
    [
     "2026-10-29T02:32:31Z",
     1
@@ -849,6 +845,10 @@
    ],
    [
     "2026-12-09T01:54:48Z",
+    0
+   ],
+   [
+    "2026-12-09T14:59:34Z",
     0
    ]
   ],

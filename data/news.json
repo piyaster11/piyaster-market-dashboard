@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09T01:54:32Z",
+ "updated": "2026-12-09T14:59:19Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (28)"
+  "Nikkei Asia": "ok (31)"
  },
  "items": [
   {
-   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "title": "I want to rage quit my job and live off my 401(k). Is this a bad idea at age 30?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-want-to-rage-quit-my-job-and-live-off-my-401-k-is-this-a-bad-idea-8ee3b4c8?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:56:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Women's Sports Hit a Pitch, Not a Fever Pitch: Lavielle",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-09/women-s-sports-hit-a-pitch-not-a-fever-pitch-lavielle-video",
+   "utc": "2026-12-09T14:55:02Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Goldman predicts the S&P 500 could pop 1% if the Fed does this",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
-   "utc": "2026-12-09T01:48:55Z",
+   "link": "https://www.cnbc.com/2026/12/09/goldman-sp-500-fed-dot-plot-2027.html",
+   "utc": "2026-12-09T14:53:17Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
-   "utc": "2026-12-09T01:23:06Z",
+   "title": "This biotech’s stock is rallying as rival delays clinical-trial results for liver-disease drug",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-biotechs-stock-is-rallying-as-rival-delays-clinical-trial-results-for-liver-disease-drug-28c7cf2c?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:51:00Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
-   "utc": "2026-12-09T01:22:46Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
-   "utc": "2026-12-09T01:05:49Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "title": "My husband’s family cut us out of his grandmother’s will and ghosted us. How can we get justice?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
-   "utc": "2026-12-09T01:03:00Z",
+   "link": "https://www.marketwatch.com/story/my-husbands-family-cut-us-out-of-his-grandmothers-will-and-ghosted-us-were-we-cheated-38aebdf7?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:50:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Pet owners are delaying vet visits and downsizing prescriptions because of inflation, Petco says",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/pet-owners-are-delaying-vet-visits-and-downsizing-prescriptions-because-of-inflation-petco-says-002c1417?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:50:00Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
-   "utc": "2026-12-09T01:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
-   "utc": "2026-12-09T00:58:15Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Philippines’ Vista Land Bonds Halted Pending Payment Disclosure",
+   "title": "UBS Joins Morgan Stanley in Call for Review of FX Capital Rules",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
-   "utc": "2026-12-09T00:48:57Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/ubs-joins-morgan-stanley-in-call-for-review-of-fx-capital-rules",
+   "utc": "2026-12-09T14:46:24Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "utc": "2026-12-09T00:45:54Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
-   "utc": "2026-12-09T00:43:18Z",
+   "title": "Bank of Canada Hikes Rates, Sees Neutral Stance Appropriate",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/bank-of-canada-hikes-to-2-75-sees-neutral-stance-appropriate",
+   "utc": "2026-12-09T14:45:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
-   "utc": "2026-12-09T00:41:12Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
+   "title": "Has inflation peaked? This bond giant says yes.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "utc": "2026-12-09T00:31:00Z",
+   "link": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:41:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
+   "title": "The surprise loser of the Nvidia scandal could be Europe’s most valuable company",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-surprise-loser-of-the-nvidia-scandal-could-be-europes-most-valuable-company-ea8939da?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:41:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Wall St opens lower after tech recovery; Fed awaited",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
-   "utc": "2026-12-09T00:30:03Z",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOSTRFRWFSYVBlV1VoQndJRlUyZ3dQc1o0SzdXNWN2VDZpeUZzR3BTd3otODN3MkVzMV9pNk16b1RrSlJhQi1WdWxza29RRngzWUQ4SHlzMWxkcWhxc1E2NktETjQ0RTVqM1d4VUF1eDVmYVU5NFlnR2dZalEyQ0k5RWh5eDFjcWJ0eTVWaEZBNVQtdW1rSlpnWWxUNGc?oc=5",
+   "utc": "2026-12-09T14:38:58Z",
    "tag": "FED",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
+   "title": "House Intel Chair Crawford to press Jensen Huang on Chinese espionage risks",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "utc": "2026-12-09T00:23:14Z",
+   "link": "https://www.cnbc.com/2026/12/09/house-intel-crawford-jensen-huang-chinese-espionage-nvidia.html",
+   "utc": "2026-12-09T14:37:50Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Spotify to cut 5% of its workforce, sees more reductions in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/spotify-layoff-workforce-job-cuts.html",
+   "utc": "2026-12-09T14:36:38Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Baseball super-agent Scott Boras: the biggest teams deserve the best players",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/baseball-agent-scott-boras-the-biggest-teams-deserve-best-players-.html",
+   "utc": "2026-12-09T14:35:51Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Jamie Dimon, David Solomon to attend White House AI security meeting",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/white-house-ai-security-meeting.html",
+   "utc": "2026-12-09T14:35:28Z",
    "tag": "AI",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Hillhouse-Backed NOTA Shares Fall After $160 Million Tokyo IPO",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
-   "utc": "2026-12-09T00:18:45Z",
-   "tag": "STOCKS",
-   "breaking": false
+   "title": "Wealthy households are being targeted by AI-driven cyberattacks. Many lack basic protections",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/wealthy-households-ai-cyberattacks.html",
+   "utc": "2026-12-09T14:31:10Z",
+   "tag": "WAR",
+   "breaking": true
   },
   {
-   "title": "Samsung Electronics to buy US Modexus Solutions for $14.5 billion",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWVMNHh2WEhMWFhyZk1ob1BnMHU0Y09qQlE3OElWVk02UUtqQmM1UjdJb1JPQjZXenBIb0xldE5UOFFqQUtMMHJBX25PbjVFYzRBcmJmeTZiNExzYmEtN3VhRm9SZ0VWV3hwaVdwQVB2ajJ5WkRjWmdMZkNoOWlXcHdLcmQzdWZKdkRUV0lDb3VlSUNWRXZPTENnVWY0b0xMMnNWbHBVREZubFh1d0h6ZXJ3?oc=5",
-   "utc": "2026-12-09T00:18:00Z",
+   "title": "I’m 68, retired and live on $98,000 a year. Would a $400,000 lump-sum settlement kill me in taxes?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-68-retired-and-live-on-98-000-a-year-would-a-400-000-lump-sum-settlement-kill-me-in-taxes-8bda4876?mod=mw_rss_topstories",
+   "utc": "2026-12-09T14:30:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "BDMS tightens security after data leak",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
-   "utc": "2026-12-09T00:15:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US Gasoline, Distillate Inventories See Huge Gains",
+   "title": "Dangote Group Plans $68-Billion Expansion in Africa",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
-   "utc": "2026-12-09T00:12:26Z",
-   "tag": "OIL",
-   "breaking": false
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Dangote-Group-Plans-68-Billion-Expansion-in-Africa.html",
+   "utc": "2026-12-09T14:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Wall Street Veteran Ida Liu Shakes Up HSBC’s Bet on Big Fortunes",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-09/wall-street-veteran-ida-liu-shakes-up-hsbc-s-bet-on-big-fortunes",
-   "utc": "2026-12-09T00:07:08Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "South Korea calls Trump's chip policy 'contradictory'",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenBkS0h6ZHAzNGozSk0wc3o0Uy1TWW9XdXZ0Zl81ZGNTc3RfZjQ5XzRmZERhU2N1NzhKWUFSa1phSmVPTGpzU1lhNHhjeG5rdlJMMl9hRURUNmRNUGg3bnRGN0NDZ2pZS2lrSnhqRmVJRkFJcnl1SU9uaGRlYU45STg0eUhiWnBqU2pZZGdmbzNyeWc?oc=5",
-   "utc": "2026-12-09T00:02:00Z",
+   "title": "CNBC to launch new digital subscriptions and AI-powered investing tools on Jan. 11",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/cnbc-alpha-subscription-ai-investing-tools.html",
+   "utc": "2026-12-09T14:24:02Z",
    "tag": "AI",
-   "breaking": false
+   "breaking": true
+  },
+  {
+   "title": "Denmark’s Creative Bond Strategy Set to Save $490 Million a Year",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/denmark-s-creative-bond-strategy-set-to-save-490-million-a-year",
+   "utc": "2026-12-09T14:19:49Z",
+   "tag": "MARKETS",
+   "breaking": true
   }
  ]
 }

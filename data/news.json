@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T23:48:08Z",
+ "updated": "2026-12-09T01:54:32Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (33)"
+  "Nikkei Asia": "ok (28)"
  },
  "items": [
   {
-   "title": "Jensen Huang spotlight hides bigger shift in U.S.-China tech race",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/09/us-china-tech-industrial-policy.html",
-   "utc": "2026-12-08T23:41:07Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Gold Trades in Narrow Range Ahead of Fed Interest-Rate Decision",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/gold-trades-in-narrow-range-ahead-of-fed-interest-rate-decision",
-   "utc": "2026-12-08T23:26:45Z",
+   "title": "Trump demands lowest rates ‘of any Country’ ahead of Fed policy verdict",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/09/trump-fed-rate-decision-policy.html",
+   "utc": "2026-12-09T01:48:55Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "GM CEO Mary Barra downplays retirement, says she has no immediate plans to leave",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/mary-barra-gm-succession-retirement.html",
-   "utc": "2026-12-08T23:26:02Z",
+   "title": "Citi Cuts Korea’s Kospi Target by 25% on Earnings Uncertainty",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/citi-cuts-korea-s-kospi-target-by-25-on-earnings-uncertainty",
+   "utc": "2026-12-09T01:23:06Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Samsung to acquire Modexus Solutions for $14.5 billion in AI cooling push",
+   "title": "Nvidia Rushes to File 10-Q With Key Fundraising Tool at Risk",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/nvidia-rushes-to-file-10-q-with-key-fundraising-tool-at-risk",
+   "utc": "2026-12-09T01:22:46Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Global debt hits record $372 trillion as AI, sovereigns compete for cash",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZFJmalB5bDVsX3JwSVFaU2dFWGF2UG9uVWZ3ZEUtZTZzT0JQNGZGX0gzckozcGVwTURSQ2gtNmFhdGlxdHJDbnRSNm5zSGQtOUVXbWhfLXJxMHhwQWdDbnVMRjI2cWhBVVdFeXY1Z3l0aGtkbGFtakxaTUdQRmRrSWpiRG1zVGNGXzRsdnlwSUpYQnVNRTJoSV9NeTRkNWZuMzlpb1V2c3pIS2tF?oc=5",
+   "utc": "2026-12-09T01:05:49Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Lululemon is staring down yet another reset: ‘Our beloved icons became stale’",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56?mod=mw_rss_topstories",
+   "utc": "2026-12-09T01:03:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "LNG Exports Could Lift Canadian Gas Prices to U.S. Levels, Not Asia's",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Natural-Gas/LNG-Exports-Could-Lift-Canadian-Gas-Prices-to-US-Levels-Not-Asias.html",
+   "utc": "2026-12-09T01:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Volkswagen flags $3.8 billion in job cut costs as overhaul accelerates",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQaTgtWXNlWmZwdkpxeC10OUdLNmlZNG0weU5fYU41RVVHNzdtZlZrSjNjUnI2RmxHYnZzZzBOTzZ3MmEtNnJNRGE0a19UTWNReDlIMGE0SGVzb0R5aHV2N19DZ1FmZVpfSTkwaWhqNDBOTVYxYXE3dV95SG1oOXQ0Z3RoTXVfbkdwZ0VUR1dQYW9SZlFLcXNBX0c5aEZWNV91eTh0c1ZLcUEta0lzdm1qbjdCTVEtNkQxckszVlNpNGRvbVhuYWc?oc=5",
+   "utc": "2026-12-09T00:58:15Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Philippines’ Vista Land Bonds Halted Pending Payment Disclosure",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/philippines-vista-land-bonds-halted-pending-payment-disclosure",
+   "utc": "2026-12-09T00:48:57Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Samsung shares fall after $14.5 billion Modexus buyout deal to expand AI cooling business",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/09/samsung-modexus-data-center-ai-cooling-.html",
-   "utc": "2026-12-08T23:24:53Z",
+   "utc": "2026-12-09T00:45:54Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Lululemon says it will exit footwear category, reports declining sales",
+   "title": "ChatGPT generated graphic and violent scenarios for Tumbler Ridge mass shooter: Court filing",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/lululemon-lulu-q3-2026-earnings.html",
-   "utc": "2026-12-08T23:19:51Z",
+   "link": "https://www.cnbc.com/2026/12/08/chatgpt-tumbler-ridge-shooter.html",
+   "utc": "2026-12-09T00:43:18Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Congress scrambles to avoid government shutdown looming days away",
+   "title": "'Apologize, apologize' — A fiery Cramer on Jensen Huang's misstep with senators",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/government-shutdown-congress.html",
-   "utc": "2026-12-08T23:16:52Z",
-   "tag": "STOCKS",
-   "breaking": true
+   "link": "https://www.cnbc.com/2026/12/08/apologize-apologize-cramer-on-jensen-huangs-misstep-with-senators.html",
+   "utc": "2026-12-09T00:41:12Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
-   "title": "Tesla’s stock could fall another 26% now that a SpaceX merger is off the table, analyst says",
+   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/teslas-stock-could-fall-another-26-now-that-a-spacex-merger-is-off-the-table-analyst-says-537bf982?mod=mw_rss_topstories",
-   "utc": "2026-12-08T23:15:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 9",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/latest-oil-market-news-and-analysis-for-dec-9",
-   "utc": "2026-12-08T23:05:14Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Japan’s Corporate Law Overhaul Risks Foreign Investor Backlash",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/japan-s-corporate-law-overhaul-risks-foreign-investor-backlash",
-   "utc": "2026-12-08T23:00:05Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "EU Gas Storage Retreat Leaves Europe Exposed to LNG Prices",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Natural-Gas/EU-Gas-Storage-Retreat-Leaves-Europe-Exposed-to-LNG-Prices.html",
-   "utc": "2026-12-08T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia's credit rating could be next casualty of Jensen Huang scandal",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/08/nvidia-credit-rating-jensen-huang.html",
-   "utc": "2026-12-08T22:56:25Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Schroders’ Boyden on Investor Demand for Alts in 401(K)S",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-08/schroders-boyden-on-investor-demand-for-alts-in-401-k-s-video",
-   "utc": "2026-12-08T22:49:48Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "US soldier's Maduro bets drew on public information, defense lawyer says at trial",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQaEJrOUd1bWlHZ29wYjlraVNBVVdJa0tZZ2lkc0NSZTNTMWJxT2lHOWNBQU94ek82WF9OeGpWc3JpWkI3UlNuVGpnZ2FhYXlsazVxaVBaSms4Vl9kWUoxZDR1bEVsMExtcWRvMS1HUnRNX2hscEdBMXJidmk3NFdaQmtOWUtGQmJwQ29wd3lVWDZiNHprdmltYkVXbzZkQWFLcE9ZbVE3bVFrZVc0VnVEemp4LVAxZG41cUo2YjVyZTNiUVE?oc=5",
-   "utc": "2026-12-08T22:41:30Z",
+   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
+   "utc": "2026-12-09T00:31:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Stephen Jen Warns AI May Hand China $3 Trillion Trade Surplus",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-08/jen-warns-ai-puts-china-on-path-toward-3-trillion-trade-surplus",
-   "utc": "2026-12-08T22:40:14Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "EXCLUSIVE: Five US state leaders want to delay Anthropic's index entry, citing SpaceX volatility",
+   "title": "Wall Street indexes advance as tech rebounds, investors await Fed decision",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQSWZxR3RkdlpkS1hITkMwRjN3WGtELS1VdllkbTlGRFZzaDBqOWp1dlBjMEJ2MHplYktZTktoOWNzWEhCeTlGbmhPTU5UWGJDSHdkalRUTFM4WWJFNk83NVp5WHdNb0V2a3oybHZCLW5nazhRTjVfT2lOUVlCbUt2dm1qaU1QQXNJVWdWTk5jb1hzS0RfZDAwSnFBQ0E1bmtVSjQxb0c3dFpDR1dPclNaMGJsSTYwNFJFcEczNzlFWVVUNThIamVzamJraE9qUQ?oc=5",
-   "utc": "2026-12-08T22:40:08Z",
-   "tag": "MARKETS",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOX1FneVpBMk4tTDlmeVlqeWFZRkZfMFBlMnBmUFZlQkZ6cXFpQzRldDBweGVrWVlkYnF6UDA1bHJFbGdWSENkZTFyeDNrVFlqVUlfQXNYMmZwY0ZlVWtFNTYzWHpYUFo3Yy1BYkNJQ1ZpeVNXVVFuVTZXdEc3eWZ3WjV5X0xqRlZuM0FLMlNZMTZqSzVHRGFZR0Ywaw?oc=5",
+   "utc": "2026-12-09T00:30:03Z",
+   "tag": "FED",
    "breaking": false
   },
   {
    "title": "Chinese CEO charged with conspiracy to divert Nvidia tech to China",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/08/nvidia-china-chips-ceo-doj.html",
-   "utc": "2026-12-08T22:38:45Z",
+   "utc": "2026-12-09T00:23:14Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "BMO US President on 4Q, Fed Preview & Bank Outlook",
+   "title": "Hillhouse-Backed NOTA Shares Fall After $160 Million Tokyo IPO",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-08/bmo-us-president-on-4q-fed-preview-bank-outlook-video",
-   "utc": "2026-12-08T22:28:35Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Micron is gearing up for a historic stock-buyback push, ‘but nobody believes it,’ analyst says",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf?mod=mw_rss_topstories",
-   "utc": "2026-12-08T22:26:00Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/hillhouse-backed-nota-shares-fall-after-160-million-tokyo-ipo",
+   "utc": "2026-12-09T00:18:45Z",
    "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "A new batch of SpaceX shares will soon hit the market. Here’s what to know about the next lockup expiration.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d?mod=mw_rss_topstories",
-   "utc": "2026-12-08T22:24:00Z",
+   "title": "Samsung Electronics to buy US Modexus Solutions for $14.5 billion",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQLWVMNHh2WEhMWFhyZk1ob1BnMHU0Y09qQlE3OElWVk02UUtqQmM1UjdJb1JPQjZXenBIb0xldE5UOFFqQUtMMHJBX25PbjVFYzRBcmJmeTZiNExzYmEtN3VhRm9SZ0VWV3hwaVdwQVB2ajJ5WkRjWmdMZkNoOWlXcHdLcmQzdWZKdkRUV0lDb3VlSUNWRXZPTENnVWY0b0xMMnNWbHBVREZubFh1d0h6ZXJ3?oc=5",
+   "utc": "2026-12-09T00:18:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "BDMS tightens security after data leak",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3369039/bdms-tightens-security-after-data-leak",
+   "utc": "2026-12-09T00:15:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US Gasoline, Distillate Inventories See Huge Gains",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/US-Gasoline-Distillate-Inventories-See-Huge-Gains.html",
+   "utc": "2026-12-09T00:12:26Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Wall Street Veteran Ida Liu Shakes Up HSBC’s Bet on Big Fortunes",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-09/wall-street-veteran-ida-liu-shakes-up-hsbc-s-bet-on-big-fortunes",
+   "utc": "2026-12-09T00:07:08Z",
    "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700?mod=mw_rss_topstories",
-   "utc": "2026-12-08T22:20:00Z",
+   "title": "South Korea calls Trump's chip policy 'contradictory'",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNenBkS0h6ZHAzNGozSk0wc3o0Uy1TWW9XdXZ0Zl81ZGNTc3RfZjQ5XzRmZERhU2N1NzhKWUFSa1phSmVPTGpzU1lhNHhjeG5rdlJMMl9hRURUNmRNUGg3bnRGN0NDZ2pZS2lrSnhqRmVJRkFJcnl1SU9uaGRlYU45STg0eUhiWnBqU2pZZGdmbzNyeWc?oc=5",
+   "utc": "2026-12-09T00:02:00Z",
    "tag": "AI",
    "breaking": false
   }

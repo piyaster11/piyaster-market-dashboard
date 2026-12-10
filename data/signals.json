@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-09T23:48:27Z",
- "level": 47,
- "band": "Watch",
+ "updated": "2026-12-10T05:46:42Z",
+ "level": 57,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   44,
+   24,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   2,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -63,17 +63,6 @@
  ],
  "headlines": [
   {
-   "title": "Air Force Sent Tanker Aircraft to Shield Exam Takers From Noise",
-   "source": "Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFlXOTVtMXIwblNMMy0xOW5PY0ljTXRkc3NPeGZfT0ZJZF81eEVPYjhFX3ZVTzNCMXkxRXdpeTR6ZUlJQm1ObFNPc1pITzRxdkFyeUM1RnFVLTlHbUlGcm0wb0N4Y1F2LXB2SjBWQXpqVEJCM3FPVnZLSmV1VmJzVW1nRlpIcTZJdjdrYUNKWnlVRnVmYXBQTXpUcUlVUWdiT1E?oc=5",
-   "utc": "2026-12-09T21:00:22Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
    "title": "Brazil chicken exports rise despite Hormuz closure",
    "source": "Agência de Notícias Brasil-Árabe - ANBA",
    "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBiVU12NWdjSG9WdGVKN0IyVHFncWdHTlVhQTA5dUZ1LXd3RGVnT3NIbEtPLVdQZHk2UnpEbkgxUVN0WlB6V2w3cEFoeTVWR2VyZzhNd29QQ2R3MGx6RFlJMUFNbzNsWU9tX3VkNlB1UnZYTTUtQkZrNF9IT1BjRU0?oc=5",
@@ -81,7 +70,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -92,7 +81,29 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.4,
+   "airspace": false
+  },
+  {
+   "title": "IndiGo Riyadh Dammam Flights Suspended Until December 31",
+   "source": "https://houseofsaud.com/",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MS0xISml0X21ZaEpIbEtjTjRMOU10ZEJrZWNoc09VTDZFWXNGbzRiNmJUWnc2TGphcDlFWkNqOURVWjJCR1RsU3FKNjk3dDVyTExwV0JDRmhsOVBYUnZVMWtGUUtXczdV?oc=5",
+   "utc": "2026-12-09T14:04:00Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.3,
+   "airspace": true
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-09T14:03:34Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -103,8 +114,19 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.5,
+   "score": 5.2,
    "airspace": true
+  },
+  {
+   "title": "Energy and Defence: The closure of Hormuz and its military impact on the European Union",
+   "source": "PubAffairs Bruxelles",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPUUJBaTdsREU3WXNWZWFXYUZsLWhjOW84YXdwLV94ekVsSldhLWVHUnloWC1Td1RMbjFwcFFLWWU0Um9qc21xdUdRRFp3MmFieFlScHlsdllPaVpYdEdHRk9fd3hqTmNYZ2gwWmllS2JlVDM4Nmt4eVB4Ynlma2dZVGQ2WVZCNWNWTDVFd3FKdDhEY01Zb1F4dGVITWNiM0lGTWY4TWxJNkdVSURGb28takNjX0syRC12R2VCMGhRWlZKWDhCN0JUZWd5TWxBMEZ5Q24wQ1JR?oc=5",
+   "utc": "2026-12-09T10:45:44Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.2,
+   "airspace": false
   },
   {
    "title": "Riyadh’s Kingdom Tower Damaged in Houthi Missile Attack Hours After Evacuation Warning; Indian Embassy Issues Advisory",
@@ -114,29 +136,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.2,
-   "airspace": false
-  },
-  {
-   "title": "U.S. Navy says aircraft carrier strike groups reported 14 suicides this year",
-   "source": "WPTZ",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxORjJlRzY0MHJZQzNNLXBWcF9MTmRseGNDTmRDMXZWbXRvY2NJNnFnNTFkQ1BvcUZXUVBvYWNJajJaTWROdG1WZHVmbFl3bElpaGVCY1pNVDBZeHEyOG1jV1ZyZjhxS2J1SWdwYWZXNEFUWmFCOEF0ZTQ2bDhHNUF5YU9VNnZxTjZsMkxZRm9sWDV6aU9xMTBucTMxajhxUQ?oc=5",
-   "utc": "2026-12-09T02:21:00Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 10.1,
-   "airspace": false
-  },
-  {
-   "title": "Navy says aircraft carrier strike groups reported 14 suicides this year",
-   "source": "Oskaloosa Herald",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxQemM2UHJLWk1ST3E0OTBIVDg0OVZ1TXl5NDVRaU4tZFc0ZG1yQXdweEZZN3BGLV81QWsxWTVBUUdoZlJqa0dPNHV0YndlX0lKeDFkbzNGUTZhUVJOTzVOXzlGMmFlRUprd1ZmUFJ3bjRaQ09RWjB1RVlzb0NGZWZSQk5WQWJ5SUhMSm55Y3Y1bXVBTmUxTXVBdGJHWHRNS2pzbEYyNElwa2swd0NTbGEycFV4dUJNN3RKNVF5X3k1dUJnTHZ4c1RHR3hkUmUwTFRjTWRIWXJ0RTRFZWpyTlFqUllYVDkxZ09PZlpuU1NIUkNlV1U?oc=5",
-   "utc": "2026-12-09T00:18:55Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 6.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -147,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -158,31 +158,27 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.7,
    "airspace": false
   },
   {
-   "title": "US Navy reports 14 sailor suicides, 124 attempts across 9 carrier strike groups in 2026",
-   "source": "Anadolu Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV1dfSlJvek1KVEM0WVpDc1huSGJvUU9FR0Vabk1saW1aZGJ5RFF2bDdjLUtFVE1Gbmc5RENmdmRGNU1Sd3JhNkt1Tjl4WTdtbkNiTVpvLUVsWUVVUFJraUhpZUJ1LXd6aE5USXYwZ3dHQTFfcHR3czU5UC1hdWd1TW96ZUd1QnZHREI2RFVtVFlBMHVYdnJhaGVkYTZldlRQU2xJbVUtT1FISFVqWDVEay1hVVM4Qk11cHR6d2JnRVBudUdicUZV?oc=5",
-   "utc": "2026-12-08T02:33:50Z",
+   "title": "Shafaq News..Oil tanker catches fire after hitting sea mine in Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbFBQR1VsbldIZ0lvWnRrVXVTb0xQN3lkUi14QmROUzctUTQxWGVpdmtQNlFfU1Q0VXljQU5kdnIxUEN2SFVjbFRmRnJWdXluTzljQzBaSW9fdHV6aENZamZ6Mk9OaW1sSVBuRWNhcVpwQXNfVVBYY05NeUxObTNIMldNaDVlTWtLNzFWSU11NjJ3OXMz?oc=5",
+   "utc": "2026-12-08T18:10:55Z",
    "tags": [
-    "MIL"
+    "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 4.5,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 255,
+  "count": 2,
+  "global": 118,
   "baseline": 0.6,
   "samples": 22,
   "hist": [
-   [
-    "2026-10-29T10:07:28Z",
-    2
-   ],
    [
     "2026-10-29T16:57:54Z",
     3
@@ -850,6 +846,10 @@
    [
     "2026-12-09T23:48:27Z",
     1
+   ],
+   [
+    "2026-12-10T05:46:42Z",
+    2
    ]
   ],
   "box": [
@@ -862,7 +862,11 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "\"military aircraft\" surge OR \"tanker aircraft\" deployment: HTTP Error 429: Too Many Requests",
+   "\"carrier strike group\": HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (8/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

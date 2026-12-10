@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T22:59:06Z",
+ "updated": "2026-12-10T23:53:48Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   41,
+   36,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -80,7 +80,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 7.0,
    "airspace": false
   },
   {
@@ -113,7 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -124,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -135,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -146,13 +146,13 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
    "title": "Industrial Insulation Market to Hit USD 9.6 Billion by 2034 as LNG Wave Meets Hormuz Shock: Maximize Market Research",
-   "source": "PR Newswire UK",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeEVhNnowZWdOUEczY2RCVHV6aVRvcXU1RUZ2dWR3eW16a1dvc1kySGktU0VXc1NLWXIyUjVQYmFoa1ZOSnJGWjExZ0t1YUdqdlMzVS1qZFZ2azJ4VDRGTWNJVU54Tl9BTXdnQjNCR2RmRURiVTBwbnhaT3RELU1IdGZTOFo5aEQxRi1WZTNVQVVCdWk2dkR3cGlEdGlUeWk2QW93R3lDOTN5TFRyZXZvc0cwRmpWc0ZrY0RXdUhOdzVDUFg5YWZXaTh5TklXLVh1aXlVWjJ1ZVpRTk9HaU9Fc1Rnd3ptMGdJSlIxc3lfb09FMVNWelJWdzFiLWRMZDR4MXhB?oc=5",
+   "source": "PR Newswire",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOE8xYnZ0bmIyVGt5VHhCMllKajRfdURhdHBzczMyM1lPYTAxNklFSnExLWtSM0FrcUFMaGRsdDA1ZDFrWThrQ3dJbm80c0pxTmgyZTBwcnp1NVdZWk01a3Jid3ptM1VVUVNaRFY1LXk3ZHU5cUFPdkFTVEh6a3V3VWNpTl8zeUFPWjZ4WjRNa2loZnZ1RldtSHpTSjdacnNGUXdXM01sSmgtcWdkT0d2eXB6TXhZNmU5ZWI5TS1OdnZzYVJpaTZaNUswT2k2bXRPWks2cmN0OWIwQU9kVGZIU2lpRnBpc2ZSX1dnNEtXRF93LVF2NVEwR3QzQ3hST2h5?oc=5",
    "utc": "2026-12-10T16:30:00Z",
    "tags": [
     "HORMUZ"
@@ -168,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "MIL"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 342,
+  "count": 0,
+  "global": 281,
   "baseline": 0.7,
-  "samples": 22,
+  "samples": 23,
   "hist": [
-   [
-    "2026-10-29T21:51:49Z",
-    0
-   ],
    [
     "2026-10-30T00:01:04Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-10T22:59:06Z",
     1
+   ],
+   [
+    "2026-12-10T23:53:48Z",
+    0
    ]
   ],
   "box": [

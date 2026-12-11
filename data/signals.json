@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:53:48Z",
+ "updated": "2026-12-11T12:06:17Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,21 +12,21 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   36,
+   32,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   7,
+   5,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,50 @@
  ],
  "headlines": [
   {
+   "title": "Iran closes Hormuz to all vessels calling at Israeli ports",
+   "source": "Big News Network.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2FZbU5yRlAzaU5jbTV2MmYtc1o2NlZ4Ry1WWGdMSmZwNTJ4NldGMFB1aGtBd2JGRWd4SUxEbUM5OFktMGIxWmRTYWNFcWxPMUNTQ1BIb1FfcTBhN2NWZlVsTXhIUGJvclVMMFdhMDVGb2VabkktaWZkNFpDX2pCeFFjS0NHRDFyNXdPbFRvNy1lLWZ4UVFib2xVNFRwM2FGdGJPR3JNYw?oc=5",
+   "utc": "2026-12-11T10:25:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "SpiceJet Crisis Deepens: Scheduled Flights Suspended Till December 17, BSE Trading Halt Hits Investors",
+   "source": "theopenpress.in",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTFRLVltWGlaOXhlT2xtdDFzdGlydUcxbF9ySjdkNmFVWDY0anJseGt1VjlhVVcxVnJuOUs5UDlBd2gtY3NVOGljRmFpTnlKOWEyVGctbzI0Q0J0ZlJxeXJSX1ZYbmh1cVdLUjROUEhhT3lBb2pJN2psLTdiRzh6dmlaWTJscDQyWXJ2WmdTbFZqbFphc0llSg?oc=5",
+   "utc": "2026-12-11T09:48:00Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.9,
+   "airspace": true
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-11T08:28:27Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "SpiceJet Flight Cancellations: Flights Suspended, Tickets Cancelled? How Passengers Can Claim Ticket Refunds?",
+   "source": "Goodreturns",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVW1oSzdoczZPSHZoSnY3RXZGdTZaRWRSamczSVZMNDRscUgzaHNmekpKdWRlMGpkWkFpUjZnb3lRQUZnUEF1RmVIRFF6Q2R6NHp3U2Vld3Y0VDFtbmFYLS14WHVhMzdEaG1PdXJ3dXBYank3dXB3UXhJdmFsQkY4SEhOVlA2bE5OYkVrNXVZdEZ4b3NvX0V1dUNuSmdlWm9wRTVSeGFVaW1GLWlydGlER0tvVk8xcGFTVkU2ZW5JRDlVU01oUnpjV3RaVWI4MUFyUGZ6R0tHSTNGUWc?oc=5",
+   "utc": "2026-12-11T06:56:10Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.8,
+   "airspace": true
+  },
+  {
    "title": "Strait of Hormuz crisis, fossil fuel inflation key drivers behind India-US Energy Security Partnership: Dhruva Jaishankar",
    "source": "ANI News",
    "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYXBLUWlVaGtvc2tEZlZIOXhVU1FDR1dyaVdNelEtcUtraEtDOFNEaXJzX2lrWkFEcXUtbFdGV2MzUVJEaFlXYWNVa2ZBTEtJUDRjVlphQTFLMWt5MFRkVUQ2cXNjUGtTZ0FONGpTbjNVdU94LV84OGpjQWJvWng4RkFaNGdtOXVBUTdHQVE2QUdsczF6RFpld09JdF9maG1EanVmNWFFV1RfYWpLMjRKdklndF9hM2dYVlRFU1F5amZ0Q2ExZ3dkSk1BUHdtdVBlbE9kUF9kbmZXOUVSa2dTX2dWUEZMeDNHODlSQUFhMHFQM0JPX3VCTUhmZzBnbWI3?oc=5",
@@ -80,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 7.0,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -91,7 +135,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -102,18 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "No Full Hormuz Flows Until First Half of 2027, UAE’s Oil Giant Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNQUx4My1Uam1oY19IejNpWlNKb0toQ0I4Y3RGeHhHcEptLXZLcGVKTVY0bDV6cTJ4ZXRuUi05MHZXc3o0SjU4aExEeWJpVDlFNjJEWnEzazNJenV3ZGZBWUdlc29wN3JSZ2NtTWp2SlJBWEhDLXNCUnNOeENua1B5dUdONXUwQlgtdTN6SFRRZHEwSWNNaFIxZUZwWjU?oc=5",
-   "utc": "2026-12-10T17:37:02Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -124,75 +157,38 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-10T17:22:23Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Japan to Diversify Crude Supplies, Back Pipelines That Bypass Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjUxUWlfZmR5QU8zdzRhZjZ4Y3dsdEp5SG53LVc3Q3IzZlhtNWFGOU5Nd0JXUnptUlpsRUl2S3FLbFNnV2JrMDByNmdrejlQSWp3LXkyTWRzWGJxOUpJTVotYk9jNWdFZGhlSWF1TGZWdHBoR01GaWs5SmQyaWdieUdxVTZIaWlkZW5KMXotSzhMMWRvMlJibDRXX25rNm8?oc=5",
-   "utc": "2026-12-10T17:22:20Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
+   "score": 4.2,
    "airspace": false
   },
   {
    "title": "Industrial Insulation Market to Hit USD 9.6 Billion by 2034 as LNG Wave Meets Hormuz Shock: Maximize Market Research",
-   "source": "PR Newswire",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNOE8xYnZ0bmIyVGt5VHhCMllKajRfdURhdHBzczMyM1lPYTAxNklFSnExLWtSM0FrcUFMaGRsdDA1ZDFrWThrQ3dJbm80c0pxTmgyZTBwcnp1NVdZWk01a3Jid3ptM1VVUVNaRFY1LXk3ZHU5cUFPdkFTVEh6a3V3VWNpTl8zeUFPWjZ4WjRNa2loZnZ1RldtSHpTSjdacnNGUXdXM01sSmgtcWdkT0d2eXB6TXhZNmU5ZWI5TS1OdnZzYVJpaTZaNUswT2k2bXRPWks2cmN0OWIwQU9kVGZIU2lpRnBpc2ZSX1dnNEtXRF93LVF2NVEwR3QzQ3hST2h5?oc=5",
+   "source": "PR Newswire UK",
+   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeEVhNnowZWdOUEczY2RCVHV6aVRvcXU1RUZ2dWR3eW16a1dvc1kySGktU0VXc1NLWXIyUjVQYmFoa1ZOSnJGWjExZ0t1YUdqdlMzVS1qZFZ2azJ4VDRGTWNJVU54Tl9BTXdnQjNCR2RmRURiVTBwbnhaT3RELU1IdGZTOFo5aEQxRi1WZTNVQVVCdWk2dkR3cGlEdGlUeWk2QW93R3lDOTN5TFRyZXZvc0cwRmpWc0ZrY0RXdUhOdzVDUFg5YWZXaTh5TklXLVh1aXlVWjJ1ZVpRTk9HaU9Fc1Rnd3ptMGdJSlIxc3lfb09FMVNWelJWdzFiLWRMZDR4MXhB?oc=5",
    "utc": "2026-12-10T16:30:00Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.2,
    "airspace": false
   },
   {
-   "title": "Shafaq News..Mine ignited oil tanker near Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBiUkxOUVBleGY0YXdnYlhkdWhwSFFvRTFRRTA4V1V2cUhadkUyS1BrY1pnMEt1YWRFcmExbGlXdWE1Z3Z5LXJ6SEx0djR3aTFNUHY3Z1RSQnFpZnRGV3d6NU52RHNVcUpGeXRxMGg0NnVRZ1hRV25fNg?oc=5",
-   "utc": "2026-12-09T14:52:57Z",
+   "title": "Strait of Hormuz Disruption Chokes Trade and Aid Routes to Afghanistan",
+   "source": "thekabultribune.com",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02Wmc0b2N0ejJBdFp0VnhtbUo4ak5BY0FVQXROd0FMa0dlcnVkNVNHWmJlakhnZXFlZ3Vrc2RXWTItQjI4cUQ4NjRiRWpsYXlzTHR1Vg?oc=5",
+   "utc": "2026-12-10T16:22:08Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Navy says aircraft carrier strike groups reported 14 suicides this year",
-   "source": "13newsnow.com",
-   "link": "https://news.google.com/rss/articles/CBMilgRBVV95cUxNQTYxaVFWb0FUek1ja1BrVkw2V2dta0dPaUIxS0FVZWlNNlJnZTUzM3dKNU9LNk82SUQwbEdCTy03UEU4MU5UUUlZZ2d4dWtmZE5xU0NicnloaGh5LXZ3R215WERlUktWa1VtM0M0Z0RnLWYtVTFVVFdhMTNaa2c2UElGZS1YNDZFM1pqUVVQclk1YUM4SnNKM0FDT1U2RlZuOXNwYjdhSGs2aU1hSkxLRURCeFZ5MDBDVFNYSkY1SWVCRHBDeVBsMW9PMDZiY2F4ZElhNzg2NFhqalg1b0hqaF9VVW50bDZ4Q0tlSTVEN21zMXV0UTYyLU9DbFRHS0JBUnpxeGhMUDBpc0wwcDYyaU9vYkFKaHhhUjluVFBOU3I1VTV6VFRhRHI4M2ltZFpxVU5ZOElpbjdaMDc3S1BGMVd5TGluZnNNcG9iQkoyenZuS0hzQTJRTkxCRVRxcElKbGFBWWF1Q2gxUHEydlczVnhEeFVNZzBnNnBCcTRYWkhLUDBqNzJBcFlZdjVYcko4WlhHNTBPTExua21CcDgwU3FGNTJlR3Zqdm81cGFzdlpCQS1mVkVoQ0VyM2VSeEdIa282SFpJYnVBQ2J6SWlfb0FQS2JqdjZHa19laGpjYUdmcXZLeUMyc2RHRmYtM1gtVXFua3lhNDd6UlYtNEdFcUJITGFkWUZLWlUwUFd5UnhzM1Nsdnc?oc=5",
-   "utc": "2026-12-09T12:52:00Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 5.5,
+   "score": 4.2,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 281,
+  "count": 1,
+  "global": 185,
   "baseline": 0.7,
-  "samples": 23,
+  "samples": 22,
   "hist": [
-   [
-    "2026-10-30T00:01:04Z",
-    0
-   ],
    [
     "2026-10-30T02:00:26Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-10T23:53:48Z",
     0
+   ],
+   [
+    "2026-12-11T12:06:17Z",
+    1
    ]
   ],
   "box": [

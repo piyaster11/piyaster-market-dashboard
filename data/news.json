@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T23:53:24Z",
+ "updated": "2026-12-11T12:06:04Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (37)"
+  "Nikkei Asia": "ok (41)"
  },
  "items": [
   {
-   "title": "Jim Cramer explains what drove Thursday’s sell-off — and why he sees a buying opportunity",
+   "title": "Nvidia-backed Nscale signed $100 billion in AI deals. Now it’s scrambling for financing",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/cramer-what-drove-thursdays-sell-off-and-why-he-sees-an-opportunity.html",
-   "utc": "2026-12-10T23:43:37Z",
+   "link": "https://www.cnbc.com/2026/12/11/the-tech-download-nscale-financing.html",
+   "utc": "2026-12-11T12:05:24Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Last-mile delivery companies gain ground as retailers diversify carriers",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/why-retailers-are-turning-to-more-last-mile-delivery-companies.html",
+   "utc": "2026-12-11T12:00:01Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "S&P 500 futures are flat after Thursday’s broad sell-off rocks major indexes: Live updates",
+   "title": "Bill Gates says cyberattacks will be ‘happening every week’ as AI proliferates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/bill-gates-cyberattacks-warning.html",
+   "utc": "2026-12-11T11:57:02Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Did the Fed just go too far in hiking rates? Cracks in AI debt and riskier credit say so.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/did-the-fed-just-go-too-far-in-hiking-rates-cracks-in-ai-debt-and-riskier-credit-say-so-e97fa3da?mod=mw_rss_topstories",
+   "utc": "2026-12-11T11:51:00Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Investors hiding in Walmart, Apple and Costco could be walking into a recession trap, Bank of America warns",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/investors-hiding-out-in-walmart-apple-and-costco-could-be-walking-into-a-recession-trap-bank-of-america-warns-d6d80c98?mod=mw_rss_topstories",
+   "utc": "2026-12-11T11:47:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Oil falls 5% after US House vote to curb Iran war, Netanyahu ouster",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA?oc=5",
+   "utc": "2026-12-11T11:44:22Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia’s $952 Billion Rally Fades as Markets Turn",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-11/nvidia-s-952-billion-rally-fades-as-markets-turn",
+   "utc": "2026-12-11T11:41:46Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "India IPO Fundraising Hits Record for Third Straight Year",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/india-ipo-fundraising-hits-record-for-third-straight-year",
+   "utc": "2026-12-11T11:38:15Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "‘Tis the season for cord adding. Why are some TV viewers plugging back in now?",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/11/tis-the-season-for-cord-adding-why-are-tv-viewers-plugging-back-in.html",
+   "utc": "2026-12-11T11:34:34Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Stocks slide as AI fears linger, boosting US bonds",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ?oc=5",
+   "utc": "2026-12-11T11:32:11Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "AT1 Bond Investors Are Underpricing Risk of Skipped Repayments",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/at1-bond-investors-are-underpricing-risk-of-skipped-repayments",
+   "utc": "2026-12-11T11:31:41Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Reliance to Pay $1.8 Billion to End Decade-Long Indian Gas Dispute",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Reliance-to-Pay-18-Billion-to-End-Decade-Long-Indian-Gas-Dispute.html",
+   "utc": "2026-12-11T11:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Principal Financial’s stock tumbles as Wall Street wakes up to cyber incident that is locking thousands of employees from their 401(k) plans",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/principal-financial-stock-tumbles-as-wall-street-wakes-up-to-cyber-incident-that-is-locking-thousands-of-employees-from-their-401-k-plans-3fbba9ad?mod=mw_rss_topstories",
+   "utc": "2026-12-11T11:28:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "The stock market is sliding on a ‘buyers’ strike,’ and history says a 95% win rate could follow",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-stock-market-is-sliding-on-a-buyers-strike-and-history-says-a-95-win-rate-could-follow-9ef45e46?mod=mw_rss_topstories",
+   "utc": "2026-12-11T11:24:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "French PM rams another budget bill through parliament after surviving no-confidence votes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZzJVTUpxZ2wxWk13MVNFallVb0JEaDFrUGJJMG9fTmM4VnJfdFRLYzZZd09xS3R0bUI5a3B4WmlzSjdkQk9CMk5uUS1BOU1EMk96dUE0b2xwQVBYa0VMSUlyYzVCWVlsN1pGRDNGUkRyck1sYVdsSERkdm1sZnRrSUVmNmx6aVVFa2JBdzR2OHB2eDFYWEl2MGdOQXN1RS1yRWdIRDFpbDF0eFN4RnkxcjFNQTRCMGtCdlMweVV1ZlFMbTg?oc=5",
+   "utc": "2026-12-11T11:21:20Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Stock futures little changed after AI funding fears ripple through global markets: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/10/stock-market-today-live-updates.html",
-   "utc": "2026-12-10T23:37:19Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Gold Holds Decline as Stubborn US Inflation Fuels Rate-Hike Bets",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/gold-holds-decline-as-stubborn-us-inflation-fuels-rate-hike-bets",
-   "utc": "2026-12-10T23:35:47Z",
-   "tag": "GOLD",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia's Huang unveils chip sales overhaul amid congressional pressure",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQRm80SGJxTlVDczNRUGxUMWU3Q2g1UlJKc3A2TkkyX3c5MG1RQTVkSWhTTHBpV1I1c3V6cTd1SXBVbVRKMDh1M29HeHJYQVJTREVVTXBfc0ViUWxhNWZLdjQ2cE5jVFlNQkp1ak1ibFdRRU1heW5UTFJGeWRUOXNmYm5KNWVwQXRtTWY1TjViajVqelNzQ2tLZDBhSGJpVGVwekVRbW5kd2E3dldvQlRCclo3VEJKaWlrRE5GMjBsVW0?oc=5",
-   "utc": "2026-12-10T23:33:00Z",
+   "utc": "2026-12-11T11:20:15Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Costco says it’s using tariff refunds to cut prices on steaks and coffee, but the benefits could be running out",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/costco-says-its-using-tariff-refunds-to-cut-prices-on-steaks-and-coffee-but-the-benefits-could-be-running-out-9269682d?mod=mw_rss_topstories",
-   "utc": "2026-12-10T23:32:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "EXCLUSIVE: Megaspeed disavowed indicted Chinese exec, but records show business dealings",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMkdnWklXTzVSTXV0M2JocVNBV0lZVHVuNlpYMVNNQ0hlczdHMmlDYmRTZXNPWWVpTF9sSzBxdUdtUHdQSm0zRUJHWUl5eXY5Q1JxMnRFamRrWGhCQkhRckFKQVA3U3VvZENRSGRmUWRBck5GdzcxaXRGeUhjdDRqdVg3cEZUNEJubmxmb0RGYkxReTFLV3NJYVIxbjBDUndHak1vNGhUQlRBMzRtdnVrZmthZUhYY1Q4NXJxTg?oc=5",
-   "utc": "2026-12-10T23:29:06Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "White House, Lisa Cook lawyer clash over evidence sharing as clock ticks before hearing",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/lisa-cook-fed-trump-committee-hearing-evidence.html",
-   "utc": "2026-12-10T23:14:15Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Trump cyber director nominee Kirsten Davies says threat level greatest in 'history'",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/trump-cyber-nominee-kirsten-davies-ai-threat-level.html",
-   "utc": "2026-12-10T23:09:59Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 11",
+   "title": "US Dollar More Likely to Peak in Q1 2027, SocGen’s Juckes Says",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/latest-oil-market-news-and-analysis-for-dec-11",
-   "utc": "2026-12-10T23:04:47Z",
-   "tag": "OIL",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/us-dollar-likely-peaks-in-q1-2027-socgen-s-juckes-says-video",
+   "utc": "2026-12-11T11:19:32Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Peru Central Bank Unexpectedly Halts Interest Rate Increases",
+   "title": "Anthropic (ANT) IPO Analyst Recommendations Due as AI Stock Fears Linger",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-10/peru-central-bank-unexpectedly-halts-interest-rate-increases",
-   "utc": "2026-12-10T23:01:57Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Board okays digital TV disaster early warning system",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3370365/board-okays-digital-tv-disaster-early-warning-system",
-   "utc": "2026-12-10T23:01:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Stocks sell off with AI shares, bonds get safe-haven bid",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1PbVRRbzZDZXZrUXNNOVNteFhjMDZlejdqMFREclFDS3V4cGtyQjVSWXlIVUJLVlk1Sk10MmRYZFVsV0hCX0VGR2VSbWQ2WDVZbmVfZVd0ZGdwOHVOWVNTVVVVRTdRSEFqN2o0OGxQTHpUUzBUellvZmZVaw?oc=5",
-   "utc": "2026-12-10T23:00:59Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/anthropic-ant-ipo-analyst-recommendations-due-as-ai-stock-fears-linger",
+   "utc": "2026-12-11T11:15:18Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Five Oil Stocks to Watch as the 2027 Glut Forecasts Pile Up",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Five-Oil-Stocks-to-Watch-as-the-2027-Glut-Forecasts-Pile-Up.html",
-   "utc": "2026-12-10T23:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "U.S. consumer prices dip in November, but annual rate still 3.7%",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/cpi-inflation-report-november-2026.html",
-   "utc": "2026-12-10T22:57:36Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Lawmakers slam Nvidia CEO Jensen Huang after closed-door hearing",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/10/nvidia-jensen-huang-capitol-hill-classified.html",
-   "utc": "2026-12-10T22:53:34Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Airline profits set to dwindle next year",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3370375/airline-profits-set-to-dwindle-next-year",
-   "utc": "2026-12-10T22:53:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Spotlight: News & Insights",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE9jM3FjbU1NSG5MUmtGVnJDbFBVbGpZTjZqejFhSlppR1pobzQxQ1dpTEZRU3hHWmlFRXZQd3JqamxVZFRFUVRkNQ?oc=5",
-   "utc": "2026-12-10T22:51:04Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "NFL Legend Joe Thomas on Hall of Fame Farms Business",
+   "title": "BofA’s Hartnett Staying Risk-Off Until Policymakers Flip to Cuts",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-10/nfl-legend-joe-thomas-on-hall-of-fame-farms-business-video",
-   "utc": "2026-12-10T22:47:51Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-11/bofa-s-hartnett-staying-risk-off-until-policymakers-flip-to-cuts",
+   "utc": "2026-12-11T11:15:12Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Metro concerned about imported EV excise tax hike",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/motoring/3370360/metro-concerned-about-imported-ev-excise-tax-hike",
-   "utc": "2026-12-10T22:46:00Z",
+   "title": "Brasília em Off",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-11/brasilia-em-off",
+   "utc": "2026-12-11T11:07:07Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Clearing out my parents’ house was a legal nightmare. How can I downsize without putting my kids through the same ordeal?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/clearing-out-my-parents-house-was-a-legal-nightmare-how-can-i-downsize-without-putting-my-children-through-the-same-ordeal-6537d804?mod=mw_rss_topstories",
-   "utc": "2026-12-10T22:45:00Z",
-   "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   }
  ]
 }

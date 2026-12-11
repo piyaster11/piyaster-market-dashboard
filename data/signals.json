@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T12:06:17Z",
+ "updated": "2026-12-11T23:53:26Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   32,
+   31,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,14 +73,58 @@
  ],
  "headlines": [
   {
-   "title": "Iran closes Hormuz to all vessels calling at Israeli ports",
-   "source": "Big News Network.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOa2FZbU5yRlAzaU5jbTV2MmYtc1o2NlZ4Ry1WWGdMSmZwNTJ4NldGMFB1aGtBd2JGRWd4SUxEbUM5OFktMGIxWmRTYWNFcWxPMUNTQ1BIb1FfcTBhN2NWZlVsTXhIUGJvclVMMFdhMDVGb2VabkktaWZkNFpDX2pCeFFjS0NHRDFyNXdPbFRvNy1lLWZ4UVFib2xVNFRwM2FGdGJPR3JNYw?oc=5",
-   "utc": "2026-12-11T10:25:00Z",
+   "title": "Day 288 | Houthi evacuation warnings target Saudi port, Riyadh financial district",
+   "source": "Roya News",
+   "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hQWFaYVJkMlJ2ZXc0Y1FxYWZqXzFHV2x0VUdFYzEybkMySUs2RjVQMXA3N1lQdlNaVmRVbGxPcEx1WU9UbFh2eQ?oc=5",
+   "utc": "2026-12-11T21:13:50Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran says it turns back US warship from Strait of Hormuz, US official denies missile strike",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ092N1lQbEJ2SEw1UkNDYmVSVm9vM3FpS3Fxd3I0R3loeUdlTnBYM21OTXpCbzRiNkhFaTZGNVc4ckN1dHNiajRzT1BKOHpNd1dfTTlfU0l6Z0lHVWdfX1BoNU12QjNnbEktNVFLWjE0MjFlbkhnWDQ4UlFrWU04a3pIWTRQVHZjelNoMVFmQ3laVW1WNEgwTWpDa0x1RGhNaG1EdFlPaEJCVEZ4NTFsMV84cHdIQjg?oc=5",
+   "utc": "2026-12-11T18:17:41Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "Iran Bans Vessels that Have Called at Israeli Ports from Passing Through the Strait of Hormuz",
+   "source": "teleSUR English",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWUNydjRsVVZoSEpkaU93YmIwUHYyUWlMM1VjNnJtRk9WbnFpcGFDT2FtMVhpYlZIYmVwWlNHeEI5TkNXRHJGaWRzQ1FPVjM2YlhaVGJsa01JTWFZRHoxNUhUQUdJQTFseXRUamVQZ0U5dF9YbU9GM0RtZXU2dEhyMXlsblpPT3JZYlNWNVkzV01TQzhlbERBT3J0WnpPNFZfTHpab1V6dHVYNjdzTS11T2NVUDJoY3pBWnEwelFtdkhmc0E?oc=5",
+   "utc": "2026-12-11T15:54:23Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Germany evacuates part of embassy staff from Lebanon",
+   "source": "Bota Sot",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa0NwLVZWTzZGVXJReGlvVkR5bXZYbHluWjZIVEN5UDg3bHpVQkhhTlozeHlza3NOR1VOUERUSmUtb2s3VmttWEtYc0ZtQXJrS2ZOWjExRkdKN3R2RTFqS2tpUm1OcjdrNDlaNEN6NUExS1JWMlBfbnR3S0Y0bjlZd3pUVjZQaFFtaE44aDhWRGlXNVc3NGlrMFpNRHJWVktHZWVjeW1ENV9mN0I2?oc=5",
+   "utc": "2026-12-11T13:42:34Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Shafaq News..Iran announces two-year Hormuz ban on ships visiting Israeli ports",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWEc5ZnBncnd6ZDZjUUNqWDFwdU4yOXI5QlRFT3ByVVVRZFVXN0xVdE5mQmZmR0ZZM0VIZUs3NXgzcTBKZElvajRUTVZRV20wTkpCd0RqWm9CV0RlaHBmQlZIUzJyLXZGdkpXalJJMG5xMUJXS0picFVzZGpfMXdfQkNreThPZWYta0JldEN2Q2pvc0xXeUZrMFd3?oc=5",
+   "utc": "2026-12-11T12:48:09Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -91,18 +135,29 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.4,
    "airspace": true
+  },
+  {
+   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
+   "utc": "2026-12-11T08:10:47Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.3,
+   "airspace": false
   },
   {
    "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-11T08:28:27Z",
+   "utc": "2026-12-11T08:05:21Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -113,7 +168,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.3,
    "airspace": true
   },
   {
@@ -124,75 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "FPL Gameweek 15: Players with the best chance of DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOczhnTF94VlN4VlktR3l5aWJub3V1UloySmlmbmE5eUlDTEhmbVhyQkFWblpzcEp6NVNjS2gta2lQeV9VT2hTZEJPNEdXVFI1S29MT3NJcEoyYjZWczZyTnJ5VFNfdFZQamhzdmJldG84QVZ1NEk5X0RDdF8wZXdrcmRVVGZXeFRHMl9hbnk5WURMLVg2NVl0Zng4dXdacnAxNk03RUlPaGxwclkwMGItaUhB?oc=5",
-   "utc": "2026-12-10T20:43:46Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "US responds to Iran over Hormuz: Commercial transport in the Strait increases, claim for closure falls",
-   "source": "Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMijgRBVV95cUxPUjg1YUJXSFNKTGZndHczLWc0aTd6eHdZYTkyUGx0cDM4SkhhbWRhckk4cHN1am5qZ3g5V05FLWx2Mlo0QkZOTzRvUkltR1lUVENCNDZtOG1wTzZiVDU3M3ByZ01YRTlnSl9FbDNoVjNLdTU0S09uT0VYUFV1RlZERC1DWjQwQVBJalRST25hN3NEcEpZd2VpSjdJdnVHT3Y0REJTUnQ3OURfbnRBamN5M1FEQWdzeGsxekVSdXUxQ01uTEtRNFRhWGxvYUZITkVHNGprUkxIZlkzV2NVbHBaUEYya0Q0UGRuTEhreVB4UlJjWnk0XzU3a2xJYkhHX2U3LTF6Ul9yanRMeTN2RW5oVzlZTDFpRnRPSHNlcTMyUjN1Zm10NnpKRXRQQVhpa2ItV2FVdmhxWjJuMXRsaFJSbTdhZlZXcDF4ZThzSXRJSzJBZGFObVMyclQyWnRyQVVEVzZndzhTaGhEQTlmcm0tZnp6bGZWM0cwM3RlSHQ1NU5iaGJTaG1qVlU2dmRmOF83VFZzLTU5VnQtdU4tTDByUU8yb3MyYTFsR0VSajg5X2NXSDc4eXBPWjhscTdrSTRTOFMwOEJVRmViSnh4dHV4ZXVQUFItSlh6MFN5OHZhMThBeFJTazBRaktFOFd0MTNmMDVuQzRzOFpKRWtCclNjZjRSV2hXSVhpT29rb193?oc=5",
-   "utc": "2026-12-10T19:03:20Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "More Oil Escapes Hormuz, Keeping Traders Guessing: Bousso",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVGR6cnBlUmsyYS0zVEsteDlhZGdJeThKc1ZHdVBXdVpIOUQ5SWRtbmg2TGpaLU9FbjdCLUd1cmlyWW0xdWZGeDJlbnQzcW5PMHJYNC1pVlN1bFEzWGQyOU1QRmtXNUIyelpYSkVWRFBYWmRHYWpTVHMtbm1KMGU5dldfWWZ3RFkzQkNwX3lNNA?oc=5",
-   "utc": "2026-12-10T17:22:46Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.2,
-   "airspace": false
-  },
-  {
-   "title": "Industrial Insulation Market to Hit USD 9.6 Billion by 2034 as LNG Wave Meets Hormuz Shock: Maximize Market Research",
-   "source": "PR Newswire UK",
-   "link": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNeEVhNnowZWdOUEczY2RCVHV6aVRvcXU1RUZ2dWR3eW16a1dvc1kySGktU0VXc1NLWXIyUjVQYmFoa1ZOSnJGWjExZ0t1YUdqdlMzVS1qZFZ2azJ4VDRGTWNJVU54Tl9BTXdnQjNCR2RmRURiVTBwbnhaT3RELU1IdGZTOFo5aEQxRi1WZTNVQVVCdWk2dkR3cGlEdGlUeWk2QW93R3lDOTN5TFRyZXZvc0cwRmpWc0ZrY0RXdUhOdzVDUFg5YWZXaTh5TklXLVh1aXlVWjJ1ZVpRTk9HaU9Fc1Rnd3ptMGdJSlIxc3lfb09FMVNWelJWdzFiLWRMZDR4MXhB?oc=5",
-   "utc": "2026-12-10T16:30:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.2,
-   "airspace": false
-  },
-  {
-   "title": "Strait of Hormuz Disruption Chokes Trade and Aid Routes to Afghanistan",
-   "source": "thekabultribune.com",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02Wmc0b2N0ejJBdFp0VnhtbUo4ak5BY0FVQXROd0FMa0dlcnVkNVNHWmJlakhnZXFlZ3Vrc2RXWTItQjI4cUQ4NjRiRWpsYXlzTHR1Vg?oc=5",
-   "utc": "2026-12-10T16:22:08Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.2,
+   "score": 4.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 185,
-  "baseline": 0.7,
+  "count": 0,
+  "global": 141,
+  "baseline": 0.6,
   "samples": 22,
   "hist": [
-   [
-    "2026-10-30T02:00:26Z",
-    0
-   ],
    [
     "2026-10-30T08:44:15Z",
     3
@@ -860,6 +856,10 @@
    [
     "2026-12-11T12:06:17Z",
     1
+   ],
+   [
+    "2026-12-11T23:53:26Z",
+    0
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12T05:56:05Z",
+ "updated": "2026-12-12T22:22:38Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (34)"
+  "Nikkei Asia": "ok (14)"
  },
  "items": [
   {
-   "title": "China Orders State Firms to Back Property, Push Reforms",
+   "title": "Trump signs funding bill to avoid government shutdown",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/12/trump-signs-funding-bill-to-avoid-government-shutdown.html",
+   "utc": "2026-12-12T22:01:53Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Japan, Ecuador move toward trade talks as Tokyo expands South American ties",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQdlEzT1FzVXNNdjJZTXlJT3VTZGtSZjI1RmQ3Z1JqQmJfTHdjZW1TaDVWNVRyNnlQa3lNNTE3V3FPZUxUVEJmR1JIS1dhV0V0WDJxYzJCZllOcmJzZnR1eVpELVdkeTB4c3N5RnJxMmJaYUtuejUxUllFTy1Ub1YtSDEtOUZ2NUlURm90MlNrSnFNRmZ2WlRBTERFd2hrNFE1NGM1NVFYLUJ5VUhKemZ5bGtR?oc=5",
+   "utc": "2026-12-12T21:20:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Netflix's reported World Cup deal latest test of sport's love affair with streaming",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNWlZFSkgyMkRZTmhWLU1LYTlCdHNMMXpDd2s2QU5tb284eDl1TXItNGJOTWpPMHctM1pRZnJHSGN0RlkzMnpYLTZTbjlLSFBycUV4ekRKZmFHMVNBNEhNdVhxa3V4eDUzbmNHakozRGJkQmV4aUFVYnZpdlM5aFVER2dBbklNWjlCUmlBSkQzZ2hlY0VsTU90X3R5UXZ3U01VanVmNTM4ZHVVV01XdEZaejVNLUhxcG1hV1BJVmlmck9wVzkzQW9VQlpXbDdCa2xQRnBR?oc=5",
+   "utc": "2026-12-12T21:07:58Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Yemen's Houthis claim attacks on Jeddah port, Saudi oil pipeline",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA?oc=5",
+   "utc": "2026-12-12T20:54:19Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Peru Ends Informal Miners’ Permit With One-Year Grace Period",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/china-orders-state-firms-to-back-property-push-reforms",
-   "utc": "2026-12-12T03:33:19Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "OpenAI sets up first mainland China subsidiary",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxON0JPblJjX09SX1NXRnVsdDNiY00xSTFUV0owdElWQWl0TzdMU3A0S0JsSEpET1ZlbFFGX2taQXlINGtTazdxRmZMTjJmY1FDa3c0M3BRVUJsWElCU2dVaG5aLVRyVnRSdW5OM1JWeUpPRTVFZFJaWnAxTEFDenE2cUZCbVF6RUZwcERHa2RueEhSU1ViR18wZkNB?oc=5",
-   "utc": "2026-12-12T03:13:23Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "News By Location",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFBwd1EyVXpkV0JqMFlrSjIzSFVMOGsySmFfR2dyM0k5MDNUeWF2MFNCb21LRmw1cXZQWXZZU1NFdk9vMEplQ200?oc=5",
-   "utc": "2026-12-12T02:58:05Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/peru-ends-informal-miners-permit-with-one-year-grace-period",
+   "utc": "2026-12-12T20:45:47Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Viral Chinese app lets users crowdsource opinions on impulse buys",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQOFVrR2ZyU014d2h5UUxhRmJDa1ZlbWNvQTMwby05a21lSDJ4c0k1ZHhZdG8xQ3lBbEFCelQxdGhQSmZpaFBiaV93NjBnNjY5ZGZzZnR2UWRwT0VVc1VVOFZLZXVQZnhGdHliaG0tbGRQRkEtZUp5TW1KeHBFa0lUVkMzM0tzb1lwajFlMWxaREtRTW9XbHB1Z181MHJrTENUODRFUzEtWnN4WGt2ZkE?oc=5",
-   "utc": "2026-12-12T02:52:00Z",
-   "tag": "CHINA",
+   "title": "Social Security Administration cuts off some computer connections from states amid cyberattacks",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/12/social-security-cuts-off-some-state-connections-amid-cyberattacks.html",
+   "utc": "2026-12-12T20:42:19Z",
+   "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "My brother stole $550,000 from our dying mother in hospital — right in front of me. Don’t let this happen to you.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-stole-550-000-from-my-mother-when-she-was-dying-in-her-hospital-bed-dont-let-this-happen-to-you-27d4b304?mod=mw_rss_topstories",
-   "utc": "2026-12-12T02:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "OpenAI will not reveal hardware device in 2026 as planned, Fortune reports",
+   "title": "Trump urges Zelenskiy to go to Moscow for peace talks, FT reports",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQ25NWDNNR0kxZFAta2hQVXN3NnFHREEwQU1lZWQ5Tnc2SWQ1VUJiUUVFcGc5ajJFOTZidmJscGZzM0lhc2ZhRVBQWHJrNTRzWHhYVEFZLUJjN3pmZWhKQ0lMdktfZGVGMXJwSVVBa0pkZzZodEM5Q2dFdkVvVExXZlAwdTVsSk11a2NyQ3FVTGhKdTZDcS10RHFINmZJSEpxR1JiUjJlSWJtQS1kckhhTmVuOW8zOFlXQTA5RGxHU0xrZDZ6Y3E4?oc=5",
-   "utc": "2026-12-12T02:23:28Z",
-   "tag": "AI",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
+   "utc": "2026-12-12T20:37:38Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-12T02:20:37Z",
+   "utc": "2026-12-12T20:29:10Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "US Senate passes stopgap bill to avert weekend government shutdown",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOQWh4d0o0LTkxU3g2dkNDdXdHcWZCUzR2R3JOR1ZfcUdRaHd0ZVgyYlV1NGRnS0dmTzZrTklEUThndWR1b3BzSHBrYXFySUZMNWk5UDdmbkJIYmFKN044LThFUVc4ZTA2X3hoN2NyenFES1BEOU5vT0pBWm5ORlIyRVdtdE9pcGFJZmo2UjJuTldvNnIzMDZYUXBQQy1sTExvQ3FGemFOTjE?oc=5",
-   "utc": "2026-12-12T02:06:18Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Senate passes funding bill, averting government shutdown with hours to spare",
+   "title": "Trump expected to sign Vietnam trade deal and meet China's Xi at G20 summit",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/government-shutdown-senate.html",
-   "utc": "2026-12-12T02:05:02Z",
-   "tag": "STOCKS",
+   "link": "https://www.cnbc.com/2026/12/12/trump-expected-to-sign-vietnam-trade-deal-meet-xi-at-g20-summit.html",
+   "utc": "2026-12-12T20:28:14Z",
+   "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
-   "utc": "2026-12-12T02:01:00Z",
+   "title": "Well-behaved chatbots may support children, but cannot replace humans",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNVTNOMlg0QWdhZDcyczZ2d0wzNy1Xdzg4SzFrSG9HVk9ES3dJTzVJZzJ6cDBvWjNod1JmcDF3VWhxT0VrS1Ztd0dCSEZlVXA2aWYtYkxucGRfc2lLelRJN1BZUk1DYmVSQzJtX2hIY3JXU1o1ODdDeGctZkVlYmk4N21LXzVLSkN3V3NLcnQxcGhKS0w0c0NfV2s5VXo0SEI5SGc?oc=5",
+   "utc": "2026-12-12T20:05:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "utc": "2026-12-12T01:31:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Egypt gains access to $2.3 billion after IMF completes final reviews",
+   "title": "Trump to sign trade deal with Vietnam during G20 summit, White House says",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNZUJSOWhubEFSdEw2d21uZWFsQm5VYjZUTnpFbThBZy1ZaVRpVm1zZXJFS21wWldwY1JaVXJ5Qm1SdkFjZXNJbmVBdWwyWmJXSE5KSmJ5RHJpNnV2WjJaOEhZUTFSdFRWQWp2aVpSZjFYWVp5cHluTXU3SmRGSlVDU0FybzVraUdmSkJ3UWJONVNHa19ldXZrU1J6clBGQXpHYmZRaDJIbS1qTnlZcEdEMWVB?oc=5",
-   "utc": "2026-12-12T01:29:38Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDdNMFZERGx5dlZmcXltem10cUVrWW5lbUNrNzRFbk5SOVRsaU9HZU01MTFEbFpfTWRGQTd5YXl1THA2VHE3WVBUOFIxR0RKNjBBX00ta2FpZkFqT18zTEhfS0VXSGJybk9jUHg0c0hESjBTLTNwejdRN1Iwa0hlckstQ3ZOYnpjWm44UV9RLXVPRU1qTWt4QzBDVnBNbU5aRmNwWFNQakZwNGpfX2tGa1dRaS1YVEVN?oc=5",
+   "utc": "2026-12-12T20:00:32Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "IMF Approves $1.2 Billion in Loans to Bolster Pakistan Finances",
+   "title": "AI Drives Select Gains in Software Debt, Despite Distressed Loan Swings",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/imf-approves-1-2-billion-in-loans-to-bolster-pakistan-finances",
-   "utc": "2026-12-12T01:21:50Z",
-   "tag": "MARKETS",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-12/software-loans-provide-edge-for-bold-debt-traders-credit-weekly",
+   "utc": "2026-12-12T20:00:00Z",
+   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Nasdaq, S&P 500 end higher with pause in tech selling, decline in oil",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPRzJiWG9BSUExTUhDVHpHZDVkR05DYmk1TEppdVV4X01yb0FFMDVZSkQ0ME9kUGduUzZZX0o3dF80RUZTWmhMUGJOMTlabWJFM1kzQk9NTm9QN1NJb3kwVld4M0RudXd1X3ZnaXRFWnVfRmh0MjlIdGNzSlREWnRJWEl1RjIwUi1MYVlBQ0dOaXlpX3YzbEJpcTBJNzBOX3BCSUNEbUEwY0NuM053UG1R?oc=5",
-   "utc": "2026-12-12T01:16:40Z",
-   "tag": "OIL",
+   "title": "China and Europe Lead a Global Push for Electrification",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/China-and-Europe-Lead-a-Global-Push-for-Electrification.html",
+   "utc": "2026-12-12T20:00:00Z",
+   "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "Tinder goes analogue with more dating events",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3370925/tinder-goes-analogue-with-more-dating-events",
-   "utc": "2026-12-12T01:16:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Netflix’s World Cup deal shows it’s getting serious about sports, but analysts question the payoff",
+   "title": "The Iran war is costing American families $2,340 each. The Fed’s rate hikes could make things worse.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/netflixs-world-cup-deal-shows-its-getting-serious-about-sports-but-analysts-question-the-payoff-7070ba76?mod=mw_rss_topstories",
-   "utc": "2026-12-12T01:02:00Z",
+   "link": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97?mod=mw_rss_topstories",
+   "utc": "2026-12-12T19:50:00Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "US-Mexico trade deal at G20 unlikely as Washington steps up tariff pressure",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQeDdyRnJWYk9NM3h5ZFpJRmlydVBHdUg2SWhJQWpoU3VWN1djYWp4R3pYT0lNR3YxN1ZoZk5jSTlzcWUyZGNZNnV1eVUzcmwyYW42dDlIcjI5b3p4ZDFnalFNSTNKaDd3anZZQ0RORHB0ZUhYNUt6OFhFeDJyTHR3MWpyRlhJTE1nbXphTFFid0ZMQ20tbGdQU0V5OU5aZGxQYlZXMUg3cFZQWWN2amtFODdlQ1FGcXZKWUxMMlRVVk5LUzN5YVRUV1hVM2k2c2gtRWNXUVZ3VmZDdw?oc=5",
+   "utc": "2026-12-12T19:43:10Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Modi Eyes Major Trade Deals in Global Trip as US Talks Drag On",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/modi-eyes-major-trade-deals-in-global-trip-as-us-talks-drag-on",
-   "utc": "2026-12-12T01:00:00Z",
+   "title": "Mexico moves to freeze accounts of governors in corruption probe",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNcDBvOFMycXlzLTFFb1R6MlBPNW1jdnE3UUM2U3EtVFBSWjhhdW15a2ZGZm0wZ084VVdvUU1RTUpQRHFiNUJxWmxuei0yYUxjbWIxVjVZZ0V6WUtibVdreUkxVjAyWENCREJTY2xsR1FmMVlNTHhSQnFrV09Sdl9xaEZiYVNFV01wSlYwOWxMV3lyN3ZsYjhuSlNfTjJlN3VUdHNLTTI3VldDQQ?oc=5",
+   "utc": "2026-12-12T19:18:09Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "US to Open Texas Port for Mexican Cattle Despite Screwworm Cases",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-12/us-to-open-texas-port-for-mexican-cattle-despite-screwworm-cases",
-   "utc": "2026-12-12T00:48:35Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Supreme Court to weigh dispute over Trump-appointed prosecutors in New York, Nevada",
+   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/11/supreme-court-trump-prosecutors-doj-new-york-nevada.html",
-   "utc": "2026-12-12T00:45:12Z",
+   "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+   "utc": "2026-12-12T19:16:55Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Gold Reserve alleges US pressure in $1.2 billion suit over Venezuela mining deal",
+   "title": "Over 65? You have 2 years left to convert to a Roth with this tax break.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/over-65-you-have-2-years-left-to-convert-to-a-roth-with-this-tax-break-a7a2bf3a?mod=mw_rss_topstories",
+   "utc": "2026-12-12T19:16:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Ukrainian drone kills man in Russia's Belgorod region",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZXR0WFVVMG80b2JBNkJod2FhQjMyYzdzMEpBcGM1VGg4ZXNvVHNCWUo2VWwxRlM5OXV3UXd2WE1yVVNCVGZzVkw0aDRtZUtkUlJPWTY3NmFILV9Vc21kd0ctSEduWlZIY0FmSDJPdnZBektrNmNzQm80RmVaR21QT0dsSkdpMnN5eExocEtoNldrMnNTbTZCcE5lTWd5dHZxM21WWnJNTmJPMUVIcS15QmFEd0xPd0lvVlpsNDd6SC1xLTFvY0dr?oc=5",
-   "utc": "2026-12-12T00:14:57Z",
-   "tag": "GOLD",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNaGF1bmRMQm9zRUU4aF96OVNtVUE1Z1Ffb0Y1RzZnRUVvRVY2NmxhVEVPZzJ2TzJmZVVxQTFhWU55ak5YbnZaSmczejBQeGFKT2pjcENxSURTS3JQOUVQZDQ3cUVqeXVvNzlSeVcwRW15NXgwMC1ndHh4QmZYaU55Q3hvVUNkelJxN1RkRUluY21EQk52aXc?oc=5",
+   "utc": "2026-12-12T19:12:09Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Trump signs bill to avert government shutdown",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVk4yNTRGY0Nxdjc3SWxaLUx2RDNqZGZoTERYZEpoN2k1TjRWd1daZ3YwS3lGdWtFVjdva2I0TVVSUThqN0hWUmQzYnkzblRfVENtZVVjMjVZc2UwQnBRcndEUWtEX1hoTVlXcy11SGpJSFo0TGpyWnVCcVh2UnFrSERjV3V4dzdVVGZIbnoxUFVGZjhTbVBla084aE5kNk1NVW9pQUctUWY2cDc3U1NmM1pIR0w?oc=5",
+   "utc": "2026-12-12T18:57:26Z",
+   "tag": "STOCKS",
    "breaking": false
   }
  ]

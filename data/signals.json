@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T05:56:27Z",
- "level": 62,
+ "updated": "2026-12-12T22:23:01Z",
+ "level": 51,
  "band": "Alert",
  "components": [
   [
@@ -12,15 +12,15 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   27,
-   35,
+   20,
+   30,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   5,
-   15,
+   3,
+   9,
    15,
    "3 pts each"
   ],
@@ -73,6 +73,50 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 15: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTV9EZ0hfMFJaX09UTGxqZ1p6WTBzSXowY3BIRWRyellXcnllc1dKYnJqUHk1STlaYmJqRDdNTEVpb2xUVS1nd3dIREtiMVc1N3lTVnFyUjFrdGlSVnRDY0Jib0ZWRjFvcThTdTVqWmJjNmtyRlhTRm1YSXUxNjJVN0cwWnd0VEFqdE5mWlo4SWFMQmpWWU5aXzB1VFdodEZjQ21ka09pb2pPbXdjbHBzUE5n?oc=5",
+   "utc": "2026-12-12T20:37:03Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Tehran postpones Switzerland meeting with Washington and confirms: There is no truth to the closure of the Strait of Hormuz.",
+   "source": "video-agencyia.iq",
+   "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54VUNmelY3LVUxa1NfWnh4ZmdLUHVlZ3kyVjF3N1ZtclZDVmotclpGak1PNzhjRko3S1RGVndINGNWRzVNOXdEanh5NmMyVUtxc3FnbEl3?oc=5",
+   "utc": "2026-12-12T10:12:22Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.5,
+   "airspace": false
+  },
+  {
+   "title": "Iran's efforts to close the Strait of Hormuz, Trump calls for joint international action",
+   "source": "Bota Sot",
+   "link": "https://news.google.com/rss/articles/CBMiqARBVV95cUxQTTZFNi00YlI0RFZDdlFpV1lnVFZlX084NWN1VGJOTnUxYnFiTTNmZnFuZ3B4REFWeUxPdkdWcE1DY0sycjVhdDIwRkZKVzFqaFQydm9EUkFiNl9xNHZRcWdaMTNfWFpHUEkwQmpOWi12ZWZNa2wyTUxSaWk1SER0R3VEblpWVkxkS2hhcURFMzRYYUJQTWFNRm1CLTFsSFdNRFZaQzhCUDI0SEZKZXBUNHFqV2J2b0FkOGZrZnljVXd2MDh2NU1CY0RQSGt3R3dnX29zamVScWxMSmk5M0o0bkxfUWhQemFTdXlpOHNlVnRCT0s5cWVwSF9wLUxHbUZKVG5udEpENGFJWFBOczI1di1GbFkzU1hMZURObmtYYkp5eXU4Yk5YTnFhSy1rUWRPblJicGl5cEpJNm4zdnVQZGZwc2Rlcy14NEswZkpRTV9mTVJIRGEwc1QxN19FT2hGWVFlM1RPVEY5enE1YXRXQlowQ1liRmVtdGtIclNiemJFRFctZWNCX0IyRDBqWmozbUJuNzdySWpoYzNsamY0ZEJhM3VPa212QW5yS19lanI2SjM0Z2F5aERjTlIyY3B0SUUxY1F4c3VxM1Q3QkVZemVxcU13ZzNwRTAxTlZ0QkY1QTdEdERFVW4xRkpPMDZsWWR6dmx1V2VfdmdwTDB0NjdUamRVRFVyLXFna3MzejRqeVNfcXVTdDNLNWJleU9wV1JyZ0RCcFc?oc=5",
+   "utc": "2026-12-12T06:36:45Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.3,
+   "airspace": false
+  },
+  {
+   "title": "Three Oil Tankers Reportedly Strike Naval Mines in Strait of Hormuz, Explosions Trigger Fires",
+   "source": "Hindusthan Samachar English",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNcjlCNDRvVjc3dlo0eDZBeDBaZUZyN0p0eG8xMnluRi01WEE3WEd5a1dJZk5GZWxIUXQ2S2xvZWd6bkN5ZlZTMXBXRW1EelBuSGpGa1lHdC0xNlo1Q0gtb01PQXNaSHZxZGl2NmZuSkxjdk4zLVBtaWlodjlOMTNNaDhLam51bURjZjYwX29tNHh5THM?oc=5",
+   "utc": "2026-12-12T06:12:53Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.3,
+   "airspace": false
+  },
+  {
    "title": "George Washington Carrier Strike Group returns to Yokosuka after U.S. 7th, 5th Fleet operations",
    "source": "DVIDS",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVFWMl9jazBFNWFFdEVVaXA4NXRxbkZfLUQxSGp4ajN1RUUwZ2U5THZockxzeGoxdzhTb0pnUWFIbFVJNzVPZ1RfOUU1QlRiSEwzNzZKVGVYMTRTckVpU0hLVE4tVXB5Sk9qdFhsd0Uxcmd6VndqejlGR3dwb2N6TTJuX3VrcmpKY0JMV05MV1hseC1meTk3Y1FtSVo1QnhSTFkzd1FvQVJieFVfMC00ZjM3R1dvRDdMR3htMHNSYkd1MDNR?oc=5",
@@ -80,18 +124,40 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.8,
+   "score": 4.1,
    "airspace": false
   },
   {
    "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-11T22:37:32Z",
+   "utc": "2026-12-11T23:22:38Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.0,
+   "airspace": false
+  },
+  {
+   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
+   "utc": "2026-12-11T23:22:35Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.0,
+   "airspace": false
+  },
+  {
+   "title": "UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2k4RHBPd0V4OEFXVEw5T2hxMy1UaDZOU1dfcXluNnM0NzY4RlZjSzhNekFzWUNCUFJYY0pBT0FWOXBtQzZ3VXRBYjdEeXlRMm1Na0hyRkZQUnNZdTNRYTdxMWItS0h6ZnB3Ny1sTFhGQWRCd0xvSktGcGp1NHJZTzV4czZxZkprQnVWMHRmcmxqM3hIMENydDd5R1ViLS0ySGM1c2tkMVI?oc=5",
+   "utc": "2026-12-11T22:23:48Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.0,
    "airspace": false
   },
   {
@@ -102,73 +168,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "IEA sees significant 2027 oil surplus after Hormuz recovery",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDVVdnBEVlVmbFFSYko0U3VDXzlfZ240Z21oTkFpY25jcGtUTVpIMWZCMkhOOFdBdUg3OS1MRWNzLUpwbERsWmtQbVpjV0ZQRHczcmc3U2RTMk1vdjQ1ZXlJbC1SN1dzbUhOOE1NX241ZUx3NTllbGxBSjNHUklCMENrbFVVYktYRVB0NVFn?oc=5",
-   "utc": "2026-12-11T18:24:56Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran says it turns back US warship from Strait of Hormuz, US official denies missile strike",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ092N1lQbEJ2SEw1UkNDYmVSVm9vM3FpS3Fxd3I0R3loeUdlTnBYM21OTXpCbzRiNkhFaTZGNVc4ckN1dHNiajRzT1BKOHpNd1dfTTlfU0l6Z0lHVWdfX1BoNU12QjNnbEktNVFLWjE0MjFlbkhnWDQ4UlFrWU04a3pIWTRQVHZjelNoMVFmQ3laVW1WNEgwTWpDa0x1RGhNaG1EdFlPaEJCVEZ4NTFsMV84cHdIQjg?oc=5",
-   "utc": "2026-12-11T18:17:41Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran Bans Vessels that Have Called at Israeli Ports from Passing Through the Strait of Hormuz",
-   "source": "teleSUR English",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPWUNydjRsVVZoSEpkaU93YmIwUHYyUWlMM1VjNnJtRk9WbnFpcGFDT2FtMVhpYlZIYmVwWlNHeEI5TkNXRHJGaWRzQ1FPVjM2YlhaVGJsa01JTWFZRHoxNUhUQUdJQTFseXRUamVQZ0U5dF9YbU9GM0RtZXU2dEhyMXlsblpPT3JZYlNWNVkzV01TQzhlbERBT3J0WnpPNFZfTHpab1V6dHVYNjdzTS11T2NVUDJoY3pBWnEwelFtdkhmc0E?oc=5",
-   "utc": "2026-12-11T15:54:23Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "Germany evacuates part of embassy staff from Lebanon",
-   "source": "Bota Sot",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPa0NwLVZWTzZGVXJReGlvVkR5bXZYbHluWjZIVEN5UDg3bHpVQkhhTlozeHlza3NOR1VOUERUSmUtb2s3VmttWEtYc0ZtQXJrS2ZOWjExRkdKN3R2RTFqS2tpUm1OcjdrNDlaNEN6NUExS1JWMlBfbnR3S0Y0bjlZd3pUVjZQaFFtaE44aDhWRGlXNVc3NGlrMFpNRHJWVktHZWVjeW1ENV9mN0I2?oc=5",
-   "utc": "2026-12-11T13:42:34Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Iran announces two-year Hormuz ban on ships visiting Israeli ports",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQWEc5ZnBncnd6ZDZjUUNqWDFwdU4yOXI5QlRFT3ByVVVRZFVXN0xVdE5mQmZmR0ZZM0VIZUs3NXgzcTBKZElvajRUTVZRV20wTkpCd0RqWm9CV0RlaHBmQlZIUzJyLXZGdkpXalJJMG5xMUJXS0picFVzZGpfMXdfQkNreThPZWYta0JldEN2Q2pvc0xXeUZrMFd3?oc=5",
-   "utc": "2026-12-11T12:48:09Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "Iran closes Hormuz to all vessels calling at Israeli ports",
-   "source": "Global Village Space",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV2xBMGQ5OG5HWGxXRTFJVWJ3LUFhVUFGMHh5aHhEb0p3a0R1WXJlNHQ1WnM3X29CWWhXTGppRmpEZFRaS3JmZVYzZlIzT0R4Q2FJVDJFT1ZSY2I0eE1xYkl6d01rM2s2aHRra0VYWGpON3d1cWdnN0pyOFpPVDdnakVJRFZ5SC02Q0FuajRza0FfRjE2dXU0SUJ3?oc=5",
-   "utc": "2026-12-11T12:20:56Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.0,
+   "score": 4.4,
    "airspace": true
   }
  ],
  "mil": {
   "count": 1,
-  "global": 54,
-  "baseline": 0.7,
-  "samples": 21,
+  "global": 80,
+  "baseline": 0.8,
+  "samples": 20,
   "hist": [
-   [
-    "2026-10-30T15:59:31Z",
-    0
-   ],
    [
     "2026-10-30T20:52:17Z",
     1
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-12T05:56:27Z",
+    1
+   ],
+   [
+    "2026-12-12T22:23:01Z",
     1
    ]
   ],

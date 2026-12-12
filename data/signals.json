@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T23:53:26Z",
+ "updated": "2026-12-12T05:56:27Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   31,
+   27,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,14 +73,47 @@
  ],
  "headlines": [
   {
+   "title": "George Washington Carrier Strike Group returns to Yokosuka after U.S. 7th, 5th Fleet operations",
+   "source": "DVIDS",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNZVFWMl9jazBFNWFFdEVVaXA4NXRxbkZfLUQxSGp4ajN1RUUwZ2U5THZockxzeGoxdzhTb0pnUWFIbFVJNzVPZ1RfOUU1QlRiSEwzNzZKVGVYMTRTckVpU0hLVE4tVXB5Sk9qdFhsd0Uxcmd6VndqejlGR3dwb2N6TTJuX3VrcmpKY0JMV05MV1hseC1meTk3Y1FtSVo1QnhSTFkzd1FvQVJieFVfMC00ZjM3R1dvRDdMR3htMHNSYkd1MDNR?oc=5",
+   "utc": "2026-12-12T00:31:00Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-11T22:37:32Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
    "title": "Day 288 | Houthi evacuation warnings target Saudi port, Riyadh financial district",
    "source": "Roya News",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hQWFaYVJkMlJ2ZXc0Y1FxYWZqXzFHV2x0VUdFYzEybkMySUs2RjVQMXA3N1lQdlNaVmRVbGxPcEx1WU9UbFh2eQ?oc=5",
-   "utc": "2026-12-11T21:13:50Z",
+   "utc": "2026-12-11T22:11:32Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "IEA sees significant 2027 oil surplus after Hormuz recovery",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZDVVdnBEVlVmbFFSYko0U3VDXzlfZ240Z21oTkFpY25jcGtUTVpIMWZCMkhOOFdBdUg3OS1MRWNzLUpwbERsWmtQbVpjV0ZQRHczcmc3U2RTMk1vdjQ1ZXlJbC1SN1dzbUhOOE1NX241ZUx3NTllbGxBSjNHUklCMENrbFVVYktYRVB0NVFn?oc=5",
+   "utc": "2026-12-11T18:24:56Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -91,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -102,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -113,7 +146,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -124,36 +157,14 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "SpiceJet Crisis Deepens: Scheduled Flights Suspended Till December 17, BSE Trading Halt Hits Investors",
-   "source": "theopenpress.in",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUTFRLVltWGlaOXhlT2xtdDFzdGlydUcxbF9ySjdkNmFVWDY0anJseGt1VjlhVVcxVnJuOUs5UDlBd2gtY3NVOGljRmFpTnlKOWEyVGctbzI0Q0J0ZlJxeXJSX1ZYbmh1cVdLUjROUEhhT3lBb2pJN2psLTdiRzh6dmlaWTJscDQyWXJ2WmdTbFZqbFphc0llSg?oc=5",
-   "utc": "2026-12-11T09:48:00Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.4,
-   "airspace": true
-  },
-  {
-   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
-   "utc": "2026-12-11T08:10:47Z",
-   "tags": [
-    "HORMUZ"
-   ],
    "score": 4.3,
    "airspace": false
   },
   {
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-11T08:05:21Z",
+   "title": "Iran closes Hormuz to all vessels calling at Israeli ports",
+   "source": "Global Village Space",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOV2xBMGQ5OG5HWGxXRTFJVWJ3LUFhVUFGMHh5aHhEb0p3a0R1WXJlNHQ1WnM3X29CWWhXTGppRmpEZFRaS3JmZVYzZlIzT0R4Q2FJVDJFT1ZSY2I0eE1xYkl6d01rM2s2aHRra0VYWGpON3d1cWdnN0pyOFpPVDdnakVJRFZ5SC02Q0FuajRza0FfRjE2dXU0SUJ3?oc=5",
+   "utc": "2026-12-11T12:20:56Z",
    "tags": [
     "HORMUZ"
    ],
@@ -168,31 +179,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": true
-  },
-  {
-   "title": "Strait of Hormuz crisis, fossil fuel inflation key drivers behind India-US Energy Security Partnership: Dhruva Jaishankar",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOYXBLUWlVaGtvc2tEZlZIOXhVU1FDR1dyaVdNelEtcUtraEtDOFNEaXJzX2lrWkFEcXUtbFdGV2MzUVJEaFlXYWNVa2ZBTEtJUDRjVlphQTFLMWt5MFRkVUQ2cXNjUGtTZ0FONGpTbjNVdU94LV84OGpjQWJvWng4RkFaNGdtOXVBUTdHQVE2QUdsczF6RFpld09JdF9maG1EanVmNWFFV1RfYWpLMjRKdklndF9hM2dYVlRFU1F5amZ0Q2ExZ3dkSk1BUHdtdVBlbE9kUF9kbmZXOUVSa2dTX2dWUEZMeDNHODlSQUFhMHFQM0JPX3VCTUhmZzBnbWI3?oc=5",
-   "utc": "2026-12-10T22:43:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.0,
-   "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 141,
-  "baseline": 0.6,
-  "samples": 22,
+  "count": 1,
+  "global": 54,
+  "baseline": 0.7,
+  "samples": 21,
   "hist": [
-   [
-    "2026-10-30T08:44:15Z",
-    3
-   ],
    [
     "2026-10-30T15:59:31Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-11T23:53:26Z",
     0
+   ],
+   [
+    "2026-12-12T05:56:27Z",
+    1
    ]
   ],
   "box": [

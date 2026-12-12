@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-12T22:23:01Z",
- "level": 51,
+ "updated": "2026-12-12T23:53:49Z",
+ "level": 55,
  "band": "Alert",
  "components": [
   [
@@ -12,8 +12,8 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   20,
-   30,
+   23,
+   34,
    35,
    "1.5 pts per headline"
   ],
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -84,6 +84,28 @@
    "airspace": false
   },
   {
+   "title": "Woman Is On Her Drive Home. Then She Receives An Urgent Warning From Her Cybertruck: ‘On A Dark Road... Full DEFCON 1'",
+   "source": "Motor1.com",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPMGNqNVZIcGEyYklXYTZXcHNWTDVUTFY0Z25WX1ZGVnZJdTNJM3hYYXhzOWkzM0F3OGJkM2ZjTVdZMm5KVVRObFE2M0pMYUVYRUhXSVpBWWlyeTAxbllkOEprYUxZSFo2dW1FOVdOOXRMZXRPY0tvcWJnZEVET1BoVjdhdk9odw?oc=5",
+   "utc": "2026-12-12T16:30:27Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "IRGC navy says supertanker exploded after hitting Hormuz mine",
+   "source": "Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTGI2UlNCNkh0aG1EMHQyWDhtcW1EQXNBU2hRWnhfUW8tVDNOOVJUV2gwa2FkNGxudkJKNFlOajFfS1hXTW5tNFM5ckpMY3ltUUJjQnE3YWl3RE5OOGk0R05lOE9md1BaMGVjN0FCeldMMmJLWEJ0WTVYOGNiTlh0SGRpRDVMaTZZTkN6LVlCcUFMTFJIUndxMmdmYmhHWjlIODl2Q2E0bE5pZmNkN0RIQzRndzVQd0FlM1E?oc=5",
+   "utc": "2026-12-12T12:25:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.5,
+   "airspace": false
+  },
+  {
    "title": "Tehran postpones Switzerland meeting with Washington and confirms: There is no truth to the closure of the Strait of Hormuz.",
    "source": "video-agencyia.iq",
    "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE54VUNmelY3LVUxa1NfWnh4ZmdLUHVlZ3kyVjF3N1ZtclZDVmotclpGak1PNzhjRko3S1RGVndINGNWRzVNOXdEanh5NmMyVUtxc3FnbEl3?oc=5",
@@ -91,7 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -124,7 +146,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.1,
+   "score": 4.0,
    "airspace": false
   },
   {
@@ -139,28 +161,6 @@
    "airspace": false
   },
   {
-   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
-   "utc": "2026-12-11T23:22:35Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.0,
-   "airspace": false
-  },
-  {
-   "title": "UAE Crude Output Falls by More Than Half as Hormuz Closure Forces Shut-Ins",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOb2k4RHBPd0V4OEFXVEw5T2hxMy1UaDZOU1dfcXluNnM0NzY4RlZjSzhNekFzWUNCUFJYY0pBT0FWOXBtQzZ3VXRBYjdEeXlRMm1Na0hyRkZQUnNZdTNRYTdxMWItS0h6ZnB3Ny1sTFhGQWRCd0xvSktGcGp1NHJZTzV4czZxZkprQnVWMHRmcmxqM3hIMENydDd5R1ViLS0ySGM1c2tkMVI?oc=5",
-   "utc": "2026-12-11T22:23:48Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.0,
-   "airspace": false
-  },
-  {
    "title": "Day 288 | Houthi evacuation warnings target Saudi port, Riyadh financial district",
    "source": "Roya News",
    "link": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE5hQWFaYVJkMlJ2ZXc0Y1FxYWZqXzFHV2x0VUdFYzEybkMySUs2RjVQMXA3N1lQdlNaVmRVbGxPcEx1WU9UbFh2eQ?oc=5",
@@ -168,7 +168,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.4,
+   "score": 4.3,
    "airspace": true
   }
  ],
  "mil": {
-  "count": 1,
+  "count": 0,
   "global": 80,
   "baseline": 0.8,
   "samples": 20,
   "hist": [
-   [
-    "2026-10-30T20:52:17Z",
-    1
-   ],
    [
     "2026-10-31T00:01:13Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-12T22:23:01Z",
     1
+   ],
+   [
+    "2026-12-12T23:53:49Z",
+    0
    ]
   ],
   "box": [

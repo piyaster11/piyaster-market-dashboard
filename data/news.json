@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T10:01:35Z",
+ "updated": "2026-12-13T23:54:34Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -8,168 +8,168 @@
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
-  "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (15)"
+  "Bangkok Post": "fail: HTTP Error 451: ",
+  "Nikkei Asia": "ok (16)"
  },
  "items": [
   {
-   "title": "Trump, on eve of G20 summit, urges Zelenskyy to agree to peace deal",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
-   "utc": "2026-12-13T09:51:57Z",
-   "tag": "MARKETS",
+   "title": "Indonesian businesses go downmarket as middle class shrinks",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHRFWndTRF9XSDlfTzRUX1ZVMFJnYzFjbFAwWk5qbUlMbHdLeFFMS2Z2T0xmRXhXOHFCVS1Kbmd2blExeFZtWmhlYnVKUURiZFFQSFQ2YWlpa3RSQlBIMlNmWC1qbzFXb19YS2M1d0w4WHNBME5tUVJacnJsNU9iY3A0MkhBNzhEN0JMblR2ZXg5YTNITDY4WTdLX0xfLWstVHBCNjdEa21xMW12?oc=5",
+   "utc": "2026-12-13T23:39:00Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Britain's Burnham heads to G20 with ambitious AI aims",
+   "title": "Doubt abounds in Asia's once-hot AI trade as governments step in",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPUlpTRnc2RXZkeGcxd25WYVZYRGxQYTBkQkZLMVRaSm1sRl9ycUhQcXpodmtUVGI1Wk9TU3J0bG9yWWE4RS1CdG5rYUkzdnVGcEFHQ1lTaXhtQU1jSk5xWkVJQ2RUZ0ZlYjBIRkpYcmFmNzBRXzFfeEFDOWNOOWhjd3Z4ZC1GZ0Y3Z185ZUIyeWRGQ1BTbTRQQ2xtUTVISms?oc=5",
-   "utc": "2026-12-13T09:24:56Z",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
+   "utc": "2026-12-13T23:32:52Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Judge deals blow to Trump's Washington golf course project",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRkZ3YkRfRXVFNkczYkV6dklFQzc1NEJUN2t3a0VOLWo2c2Nkc3haQnl5QU4tdEYtSnhCRjVLLTdUWWctNXU5UFJndjBoZ1Q5ZnppSlhJRHQ1VWVuTnpBeDZDdkN0VlJ1WDR1czN4NVYtTzdkcGxZYkpKYzl3cUlheVlIZWFaTk5Gc2RLMmxmSGRlZWZhRUFVTXNhaDh2QWtwZHc4MkFic2FLbms?oc=5",
-   "utc": "2026-12-13T09:10:23Z",
+   "title": "Stock futures rise following a losing week for traders: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
+   "utc": "2026-12-13T23:19:15Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Serbia tightens security as death toll from blasts rises to 14",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
+   "utc": "2026-12-13T23:17:56Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Blasts at Serbian explosives plant kill 11, injure more than 1,700",
+   "title": "Former Canadian Prime Minister Paul Martin dies at 88",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5",
-   "utc": "2026-12-13T08:50:25Z",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
+   "utc": "2026-12-13T23:13:09Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-13T08:32:43Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Tiger that escaped Indian zoo safely recaptured, minister says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQNGFKSzJlY2Z6aTNKeXFCaTJVVzJ5UjZwMGRpdlFzVDJLc1poUmViWjQyQkZwWmNVa1lXb2pvNUVEX1Z1aDdJb1VQUWhtQzZXT0ZCRnY1ejdXcms1N0FILVV1WW42SUpfQnZvSkZZeWhPT1pLNU9EOUdFdVFJc3BiX3dJa2RKd1M0ZVZWVHZlQThDdU83b2lVbUJXYU1TeS1NNHZleHVQSDVBcmN2cm1Eb1Vhdks2SHFMaTROUTdrcGlqdkE?oc=5",
-   "utc": "2026-12-13T08:20:02Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Canada, India clinch trade deal with farm tariff concessions, investment pledges",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQdVhaWl9oQkpiVzB5VUJlUGtkRzktaV9DdXFYNm5jNXVhX3MtQk5JdXc2Z2ZsblBNaC1nbS0yVFM2Wm5RQUdsLTZXTnFxWktLbWNwRzBDaWxSMEdLZGJ6TlRzek16ald3Q3R1X1lMSjNuVDF1V0VTUGpILVBkcEVrdVZRWmlyT0MzcFY5Q2pOODd6cDN4YThYRHRQQjdsR0gxNTNtbjNCeUlwSTg?oc=5",
-   "utc": "2026-12-13T08:16:21Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Europe’s Turbulent Week in Power Markets Is a Warning for Winter",
+   "title": "Australia’s Tamboran Names US Shale Pioneer Sheffield as Chair",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/europe-s-turbulent-week-in-power-markets-is-a-warning-for-winter",
-   "utc": "2026-12-13T08:00:00Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-tamboran-names-us-shale-pioneer-sheffield-as-chair",
+   "utc": "2026-12-13T23:11:59Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Canada clinches India trade deal with farm tariff concessions, investment pledges",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/canada-clinches-india-trade-deal-with-farm-tariff-concessions.html",
-   "utc": "2026-12-13T07:50:02Z",
+   "title": "Latest Oil Market News and Analysis for Dec. 14",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
+   "utc": "2026-12-13T23:02:04Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Vance tells CEOs the 'era of globalism is over'",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
+   "utc": "2026-12-13T23:01:59Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Russia says it struck three cargo ships near Ukraine's Odesa",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZWZSU09WRXdlc2VmbVNvemxjem1jNnYwWFFEUmxGUGQwTC15dG1qTWMzbHRmUlNudEJiMmRIWFF2Yk1fWWpacGpyd05zaEtWRjJ1X3hWWWdjSEJRcGRjNTE1aDcyNVFLRXVVT2R6VkxrLTZVMnVfOFBlZ1YySi1QX182OWNXcHhLX2VibDV0MTROSk9LaEMxSkktLWFFZ1AzTzhj?oc=5",
-   "utc": "2026-12-13T07:40:22Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "6907.J2 - | Stock Price & Latest News",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5QWlk5T2xkNEFBaURCbUFBbXhYODctZkJ5X1FXT1VEdjJubWJ3YWNtX3dPV2podm9yNlVONUk2RDl0d1dBOTlJZ2Y0cVJyS1Z1M1R2dzBDbnBNVkF3cE9qdVEzdjVOZ0lOZ0duQ3d4dDY2bndjNnItSw?oc=5",
-   "utc": "2026-12-13T07:09:09Z",
+   "title": "Billionaire Villar’s Vista Land Downgraded as Debt Stress Rises",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
+   "utc": "2026-12-13T23:00:44Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Franklin FTSE China ETF (FLCH.N) | Stock Price & Latest News",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9leng1ZW9GYWkybUVZTWZiR2NGRlJoU2E1NDA4d3pBRERzR0NfN3ZiMWpHblVoajZsX3VvbVR2UklZRC1MTnI1bHptSXJqMFA1NnZjUUdQR0diSHlySEtaSGdtQnR6YW0xWndr?oc=5",
-   "utc": "2026-12-13T07:00:55Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Cyber Hornet S&P 500 & Bitcoin 75/25 Strategy ETF (BBB.O) | Stock Price & Latest News",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5SanJCX25MS0RlM04yQm1YWGpvOWY5bS1LRGtHNllsVmFhUnBhNmJqVjd5M0luRFEtLWVGTDAyaWZJc2lyNC0xX0FlVnhFNjVZVklxZk9oaw?oc=5",
-   "utc": "2026-12-13T06:50:38Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "Trump, on eve of G20 summit, urges Zelenskiy to agree to peace deal",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOTdTTTJ5cUhYbEljSnh2dWFDMnRMdDhRVXNldG1jb01OcXFFa1dKdEpsVnNYdXh1RFNuQkM2cFBkWFNzX1RxUy02R0xQVFctbkF6Q1lid1VKWVBZUXF3SGZBRUgtR2Uya0FZVE1TUjFKZVlzTURWbEp2UnFxaXViQ3JfbGJQaEZoR3JaMnY0OG1ucTR5MEYwbG4yY2tRNk9SZHFpWHRuZmtjdE0tZUdZ?oc=5",
-   "utc": "2026-12-13T06:43:13Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Kingdom Holding in Pact to Buy Riyad Bank Stake from Wealth Fund",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/kingdom-holding-in-pact-to-buy-riyad-bank-stake-from-wealth-fund",
-   "utc": "2026-12-13T06:38:15Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Canada and India clinch trade deal with farm tariff concessions",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNWm1JMGNiNTVyd0U0WEdiTUlPeEVWX204X2dZcnBtckEtOUNBamNWZGdQbW8tR0d5ZlZxSlF2emRvel9ZNnFwQXQ1U2c0X1BCVkloeHpuWjZVX21WVGFXNFZ2WXV0aG1FNVF0SjROZTNNWVVON2hnZG9TdjdVN0duNWF4Q25wOVphdkp4N0psUFpQWW1mcWRCZFhXNA?oc=5",
-   "utc": "2026-12-13T06:16:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "BP weathered takeover talk. Now investors want to know what it’ll do with its Iran war windfall",
+   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/bp-strategy-day-iran-war-buybacks.html",
-   "utc": "2026-12-13T06:00:01Z",
+   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
+   "utc": "2026-12-13T23:00:01Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
+   "utc": "2026-12-13T23:00:01Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
+   "utc": "2026-12-13T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
+   "utc": "2026-12-13T22:47:31Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Former Bahamian police chief to be arraigned in US court on money laundering and drug charges, ambassador says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
+   "utc": "2026-12-13T22:42:47Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpN05XdHRvZkpYMkVnelI5QnlIWTJ4MDQ3T24wQkstc0hhYWF2d01aWnJjS01BMTdoNHRrMGZzQ2RKMUZlQlNRSDd5VXNuQ3BXQm53Yzg0SFRPNzFXbWExNjJLcHlYZw?oc=5",
+   "utc": "2026-12-13T22:38:13Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Australia Mulls Tighter Regulations for Private Credit Funds",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
+   "utc": "2026-12-13T22:29:08Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
+   "utc": "2026-12-13T22:27:24Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Auto industry slump gives booming defense sector a hiring boost",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/auto-slump-defense-renk.html",
-   "utc": "2026-12-13T06:00:01Z",
+   "title": "Shocked survivors rebuild after blast shatters Serbian suburb",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDR5UUhHMV9Zbllrbk9ERkhqMW1HWVpkcXdvRUNSTEVtanNQQ0gxUUtYRVA2aFU1UXNhanppeVMtTE15UGl0Z2ZDanY4V2ZWTkNyX1Q2U1FjQTNFZWZiNkthX1NBTF9BLTQzWkgwTXhxQTUyUUdHM1JZXzhndnhvX2toOVBkakpXSHU0bzBqQzljcWI1VU5OVFRzbnUtYS1FZ3hSTGRuNG9McnVtb180?oc=5",
+   "utc": "2026-12-13T22:25:47Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says",
+   "title": "US Stock Futures Open Higher, Oil Holds Losses: Markets Wrap",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/tanker-hit-in-hormuz-had-19-indian-sailors-aboard-ministry-says",
-   "utc": "2026-12-13T05:46:45Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
+   "utc": "2026-12-13T22:06:20Z",
    "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "EKKGF.PQ%5EK19 - | Stock Price & Latest News",
+   "title": "Shedeur Sanders shreds Falcons' defense in Browns' win",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPOHNveHo2YTNVLWZSZkJaVldSdTZVazhyYzJWWUFGSVNRMk1fM3pJc3lmakRJVjFSSVpZdklYYzhyTmdXb2xwTWR4VDVqMDhKMGZIYWFPbU16V3hZN2RIaklaajRmOVlYUzU5VDU1aENESkJDYURnT0h6ZmVVZ2ppbUxrWW1xYXNHWXQzaQ?oc=5",
-   "utc": "2026-12-13T05:33:00Z",
-   "tag": "STOCKS",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkgtYjRvZXg4eEtOR25FUERQckRXSjZuUEQ4dG5aSzAxNkdnV08tOWpoY1NKN2hDME5CRF9lQlN5TWg2UFc3SjZQRDVtQjNOTER3RzlJVnhKanJqRU5BMmpuTDhSV1NKclRlZC1HdmJxNjRHdm5STmRJS2NWWWR2MEhvZjJJSTd6MGxkdzNYVmtyWXBFVnM3Ym1PbF9WZC0zeHNr?oc=5",
+   "utc": "2026-12-13T22:01:02Z",
+   "tag": "MARKETS",
    "breaking": false
   }
  ]

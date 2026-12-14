@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T23:54:34Z",
+ "updated": "2026-12-14T01:58:50Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "fail: HTTP Error 451: ",
-  "Nikkei Asia": "ok (16)"
+  "Nikkei Asia": "ok (20)"
  },
  "items": [
   {
-   "title": "Indonesian businesses go downmarket as middle class shrinks",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSHRFWndTRF9XSDlfTzRUX1ZVMFJnYzFjbFAwWk5qbUlMbHdLeFFMS2Z2T0xmRXhXOHFCVS1Kbmd2blExeFZtWmhlYnVKUURiZFFQSFQ2YWlpa3RSQlBIMlNmWC1qbzFXb19YS2M1d0w4WHNBME5tUVJacnJsNU9iY3A0MkhBNzhEN0JMblR2ZXg5YTNITDY4WTdLX0xfLWstVHBCNjdEa21xMW12?oc=5",
-   "utc": "2026-12-13T23:39:00Z",
-   "tag": "STOCKS",
+   "title": "Sembcorp to Buy Stakes in Units of Thai Power Supplier B.Grimm",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/sembcorp-to-buy-stakes-in-units-of-thai-power-supplier-b-grimm",
+   "utc": "2026-12-14T01:51:10Z",
+   "tag": "THAI",
    "breaking": true
   },
   {
-   "title": "Doubt abounds in Asia's once-hot AI trade as governments step in",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
-   "utc": "2026-12-13T23:32:52Z",
-   "tag": "AI",
+   "title": "Islamic conservatism shakes Malaysia's politics",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOZENNdHFiSENOdkVROGJ0TlhmTmk1VXNNSG4xd01MWWJZNzlObWg4cV83UVFuS2tqSGRnSGNLMTZTWUEweUlScmpUa2JXZkhJdTRrTzF1by13YVF6S3Y0SHJFdXBwcmtkRjQ1c0h3Ql9DMHpFd3VhcHBReEdqT09JNkg5X3pzRjRIMEVvSFo4QXg5dzQ?oc=5",
+   "utc": "2026-12-14T01:47:00Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
    "title": "Stock futures rise following a losing week for traders: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "utc": "2026-12-13T23:19:15Z",
+   "utc": "2026-12-14T01:42:08Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Serbia tightens security as death toll from blasts rises to 14",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/12/around-700-injured-others-killed-in-serbian-defense-facility-blast.html",
-   "utc": "2026-12-13T23:17:56Z",
+   "title": "Exxon to approve major LNG plants in Mozambique, Papua New Guinea, FT reports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmkyUHRaVWU4UkVYVHBVVkhHTVJObjlLcTdZR253MVh6RTluWkhpdGt1VXZCakNNWmxHWDBnWmJpME12S0N5QWVDOTN6NVFwbjBXbWhHQ29MdzhUSVJkMi1QM0RYdnF6a0g4RmlGeGVoNzBseHlwYnIzSHEzdjNPNjFmQ083Tjlfb3pxeVBGaW1uU1hHNU9MQmRDNnhISHJiblpfVkFORGllMHc4enQzUGs1bktVbU5keTRNd1N3?oc=5",
+   "utc": "2026-12-14T01:32:38Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game'",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPNWdBQjZRXzhvZW5hYjlzWHZ3NzZxd21nN0FZcFZ6VTI5RkliUFNSaWVHaFNxazNpTzY2ZmV6Y1h1M1poUE1UUG1JaWF2NHRZd1lZRVgwMklQNnc2TURKd0ctaHNJM1ZZWXRaT0lrUkRDV0Zja2FBS0ZQVEFnczlndkY1dlNKVVBYVm10YnBlVjZydy00RU1WNGRzYlFqZE5ReWF0TkF6MmktMkROVnlhSjk2SXFDdHFTYkVPRlA1OHZNWG8yQ25jRUlOREkzQQ?oc=5",
+   "utc": "2026-12-14T01:31:32Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "India Rate Swaps Signal Traders See End to RBI’s Hiking Cycle",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/india-rate-swaps-signal-traders-see-end-to-rbi-s-hiking-cycle",
+   "utc": "2026-12-14T01:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Asset Managers Slash Bearish Aussie Dollar Bets by Record Amount",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/asset-managers-slash-bearish-aussie-dollar-bets-by-record-amount",
+   "utc": "2026-12-14T01:23:22Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+   "utc": "2026-12-14T01:18:41Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Ex-Bahamian police chief to be arraigned on money laundering and drug charges",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
+   "utc": "2026-12-14T01:17:42Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZUpsYWx0cmoyVXkyTDZNSjVGYXpUekdKMGVobzhmNWV6Q0lxM1Q0cERMTlNWc2ZMSzNWRFZrVldtYU1XZnVVS09SNUIta1VGcTJnaU9nbDc2clhQYTRGOVFCOUJkb2xQODlCb3lDYlFaLVhmVTQtc2dtYlJnOC1MbDg3aWZLVnNfNWRYbUw2bWkzRlVBcmVERTNFMVJEQW9kdlhES282MTUtYjlxM1JVaVdfZ3RlZzczbU52a3o4SUtZSWROeExDUTJ3?oc=5",
+   "utc": "2026-12-14T01:12:37Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Liang killing spurs talk on anti-Asian violence, NYC mayor tells NBC",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnZJcmtjeXo1T2VPajBvb2I4ZDc0WmV4UkM5cWV0dXBtTEIxTjVoSTdmci0yb1FjVVYzWFlJOU9iYXNkUnAyVFVxUEplV1NCT04zTXRuNVVvdTE2cURQaTdveDhPUUhuTjg0eHdGczE4NXBPd0xkOUxVLXIwY0dxSmZzamFnaGt0SlI4TkkxWjZGWGZOcEJWUXBXVGp0bVcxU09HMEs0S0ZwUnkxQ1E?oc=5",
+   "utc": "2026-12-14T01:11:15Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "India's SpiceJet names SRGA & Co as new auditor in race to file results, raise cash",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNeGdzOVhQbDNTTkpQcklCMTlHS2FSRzFkUFl2TklhekIyXzRralZSNUVQWFkyNjRZUkttU2MzZGNHZHctaEpZRkh6Mk9LbDJGbGRfVlJ1RjBFenpCN3FKbnlvdE9TRzlMT0RSalhEckpGdFY0TkpWTy1iYVZNMkZfbkZHcmlBSzVpS0Y5aXJvWTlMeVFWb1hLMVJtekNscUc2bUQxc0ZJRHZoUjlrUERNVTdxd3A2UW9pUEE?oc=5",
+   "utc": "2026-12-14T01:00:47Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "BP sells North Sea business to Serica Energy in deal worth up to $3.6 billion",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNZTF2MUI4cmFDR01hWDJNVHJUcU9VejA0ZVpIMmM5cDZfSjVCX1JobzV0ZDVwcXBoTzU2X2FVUjRLRGg4Mkw4OGJsWjV0YW56bERXQkVhT1I0ZGRTM3JZYnhLVnN6ekNydG1mckpKdDBpUzlFU2xOYmtXS045TlVSeE9uTDR3bUV2U2tDTDgtT0lBM2lwWWJ4S2l6RVd2Sk5LWkd6WURRVVB0MkdVeXJRcDU1TWMzUEp1M0x3ZFJzLVRjM3BoN09CclNlMm0?oc=5",
+   "utc": "2026-12-14T00:58:36Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Doubt abounds in Asia's once-hot AI trade as governments step in",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPZmxieUpyTEh1UzBKWk9DZnZRMjZlVUhQNTlrTnJiWWpNLWZubmZXeFdLV1gzNlVhQkJiNFMtUDQ0amMtZy1xT3pLT1o3NjVzNGtkaEpYNzF1UmtkU2VLTUdBY1FZMXBmQm1udDVQODhPa2szQ1RSNFludDNRYURtemFURDhZWnhFSGhzRWNSbmItZHhJOXk1cUtqMDBxaVJRa2Y2eTh1Tkx2VTA?oc=5",
+   "utc": "2026-12-14T00:55:45Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Australian prime minister urges human control of AI amid wave of cyberattacks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUlJlRjVGMTJfVVdyT2g4UnQ0X0JVRTJKLWgzLWFDSjA2Y0hEZU1UZzBNekNvX0w1VVpYdXQxbEp2Yzh2dERJMl8zd18xRThoNUJ4elh3RDZ4RzBIQWd4MEdWbUt6SnN0WEJHYWpTanVFSzBENFlMWkZsaHF2dHpnSkNuWlFiUWtZWjlfdF9FQnNZekVCRnFGcFpBU1I1RG0yNzB2RFVTSmY3N1JoZ3pHMmgxV2plVVhXVjZ2YWF2aGZzZk5P?oc=5",
+   "utc": "2026-12-14T00:53:34Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Asia stocks bounce, eyes on central banks and Nvidia",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOclhuUzRMVU9qQk41RV9OOFFBb3kzbGhtQnZ5UlA5RVR3ZUZrc2FGRmNRUkVLTVZheDAxSWczU19rUEdnYUtjQ1RjbmozZkhoM1BPY1QtX0lUTGgtT0xsaTJuY29mZUJUYWV6dEFBdF85VDRtVWlZQTdLZnJoUUlNT1lpRQ?oc=5",
+   "utc": "2026-12-14T00:53:22Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Boeing says Vietnam's Sun PhuQuoc Airways orders up to 20 777-9 jets",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNMnNUczZQWVJib1JmZjRZMzRmRE1XdUotcW9qb2ZsaEJnd2txSUUwa0JfNTUxbV8wLWlEbHM1d2xmekZDdWtaYWFrdjZUaF9hTnJUcG9ZV3NhUjNFYnZOXzlUR0hEWTBOZ3hGOGVoM0U0c2FvaUZmdG02M2pYbmt1TDVfVGhUenczbnZETU9Mc2FsZF92MW9rWlFTNjFmNUZlbXdPQVRfLTJsbHZXbi1xaUtkSXNkTUZGaTloa05obzF6NjQyRy1Jbg?oc=5",
+   "utc": "2026-12-14T00:49:14Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/nab-sees-rba-cutting-rates-to-3-85-next-year-starting-in-may",
+   "utc": "2026-12-14T00:48:54Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Former Canadian Prime Minister Paul Martin dies at 88",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQMWI2NEExMWV0V0czOVI5cGsxMTRDU1MyREZGS1BPVFFJRTdkTTh3X2cwRUQ3ajd5cklnWm9mNWNlc0JFWVg3eGdJSEdFSVR6ck1pdmJLR3hTc0pfOUZYS0JEUG9sZV9vYUY1MnJqTFhtQk9zNDM4LUJaVGhCQ0RTXzBockNaSXctbjlkOUxoeHJuY1JOM1RLOE1MOURid1E?oc=5",
-   "utc": "2026-12-13T23:13:09Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Australia’s Tamboran Names US Shale Pioneer Sheffield as Chair",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-s-tamboran-names-us-shale-pioneer-sheffield-as-chair",
-   "utc": "2026-12-13T23:11:59Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 14",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/latest-oil-market-news-and-analysis-for-dec-14",
-   "utc": "2026-12-13T23:02:04Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Vance tells CEOs the 'era of globalism is over'",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE4wV0N6QWFMeHk4Q0ZrZHVUOHZoUnBibW9PRGg0TGlTTHlTemoxb1F5dHUzRmx3dGpTYWU3a3UzT1FoZ0dJMWRwNW9Odk9rUHZs?oc=5",
-   "utc": "2026-12-13T23:01:59Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Billionaire Villar’s Vista Land Downgraded as Debt Stress Rises",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/billionaire-villar-s-vista-land-downgraded-as-debt-stress-rises",
-   "utc": "2026-12-13T23:00:44Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "South Korea’s president tells CNBC now may be the ‘cheapest time’ to buy the country’s stocks",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-stocks-cheap.html",
-   "utc": "2026-12-13T23:00:01Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "South Korean president tells CNBC he backs nuclear talks with North, reaffirms denuclearization goal",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/south-korea-president-nuclear-talks-north.html",
-   "utc": "2026-12-13T23:00:01Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "CICC Bests Morgan Stanley, Goldman as Top HK Dealmaker",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/cicc-bests-morgan-stanley-goldman-as-top-hong-kong-dealmaker",
-   "utc": "2026-12-13T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Fed's Warsh may not be able to avoid the Cook case much longer",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/lisa-cook-white-house-hearing-kevin-warsh-fed.html",
-   "utc": "2026-12-13T22:47:31Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Former Bahamian police chief to be arraigned in US court on money laundering and drug charges, ambassador says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
-   "utc": "2026-12-13T22:42:47Z",
+   "utc": "2026-12-14T00:48:44Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Business, Politics, Economy and Tech News & Analysis",
+   "title": "Top German arms maker Rheinmetall eyes Japan as export hub: CEO",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpN05XdHRvZkpYMkVnelI5QnlIWTJ4MDQ3T24wQkstc0hhYWF2d01aWnJjS01BMTdoNHRrMGZzQ2RKMUZlQlNRSDd5VXNuQ3BXQm53Yzg0SFRPNzFXbWExNjJLcHlYZw?oc=5",
-   "utc": "2026-12-13T22:38:13Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Australia Mulls Tighter Regulations for Private Credit Funds",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/australia-mulls-tighter-regulations-for-private-credit-funds",
-   "utc": "2026-12-13T22:29:08Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Ukraine hits back on battlefield while suffering under Russian strikes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/trump-on-eve-of-g20-summit-urges-zelenskyy-to-agree-to-peace-deal.html",
-   "utc": "2026-12-13T22:27:24Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Shocked survivors rebuild after blast shatters Serbian suburb",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRDR5UUhHMV9Zbllrbk9ERkhqMW1HWVpkcXdvRUNSTEVtanNQQ0gxUUtYRVA2aFU1UXNhanppeVMtTE15UGl0Z2ZDanY4V2ZWTkNyX1Q2U1FjQTNFZWZiNkthX1NBTF9BLTQzWkgwTXhxQTUyUUdHM1JZXzhndnhvX2toOVBkakpXSHU0bzBqQzljcWI1VU5OVFRzbnUtYS1FZ3hSTGRuNG9McnVtb180?oc=5",
-   "utc": "2026-12-13T22:25:47Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US Stock Futures Open Higher, Oil Holds Losses: Markets Wrap",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-13/stock-market-today-dow-s-p-live-updates",
-   "utc": "2026-12-13T22:06:20Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Shedeur Sanders shreds Falcons' defense in Browns' win",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZkgtYjRvZXg4eEtOR25FUERQckRXSjZuUEQ4dG5aSzAxNkdnV08tOWpoY1NKN2hDME5CRF9lQlN5TWg2UFc3SjZQRDVtQjNOTER3RzlJVnhKanJqRU5BMmpuTDhSV1NKclRlZC1HdmJxNjRHdm5STmRJS2NWWWR2MEhvZjJJSTd6MGxkdzNYVmtyWXBFVnM3Ym1PbF9WZC0zeHNr?oc=5",
-   "utc": "2026-12-13T22:01:02Z",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQR1VpZXlWQkNqNWY3Y0hfd1B5SUF4Mm5QUXdfVmVWcTlndkFWanVIRDRFLUtjMENscEQzY2lVODVKdGdCYmI2RnBTWU1Uc2NhMDRlaHRJTkF0QnNveU5BTFZiejNLbTlTakg3VENzRFdvenZid2oxYzFqZUU1dTBXWGx4bkMxSnRQcjVXeDRyZXV0dUJsVEg4SmZ0S095UW1GLUdQS2MzdEdXZkhVYlQwRw?oc=5",
+   "utc": "2026-12-14T00:41:00Z",
    "tag": "MARKETS",
    "breaking": false
   }

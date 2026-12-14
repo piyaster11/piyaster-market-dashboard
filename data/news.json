@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T17:35:59Z",
+ "updated": "2026-12-14T23:54:02Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (29)"
+  "Nikkei Asia": "ok (36)"
  },
  "items": [
   {
-   "title": "Nasdaq wavers as Wall Street tries to recover from last week’s rout: Live updates",
+   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/13/stock-market-today-live-updates.html",
-   "utc": "2026-12-14T17:35:43Z",
+   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+   "utc": "2026-12-14T23:51:05Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Stocks making the biggest moves midday: Stellantis, Skydance, Oracle, Chipotle & more",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/stocks-making-big-moves-today-live-updates.html",
-   "utc": "2026-12-14T17:35:34Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Stellantis plans to idle nine North American plants to cut inventories, costs",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/stellantis-idle-north-american-plants.html",
-   "utc": "2026-12-14T17:32:20Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Google overhauls its Gemini AI agent to better compete with Muse and Dots",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/google-gemini-ai-agent-redesign.html",
-   "utc": "2026-12-14T17:31:30Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "My wife and I bought a beach house in Orange County 15 years ago. Here’s why I regret it.",
+   "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-wife-and-i-bought-a-beach-house-in-orange-county-15-years-ago-heres-why-i-regret-it-71f6c4c1?mod=mw_rss_topstories",
-   "utc": "2026-12-14T17:31:00Z",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "utc": "2026-12-14T23:45:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "India’s Midwest Energy to Boost Domestic Rare Earth Output",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Indias-Midwest-Energy-to-Boost-Domestic-Rare-Earth-Output.html",
-   "utc": "2026-12-14T17:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Micron's AI boom faces twin threats: Peak memory prices and China rival CXMT",
+   "title": "North Korea signals nuclear policy shift after Japan missile deployment",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNVENkZWtwaXhDZGRpNHVrdDBuM2VTWVpRZzlicWhFUWFwTThtdk9hOGswbUdoN2lTTWdRVjh5aXpMcnVVUXlYVnNHdzF6WGNrQ0w4T3VsRVR0Y19hWlR6VlhjYW5pOXpNRDBKRlpPckVLdWxwczc2cDBsYk1lck1DLVFSc2dwRTdzeHM5N1gzTzNnZy1zamZ2cVYtSG9ObXJjV2pRb25TQi1qZC1Dc1FkRzlfZkJ5MURQd0pzTWZma3dqZU1RSy1Z?oc=5",
-   "utc": "2026-12-14T17:25:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPO",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/wall-street-regulator-warns-broker-dealers-of-microcap-ipo",
-   "utc": "2026-12-14T17:24:15Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Nigeria Is World’s Deadliest Country After Ukraine, Report Finds",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/nigeria-is-deadliest-country-after-ukraine-report-finds-video",
-   "utc": "2026-12-14T17:17:02Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQWZzYWNaMmdndGNTd3UweTE0ZldhU0FYWUFMOHRaaE16UnVocl9VYUxvb3RFX1pCeHlNSXF6aHpFVWVteDRuSEZqMTJsUGQtOXRybDZfdVhJQ3FNZlpGY2xXOXQ3bVNtVHZfREh3VURZV0xOMTU0UFJ4M1FncmxsTi1hTVctaVliLUt1eUVvUVFBT1ZQMDREOXFCLTZvdVhaZkpGNEpDUEQ0VENRVmJUWUJhZ3ZuQlBYUjd4YkVrNmYxU3JH?oc=5",
+   "utc": "2026-12-14T23:44:00Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Top tech analyst Mahaney gives his favorite picks for 2027",
+   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/mark-mahaney-2027-internet-stock-picks.html",
-   "utc": "2026-12-14T17:15:56Z",
+   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
+   "utc": "2026-12-14T23:41:35Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Birds, rivers to feature on new euro banknotes after makeover",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWhIdkVOczBobU5pcE1zbWRUaHM1Q0ZodFk2TVhQUWQwbWFHc3FwNHZSb2RfdHpWcVlfNmEwY0FBU1loZmpmQzNjckh4cVRqVXJoTXRrb3VlX25HQk5XN3VSeWVMeUJ6RUh2N2R5N3ZmcWFST1ZfRnFtRGl3SkxldnJJRkt4c1R2d1FpT2VyTHBUUWlIMHZINlF0UlJBRVVqMHJicF90VGM?oc=5",
+   "utc": "2026-12-14T23:32:05Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "BOC Likely to Raise Neutral Rate Estimate in April, CIBC Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/boc-likely-to-raise-neutral-rate-estimate-in-april-cibc-says",
-   "utc": "2026-12-14T17:15:23Z",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "utc": "2026-12-14T23:30:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "World Leaders Are in Florida for the G20 Summit",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/world-leaders-are-in-florida-for-the-g20-summit-video",
-   "utc": "2026-12-14T17:09:00Z",
+   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
+   "utc": "2026-12-14T23:29:10Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Polymarket Fines Congressional Candidate Over Alleged $75 Bet",
+   "title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/polymarket-fines-congressional-candidate-over-alleged-75-bet",
-   "utc": "2026-12-14T17:08:32Z",
+   "link": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
+   "utc": "2026-12-14T23:15:23Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "utc": "2026-12-14T23:12:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Armani Works on European Restructuring Plan Ahead of Stake Sale",
+   "title": "CFTC Sued by 24 States in Fight for Control of Sports Betting",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/armani-works-on-european-restructuring-plan-ahead-of-stake-sale",
-   "utc": "2026-12-14T17:05:25Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting",
+   "utc": "2026-12-14T23:03:55Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Venezuela’s Gold Mines Draw UK-Indian Group to the Table",
+   "title": "Latest Oil Market News and Analysis for Dec. 15",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/venezuela-s-gold-mines-draw-uk-indian-group-to-the-table",
-   "utc": "2026-12-14T17:04:47Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
+   "utc": "2026-12-14T23:02:31Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Malaysia’s Political Fate May Rest With Borneo Kingmaker Parties",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/malaysia-s-political-fate-may-rest-with-borneo-kingmaker-parties",
+   "utc": "2026-12-14T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Xi’s Corruption Clampdown Makes Officials Too Scared to Invest",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/xi-s-corruption-clampdown-makes-officials-too-scared-to-invest",
+   "utc": "2026-12-14T23:00:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "China’s Shale Oil Bet Pays Off",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Shale-Oil-Bet-Pays-Off.html",
+   "utc": "2026-12-14T23:00:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "RBA Sold About 36 Tons of Gold, Just Under Half of Holdings",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
+   "utc": "2026-12-14T22:54:08Z",
    "tag": "GOLD",
    "breaking": true
   },
   {
-   "title": "Oracle set to report earnings after the bell. Investors are nervous about capital costs",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "utc": "2026-12-14T17:00:01Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "My mother left me her jewelry 10 years ago. My sister now wants proof it’s mine. How can I fight back?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "utc": "2026-12-14T17:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "UK Fuel Retailers Under Fire Over Wartime Pump Prices",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/UK-Fuel-Retailers-Under-Fire-Over-Wartime-Pump-Prices.html",
-   "utc": "2026-12-14T17:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Liberty Media’s Future After John Malone",
+   "title": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/liberty-media-s-future-after-john-malone-video",
-   "utc": "2026-12-14T16:58:59Z",
-   "tag": "MARKETS",
-   "breaking": true
+   "link": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
+   "utc": "2026-12-14T22:53:11Z",
+   "tag": "STOCKS",
+   "breaking": false
   },
   {
-   "title": "Jim Cramer says these are two stocks to buy for your kids",
+   "title": "US states sue to block new federal rule governing prediction markets",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1JGOHRkcEZnSVhITGJlQnp0elFWcHdZdzF1NEZVWVdjcHl3NDRicU42YVh6QXhaREhnYXgwRWtCbXozeXM3Z1JUcDllLXplc0VpdW1qUzRZZ2gweEJsdWg5bmQwUnpkelppaFJZZjNjYVVTZzdKSTJkVWk4a0JqSmNubzRCcmg1MnE3YzFBdUZtWTg0WkJRTEd2WDVNbnA5bnJyRHRKN05KV28?oc=5",
+   "utc": "2026-12-14T22:45:35Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US and India sign trade deal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
+   "utc": "2026-12-14T22:44:15Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Judge dismisses criminal leak case against James Comey",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/14/jim-cramer-says-these-are-two-stocks-to-buy-for-your-kids.html",
-   "utc": "2026-12-14T16:57:26Z",
-   "tag": "STOCKS",
-   "breaking": true
+   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
+   "utc": "2026-12-14T22:42:01Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "CIBC’s Babin on Oil Demand Outlook for 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-14/cibc-s-babin-on-oil-demand-outlook-for-2027-video",
+   "utc": "2026-12-14T22:34:49Z",
+   "tag": "OIL",
+   "breaking": false
   }
  ]
 }

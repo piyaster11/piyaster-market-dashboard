@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T17:36:28Z",
- "level": 50,
- "band": "Alert",
+ "updated": "2026-12-14T23:54:29Z",
+ "level": 47,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   19,
-   28,
+   21,
+   32,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   0,
-   0,
+   1,
+   3,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   10,
+   0,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,6 +73,28 @@
  ],
  "headlines": [
   {
+   "title": "George Washington Carrier Strike Group returns to Yokosuka after U.S. 7th, 5th Fleet opera",
+   "source": "PACOM (.mil)",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDZVdW9CeE1nWGtHNDIxSlBRMGNjZmIzdmg2ZDkzcXNfNWJBUlo0eUJKOFROR29YZk9PUHNjOFRoN21qSmlOcjd6VUdHSTN0NFptR3Jkc2FMdnVtWkZGOUZHWDZHWU05bFRDdkltcHIxcnlLVklCWlJIRmltZFJFcG1RcEhaVXk5bXNPVlktQjdoeEtpVkFWMmFZVEtOQjVsQngzX3Fkd2c0R1hvYks0THY0Z1doSXBKRXJRNXYzX2R5eXF2ZWRFOHFYVzRnQTJlQXVfRUlNMWFtTk0?oc=5",
+   "utc": "2026-12-14T22:28:12Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Shafaq News..Three oil tankers hit naval mines in Hormuz, says Iran",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMmF5UFVZVWxTajh1SVUyUzVCcmNGS0R0VjBudVNXeXBJcE1BcENGR1FKSGNZUmZHNWU5MkRHcm5VLUVaTUFNdElMQ2tlZmJXWFFrYWh3eWVqVTZiZFpJYW4xRFlkSFpqdnU2OWg3cVVVTmpScmpLc3JOVUdxVUdVLUJWNW1EaFB0SUxxekZlRmM?oc=5",
+   "utc": "2026-12-14T21:53:54Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "Two Indian sailors missing after vessel attacked in Strait of Hormuz",
    "source": "Big News Network.com",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmRpeVVQWnk5REVNa3JwblFudnBtT2MtTVBOQlU1SU02RG1LMGJ4akg5bXo3dzBPTFl5N2h6NnJMLUF1ME9CMUduQ0tickxkRmFEVWVXUzEwZHZyYjNOZUYzUnlKWmJFb3ItVERaTWhMZV9CLUZIRmpWdm5oTmFIdUMyTnJLMGVzQmdGTDZtdjZTNGtjbWdzSnlFS1N1U1BvNGMxaW4xUHdMLWJBWXlaSVY0dEE?oc=5",
@@ -80,7 +102,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Japan to Diversify Crude Supplies, Back Pipelines That Bypass Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjUxUWlfZmR5QU8zdzRhZjZ4Y3dsdEp5SG53LVc3Q3IzZlhtNWFGOU5Nd0JXUnptUlpsRUl2S3FLbFNnV2JrMDByNmdrejlQSWp3LXkyTWRzWGJxOUpJTVotYk9jNWdFZGhlSWF1TGZWdHBoR01GaWs5SmQyaWdieUdxVTZIaWlkZW5KMXotSzhMMWRvMlJibDRXX25rNm8?oc=5",
+   "utc": "2026-12-14T16:09:18Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -91,18 +124,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
    "title": "USS George Washington Carrier Strike Group returns from 7-month deployment",
-   "source": "Yahoo",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQZzdBUmp3ZE9nOHVzTnV4OXMyTDVuc2pkazhpbW5RNnZnNHN6QjgtZU9xQXBjaGFEdlNEODR3NnZleWxTT1hJMEdnUVlGMWxqZ3FXTW5HTWNoT3RZTXdieWpfZk1rSlVpVjctWnREQmNUaVg2LTJ6X0llckNvSHJXb2YzM055TTdXSk0ydzNvRVNMTU1Y?oc=5",
+   "source": "Navy Times",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJELWlubTVVNnF3Z0V5OWJienBNUzZKX0Y3c29jWjA2Smp3RzE3LWZQeWdhUDNSQTNjZWxTeGFsZUYzVDBubEpfYTZ3Wi05M1FNN0xjNlJBQUsxVklGaWpkY1J5N2xJNjROaWdtSlZMRHVhQWZGdUZzdEhLa3lIb1JOSHRNbENFY01oeE5LQWljc3JIcFFlc1VUVlJnaUhEZTY2X1dxRXdJVUw2TU9sMVFDVV9uVHhLZlJQMTBWenctNV84Mmc?oc=5",
    "utc": "2026-12-14T15:45:14Z",
    "tags": [
     "MIL"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -113,8 +146,19 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.6,
    "airspace": false
+  },
+  {
+   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
+   "utc": "2026-12-14T13:21:35Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.6,
+   "airspace": true
   },
   {
    "title": "Russia's deputy PM: Closure of Strait of Hormuz could reshape global oil and gas trade",
@@ -124,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -135,64 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Iran's IRGC mocks US military over denial of mine strikes in Strait of Hormuz",
-   "source": "Madhyamam",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNSXRSN3FsdWpsYjhhVm1La3g0TzZQT1pRVWE5TjVpeVVDeUFIMXhhNGRQa3U0REduMEJjbDY4cnAwV0dNcFNlQUh3RldMTDI0NW0tZE1BQl82SHB0dzJlOFpfMFZIdU1wbW1weFZyLVhqUnRla1ZDUmNBbXluQVcxZmpOcUp2TXlTN1JhTGZfTW1aZi1xX2hROGpmcXJCQmczczJhMDlsb9IBrAFBVV95cUxOV0dFeVE5eFVVdWVjdm0wUy1wU01rMm9lN2lBaEV0bXJrU2J4VmR5Z2o4cm5aRWpGLVRzRzRNREVYZ051YXV4THZGalJCQ0toaHpZclpIblAzd1JIVkFyT3hXTHVySVVsaG00N1pQNHB4eklCQzdwUzRaQWFFOWhVTl9TRDdFTEdwX01nZG1HamQ4dzgwUmUwc1pnbURnQWxkaFlXWHdJTjc1WUVG?oc=5",
-   "utc": "2026-12-14T11:21:11Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "FPL notes: £4.4m DefCon king, Sunderland injuries + Murillo ban",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMGFqbFFZazhMaU9CRXBScUVmSVd0SzAwSFZFU0phMFJWRS1HRlhEYlgtbnhhc2xMWTF6RGNVNDdmdVpQQUoyUGZGUHhQQ1FtaG50bXdDUmhrTWIxSTJrakkycV9DSm1uMkJzU1dYXzBJdkJXOUtQRzlxenpoeVNseW5XcDNTR3puLUQ5YXJSLTM0OTJ6MmlzODg3NXY5ZEE3ZnBPTk5La0JLd2lxYlE?oc=5",
-   "utc": "2026-12-14T11:14:42Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Flashback 2026: How The Strait Of Hormuz Crisis Reshaped Global Oil Markets And Hit India",
-   "source": "ABP Live English",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLW1VMW5qSGFLWUpJdnphUTVWXzlvOXFmcnozaGF4bkZIbjFXeVZVUWF2bDVMWDczOXVzSU5wQTBwVVF0UzVOcDEtZlh4WEV4OENvMi1USmpYNjV2UklidWtIaXFoM2p1V0xLUHdqMFFIdDJCZDJLaW93WlpGQUdzV0hsLUZfV19zZWFnd3d1Rk9pdm51WjJkVzh0cXhMUWhVdE1rTlVVTmRXWEhjUlQ4TjZiZzZ3ZTlJN3luTkdzRXkwWGtFZU5j?oc=5",
-   "utc": "2026-12-14T08:44:40Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Iran: Three Tankers Strike Mines in Strait of Hormuz...",
-   "source": "Jordan News",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOUFhxRkwwOU9kUWplMWF4bXZ0eHpDckw0MGF0eTJYQklUVE93NHQ5ZE5xRkFPUGVaQnBYWXk0bE92cTdDYWtuZERXZ1F2TUVfckVEZTRWM2cwbEFxQVFhZmJYcHotWk41cmFNamU1bUJUNVBaNHpKWVUydlBlUnFrMU1SVGEwTTdkdi1kckxIQVhjd0dMZFM0aDU3WVFKUnJT?oc=5",
-   "utc": "2026-12-13T10:00:43Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
+   "score": 4.5,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 297,
-  "baseline": 0.7,
+  "count": 0,
+  "global": 178,
+  "baseline": 0.8,
   "samples": 18,
   "hist": [
-   [
-    "2026-10-31T18:37:37Z",
-    0
-   ],
    [
     "2026-10-31T22:33:36Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-14T17:36:28Z",
     2
+   ],
+   [
+    "2026-12-14T23:54:29Z",
+    0
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:54:02Z",
+ "updated": "2026-12-15T14:03:56Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (36)"
+  "Nikkei Asia": "ok (34)"
  },
  "items": [
   {
-   "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+   "title": "Principal says core systems restored after outage",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
-   "utc": "2026-12-14T23:51:05Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "My late mother promised me her jewelry 10 years ago — now my sister wants ‘proof.’ What can I do?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "utc": "2026-12-14T23:45:00Z",
+   "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
+   "utc": "2026-12-15T14:03:24Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "North Korea signals nuclear policy shift after Japan missile deployment",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNQWZzYWNaMmdndGNTd3UweTE0ZldhU0FYWUFMOHRaaE16UnVocl9VYUxvb3RFX1pCeHlNSXF6aHpFVWVteDRuSEZqMTJsUGQtOXRybDZfdVhJQ3FNZlpGY2xXOXQ3bVNtVHZfREh3VURZV0xOMTU0UFJ4M1FncmxsTi1hTVctaVliLUt1eUVvUVFBT1ZQMDREOXFCLTZvdVhaZkpGNEpDUEQ0VENRVmJUWUJhZ3ZuQlBYUjd4YkVrNmYxU3JH?oc=5",
-   "utc": "2026-12-14T23:44:00Z",
-   "tag": "WAR",
+   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "utc": "2026-12-15T14:00:00Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "CNBC's The China Connection newsletter: Trump and Xi haven't solved the rare earths problem",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/cnbcs-the-china-connection-newsletter-trump-and-xi-havent-solved-the-rare-earths-problem.html",
-   "utc": "2026-12-14T23:41:35Z",
+   "title": "US-China Trade Truce Heading for Extension, USTR Greer Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-china-trade-truce-heading-for-extension-ustr-greer-video",
+   "utc": "2026-12-15T13:55:53Z",
    "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "Birds, rivers to feature on new euro banknotes after makeover",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNRWhIdkVOczBobU5pcE1zbWRUaHM1Q0ZodFk2TVhQUWQwbWFHc3FwNHZSb2RfdHpWcVlfNmEwY0FBU1loZmpmQzNjckh4cVRqVXJoTXRrb3VlX25HQk5XN3VSeWVMeUJ6RUh2N2R5N3ZmcWFST1ZfRnFtRGl3SkxldnJJRkt4c1R2d1FpT2VyTHBUUWlIMHZINlF0UlJBRVVqMHJicF90VGM?oc=5",
-   "utc": "2026-12-14T23:32:05Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
-   "utc": "2026-12-14T23:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Trump Media shareholders approve merger with cash-strapped nuclear fusion company",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/trump-media-tae-technologies-nuclear-fusion-merger.html",
-   "utc": "2026-12-14T23:29:10Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Why Big Tech’s AI Funding Spree Is Putting Markets Under Pressure",
+   "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/features/2026-12-14/why-big-tech-s-ai-funding-spree-is-putting-markets-under-pressure",
-   "utc": "2026-12-14T23:15:23Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/russia-s-oil-exports-to-syria-resume-even-as-total-shipments-fall",
+   "utc": "2026-12-15T13:51:42Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
+   "utc": "2026-12-15T13:51:08Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
+   "utc": "2026-12-15T13:50:28Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Key US PPI Gauge Shows Persistent Inflation Pressures",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-15/key-us-ppi-gauge-shows-persistent-inflation-pressures-video",
+   "utc": "2026-12-15T13:47:58Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
+   "utc": "2026-12-15T13:46:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
+   "utc": "2026-12-15T13:43:57Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
+   "utc": "2026-12-15T13:40:37Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Europe Headed for Record Monthly LNG Imports as Demand Surges",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
+   "utc": "2026-12-15T13:40:36Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
+   "utc": "2026-12-15T13:35:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
+   "utc": "2026-12-15T13:33:05Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Underlying US Producer Prices Rise as Energy Shock Reverberates",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
+   "utc": "2026-12-15T13:32:44Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Texas Data Center Boom Faces a Reality Check",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-15/texas-data-center-boom-faces-a-reality-check",
+   "utc": "2026-12-15T13:30:32Z",
    "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
+   "utc": "2026-12-15T13:30:01Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "utc": "2026-12-15T13:30:00Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
    "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "utc": "2026-12-14T23:12:00Z",
+   "utc": "2026-12-15T13:30:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "CFTC Sued by 24 States in Fight for Control of Sports Betting",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/cftc-sued-by-24-states-in-fight-for-control-of-sports-betting",
-   "utc": "2026-12-14T23:03:55Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 15",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/latest-oil-market-news-and-analysis-for-dec-15",
-   "utc": "2026-12-14T23:02:31Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Malaysia’s Political Fate May Rest With Borneo Kingmaker Parties",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/malaysia-s-political-fate-may-rest-with-borneo-kingmaker-parties",
-   "utc": "2026-12-14T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Xi’s Corruption Clampdown Makes Officials Too Scared to Invest",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/xi-s-corruption-clampdown-makes-officials-too-scared-to-invest",
-   "utc": "2026-12-14T23:00:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "China’s Shale Oil Bet Pays Off",
+   "title": "Russia Bans LPG Exports as Fuel Crisis Deepens",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Chinas-Shale-Oil-Bet-Pays-Off.html",
-   "utc": "2026-12-14T23:00:00Z",
-   "tag": "OIL",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html",
+   "utc": "2026-12-15T13:30:00Z",
+   "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "RBA Sold About 36 Tons of Gold, Just Under Half of Holdings",
+   "title": "BP Trading Profits Average $5 Billion Over Past Five Years",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/rba-sold-about-36-tons-of-gold-a-bit-under-half-of-holdings",
-   "utc": "2026-12-14T22:54:08Z",
-   "tag": "GOLD",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
+   "utc": "2026-12-15T13:26:31Z",
+   "tag": "MARKETS",
    "breaking": true
-  },
-  {
-   "title": "Inghams Shares Plunge as Woolworths Hacks Hit Poultry Sales",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-14/inghams-withdraws-guidance-as-woolworths-hack-hits-poultry-sales",
-   "utc": "2026-12-14T22:53:11Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "US states sue to block new federal rule governing prediction markets",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPX1JGOHRkcEZnSVhITGJlQnp0elFWcHdZdzF1NEZVWVdjcHl3NDRicU42YVh6QXhaREhnYXgwRWtCbXozeXM3Z1JUcDllLXplc0VpdW1qUzRZZ2gweEJsdWg5bmQwUnpkelppaFJZZjNjYVVTZzdKSTJkVWk4a0JqSmNubzRCcmg1MnE3YzFBdUZtWTg0WkJRTEd2WDVNbnA5bnJyRHRKN05KV28?oc=5",
-   "utc": "2026-12-14T22:45:35Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US and India sign trade deal",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB3dWdrb3dxQzBHLTlvNlh5MW1DbFRURS0xRTVCWlRsTWRaNDhkb0ZnOWZZQU5KMHdiTEZOVk1LSHBQSWFnTS1NSHlENVNtcHpKWmJlX2piSWVtWTFCaDdTWnB1WmxtMks1UTF5Ul8wdjJhbUJxQ2RJa3ZIamU?oc=5",
-   "utc": "2026-12-14T22:44:15Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Judge dismisses criminal leak case against James Comey",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/14/james-comey-doj-leak-case-dismissed.html",
-   "utc": "2026-12-14T22:42:01Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "CIBC’s Babin on Oil Demand Outlook for 2027",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-14/cibc-s-babin-on-oil-demand-outlook-for-2027-video",
-   "utc": "2026-12-14T22:34:49Z",
-   "tag": "OIL",
-   "breaking": false
   }
  ]
 }

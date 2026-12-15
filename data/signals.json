@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-14T23:54:29Z",
- "level": 47,
- "band": "Watch",
+ "updated": "2026-12-15T14:04:10Z",
+ "level": 63,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   21,
-   32,
+   26,
+   35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   1,
-   3,
+   2,
+   6,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
-   0,
+   3,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,14 +73,91 @@
  ],
  "headlines": [
   {
-   "title": "George Washington Carrier Strike Group returns to Yokosuka after U.S. 7th, 5th Fleet opera",
-   "source": "PACOM (.mil)",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVDZVdW9CeE1nWGtHNDIxSlBRMGNjZmIzdmg2ZDkzcXNfNWJBUlo0eUJKOFROR29YZk9PUHNjOFRoN21qSmlOcjd6VUdHSTN0NFptR3Jkc2FMdnVtWkZGOUZHWDZHWU05bFRDdkltcHIxcnlLVklCWlJIRmltZFJFcG1RcEhaVXk5bXNPVlktQjdoeEtpVkFWMmFZVEtOQjVsQngzX3Fkd2c0R1hvYks0THY0Z1doSXBKRXJRNXYzX2R5eXF2ZWRFOHFYVzRnQTJlQXVfRUlNMWFtTk0?oc=5",
-   "utc": "2026-12-14T22:28:12Z",
+   "title": "Oil and gas job surge to follow Hormuz disruption, says IEA",
+   "source": "Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObER0dTlDc1NwWmpYelZoUlZmbzJ0azZ4dGNDN29SOXVrY3hET0Z5eExaTnlFZjJWWFg1ODJOQjVWVExPdE8zWVNHTTEwMFp6cWpTS19mUWdiai1sM0djTW9QRWRDei1mTmtMQ0dlemlISG9ON0JUcFJ3Y3dRNzZzX0FVU3NOWlZKcWNIWDVES1A4SF9OWWFSS1lxSXpfbDROcVlmYnN0Uzd0d1Yw?oc=5",
+   "utc": "2026-12-15T12:04:12Z",
    "tags": [
-    "MIL"
+    "HORMUZ"
    ],
    "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "The India-Middle East-Europe Corridor after Hormuz",
+   "source": "PubAffairs Bruxelles",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2pnWl80eXJwQ2ZJbWo3TjAwVDFDckMxbFNKblpkWUk3bnVQcE1pcmR2OTNjWGZnQjRIMUZtaC1UUmF2RUhjYVRhMWVUOGVLZHVkTFc4OWtCc2FoVTJwV2NYcGZCeTdnTnBjU0dsanRXa05SYVpPWmpBNVEwb21CeEJiak9KeVZqa1VzNXVmVVJxNHBfdHJnaU5YMUwyR0Qwcy13eDNn?oc=5",
+   "utc": "2026-12-15T11:16:42Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Looking back at 2026 and how the closure of Hormuz made renewables a security question across Asia",
+   "source": "IntelliNews",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPaUloT3A4RmFleDJYOTByWGxLMFNnSWJqWjZHRDI1RnZFTlZsR3JtUGx3MVhpZElFX1J6T3hJdkxyZVpLNmJ3QldPTk1mQjVmNm1CMXQwTWplSU5FNmlZWmVhRnFhV2VYQ25kQ0NCeWlyR2twaHFkUUxxRjl5NllCR05pbDlHV0RzdnJ6Qjl1MHBNVEZvc1JIa3JabWVTcXpwNmZUNG1mTnpKOUpvSlZFeGJBS0pDTUduZ1pVcElLdjA3NkVNR2c?oc=5",
+   "utc": "2026-12-15T10:42:37Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Nigerian Private Jet Demand Surges as Politicians Fly Ahead of 2027 Elections",
+   "source": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBNRFUzTWNKZHRQQ2VTVXI2ZEtLZDVTb1VXNHVzd0xhZlhncVFPaXhFNFRTTVpaMHZhYzZFYmlpMHhhX0NlbGlfdEZBSzBpNW1rUENUMzV1Q2xlVkh6enpTRk90a0pocHZHUHQyUzR4NVYwT1k?oc=5",
+   "utc": "2026-12-15T10:35:57Z",
+   "tags": [
+    "JETS"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Hormuz crisis: How China weathered the biggest oil disruption in history",
+   "source": "ThinkChina",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcVFzZ09tdXVySzJKZlhJbWpBR1V1XzdGbVc3UzctWHZaY0kxZWNZSnZrRFE4VENwU1E1UHExUkVGVlJLM3ZObWdUeHRIc2NnNXlQTDRzZk5oWXJ0d3doWmFLNDdNYURlSzI1d0JKSlJ4QVlqaUhXbDdxeENyWTkxaW9iY0diOS14b1ZrTk1aYXpwVlQ2Zl9MUzlwMXNRa00?oc=5",
+   "utc": "2026-12-15T09:08:37Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "SpiceJet Crisis: Flights Suspended, Trading Appeal Rejected",
+   "source": "Pune Mirror",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUEZJN1N4VFZRakVMRVJzR2NOTGJSYkV3bXREMW9DVU1LU2JKZENzX3UtUEJGTWlCXzZ6d1ZYY3ZBRU95RGRPVEV0UlFtQUFHU09UNnlqUHRuWWtxdTI0WW9QYThPSUV0dDhiZGJfbUp0SWd0UkJweVhzTENHYjRnay1oU0xDMmdFM2RPN2RucEZlc0xfREszN082anpHbndzb3NJUEVB?oc=5",
+   "utc": "2026-12-15T08:11:44Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.8,
+   "airspace": true
+  },
+  {
+   "title": "Private jet business soars as 2027 campaigns intensify",
+   "source": "Punch Newspapers",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYm1qbnQtbVlzejNGLWh4bnRseFcwMEpldWhZc1kzejQxNmZwWm5BMWhkN2RlbERERjZ6WVo0NTNmaDljak1Ld0tmNFJVVzJtLVFLQmxUdDB0QnVPYi1oSXZRTnpDZUJJQzVra3E4dktDZ09fZDhLbm5MSy1OemppbQ?oc=5",
+   "utc": "2026-12-15T03:11:37Z",
+   "tags": [
+    "JETS"
+   ],
+   "score": 4.5,
+   "airspace": false
+  },
+  {
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-14T23:26:13Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -91,108 +168,27 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.3,
    "airspace": false
   },
   {
-   "title": "Two Indian sailors missing after vessel attacked in Strait of Hormuz",
-   "source": "Big News Network.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQYmRpeVVQWnk5REVNa3JwblFudnBtT2MtTVBOQlU1SU02RG1LMGJ4akg5bXo3dzBPTFl5N2h6NnJMLUF1ME9CMUduQ0tickxkRmFEVWVXUzEwZHZyYjNOZUYzUnlKWmJFb3ItVERaTWhMZV9CLUZIRmpWdm5oTmFIdUMyTnJLMGVzQmdGTDZtdjZTNGtjbWdzSnlFS1N1U1BvNGMxaW4xUHdMLWJBWXlaSVY0dEE?oc=5",
-   "utc": "2026-12-14T17:00:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Japan to Diversify Crude Supplies, Back Pipelines That Bypass Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjUxUWlfZmR5QU8zdzRhZjZ4Y3dsdEp5SG53LVc3Q3IzZlhtNWFGOU5Nd0JXUnptUlpsRUl2S3FLbFNnV2JrMDByNmdrejlQSWp3LXkyTWRzWGJxOUpJTVotYk9jNWdFZGhlSWF1TGZWdHBoR01GaWs5SmQyaWdieUdxVTZIaWlkZW5KMXotSzhMMWRvMlJibDRXX25rNm8?oc=5",
-   "utc": "2026-12-14T16:09:18Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
-   "utc": "2026-12-14T16:01:46Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "USS George Washington Carrier Strike Group returns from 7-month deployment",
-   "source": "Navy Times",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNQjJELWlubTVVNnF3Z0V5OWJienBNUzZKX0Y3c29jWjA2Smp3RzE3LWZQeWdhUDNSQTNjZWxTeGFsZUYzVDBubEpfYTZ3Wi05M1FNN0xjNlJBQUsxVklGaWpkY1J5N2xJNjROaWdtSlZMRHVhQWZGdUZzdEhLa3lIb1JOSHRNbENFY01oeE5LQWljc3JIcFFlc1VUVlJnaUhEZTY2X1dxRXdJVUw2TU9sMVFDVV9uVHhLZlJQMTBWenctNV84Mmc?oc=5",
-   "utc": "2026-12-14T15:45:14Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "UAE-Flagged Vessel Carrying 11 Indian Crew Members Attacked Near Strait of Hormuz; Six Rescued",
-   "source": "Hindusthan Samachar English",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUZUVzgzSnRaN2FaVEFLVVhhUjgyWDkwbDNuNnkyQk5MQkZSdWQtM0otQmtjU19ENTJfb2tXS0p6eUVyN0hNRHY5VGlZclNmcDBwTVFCdFBFaG05bGhSYkM1MjFpRzdpdVgxVnFQZW5hS05OZmt2XzdDblpHVWVvWENDYWVsWmt1?oc=5",
-   "utc": "2026-12-14T15:12:54Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-   "utc": "2026-12-14T13:21:35Z",
+   "title": "Indian Airlines Lose $2 Billion as Pakistan Airspace Closure Drags On",
+   "source": "TechJuice",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNaFpwVzNfTU4tQ1JMRUNVQUhSbWgzUG1pRVNYR2J2dk1vRldCWUJJa0JIYXhsU3ltODZKRk5nMlJYdXJoVHRMQk1VbFVCek9HNUdoemQzRTJOR0pxdFRET3dldlZFNjJHQUlzUktTcy1vc0J5ZzlVMXpFaFFyX0p3eHl2dzdsckVaeHJZUldneFByN1ZLWjluNE9R?oc=5",
+   "utc": "2026-12-14T11:41:09Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.6,
+   "score": 4.9,
    "airspace": true
-  },
-  {
-   "title": "Russia's deputy PM: Closure of Strait of Hormuz could reshape global oil and gas trade",
-   "source": "Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNeHItTnFGa3hLem9HS21zdWVEUlN3UnNtRzI5WU9YNXNyZ2FKNV9tOUlTalRic1hrUWpQYzN6bkx6bl9qWUgwM1FRTFRCeHhabjQ3c09wVVZjQVZjbVFmU2NpR0hfNFVPZ1RMYWNVdmk0aTJvdlBPNTh3ME9QM0M3cmE5OTJ4TGJ0TlB2dUtZVlcwREkwaS1YYUpRaUZSU1lvUlpTM2g3blR4bW5uYXlqWHF1MnVSdTBXSEpRMDE3NHpVcW9oM1lHNw?oc=5",
-   "utc": "2026-12-14T12:13:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Northeast Asian LNG Buyers Weigh Diversification for 2027 After Hormuz Disruptions",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMkFVdGRMMndQRFFUakJ4TWs0LUM3TFd0eGtldzNoS0N3cFR1SF9mazExWnB0Tm9OLXhBQkRkc3NqNGQ0X05tZng2OElQQm8wY0s1NGZwZmtaLWU5QW1pbncwTEdfN3dMUFo4LWpDVzZuRUkxMzliT0RMODZ4YmtULVZfMFRqaDRXemkzdTMwNWZxX3lUMGRnVnBGWHA3WkJhV3hKMDNlZ3RmS1NxR3h3V0xn?oc=5",
-   "utc": "2026-12-14T12:02:02Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 178,
-  "baseline": 0.8,
+  "count": 3,
+  "global": 315,
+  "baseline": 0.7,
   "samples": 18,
   "hist": [
-   [
-    "2026-10-31T22:33:36Z",
-    0
-   ],
    [
     "2026-10-31T23:58:31Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-14T23:54:29Z",
     0
+   ],
+   [
+    "2026-12-15T14:04:10Z",
+    3
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T14:03:56Z",
+ "updated": "2026-12-15T23:50:26Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (34)"
+  "Nikkei Asia": "ok (28)"
  },
  "items": [
   {
-   "title": "Principal says core systems restored after outage",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/principal-says-core-systems-restored-after-outage.html",
-   "utc": "2026-12-15T14:03:24Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "My late mother promised me her jewelry 10 years ago. Now my sister wants proof it’s mine. What can I do?",
+   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "utc": "2026-12-15T14:00:00Z",
+   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
+   "utc": "2026-12-15T23:45:00Z",
    "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "US-China Trade Truce Heading for Extension, USTR Greer Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-15/us-china-trade-truce-heading-for-extension-ustr-greer-video",
-   "utc": "2026-12-15T13:55:53Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Russia's Oil Exports to Syria Resume Even as Total Shipments Fall",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/russia-s-oil-exports-to-syria-resume-even-as-total-shipments-fall",
-   "utc": "2026-12-15T13:51:42Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Jim Cramer's top 10 things to watch in the stock market Tuesday",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/15/jim-cramers-top-10-things-to-watch-in-the-stock-market-tuesday.html",
-   "utc": "2026-12-15T13:51:08Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Wholesale prices fell 0.1% in November, but core excluding food and energy rose 0.4%",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/wholesale-prices-fell-0point1percent-in-november-but-core-excluding-food-and-energy-rose-0point4percent.html",
-   "utc": "2026-12-15T13:50:28Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Key US PPI Gauge Shows Persistent Inflation Pressures",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-15/key-us-ppi-gauge-shows-persistent-inflation-pressures-video",
-   "utc": "2026-12-15T13:47:58Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "GM promotes product chief Anderson, president Reuss amid Barra succession speculation",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/gm-sterling-anderson-president-mark-reuss-vice-chair.html",
-   "utc": "2026-12-15T13:46:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Canada inflation cools to 2.4%, boosting odds of a rate hike pause — for now",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/canada-inflation-bank-of-canada-interest-rates.html",
-   "utc": "2026-12-15T13:43:57Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Apple starts shipping first U.S.-made Mac minis from Houston",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/apple-starts-shipping-first-us-made-mac-minis-from-houston.html",
-   "utc": "2026-12-15T13:40:37Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Europe Headed for Record Monthly LNG Imports as Demand Surges",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/europe-headed-for-record-monthly-lng-imports-as-demand-surges",
-   "utc": "2026-12-15T13:40:36Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Wholesale prices fall in November due to cheaper oil, but inflation isn’t getting any better",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/wholesale-prices-fall-in-november-due-to-cheaper-oil-but-inflation-isnt-getting-any-better-4d0807d8?mod=mw_rss_topstories",
-   "utc": "2026-12-15T13:35:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Pfizer issues soft 2027 forecast, expecting $5 billion hit from patent expirations",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/pfizer-2027-earnings-guidance.html",
-   "utc": "2026-12-15T13:33:05Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Underlying US Producer Prices Rise as Energy Shock Reverberates",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/key-gauge-of-us-producer-prices-advances-at-firm-pace",
-   "utc": "2026-12-15T13:32:44Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Texas Data Center Boom Faces a Reality Check",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-15/texas-data-center-boom-faces-a-reality-check",
-   "utc": "2026-12-15T13:30:32Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "AI testing startup linked to OpenAI, Anthropic rogue agent breaches raises $200 million",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/irregular-ai-funding-round.html",
-   "utc": "2026-12-15T13:30:01Z",
-   "tag": "AI",
    "breaking": true
   },
   {
    "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "utc": "2026-12-15T13:30:00Z",
+   "utc": "2026-12-15T23:31:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Warren Buffett left 99% of his estate to charity, but that’s not the most surprising part",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "utc": "2026-12-15T13:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Russia Bans LPG Exports as Fuel Crisis Deepens",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Russia-Bans-LPG-Exports-as-Fuel-Crisis-Deepens.html",
-   "utc": "2026-12-15T13:30:00Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "BP Trading Profits Average $5 Billion Over Past Five Years",
+   "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/bp-trading-profits-average-5-billion-over-past-five-years",
-   "utc": "2026-12-15T13:26:31Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
+   "utc": "2026-12-15T23:30:11Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Trump Predicts ‘Very Positive’ Change for Cuba in Next Two Years",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/trump-predicts-very-positive-change-for-cuba-in-next-two-years",
+   "utc": "2026-12-15T23:25:31Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "TCEB banking on festival economy",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy",
+   "utc": "2026-12-15T23:22:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+   "utc": "2026-12-15T23:16:17Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
+   "utc": "2026-12-15T23:07:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
+   "utc": "2026-12-15T23:05:19Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Westpac CEO Warns Credit Stress Rising in Home, Business Lending",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/westpac-ceo-warns-credit-stress-rising-in-home-business-lending",
+   "utc": "2026-12-15T23:03:30Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 16",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
+   "utc": "2026-12-15T23:01:19Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Holiday Spirit Proving No Match for Stagflation in Philippines",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-15/holiday-spirit-proving-no-match-for-stagflation-in-philippines",
+   "utc": "2026-12-15T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
+   "utc": "2026-12-15T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "New York becomes second U.S. city to ban personalized pricing",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
+   "utc": "2026-12-15T22:58:33Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Consumer confidence up in November amid cheaper energy",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy",
+   "utc": "2026-12-15T22:52:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Health consciousness sets a new consumption standard",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3373230/health-consciousness-sets-a-new-consumption-standard",
+   "utc": "2026-12-15T22:49:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Warren Buffett’s will: Radical transparency or TMI?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
+   "utc": "2026-12-15T22:48:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Germany's Merz says G20 mood on Russia shifted despite no rebuke",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnFCSmFkSmdhbWlBWmZoRmZSbi1ITHJYSjVMMEdKVE44N2E1c1BmOEJPa2xIVUNYTTZFTXVpTzJTcXd1TnQ3eWJZd29tcUotS1JBWUcwTDQxZXdWM2stYnYyb0lmaXgwYXVpdVJ4TjhHVlk4RFFPeE1nRWxoaEtOMjRLOUQ4UGhwSjZYaF93MExtVHNSakFTanFucG1yZFVjMVhkbkxsaGVwc1U?oc=5",
+   "utc": "2026-12-15T22:46:13Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
+   "utc": "2026-12-15T22:44:11Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US soldier testifies Polymarket wagers on Maduro's ouster were bets on his own life",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFBUZlhWU2xOa21oLU04eFRUbklYVWZ0TjNyRW53SEdDY1R2bmgwTmNZakk5Q3dNZHJpM2FhdEktMVU5LWRSTHZRdFlrR1p5aHYxUEtiS2htT19ZN00zbGxtOGNWdWFHUzZxazQybF95ajlWUnZieHFtTmFlLVdib1RUaWVBbEVxUDFBcDJveHlDcERVMzdwa1NId3RDMGFhbWpoY2hlM3V3R2ltaTUxYm9kVmZDVldJbTdZNkpxUzdzRnJ1SUdXOA?oc=5",
+   "utc": "2026-12-15T22:41:20Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Cabinet okays tax on dietary liquid supplements",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements",
+   "utc": "2026-12-15T22:39:00Z",
+   "tag": "MARKETS",
+   "breaking": false
   }
  ]
 }

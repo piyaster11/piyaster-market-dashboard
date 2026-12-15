@@ -1,32 +1,32 @@
 {
- "updated": "2026-12-15T14:04:10Z",
- "level": 63,
- "band": "Alert",
+ "updated": "2026-12-15T23:50:48Z",
+ "level": 78,
+ "band": "Critical",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   1,
-   12,
+   2,
+   24,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   26,
+   28,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   2,
-   6,
+   3,
+   9,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   3,
+   2,
    10,
    10,
    "10 pts per +100% above baseline"
@@ -41,6 +41,16 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+  },
+  {
+   "src": "UK FCDO",
+   "country": "Lebanon",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-12-15T15:54:55Z",
+   "link": "https://www.gov.uk/foreign-travel-advice/lebanon",
+   "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh,"
   },
   {
    "src": "UK FCDO",
@@ -73,10 +83,10 @@
  ],
  "headlines": [
   {
-   "title": "Oil and gas job surge to follow Hormuz disruption, says IEA",
-   "source": "Upstream Online",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObER0dTlDc1NwWmpYelZoUlZmbzJ0azZ4dGNDN29SOXVrY3hET0Z5eExaTnlFZjJWWFg1ODJOQjVWVExPdE8zWVNHTTEwMFp6cWpTS19mUWdiai1sM0djTW9QRWRDei1mTmtMQ0dlemlISG9ON0JUcFJ3Y3dRNzZzX0FVU3NOWlZKcWNIWDVES1A4SF9OWWFSS1lxSXpfbDROcVlmYnN0Uzd0d1Yw?oc=5",
-   "utc": "2026-12-15T12:04:12Z",
+   "title": "Hormuz Mega-Shock Generates New Mideast Opportunity Landscape",
+   "source": "Energy Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91RnJEYm1JMG5kbFhURUlLRUxxMHNoQmlZYmlNU2I4djNHbzRGaTZLd1RYQzZNU2VtTWYwLVMzeFlrMlpKVF9MOFk3azNkcEpEY3h4SzR3dkl0U09OSm1vMHlXWVB0b2ZVbkZIY1hsNFJtdw?oc=5",
+   "utc": "2026-12-15T20:57:19Z",
    "tags": [
     "HORMUZ"
    ],
@@ -84,14 +94,36 @@
    "airspace": false
   },
   {
-   "title": "The India-Middle East-Europe Corridor after Hormuz",
-   "source": "PubAffairs Bruxelles",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2pnWl80eXJwQ2ZJbWo3TjAwVDFDckMxbFNKblpkWUk3bnVQcE1pcmR2OTNjWGZnQjRIMUZtaC1UUmF2RUhjYVRhMWVUOGVLZHVkTFc4OWtCc2FoVTJwV2NYcGZCeTdnTnBjU0dsanRXa05SYVpPWmpBNVEwb21CeEJiak9KeVZqa1VzNXVmVVJxNHBfdHJnaU5YMUwyR0Qwcy13eDNn?oc=5",
-   "utc": "2026-12-15T11:16:42Z",
+   "title": "SpiceJet Scheduled Flights Suspended Until December 31",
+   "source": "Urban Acres",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9GbFdHaXF6X1JJNTRTUFU5Y0tKdzhLM2xDUm9Qb3pKTlhYaU1XazRQd3JiUU9UdlZldTRPdUVHMWpSYXl0ZFpJLXFrUXRuMXY1YXQxVHlkMC1DUHdjYklFZTdNMUZkRnZJNmFXT1lGRVFXa1NPWExKeG5n?oc=5",
+   "utc": "2026-12-15T14:58:28Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.6,
+   "airspace": true
+  },
+  {
+   "title": "Oil and gas job surge to follow Hormuz disruption, says IEA",
+   "source": "Upstream Online",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObER0dTlDc1NwWmpYelZoUlZmbzJ0azZ4dGNDN29SOXVrY3hET0Z5eExaTnlFZjJWWFg1ODJOQjVWVExPdE8zWVNHTTEwMFp6cWpTS19mUWdiai1sM0djTW9QRWRDei1mTmtMQ0dlemlISG9ON0JUcFJ3Y3dRNzZzX0FVU3NOWlZKcWNIWDVES1A4SF9OWWFSS1lxSXpfbDROcVlmYnN0Uzd0d1Yw?oc=5",
+   "utc": "2026-12-15T12:04:12Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.5,
+   "airspace": false
+  },
+  {
+   "title": "The India-Middle East-Europe Corridor after Hormuz",
+   "source": "PubAffairs Bruxelles",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZ2pnWl80eXJwQ2ZJbWo3TjAwVDFDckMxbFNKblpkWUk3bnVQcE1pcmR2OTNjWGZnQjRIMUZtaC1UUmF2RUhjYVRhMWVUOGVLZHVkTFc4OWtCc2FoVTJwV2NYcGZCeTdnTnBjU0dsanRXa05SYVpPWmpBNVEwb21CeEJiak9KeVZqa1VzNXVmVVJxNHBfdHJnaU5YMUwyR0Qwcy13eDNn?oc=5",
+   "utc": "2026-12-15T11:53:20Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -102,7 +134,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -113,40 +145,18 @@
    "tags": [
     "JETS"
    ],
-   "score": 4.9,
+   "score": 4.4,
    "airspace": false
   },
   {
-   "title": "Hormuz crisis: How China weathered the biggest oil disruption in history",
-   "source": "ThinkChina",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQcVFzZ09tdXVySzJKZlhJbWpBR1V1XzdGbVc3UzctWHZaY0kxZWNZSnZrRFE4VENwU1E1UHExUkVGVlJLM3ZObWdUeHRIc2NnNXlQTDRzZk5oWXJ0d3doWmFLNDdNYURlSzI1d0JKSlJ4QVlqaUhXbDdxeENyWTkxaW9iY0diOS14b1ZrTk1aYXpwVlQ2Zl9MUzlwMXNRa00?oc=5",
-   "utc": "2026-12-15T09:08:37Z",
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-15T09:38:50Z",
    "tags": [
-    "HORMUZ"
+    "EVAC"
    ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "SpiceJet Crisis: Flights Suspended, Trading Appeal Rejected",
-   "source": "Pune Mirror",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQUEZJN1N4VFZRakVMRVJzR2NOTGJSYkV3bXREMW9DVU1LU2JKZENzX3UtUEJGTWlCXzZ6d1ZYY3ZBRU95RGRPVEV0UlFtQUFHU09UNnlqUHRuWWtxdTI0WW9QYThPSUV0dDhiZGJfbUp0SWd0UkJweVhzTENHYjRnay1oU0xDMmdFM2RPN2RucEZlc0xfREszN082anpHbndzb3NJUEVB?oc=5",
-   "utc": "2026-12-15T08:11:44Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.8,
-   "airspace": true
-  },
-  {
-   "title": "Private jet business soars as 2027 campaigns intensify",
-   "source": "Punch Newspapers",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNYm1qbnQtbVlzejNGLWh4bnRseFcwMEpldWhZc1kzejQxNmZwWm5BMWhkN2RlbERERjZ6WVo0NTNmaDljak1Ld0tmNFJVVzJtLVFLQmxUdDB0QnVPYi1oSXZRTnpDZUJJQzVra3E4dktDZ09fZDhLbm5MSy1OemppbQ?oc=5",
-   "utc": "2026-12-15T03:11:37Z",
-   "tags": [
-    "JETS"
-   ],
-   "score": 4.5,
+   "score": 8.4,
    "airspace": false
   },
   {
@@ -157,7 +167,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -168,7 +178,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -179,20 +189,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.5,
    "airspace": true
   }
  ],
  "mil": {
-  "count": 3,
-  "global": 315,
-  "baseline": 0.7,
-  "samples": 18,
+  "count": 2,
+  "global": 280,
+  "baseline": 0.9,
+  "samples": 17,
   "hist": [
-   [
-    "2026-10-31T23:58:31Z",
-    0
-   ],
    [
     "2026-11-01T02:18:41Z",
     1
@@ -860,6 +866,10 @@
    [
     "2026-12-15T14:04:10Z",
     3
+   ],
+   [
+    "2026-12-15T23:50:48Z",
+    2
    ]
   ],
   "box": [

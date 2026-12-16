@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T23:50:26Z",
+ "updated": "2026-12-16T07:00:07Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (28)"
+  "Nikkei Asia": "ok (30)"
  },
  "items": [
   {
-   "title": "Warren Buffett left 99% of his estate to charity — but that’s not even the most surprising part of his will",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/warren-buffett-left-99-of-his-estate-to-charity-but-thats-not-the-most-surprising-part-2a0eff6b?mod=mw_rss_topstories",
-   "utc": "2026-12-15T23:45:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our success?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
-   "utc": "2026-12-15T23:31:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Bond Market Recession Signal, Inverted Yield Curve, Isn’t Scary This Time",
+   "title": "FTSE 100 Set to Fall as European Stocks Extend Drop - Live Updates",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/bond-market-recession-signal-inverted-yield-curve-isn-t-scary-this-time",
-   "utc": "2026-12-15T23:30:11Z",
-   "tag": "FED",
+   "link": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
+   "utc": "2026-12-16T06:48:18Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Trump Predicts ‘Very Positive’ Change for Cuba in Next Two Years",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/trump-predicts-very-positive-change-for-cuba-in-next-two-years",
-   "utc": "2026-12-15T23:25:31Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "TCEB banking on festival economy",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3373305/tceb-banking-on-festival-economy",
-   "utc": "2026-12-15T23:22:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
-   "utc": "2026-12-15T23:16:17Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia’s stock has officially shed 50% in less than 50 trading days: ‘We think it will be hard for a while’",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437?mod=mw_rss_topstories",
-   "utc": "2026-12-15T23:07:00Z",
+   "title": "AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZS1uQU1QTWdVVF8tVV9yZkRwVElIT1ZqLV94WVhSMkM0OU5PSmlmbGpNWFJFZlNPWURYQ0llTDJDMEpGdklLTnItTmlBYnRMd3Z1YWw0aGhDdEdUdS1ETjJQWEpfRGl1RzlNb3NjYlhDTXhkQkZDQ1RrRWd1YVFCa3pxcXVmLWNxMHQ0UE55SkE5YlYxdmwzZDMxdUlFMU11UlE3SW9yX041U2xQSmU5ejc0dXIySVhVeFNPQ0N6WVA?oc=5",
+   "utc": "2026-12-16T06:22:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "What the Uncle Nearest case teaches founders about telling investors the truth",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/make-it/2026/12/15/what-the-uncle-nearest-case-teaches-founders-about-telling-investors-the-truth.html",
-   "utc": "2026-12-15T23:05:19Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Westpac CEO Warns Credit Stress Rising in Home, Business Lending",
+   "title": "DP World's Potential Stake Sale in London Terminal",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/westpac-ceo-warns-credit-stress-rising-in-home-business-lending",
-   "utc": "2026-12-15T23:03:30Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
+   "utc": "2026-12-16T06:21:16Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Latest Oil Market News and Analysis for Dec. 16",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/latest-oil-market-news-and-analysis-for-dec-16",
-   "utc": "2026-12-15T23:01:19Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Holiday Spirit Proving No Match for Stagflation in Philippines",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-15/holiday-spirit-proving-no-match-for-stagflation-in-philippines",
-   "utc": "2026-12-15T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Potential Gas Data Error Could Make U.S. Natural Gas Market Look Tighter",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Natural-Gas/Potential-Gas-Data-Error-Could-Make-US-Natural-Gas-Market-Look-Tighter.html",
-   "utc": "2026-12-15T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "New York becomes second U.S. city to ban personalized pricing",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/15/new-york-bans-personalized-pricing.html",
-   "utc": "2026-12-15T22:58:33Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Consumer confidence up in November amid cheaper energy",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3373095/consumer-confidence-up-in-november-amid-cheaper-energy",
-   "utc": "2026-12-15T22:52:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Health consciousness sets a new consumption standard",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3373230/health-consciousness-sets-a-new-consumption-standard",
-   "utc": "2026-12-15T22:49:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Warren Buffett’s will: Radical transparency or TMI?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/warren-buffetts-will-radical-transparency-or-tmi-453164b0?mod=mw_rss_topstories",
-   "utc": "2026-12-15T22:48:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Germany's Merz says G20 mood on Russia shifted despite no rebuke",
+   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRnFCSmFkSmdhbWlBWmZoRmZSbi1ITHJYSjVMMEdKVE44N2E1c1BmOEJPa2xIVUNYTTZFTXVpTzJTcXd1TnQ3eWJZd29tcUotS1JBWUcwTDQxZXdWM2stYnYyb0lmaXgwYXVpdVJ4TjhHVlk4RFFPeE1nRWxoaEtOMjRLOUQ4UGhwSjZYaF93MExtVHNSakFTanFucG1yZFVjMVhkbkxsaGVwc1U?oc=5",
-   "utc": "2026-12-15T22:46:13Z",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
+   "utc": "2026-12-16T06:09:03Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
+   "utc": "2026-12-16T05:54:39Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks",
+   "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade",
+   "utc": "2026-12-16T05:52:29Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
-   "utc": "2026-12-15T22:44:11Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
+   "utc": "2026-12-16T05:50:35Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
+   "utc": "2026-12-16T05:45:00Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
+   "utc": "2026-12-16T05:42:35Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Morning Bid: Santa rally? Don't think he got the memo",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5",
+   "utc": "2026-12-16T05:36:24Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "US soldier testifies Polymarket wagers on Maduro's ouster were bets on his own life",
+   "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
+   "utc": "2026-12-16T05:35:09Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
+   "utc": "2026-12-16T05:34:55Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Driverless taxi begins service in Seoul as South Korea chases US, China",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdFBUZlhWU2xOa21oLU04eFRUbklYVWZ0TjNyRW53SEdDY1R2bmgwTmNZakk5Q3dNZHJpM2FhdEktMVU5LWRSTHZRdFlrR1p5aHYxUEtiS2htT19ZN00zbGxtOGNWdWFHUzZxazQybF95ajlWUnZieHFtTmFlLVdib1RUaWVBbEVxUDFBcDJveHlDcERVMzdwa1NId3RDMGFhbWpoY2hlM3V3R2ltaTUxYm9kVmZDVldJbTdZNkpxUzdzRnJ1SUdXOA?oc=5",
-   "utc": "2026-12-15T22:41:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
+   "utc": "2026-12-16T05:33:13Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Poland’s Stock Boom Set to Cool as Election Risk Clouds Outlook",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook",
+   "utc": "2026-12-16T05:30:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGkyRXoxRlRGQk9mbUFMclI4MDBHX2tsamkwMVVIejVRb3lEVWtxTGhyLWpNaXdJRkhfTUJROTFpdE5DMlNyRGNUTXNqa3R3SG1KSkNRTTkxMG11am1vTW9CT3FLQkJLZUN1LWtpS2NyNVVVa3doa00xWHk5enFrT0lQOXhGbGUyQktwRGFfSEFRMFV2RERYSlFZQXNIVzBDZ2xsOHg3UHg5cjY5UmdfcGpXQzJMOUs3N25tU2Vn?oc=5",
+   "utc": "2026-12-16T05:29:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Saudi Bank Dynasty Expands London Family Office in Global Revamp",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-bank-dynasty-expands-london-family-office-in-global-revamp",
+   "utc": "2026-12-16T05:15:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Cabinet okays tax on dietary liquid supplements",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3373255/cabinet-okays-tax-on-dietary-liquid-supplements",
-   "utc": "2026-12-15T22:39:00Z",
+   "title": "Takaichi Gets 90-Second Chat With Xi",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/takaichi-gets-90-second-chat-with-xi-video",
+   "utc": "2026-12-16T05:13:49Z",
    "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US-style activism bears fruit at UK companies as investors push for change",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmFlTFEtYmZ6bkhZVjYtazBxd0FUeDIzWXFUc2hacEliRTVNQzlvVTlVOGItU01rOGo5a21aOUFfcUEtWGdiWVRPT1JQOHkzck9rNVJUbzBnQzIxLU5hTGRmOWNpR0phVEV4X08xdkR1OWpoNFpBdmE4T0kyMF8wQnhVNGZSQ3V6czEzS1lfc3QzSnFsY01IbXI3c2I4YTQ3MlFiYWJ2SzNYaHVBd3dpZGVRMWJLS09NV3luZw?oc=5",
+   "utc": "2026-12-16T05:08:40Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "India’s Private Sector Activity Hits Seven-Month High, HSBC Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-private-sector-accelerates-in-december-on-strong-demand",
+   "utc": "2026-12-16T05:06:04Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
+   "utc": "2026-12-16T05:00:22Z",
+   "tag": "WAR",
    "breaking": false
   }
  ]

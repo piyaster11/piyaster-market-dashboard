@@ -178,7 +178,7 @@ function brief(vis){
   const sug=[];
   if(!vis.length) sug.push('Do not treat a blank filter as “not sold”. It means this capture has no matching row.');
   else{
-    const dear=vis.filter(g=>g.index!=null&&+g.index>100.005);
+    const dear=vis.filter(g=>g.index!=null&&!endedGroup(g)&&+g.index>100.005);
     if(dear.length&&dear.length<=5) sug.push('Look at '+dear.map(g=>g.malee.name+' (index '+g.index+')').join('; ')+'. Suggestion only. Not a sales rank.');
     else if(dear.length) sug.push('Look at the '+dear.length+' dearer indexed cards in this view before using the median as a price to match. Suggestion only. Not a sales rank.');
     if(vis.some(g=>g.retailer==="Lotus's")) sug.push('Do not schedule a Lotus\'s cut from this page. Those product pages do not publish an end date.');

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T07:00:07Z",
+ "updated": "2026-12-16T18:03:26Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,168 +9,168 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (30)"
+  "Nikkei Asia": "ok (37)"
  },
  "items": [
   {
-   "title": "FTSE 100 Set to Fall as European Stocks Extend Drop - Live Updates",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/live-blog/2026-12-16/ftse-100-live-updates-inflation-cpi-data-ai-stocks-pound-bonds-nvidia-g20-bitcoin-what-s-moving-uk-markets-right-now-markets-today",
-   "utc": "2026-12-16T06:48:18Z",
-   "tag": "STOCKS",
+   "title": "Trump made a fortune in crypto. Now billions in family wealth are evaporating",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/trump-crypto-world-liberty-financial-losses.html",
+   "utc": "2026-12-16T18:01:41Z",
+   "tag": "BTC",
    "breaking": true
   },
   {
-   "title": "AI raises hiring bar as Philippine BPO industry shifts toward skilled jobs",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZS1uQU1QTWdVVF8tVV9yZkRwVElIT1ZqLV94WVhSMkM0OU5PSmlmbGpNWFJFZlNPWURYQ0llTDJDMEpGdklLTnItTmlBYnRMd3Z1YWw0aGhDdEdUdS1ETjJQWEpfRGl1RzlNb3NjYlhDTXhkQkZDQ1RrRWd1YVFCa3pxcXVmLWNxMHQ0UE55SkE5YlYxdmwzZDMxdUlFMU11UlE3SW9yX041U2xQSmU5ejc0dXIySVhVeFNPQ0N6WVA?oc=5",
-   "utc": "2026-12-16T06:22:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "DP World's Potential Stake Sale in London Terminal",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/dp-world-s-potential-stake-sale-in-london-terminal-video",
-   "utc": "2026-12-16T06:21:16Z",
+   "title": "Banks’ record losing streak plunges sector into bear market. Two major worries plague the industry",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/bank-stocks-fall-for-12-days-as-yield-and-cyber-risks-mount.html",
+   "utc": "2026-12-16T18:01:01Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
-   "utc": "2026-12-16T06:09:03Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Putin Tells Aides He’ll Take All of Ukraine’s Donbas by June",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/putin-sees-donbas-capture-by-june-sources-say-video",
-   "utc": "2026-12-16T05:54:39Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "‘China Recession’ Risk Is Back on BofA’s Radar After Over Decade",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/-china-recession-risk-is-back-on-bofa-s-radar-after-over-decade",
-   "utc": "2026-12-16T05:52:29Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Nvidia CEO Huang acknowledged more affairs with foreigners, sources say",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeElQTy1xX1c2RFNwR3JmYVZfZDhWSzI5c09mX0RtanNMUGF6R0d1aG1wdmNORzZRa3ZhdFlYcmF3dXhGQlBERmhmQ2VvWm1lRVpyUm1DYi0yZGVLZjRDNmlnbjhEal96MFQxNHd0bl9WaWxaQWpSNFFwRnZuMDd2V0ltWXZjUWN5UXhEZmw2c21TZHpLcGZwcHh2dWFoVko2a20xSU5vNGFIRG90NHJYcFk5UFB4UzNaSUVfZm1JTTlpZw?oc=5",
-   "utc": "2026-12-16T05:50:35Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Oil Prices Recover After Surprise U.S. Crude Inventory Draw",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Recover-After-Surprise-US-Crude-Inventory-Draw.html",
-   "utc": "2026-12-16T05:45:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Stock futures climb as S&P 500 teeters on brink of losing gains for 2026: Live updates",
+   "title": "S&P 500 bounces with the help of tech stocks as benchmark tries to avoid going negative for 2026: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/15/stock-market-today-live-updates.html",
-   "utc": "2026-12-16T05:42:35Z",
+   "utc": "2026-12-16T18:00:16Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Morning Bid: Santa rally? Don't think he got the memo",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBwRTE3bU1HeEFjTThHLXdCZVR1SzgxUC1HUEJLallLTWVpTllyd1R6Q20ySjlUUU5zX19wUDZFZVFJUkM1cWFsQzR1eGRUc1BRTjhnT1VlQVZSNms5OUJYQll0cXhBckJvN2hYbEFQbXhRdV9qSUgwWGRvRm1nTU0?oc=5",
-   "utc": "2026-12-16T05:36:24Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump Warns Against Pushing Nvidia’s Huang to China",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/the-asia-trade-12-16-2026-video",
-   "utc": "2026-12-16T05:35:09Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Taiwan Stocks Bounce Back on Suspected Buying by Government Fund",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/taiwan-stocks-bounce-back-on-suspected-buying-by-government-fund",
-   "utc": "2026-12-16T05:34:55Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Driverless taxi begins service in Seoul as South Korea chases US, China",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOYlFlRjlBeUZSMktxWXFzMlFwSG56b0hXYlVCY0JEQjk5M1g1bTFXSGVfTTBQOWg4Vk9xdjJ1NGkyQjJQUTNNektXMXRCZWZvRndZUV81Wk1zRlZQRHNnWHFyQ2l4a0tQSDcyRjlBNThGSXNBby1TU1E0MU5LNlNUQjQ2N2hXWWpKRmt5MjYzNmpaaDItWU5Kd0VkUEpYUVlsaVMyRmtIMzlfOHZodW93Rk9iSzRwcmNlUnA0?oc=5",
-   "utc": "2026-12-16T05:33:13Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Poland’s Stock Boom Set to Cool as Election Risk Clouds Outlook",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/poland-s-stock-boom-set-to-cool-as-election-risk-clouds-outlook",
-   "utc": "2026-12-16T05:30:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Trump and Xi pledge chip cooperation at final summit of year, China says",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQWGkyRXoxRlRGQk9mbUFMclI4MDBHX2tsamkwMVVIejVRb3lEVWtxTGhyLWpNaXdJRkhfTUJROTFpdE5DMlNyRGNUTXNqa3R3SG1KSkNRTTkxMG11am1vTW9CT3FLQkJLZUN1LWtpS2NyNVVVa3doa00xWHk5enFrT0lQOXhGbGUyQktwRGFfSEFRMFV2RERYSlFZQXNIVzBDZ2xsOHg3UHg5cjY5UmdfcGpXQzJMOUs3N25tU2Vn?oc=5",
-   "utc": "2026-12-16T05:29:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Saudi Bank Dynasty Expands London Family Office in Global Revamp",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/saudi-bank-dynasty-expands-london-family-office-in-global-revamp",
-   "utc": "2026-12-16T05:15:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Takaichi Gets 90-Second Chat With Xi",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/takaichi-gets-90-second-chat-with-xi-video",
-   "utc": "2026-12-16T05:13:49Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US-style activism bears fruit at UK companies as investors push for change",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOWmFlTFEtYmZ6bkhZVjYtazBxd0FUeDIzWXFUc2hacEliRTVNQzlvVTlVOGItU01rOGo5a21aOUFfcUEtWGdiWVRPT1JQOHkzck9rNVJUbzBnQzIxLU5hTGRmOWNpR0phVEV4X08xdkR1OWpoNFpBdmE4T0kyMF8wQnhVNGZSQ3V6czEzS1lfc3QzSnFsY01IbXI3c2I4YTQ3MlFiYWJ2SzNYaHVBd3dpZGVRMWJLS09NV3luZw?oc=5",
-   "utc": "2026-12-16T05:08:40Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "India’s Private Sector Activity Hits Seven-Month High, HSBC Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/india-s-private-sector-accelerates-in-december-on-strong-demand",
-   "utc": "2026-12-16T05:06:04Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump says 'Putin wants to make a deal,' but Zelenskyy likely does not, as EU urges Moscow to end war",
+   "title": "Stocks making the biggest moves midday: Fervo Energy, Rocket Lab, Jabil, Ciena & more",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/trump-zelenskyy-putin-russia-war.html",
-   "utc": "2026-12-16T05:00:22Z",
-   "tag": "WAR",
-   "breaking": false
+   "link": "https://www.cnbc.com/2026/12/16/stocks-moving-the-most-today-live-updates.html",
+   "utc": "2026-12-16T17:59:10Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "We're buying more of this high-quality stock as its sell-off continues",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/16/were-buying-more-of-this-high-quality-stock-as-its-sell-off-continues.html",
+   "utc": "2026-12-16T17:58:53Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Suzuki nears Ford in global sales, straining India supply chain",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOc1JBWDNIei1RT0Y0ODR0dVV6WTA0TUZueV8ydmtjRnBtSHBiREdXbkRWTlZhUVpDcW9VSkx3ZmpNbXFKek5aTkxNUmNDVnhWWFBUZTBab2FyeXltQ25HTnp4RVh4eWx3SGN5SDZCY0psbXIxb2QxeFpDRG9kUjRJNDROY3k1dHYxRlZZWlJ4YWZ2dmJVcHlWTXBBdG5UZ05Wd2xqQXdBRDF2Uzg?oc=5",
+   "utc": "2026-12-16T17:58:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "United Airlines taps former American exec Raja to run lucrative loyalty program",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/united-airlines-vasu-raja-mileageplus.html",
+   "utc": "2026-12-16T17:57:28Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
+   "utc": "2026-12-16T17:52:01Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Oro argentino enviado a Londres se vuelve un lastre para Milei",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/oro-argentino-enviado-a-londres-se-vuelve-un-lastre-para-milei-mxqf94ua",
+   "utc": "2026-12-16T17:46:07Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Amex’s Exclusive $5,000 Black Card to Get Enhanced Perks in 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-16/amex-s-exclusive-5-000-black-card-to-get-enhanced-perks-video",
+   "utc": "2026-12-16T17:43:39Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "The AI honeymoon is over. How to invest in tech for 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/ai-investing-2027-stocks-chips-software-power.html",
+   "utc": "2026-12-16T17:38:07Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Soldier’s $400,000 Maduro Bet Profit Dwarfed Others’, US Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/soldier-s-400-000-maduro-bet-profit-dwarfed-others-us-says",
+   "utc": "2026-12-16T17:36:37Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Gold Bars Sent to London From Argentina Stir Trouble for Milei",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-bars-sent-to-london-from-argentina-stir-trouble-for-milei",
+   "utc": "2026-12-16T17:36:35Z",
+   "tag": "GOLD",
+   "breaking": true
+  },
+  {
+   "title": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+   "utc": "2026-12-16T17:35:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Dallas Fed: America's Oil Patch Is No Longer Chasing Higher Prices",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Americas-Oil-Patch-Is-No-Longer-Chasing-Higher-Prices.html",
+   "utc": "2026-12-16T17:35:00Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Jeffries releases AI 'bill of rights,' laying out Democrats' plan to regulate the technology",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/ai-bill-of-rights-hakeem-jeffries.html",
+   "utc": "2026-12-16T17:30:02Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Iron Ore Hits a Four-Year Low With a Bigger Surplus Coming in 2027",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Metals/Commodities/Iron-Ore-Hits-a-Four-Year-Low-With-a-Bigger-Surplus-Coming-in-2027.html",
+   "utc": "2026-12-16T17:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Argentina's Shale Boom Leaves Its Refineries Short of Heavy Crude",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Argentinas-Shale-Boom-Leaves-Its-Refineries-Short-of-Heavy-Crude.html",
+   "utc": "2026-12-16T17:30:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Iran Broadens Tanker Attacks But Oil Flows Are Holding Strong",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/iran-broadens-tanker-attacks-but-oil-flows-are-holding-strong",
+   "utc": "2026-12-16T17:26:50Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "FTSE 100 falls 1% ahead of BoE rate decision",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNVFFRMmJrLU9zVHNvUHZaaG5yZndBR1hvaXBEYk1KODRDc3pKQWpRX2taU0s5TERKc0ZqTGlTd01Ea1BUU3pKRENBN2pabGF6OUhkWVMxNl9vT2VzWWItTmZTMHNhQXN3Z1VhU1hHejJtekFGTHNvSjg1SDhjSXNRMlZFQVk0TFc1Z0k4U1k5T25uWXhUYmM4elpRWVlRaFoxWXZCeHNkWmtLUDJBaVE?oc=5",
+   "utc": "2026-12-16T17:26:09Z",
+   "tag": "MARKETS",
+   "breaking": true
   }
  ]
 }

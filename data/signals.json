@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-16T07:00:21Z",
- "level": 78,
- "band": "Critical",
+ "updated": "2026-12-16T18:03:42Z",
+ "level": 68,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   28,
+   27,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   10,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -83,6 +83,50 @@
  ],
  "headlines": [
   {
+   "title": "WWPC members overcome Strait of Hormuz disruption to deliver heavy cargo for Qatar power project",
+   "source": "American Journal of Transportation",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVVlNUkVFUURNQ1VhZE1hWi1aa3puZVpRd1dOS1A4eXExV1VQY0ZDMVFKdXVvcWRnY29LTHVhZEV0R2trVWhQQkhod0ZDTFJGR0pVa3NieG9zXzRJMERxdFFCcEFTT3RQb0UzcGdMVG5mSlFFZDJHWnZPU29FVlFaNTAzZlI2TGtyWEd1bExDVE5Sc2pKa2JQenhfdUgwZEhaeFVzVktocHNIWnBqOHFFMWdBaUx1UWxJR25OU1I4MA?oc=5",
+   "utc": "2026-12-16T16:00:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Goldman Sachs expects pipelines bypassing the Strait of Hormuz to cover 80% of pre-war Gulf oil export volumes by the end of 2028",
+   "source": "Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnRfbGFyQnpxTnpIM1NNdE1oRXZvMmh2alpRMTYxR3ppXy1TZXd1RnU5TlNzeGlhWC0yYXJZM3BnRnY2Q0Jjd2JhcTl6bjluT0lKTGM3Z3A4cXpmeVNwNkpzNGlKUUllYXZhZU8wZTVLenFaY3ZxczdXdE84N0VZMnVjZ0U3VGtHVVRWb1EwV0lGYjhPSDltSUlYbi1XZXItR0dCbkZGT1Z2eFM1cnR5aVRCY2pjN2FiUW0tSnRkanJwbVdlamN4MmdpOEtoYnVPZE5XQUt4UzBfMmZ5ZnJlSVY5SXVzLUg0LWQ5OWJyU3kwMmdZaEZB?oc=5",
+   "utc": "2026-12-16T12:53:51Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTRXc1ZuRmFMQTZ5TE1vMWlaOGlVdmtNVUJYZkhSczdndXpBYy1SOW5NazNpWG54Q1pLa1otTmIzRmNMR2R2ck5FQnJvM29QaTM4MTNkTng4NTdPU3FqMmNmYUgxU3o1OTZlOVg0Z1BNdUlncWl3YnQyVmxJOENLUXJ5NE9mSHNZXzhET2N0djYxT0otQ1hBYTFYQ3hTanYwdC0yOGphay0zeDRwTWVLdjhsWktaTklYaGtNa1BodmROYnJLb2s1Q2930gHPAUFVX3lxTE5TWkxVSnF2UGlPZ3N6Y1hRUGktOE9sVDFzX0JndHpueXJMNlJ0cmkxTm5KRndhWS1tTkdNQkVIcWgyQkt3eG5MMFNMNEZEVk04VW05LVRlSi1NZnZHN19GVjhfc1kzTWxZU081YTJuNy05dnpvSVFFenU4Wm5Ob1NQeGhtV2QzX24yT3UwZGFBUXBBazNFcFY3VllMdW9aTHV3UjRreHFBOUZGcVVqbXptTHN6cHFnOWVRb2N5UkkxTXRDRXZUdTdLbmxQTWZ6cw?oc=5",
+   "utc": "2026-12-16T10:20:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Conjoined Twins Die in Gaza Due to a Lack of Medical Resources and Difficulties Evacuating Them for Treatment Abroad",
+   "source": "شبكة يافا الإخبارية",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40QzdkZ3JNTUoyajVhTk8zN3ZyWVY3OHQ2bWVfV1VwTnBYcUNsMTlsbjJ1MEpUYzZHTGljNU9LTldsM2RDQVpTd19odWpvVF9F?oc=5",
+   "utc": "2026-12-16T09:32:44Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
    "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera",
    "source": "navy.mil",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
@@ -90,7 +134,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.8,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -101,7 +145,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 8.8,
+   "score": 8.3,
    "airspace": false
   },
   {
@@ -112,62 +156,29 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.2,
    "airspace": false
   },
   {
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-15T23:11:33Z",
+   "title": "Drone hits tanker near Iraq’s Basra oil port, officials say",
+   "source": "Internazionale",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOcEJDUUFjQ0Z4RFpUNzcwaGVFUWkyWF9FTnlzNG11Y0Y1WW9xYlYyOHRhN2MwMnZwU0hrNHNvNzdRZHM0MHNMODJlU19pUXFyVTd2d3pKVVlwSVVxdTFVT3p2Ul9MOWwzZHJ4SlNUN2Jjamwyazk2UVNsdllWVU53cldWS0hTallUcGVxTU8tSGZyN3JPQ2d0ai01b0hnT1Q3MGJ4MjU0RF9iT05SZ1BGQm5WeGo1NEZ6b3BKZ1VxbGNqM2g4XzUwb1Nn?oc=5",
+   "utc": "2026-12-15T16:24:26Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 5.9,
    "airspace": false
   },
   {
-   "title": "Hormuz Mega-Shock Generates New Mideast Opportunity Landscape",
-   "source": "Energy Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE91RnJEYm1JMG5kbFhURUlLRUxxMHNoQmlZYmlNU2I4djNHbzRGaTZLd1RYQzZNU2VtTWYwLVMzeFlrMlpKVF9MOFk3azNkcEpEY3h4SzR3dkl0U09OSm1vMHlXWVB0b2ZVbkZIY1hsNFJtdw?oc=5",
-   "utc": "2026-12-15T22:27:10Z",
+   "title": "Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg (CL1:COM:Commodity)",
+   "source": "Seeking Alpha",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcGhnekhBQk9PblFFWERrSW04SlBfVVg3YWU1a3FyVDZuWWRIV0laZHFNV1Nhd0k0XzFoQ1hONGtibDRyallOMWFoLWNZbVVOaTVrMnZ5cG12YUFyeldzdVE0MVBkZXhuQUhuaVY5TlhLS3VWSjZYaUpxYktadkRZVmtTTVFaUEZQLXNZR2ZYVlpWUTJFc25tSFFnNEJmd1Y3d3RqSjk1Tl9YVXpxMlJ1X0prWGJrZGM?oc=5",
+   "utc": "2026-12-15T15:40:40Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-   "utc": "2026-12-15T18:49:27Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.5,
-   "airspace": true
-  },
-  {
-   "title": "Iran says it turns back US warship from Strait of Hormuz, US official denies missile strike",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNZ092N1lQbEJ2SEw1UkNDYmVSVm9vM3FpS3Fxd3I0R3loeUdlTnBYM21OTXpCbzRiNkhFaTZGNVc4ckN1dHNiajRzT1BKOHpNd1dfTTlfU0l6Z0lHVWdfX1BoNU12QjNnbEktNVFLWjE0MjFlbkhnWDQ4UlFrWU04a3pIWTRQVHZjelNoMVFmQ3laVW1WNEgwTWpDa0x1RGhNaG1EdFlPaEJCVEZ4NTFsMV84cHdIQjg?oc=5",
-   "utc": "2026-12-15T18:40:12Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-15T09:38:50Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.1,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -178,31 +189,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Three oil tankers hit naval mines in Hormuz, says Iran",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOMmF5UFVZVWxTajh1SVUyUzVCcmNGS0R0VjBudVNXeXBJcE1BcENGR1FKSGNZUmZHNWU5MkRHcm5VLUVaTUFNdElMQ2tlZmJXWFFrYWh3eWVqVTZiZFpJYW4xRFlkSFpqdnU2OWg3cVVVTmpScmpLc3JOVUdxVUdVLUJWNW1EaFB0SUxxekZlRmM?oc=5",
-   "utc": "2026-12-14T21:53:54Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
+   "score": 4.2,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 114,
-  "baseline": 1.0,
+  "count": 1,
+  "global": 390,
+  "baseline": 1.1,
   "samples": 17,
   "hist": [
-   [
-    "2026-11-01T10:36:14Z",
-    2
-   ],
    [
     "2026-11-01T17:10:05Z",
     0
@@ -870,6 +866,10 @@
    [
     "2026-12-16T07:00:21Z",
     2
+   ],
+   [
+    "2026-12-16T18:03:42Z",
+    1
    ]
   ],
   "box": [

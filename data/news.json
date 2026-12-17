@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:49:26Z",
+ "updated": "2026-12-17T00:16:08Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,14 +9,62 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (37)"
+  "Nikkei Asia": "ok (38)"
  },
  "items": [
+  {
+   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "utc": "2026-12-17T00:15:21Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Six Weeks That Will Decide Namibia's Oil Future",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
+   "utc": "2026-12-17T00:00:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
+   "utc": "2026-12-17T00:00:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
+   "utc": "2026-12-16T23:54:50Z",
+   "tag": "GOLD",
+   "breaking": true
+  },
   {
    "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
    "utc": "2026-12-16T23:48:39Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "utc": "2026-12-16T23:45:38Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Pipeline Firms Push Congress to Overhaul US Transport Rules",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
+   "utc": "2026-12-16T23:36:41Z",
    "tag": "MARKETS",
    "breaking": true
   },
@@ -50,7 +98,7 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVZNZHBfNURJRG1QUUthU1JfQVlZU0ZjSWdkY3pVbWlQY3pOOXM5a2drUFRQU2NkVEtqV2JBVVIxbUVnMzNyaWVRWTNZeXoxTVQzQTFyWUliS2dFbGtwQUx6Tjd0SFdCNnpGMUQ4Um5oVFMxdmNsb2pMb2dZeW5DbUtlY21jX0loYTdPRDZFQUpOaHAxRnM2S2lZRDRidnR4SUJSbE02QU1yVEpyV0hXMFgxRUFuczRU?oc=5",
    "utc": "2026-12-16T23:15:45Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Italy's Comau selects Thailand as key hub",
@@ -58,7 +106,7 @@
    "link": "https://www.bangkokpost.com/business/motoring/3373866/italys-comau-selects-thailand-as-key-hub",
    "utc": "2026-12-16T23:15:00Z",
    "tag": "THAI",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
@@ -66,7 +114,7 @@
    "link": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
    "utc": "2026-12-16T23:14:02Z",
    "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
@@ -74,7 +122,7 @@
    "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
    "utc": "2026-12-16T23:11:24Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
@@ -82,7 +130,7 @@
    "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
    "utc": "2026-12-16T23:10:02Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Latest Oil Market News and Analysis for Dec. 17",
@@ -90,7 +138,7 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
    "utc": "2026-12-16T23:01:30Z",
    "tag": "OIL",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%",
@@ -98,7 +146,7 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
    "utc": "2026-12-16T23:00:00Z",
    "tag": "FED",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
@@ -106,7 +154,7 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
    "utc": "2026-12-16T23:00:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
@@ -114,7 +162,7 @@
    "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
    "utc": "2026-12-16T23:00:00Z",
    "tag": "OIL",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
@@ -122,54 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
    "utc": "2026-12-16T22:58:44Z",
    "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "NBTC wavers over fate of key broadcasting spectrum",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3373956/nbtc-wavers-over-fate-of-key-broadcasting-spectrum",
-   "utc": "2026-12-16T22:56:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Salesforce’s stock could trail its rivals as AI worries turn into financial reality, analyst warns",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
-   "utc": "2026-12-16T22:48:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Texas Pipeline Raises $300 Million in Private Debt for Expansion",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/texas-pipeline-raises-300-million-in-private-debt-for-expansion",
-   "utc": "2026-12-16T22:46:09Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Marriott Vacations Worldwide CEO on 2027 Outlook",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-16/marriott-vacations-worldwide-ceo-on-2027-outlook-video",
-   "utc": "2026-12-16T22:46:09Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Nvidia’s stock edges higher, but the company’s challenges are mounting",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
-   "utc": "2026-12-16T22:46:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Uber snaps record losing streak as robotaxi pressure drags on the stock",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/uber-stock-robotaxi-pressures.html",
-   "utc": "2026-12-16T22:45:46Z",
-   "tag": "STOCKS",
    "breaking": false
   }
  ]

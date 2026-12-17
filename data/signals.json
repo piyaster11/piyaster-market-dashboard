@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T23:49:50Z",
+ "updated": "2026-12-17T00:16:30Z",
  "level": 65,
  "band": "Alert",
  "components": [
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -90,7 +90,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.0,
+   "score": 5.9,
    "airspace": false
   },
   {
@@ -120,6 +120,17 @@
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5",
    "utc": "2026-12-16T14:07:37Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
+   "airspace": false
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-16T13:53:49Z",
    "tags": [
     "HORMUZ"
    ],
@@ -160,17 +171,6 @@
    "airspace": false
   },
   {
-   "title": "George Washington Carrier Strike Group Returns to Yokosuka After U.S. 7th, 5th Fleet Opera",
-   "source": "navy.mil",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQZnFhVDVibmFuNHpTbDRFZjVPZ2YtUDhiRTlXNlJNbG9aMW5Hck96NFF2MEtRam5oaE8zR3RGeU1FUmVNWDVUTjYyTDJxVnJBeGl5ZXViTjZUMXdTWUJSOHdYUjRpaGN2d2c0ZkhPWEc3bms0T3ZWTklnbGxSSzllTkdhMFR0ZndwLVYxWFhKX3prRmdqVXVic0M2aTFEVWZYdEhLOEhMM3JVcWp4Z2FPNnhiNmVRQW9JZTluLTZKMHllVDMwSXFzNHJxa1BPNFo1eHNEY1hjdXFrajJjSmZ5dUNuLWQ1V2RXZHZuUA?oc=5",
-   "utc": "2026-12-16T02:13:53Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.1,
-   "airspace": false
-  },
-  {
    "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
    "source": "DVIDS",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWV5U0hOVFBTbkEtMUdnbk5tU2EyODUweUl5YnVwV0drMmRFX3J1QVh2NUlmNC1sQ3BSVGRZZkR0S3kzeF9xYTE2NkRFb2ltLU9ZQnhPVHVJLVVJQ0ZzdkhLLXlvQlAtbkVZUC1aQ1lkcEZQazlJVGYwUHBXU1RFaFpkem1vcnllUHRobU5sMDNSc1BmajJzX1REQ3ZCbzhudkFYc2xuT2R4dXFYdWYtbm5INXl3QU5reGJCU3Q3Q3VPTTBIR1laR0JFdzVRQzg?oc=5",
@@ -189,20 +189,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 287,
+  "count": 0,
+  "global": 257,
   "baseline": 1.1,
-  "samples": 17,
+  "samples": 18,
   "hist": [
-   [
-    "2026-11-01T21:14:07Z",
-    1
-   ],
    [
     "2026-11-02T00:00:14Z",
     1
@@ -870,6 +866,10 @@
    [
     "2026-12-16T23:49:50Z",
     1
+   ],
+   [
+    "2026-12-17T00:16:30Z",
+    0
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T22:51:47Z",
+ "updated": "2026-12-17T23:52:51Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -13,164 +13,164 @@
  },
  "items": [
   {
-   "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "title": "Prime Tokyo Condo Prices Fall as BOJ Rate Hike Outlook Weighs",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/prime-tokyo-condo-prices-fall-as-boj-rate-hike-outlook-weighs",
+   "utc": "2026-12-17T23:47:15Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Japan core inflation surges to highest in a year as markets brace for BOJ decision",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
-   "utc": "2026-12-17T22:36:17Z",
+   "link": "https://www.cnbc.com/2026/12/18/japan-november-inflation-boj-rates.html",
+   "utc": "2026-12-17T23:38:20Z",
    "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "For the first time since the 1930s, more people left the U.S. than moved here. Here’s what it means for Social Security.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/census-data-flashes-a-warning-for-social-security-and-healthcare-ac8d193e?mod=mw_rss_topstories",
-   "utc": "2026-12-17T22:31:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nike’s earnings test Wall Street’s patience with a turnaround that’s taking years to manifest",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nikes-earnings-test-wall-streets-patience-with-a-turnaround-thats-taking-years-to-manifest-3f13347a?mod=mw_rss_topstories",
-   "utc": "2026-12-17T22:27:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Asian Stocks Set to Rise on AI Revival, Bonds Drop: Markets Wrap",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/stock-market-today-dow-s-p-live-updates",
-   "utc": "2026-12-17T22:19:55Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Japan civilian control faces scrutiny after SDF officer's death",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOWmRfUExQOTlSTF8wNjFTLTliZTc0YjVRUVYzQ0h6YkpDbFZfZkk0VzZySmpPeVdXUTd0RUFVQVVlaVNscFYzbTlnSjg4TjlLN1R0QWlKYkI1ekQyT3JSRGdTeUFwam9NV0NibkxvVnBRQ1VDb0VsMFFqNzVPU3JQWFZJM0pjZnpQbVdUMU9YTHRpR1czUWdYS2RYb2s5bjNjVDBnUUwwWQ?oc=5",
-   "utc": "2026-12-17T22:17:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nike misses earnings and revenue estimates as sales drop in all key markets",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/nike-nke-q2-2027-earnings.html",
-   "utc": "2026-12-17T22:15:31Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "New York or Nowhere Co-Founder on Growth Strategy",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/new-york-or-nowhere-co-founder-on-growth-strategy-video",
-   "utc": "2026-12-17T22:11:03Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Aussie Gains on Jobs Surprise, Risk-On Tone as Stocks Advance",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/aussie-gains-on-jobs-surprise-risk-on-tone-as-stocks-advance",
-   "utc": "2026-12-17T22:10:54Z",
-   "tag": "STOCKS",
    "breaking": true
   },
   {
    "title": "Elon Musk, SpaceXSI sued over Maryland man’s gambling addiction, suicide",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/17/musk-spacexsi-gambling-suicide-lawsuit.html",
-   "utc": "2026-12-17T22:08:18Z",
+   "utc": "2026-12-17T23:33:36Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Moody’s Cuts Colombia Outlook to Negative as Fiscal Woes Mount",
+   "title": "Japan’s Inflation Picks Up on Electricity Costs Ahead of BOJ",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/moody-s-cuts-colombia-outlook-to-negative-as-fiscal-woes-mount",
-   "utc": "2026-12-17T22:01:56Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-inflation-picks-up-on-electricity-costs-ahead-of-boj",
+   "utc": "2026-12-17T23:33:05Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
-   "utc": "2026-12-17T22:01:34Z",
-   "tag": "STOCKS",
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "utc": "2026-12-17T23:30:00Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "AI Cuts Fusion Plasma Analysis From Hours to Seconds",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/AI-Cuts-Fusion-Plasma-Analysis-From-Hours-to-Seconds.html",
-   "utc": "2026-12-17T22:00:00Z",
-   "tag": "AI",
+   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
+   "utc": "2026-12-17T23:28:55Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
    "title": "US House votes to approve Chinese car ban, sends to Trump",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFQ1X0lVM0hhQ196Y2xWVHlVbHNOdFByTTJ1YzY3Z0dUYUluaDlnLUxRcnZ1MmpYQmkxOWR5bVoxbmxsRHo5UEJibDJIS1ZGd2lxMkprVnNBek1SOTNPWEZQY1JKUU9TNjNQcGVtd09HZzcySEdrUlM4VFUtRnVnSWNoUGFSVkpKQW1zZUhCMzZQVVRNZGJGZ2NpTQ?oc=5",
-   "utc": "2026-12-17T21:45:31Z",
+   "utc": "2026-12-17T23:23:27Z",
    "tag": "CHINA",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Stocks surge, Nasdaq leaps more than 4% as tech powers rally",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTg2ZmNGOVJIOHk1N1VlZ19kc0FnX2N4d0ozU0JQMUY1eHA3TDgwa2hTRjhLeDA1NE1lcXVaZmp4MGV5Tm5Ya0NoU0dsd3ZOSHZxNFZ6S1Vpc25oeEx3Qm05Z3FWWi0xYUR3Q0F3UU56OFY2azY0WFg1dlBaMHhnZExFSHZYVENMc204YnNLYnBaVHJUdTNSUWdBaW1hd3pibHFwTVYyWVNyTWs?oc=5",
-   "utc": "2026-12-17T21:44:20Z",
+   "title": "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/micron-mu-q1-earnings-report-2027.html",
+   "utc": "2026-12-17T23:21:06Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Nvidia’s stock books its biggest gain since the day of Jensen Huang’s return as CEO",
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-on-track-for-its-biggest-gain-since-the-day-of-jensen-huangs-return-759828c6?mod=mw_rss_topstories",
-   "utc": "2026-12-17T21:44:00Z",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "utc": "2026-12-17T23:18:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Jim Cramer says Wall Street’s worst fears didn’t materialize — and stocks soared",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/cramer-wall-streets-worst-fears-didnt-appear-and-stocks-soared.html",
+   "utc": "2026-12-17T23:15:50Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "FDA approves Novo's next-generation obesity injection, Glemway",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/fda-approves-novos-next-generation-obesity-injection-glemway.html",
+   "utc": "2026-12-17T23:15:12Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Chip stocks just entered a new bull market. Here’s what history says could happen next.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/chip-stocks-just-entered-a-new-bull-market-heres-what-history-says-could-happen-next-b4544248?mod=mw_rss_topstories",
+   "utc": "2026-12-17T23:11:00Z",
    "tag": "AI",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "US FCC votes to ease ownership limits on local TV, radio stations",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONHZQbW8yMGJYU004RnFpTU5MY2RpSUgyLVVlNXhQV1pUc1dYLWlwRXBzNlBqdTdnczlnRVZKOUs5Nldjck9nMkpuVWJYMkg0alNrM0tLbm1ia3R5ZnVtZnJOR3JxN2k1ZEJQZXJhcm1XUGtZT2dsQXdVRmFuYW04c0w4Y2I0ZVYxaENobGtvbDVZZS0ydnZfYjBqMllrLUZIMXoxT2VMN3Z1MGQ3Z015amdNLVB2WHdY?oc=5",
-   "utc": "2026-12-17T21:42:27Z",
+   "title": "Move over, Wegovy. Americans will have a new weight-loss shot to choose from.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/move-over-wegovy-americans-will-have-a-new-weight-loss-shot-to-choose-from-c2146931?mod=mw_rss_topstories",
+   "utc": "2026-12-17T23:07:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "GOP military oversight chairman sold entire SpaceX stake as scrutiny of Musk mounts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/william-timmons-spacex-stock-sale-military-contracts.html",
-   "utc": "2026-12-17T21:40:31Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "NYC Council passes delivery bill that targets Amazon’s package network",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
-   "utc": "2026-12-17T21:33:21Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Micron Slides Despite Record Earnings as Chip Stocks Stage Historic Rally | Closing Bell",
+   "title": "Investors Look Beyond BOJ Hike for Ueda’s Signals on Next Moves",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/micron-slides-despite-record-earnings-closing-bell-video",
-   "utc": "2026-12-17T21:29:10Z",
-   "tag": "AI",
-   "breaking": false
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/investors-look-beyond-boj-hike-for-ueda-s-signals-on-next-moves",
+   "utc": "2026-12-17T23:04:06Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Moderna’s stock rallies as vaccine developed with Merck shows ‘encouraging’ results in bladder cancer",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/modernas-stock-soars-25-as-cancer-vaccine-developde-with-merck-shows-encouraging-results-in-bladder-cancer-092db6b4?mod=mw_rss_topstories",
-   "utc": "2026-12-17T21:28:00Z",
-   "tag": "STOCKS",
-   "breaking": false
+   "title": "Latest Oil Market News and Analysis for Dec. 18",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/latest-oil-market-news-and-analysis-for-dec-18",
+   "utc": "2026-12-17T23:01:58Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Hong Kong Finance Elite Snap Up Luxury Homes After Deal Boom",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/hong-kong-finance-elite-snap-up-luxury-homes-after-deal-boom",
+   "utc": "2026-12-17T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "HKMA’s New Yuan Liquidity Facility Faces Cost, Setup Hurdles",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/hkma-s-new-yuan-liquidity-facility-faces-cost-setup-hurdles",
+   "utc": "2026-12-17T23:00:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Britain’s Five-Day Gas Buffer Leaves It Exposed to a Winter Energy Shock",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Natural-Gas/Britains-Five-Day-Gas-Buffer-Leaves-It-Exposed-to-a-Winter-Energy-Shock.html",
+   "utc": "2026-12-17T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "FIFA confirms 2030 and 2034 men's World Cups will air on Netflix in the U.S.",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/fifa-announces-2030-2034-mens-world-cups-will-air-on-netflix-in-us.html",
+   "utc": "2026-12-17T22:55:07Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "BoE rate pause, ECB hike open door to possible policy divergence from Fed",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUmZVdGhyQU9rUE94RkZRdjRaUGQ4MjRwSFlfcmVOMU82S24wVHdOTGRIbXc2YzY5T2gyRGhxd0JhejBaakJYUWE4elRaM2NoNzltUjhadXBIdnNrVDQ0NVFHenpBbkk0alZCMXRvUm9iUlpXcXlfOEtzRWIway1jLXAxbktsaUdQNlN1eF9vNW55T045X0tob1RlbTlDcXhNSGprVjUteEFpTTFCM0g4TllHM1dydw?oc=5",
+   "utc": "2026-12-17T22:54:13Z",
+   "tag": "FED",
+   "breaking": true
   }
  ]
 }

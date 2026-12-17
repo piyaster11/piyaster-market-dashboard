@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T19:05:38Z",
- "level": 56,
+ "updated": "2026-12-17T22:52:02Z",
+ "level": 59,
  "band": "Alert",
  "components": [
   [
@@ -12,15 +12,15 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   31,
+   32,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   3,
-   9,
+   4,
+   12,
    15,
    "3 pts each"
   ],
@@ -80,7 +80,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -91,7 +91,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -102,7 +102,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -113,7 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -124,7 +124,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Iran says tankers in Hormuz on fire after attempting to skirt closure",
+   "source": "The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEtjU1Y1el81QVhkdHkyRkN3YXB5NUZUVEJXS3NmakhGU0NJU0RkN1lFdlpMT2tWbW5xazYybG8zUEFrR2tEbFRUdGRBdHR2M0tzdFlITGd6LTVwQWZiSkl2bjYyWmJYcWs4Tlg0c1FkMWFDcTVURU5UTU1DQm1SQmxoMy1uX3BOdnZPcUcyamJ4SWJYRUFabE9wY2k3UkF6dWlPY2ZUX0l3VjRyazlxR3d1dmFDdw?oc=5",
+   "utc": "2026-12-17T12:10:45Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -135,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -146,18 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.5,
-   "airspace": false
-  },
-  {
-   "title": "Four Tankers burst in flames in the Strait of Hormuz",
-   "source": "Al-Bawaba",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZmQVp3WF9Wd2dIZkJuZGcwNk04TWRaazZHYkJhc2RleV9EbE02aVpLbnZtRkxUaWVYc2hoSDBDV2h3b2ZKNjIteU5WajZwNXExaTc1WkNMMTdWVjl6dm9uZklRYmlxWVV0YWsxNWF3UmpDanBjcFF6T3drcl9tLUNJaw?oc=5",
-   "utc": "2026-12-17T06:42:38Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.5,
+   "score": 6.3,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 8.1,
+   "score": 7.9,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.2,
+   "score": 7.1,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 429,
+  "global": 304,
   "baseline": 0.9,
-  "samples": 20,
+  "samples": 21,
   "hist": [
-   [
-    "2026-11-02T18:29:10Z",
-    0
-   ],
    [
     "2026-11-02T23:57:16Z",
     0
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-17T19:05:38Z",
+    0
+   ],
+   [
+    "2026-12-17T22:52:02Z",
     0
    ]
   ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:10:39Z",
+ "updated": "2026-12-17T13:20:28Z",
  "level": 65,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   27,
+   28,
    35,
    35,
    "1.5 pts per headline"
@@ -83,10 +83,54 @@
  ],
  "headlines": [
   {
-   "title": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV",
-   "source": "Newsquawk",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
-   "utc": "2026-12-16T22:50:31Z",
+   "title": "United Keeps Newark–Dubai Flights Suspended Into Late 2027",
+   "source": "https://www.thetraveler.org/",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeC1ZUTdXUkxxcE5IWVhUNDVES3lCRkw0czN0WHdaR21xQjRaVlVFSDVSaXlXRG5RU0VaajVTVUV0WmtaQ1pDbURkeG1jVy0wTHRQbEtNYWVXckd6N0k3cDVSUVd3WnFna2syREVXdTlTRWNENFFXWktPY0d4c3BpVlFxOUotZ2Y1b2dqeG1SUUM?oc=5",
+   "utc": "2026-12-17T12:45:57Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.0,
+   "airspace": true
+  },
+  {
+   "title": "FPL Gameweek 16: Players with the best chance of DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjFiQmJZenVuVkhaR3pBSnhQOGJqRGl2TlNhRXljcWtmTnBIanM0dW94bkRWWVdTbm82VXpjZmV0NlI3cVFtOXQ2VU92VzM2MExaTkVFZDZQUFpaOEZtSGZoOXRSekxIR19FU2xYMWZSamlMdU8tTzFWRUVyOXZiR0RMWjlCNGVfNk5kdU8xaTVIcFpldkN0Z1dyTHRlalVacEFBSXc4bGJ2RjJUeXV2Nm1R?oc=5",
+   "utc": "2026-12-17T11:20:06Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Shafaq News..Iran reports new tanker mine incidents near Strait of Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1BrRGduM3paOWtpeVZ1ZDhpakkxdDdLQXBLQjFhMzMtRGRXeGJVV1ItNWlBLThzYmNfLU5Zc3I3aFJjMVgxa1RzRW5yNXhvbkhDSXBMTWtIM3lCdUItZHFnbTBicC1EUE1Tek5vNHRkSU1xUmxDWEl5V0MtZU9YXy12U3NJOFlVandEY200ZTg5QWxxbThmSV9n?oc=5",
+   "utc": "2026-12-17T11:17:52Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Oil prices extend gains on closure of Strait of Hormuz",
+   "source": "Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOSXpoYXZiZVJxbld6dmJEVGg1TVViSmRJRm9wUnc2X1FkWE10dGFlQk5vbldmdEt4UllfYWNLMnFCX3ZrQUhVZWo3OEFQVVdnLXRYWGd5SjdBSWhqWjF1aDlwM3BwczVFVnFoVF9PVW5BNlJYMnRqcnUxaHRmVlNkRmJTcjhPMWprSUs5LTEyYUlvUEh1?oc=5",
+   "utc": "2026-12-17T06:48:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.7,
+   "airspace": false
+  },
+  {
+   "title": "Four Tankers burst in flames in the Strait of Hormuz",
+   "source": "Al-Bawaba",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZmQVp3WF9Wd2dIZkJuZGcwNk04TWRaazZHYkJhc2RleV9EbE02aVpLbnZtRkxUaWVYc2hoSDBDV2h3b2ZKNjIteU5WajZwNXExaTc1WkNMMTdWVjl6dm9uZklRYmlxWVV0YWsxNWF3UmpDanBjcFF6T3drcl9tLUNJaw?oc=5",
+   "utc": "2026-12-17T06:42:38Z",
    "tags": [
     "HORMUZ"
    ],
@@ -94,14 +138,25 @@
    "airspace": false
   },
   {
-   "title": "Japan to Diversify Crude Supplies, Back Pipelines That Bypass Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjUxUWlfZmR5QU8zdzRhZjZ4Y3dsdEp5SG53LVc3Q3IzZlhtNWFGOU5Nd0JXUnptUlpsRUl2S3FLbFNnV2JrMDByNmdrejlQSWp3LXkyTWRzWGJxOUpJTVotYk9jNWdFZGhlSWF1TGZWdHBoR01GaWs5SmQyaWdieUdxVTZIaWlkZW5KMXotSzhMMWRvMlJibDRXX25rNm8?oc=5",
-   "utc": "2026-12-16T22:38:05Z",
+   "title": "Russia was 'ready for nuclear alert' over Crimea - Islam web - English",
+   "source": "إسلام ويب",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9Ga0VBNUI5QURSTFZvWXNDX3VNcEt5QmZmaGlzRnpyUlJCWTBGV3p1RGpQM2p0aUxnTi11LVU4M0gzQ3gwTVE0SGZxQUNqTV9MakUyZnpJLTVHV21MVG53U2ZXdDZnSWxZeFVjdFZWNnRRTFMxd0dhMEFQRGVVMUk4MDFXY0VBVk42MXd2RGlwOGs?oc=5",
+   "utc": "2026-12-16T22:52:12Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.4,
+   "airspace": false
+  },
+  {
+   "title": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV",
+   "source": "Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
+   "utc": "2026-12-16T22:50:31Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -112,7 +167,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -123,51 +178,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 8.6,
-   "airspace": false
-  },
-  {
-   "title": "WWPC members overcome Strait of Hormuz disruption to deliver heavy cargo for Qatar power project",
-   "source": "American Journal of Transportation",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVVlNUkVFUURNQ1VhZE1hWi1aa3puZVpRd1dOS1A4eXExV1VQY0ZDMVFKdXVvcWRnY29LTHVhZEV0R2trVWhQQkhod0ZDTFJGR0pVa3NieG9zXzRJMERxdFFCcEFTT3RQb0UzcGdMVG5mSlFFZDJHWnZPU29FVlFaNTAzZlI2TGtyWEd1bExDVE5Sc2pKa2JQenhfdUgwZEhaeFVzVktocHNIWnBqOHFFMWdBaUx1UWxJR25OU1I4MA?oc=5",
-   "utc": "2026-12-16T16:00:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "Brace for a Flood of Oil as Soon as Hormuz Reopens - Energy News, Top Headlines, Commentaries, Features & Events",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5",
-   "utc": "2026-12-16T14:07:37Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-16T13:53:49Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "Conjoined Twins Die in Gaza Due to a Lack of Medical Resources and Difficulties Evacuating Them for Treatment Abroad",
-   "source": "شبكة يافا الإخبارية",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE40QzdkZ3JNTUoyajVhTk8zN3ZyWVY3OHQ2bWVfV1VwTnBYcUNsMTlsbjJ1MEpUYzZHTGljNU9LTldsM2RDQVpTd19odWpvVF9F?oc=5",
-   "utc": "2026-12-16T09:32:44Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.1,
+   "score": 8.3,
    "airspace": false
   },
   {
@@ -178,31 +189,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.8,
-   "airspace": false
-  },
-  {
-   "title": "Tankers returning to Hormuz oil transfer hubs despite attack risks - Bloomberg (CL1:COM:Commodity)",
-   "source": "Seeking Alpha",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNcGhnekhBQk9PblFFWERrSW04SlBfVVg3YWU1a3FyVDZuWWRIV0laZHFNV1Nhd0k0XzFoQ1hONGtibDRyallOMWFoLWNZbVVOaTVrMnZ5cG12YUFyeldzdVE0MVBkZXhuQUhuaVY5TlhLS3VWSjZYaUpxYktadkRZVmtTTVFaUEZQLXNZR2ZYVlpWUTJFc25tSFFnNEJmd1Y3d3RqSjk1Tl9YVXpxMlJ1X0prWGJrZGM?oc=5",
-   "utc": "2026-12-15T15:40:40Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
+   "score": 7.5,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 107,
-  "baseline": 1.0,
-  "samples": 18,
+  "global": 242,
+  "baseline": 0.9,
+  "samples": 19,
   "hist": [
-   [
-    "2026-11-02T00:52:26Z",
-    2
-   ],
    [
     "2026-11-02T07:44:31Z",
     15
@@ -869,6 +865,10 @@
    ],
    [
     "2026-12-17T06:10:39Z",
+    0
+   ],
+   [
+    "2026-12-17T13:20:28Z",
     0
    ]
   ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T06:10:13Z",
+ "updated": "2026-12-17T13:20:06Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (35)"
+  "Nikkei Asia": "ok (40)"
  },
  "items": [
   {
-   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
+   "title": "European Central Bank follows Fed with interest rate hike",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
-   "utc": "2026-12-17T06:00:01Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
-   "utc": "2026-12-17T05:48:59Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
-   "utc": "2026-12-17T05:41:55Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
-   "utc": "2026-12-17T05:41:47Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
-   "utc": "2026-12-17T05:40:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-17T05:31:11Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Huawei IP chief expects rapid growth in its AI data center patents",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUzVKSHF1RVg2eDNUcndjTFRld3RtaUtkSTVKQklpYXhVUnN2clh3OGUwVllLUkJBMzJjZWZmVVhLdw?oc=5",
-   "utc": "2026-12-17T05:22:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
-   "utc": "2026-12-17T05:16:01Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
-   "utc": "2026-12-17T05:11:12Z",
+   "link": "https://www.cnbc.com/2026/12/17/boe-ecb-fed-interest-rates.html",
+   "utc": "2026-12-17T13:18:27Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "title": "Stocks making the biggest moves premarket: Moderna, Broadcom, Lennar & more",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "utc": "2026-12-17T05:07:40Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Former NATO Chief on War, Putin and Trump",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
-   "utc": "2026-12-17T05:02:02Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit",
-   "utc": "2026-12-17T05:00:12Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Shaires CEO says AI could create a $100 trillion company within five years",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
-   "utc": "2026-12-17T05:00:01Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery",
-   "utc": "2026-12-17T05:00:00Z",
+   "link": "https://www.cnbc.com/2026/12/17/stocks-moving-the-most-today-live-updates.html",
+   "utc": "2026-12-17T13:17:34Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "China's CXMT to buy 3% stake in telecom supplier ZTE",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaUxtUy1MaldUeTJoUGZnQkdHU0E1azNmSC1TUHBRX0w2WTc0WExTSXIyQ2ZKcEdkb0phdkp0UzRfbUZmMlZ6THFaeVB4QnpGc0wybzhYQU5NYjZidjFaQW9SWlpSWkxqX09sSUpsU0EwUW8tZDJmN2RrYlhVS01Uc0NsbnVsLXFidWJnengzd2JSVjFJSGE3MmZVdw?oc=5",
-   "utc": "2026-12-17T04:39:00Z",
+   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
+   "utc": "2026-12-17T13:11:58Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Lutnick testimony live updates: Commerce secretary faces grilling on Nvidia chip sales",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/howard-lutnick-testimony-live-updates.html",
+   "utc": "2026-12-17T13:08:06Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Why the E.U. just fined TikTok $2 billion for acting like a ‘slot machine’ — and ordered it to kill infinite scroll",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/why-the-e-u-just-fined-tiktok-2-billion-for-acting-like-a-slot-machine-and-ordered-it-to-kill-infinite-scroll-a0166743?mod=mw_rss_topstories",
+   "utc": "2026-12-17T13:06:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Levered-Up Bulls Catch a Break as S&P Futures Finance Rate Drops",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/levered-up-bulls-catch-a-break-as-s-p-futures-finance-rate-drops",
+   "utc": "2026-12-17T13:05:35Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Outgoing Ukraine Central Banker Says He Was Pressured to Quit",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/outgoing-ukraine-central-banker-says-he-was-pressured-to-quit",
+   "utc": "2026-12-17T13:00:36Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Private Equity’s Slow IPO Year Leaves Hope for 2027 Revival",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/private-equity-s-slow-ipo-year-leaves-hope-for-2027-revival",
+   "utc": "2026-12-17T13:00:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "New York City Council votes on delivery bill Amazon has fought for months",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/nyc-delivery-protection-act-amazon-delivery.html",
+   "utc": "2026-12-17T12:54:45Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Moderna, Merck say individualized cancer vaccine showed promising early signs in bladder cancer trial",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/cancer-vaccine-moderna-merck-see-positive-signs-in-bladder-cancer.html",
+   "utc": "2026-12-17T12:49:14Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "SET extends Uptick Rule to June 2027 to curb short-selling pressure",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3374210/set-extends-uptick-rule-to-june-2027-to-curb-shortselling-pressure",
+   "utc": "2026-12-17T12:49:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Senate passes bill banning Chinese automakers in U.S. until at least 2042",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
+   "utc": "2026-12-17T12:48:31Z",
    "tag": "CHINA",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
-   "utc": "2026-12-17T04:25:18Z",
+   "title": "U.S. lawmakers overwhelmingly pass aviation safety bill prompted by fatal collision",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/us-lawmakers-overwhelmingly-pass-aviation-safety-bill-prompted-by-fatal-collision.html",
+   "utc": "2026-12-17T12:48:02Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Shifting AI Tasks Could Help China Ease Power Constraints",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Shifting-AI-Tasks-Could-Help-China-Ease-Power-Constraints.html",
+   "utc": "2026-12-17T12:30:00Z",
    "tag": "AI",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
-   "utc": "2026-12-17T04:08:45Z",
-   "tag": "WAR",
-   "breaking": false
+   "title": "BOE Keeps Rates on Hold in Surprise 5-4 Decision",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/boe-keeps-rates-on-hold-in-surprise-5-4-decision-video",
+   "utc": "2026-12-17T12:29:00Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
-   "utc": "2026-12-17T03:52:12Z",
-   "tag": "OIL",
-   "breaking": false
+   "title": "What's in Andy Burnham's 10-year plan for Britain, and is it achievable?",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeHFqTlVyQVlNV2hBRi1GZWx0ckVEVUxsNlhrRDlBSXdiMDJDMm1rTzRVTDQ2bnA4RWt5MVRKM1VHcDh3a3hIZWNkWVVlT1VhdTVFaFNnY2Q2VmVKVzdNQzRrb19RMHNPVy13Mml5a1JTWS1sTXJhUnAxZDZOQlhyTjNudGx5X3J0TjNFYmxB?oc=5",
+   "utc": "2026-12-17T12:23:01Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
-   "utc": "2026-12-17T03:40:41Z",
+   "title": "Bank of England wrong-foots investors by holding rates but could move in February",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQY0wxTF9ZVnNKOXF5V3puOW9fWE13NmIxTWt3cVU4ZjhUblFEeVBfX2pORzlPbDVFR1NTRWR3QndHcl9MQnQ5VWdLVTF5UzY1RTFyby1XY0ZqYTU4dm1pTWxEQVN6RW5HbzdfTm1VYmJIRHZDdndmaG9wX0RzX2NxMzBLeFJPa0tva1BESFdIT1VwRUNKYkpZSTF1SEM5LTBnQXctX3ZLTm9nR3dCTUFMMW1aWUFCU1pMbllmME9oaFFvUQ?oc=5",
+   "utc": "2026-12-17T12:19:53Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average",
-   "utc": "2026-12-17T03:39:48Z",
-   "tag": "FED",
+   "title": "UK PM Burnham sets out plan to abolish upper chamber of parliament",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQUUM4RTY0R2dUc0xKYU9iM1N5LVVkOFNKalBPbHoyRno2bFE3RUlQb1hvX2VWanZqTUp5YnFpeWU1cTNGaGFzM1J4VkxaOXF3NHBIZm1wclY3VFVsc1hJTFVuTERueFBGQUltNU9uajBPeGRXMjBCVG1YMlpNQmdVdXJpRmJOZV90aXZNM3lJSmJqQTNYakVjS3RxSUlJelVEZnJUMS1ORGs?oc=5",
+   "utc": "2026-12-17T12:17:48Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "TikTok fined $2 billion by EU over ‘harmful’ addictive app design",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/tiktok-eu-fine-addictive-design.html",
+   "utc": "2026-12-17T12:17:23Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "PODCAST: ECB and BOE face rate decisions",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQZDA5Z3VGVGxPejhXQ1AzX1d3aW5pdDN0WFVhMUw2WEx6MGkwTXVvNzlqT0YzREdMN1FGMGRpOHU3UDlrb3VFQnN4NEE5aHZ5SEFmbTd6VU03TmJWczl2TjliTVhXa0ZkVnZ1RHlaVFd4TzZGSHRhS2lHbnlTMzdsaTJoUlE0aFZoU1FqWWVvNWFiWFlXUmY4?oc=5",
+   "utc": "2026-12-17T12:17:10Z",
+   "tag": "MARKETS",
    "breaking": false
   }
  ]

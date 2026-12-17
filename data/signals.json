@@ -1,26 +1,26 @@
 {
- "updated": "2026-12-17T13:20:28Z",
- "level": 65,
+ "updated": "2026-12-17T19:05:38Z",
+ "level": 56,
  "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   2,
-   24,
+   1,
+   12,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   28,
+   31,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   2,
-   6,
+   3,
+   9,
    15,
    "3 pts each"
   ],
@@ -53,16 +53,6 @@
    "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh,"
   },
   {
-   "src": "UK FCDO",
-   "country": "Chad",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2026-12-14T16:38:42Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/chad",
-   "note": "FCDO now advises against all travel to within 80km of Chad’s northern border with Libya. FCDO now advises against all but essential travel to Borkou, Ennedi Oue"
-  },
-  {
    "src": "US State",
    "country": "Haiti",
    "level": 4,
@@ -83,25 +73,58 @@
  ],
  "headlines": [
   {
-   "title": "United Keeps Newark–Dubai Flights Suspended Into Late 2027",
-   "source": "https://www.thetraveler.org/",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeC1ZUTdXUkxxcE5IWVhUNDVES3lCRkw0czN0WHdaR21xQjRaVlVFSDVSaXlXRG5RU0VaajVTVUV0WmtaQ1pDbURkeG1jVy0wTHRQbEtNYWVXckd6N0k3cDVSUVd3WnFna2syREVXdTlTRWNENFFXWktPY0d4c3BpVlFxOUotZ2Y1b2dqeG1SUUM?oc=5",
-   "utc": "2026-12-17T12:45:57Z",
+   "title": "Restoration, digitisation and evacuation of archives: Suspilne Ukraine explores French practices",
+   "source": "Корпоративний Сайт Суспільного",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlBDNzZ4OEt4aTIyVC1hRU9peUZQeFZyVjNNZ2U0czlGTnlVdWlud3ZjTjRTcUV1aW84cXk2RXIxOHZzWDVTMG1YbnV0N3RvLUlwVnRkWHpFRnFZbmp2Y01TVzk4TlRnMDVkWURVTE9pb3lDMWxMVjk2ajllODdBWllIeXpsdUt4bFhRLWMtS1pjbUlHcHdEdVQ3ejBfM3V4VDIwOGdQM0RBU3RQb2VnMGM5Zk9VbUdWaEdaVm5ET1BlTHNrcm03V0Nqd2VjODlHeWNj?oc=5",
+   "utc": "2026-12-17T17:02:15Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Pakistan Keeps Airspace Closed To Indian Aircraft, New Deadline Set For January 24",
+   "source": "Oneindia",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQZ1UtWUtqR2p4QkZRampkRzJ1Qmd3QWxHMUNOeU9ZZ3V4OXFULUJXdHFHWmhWSjRfc2ZqNWZTdE9uLVo3RF9hS0JZYWJJVjN1WjhQNGRoVlVWWkduUGZxWmgzak5WYkwtUmY3T1ZBdlNMQVVzVXhxVEdhbmNleUFxR3VoUVBqLTN4UmZtRlhQYnVlWnVGUjVEQ2k4b2dzbnRXV3cwWEYzb3FxeUhCMk9aTl91b3hJUzY5dV9oOGU1SkRFSTJWNjl3RkNGM3RHUQ?oc=5",
+   "utc": "2026-12-17T15:20:24Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.0,
+   "score": 5.8,
    "airspace": true
   },
   {
-   "title": "FPL Gameweek 16: Players with the best chance of DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOcjFiQmJZenVuVkhaR3pBSnhQOGJqRGl2TlNhRXljcWtmTnBIanM0dW94bkRWWVdTbm82VXpjZmV0NlI3cVFtOXQ2VU92VzM2MExaTkVFZDZQUFpaOEZtSGZoOXRSekxIR19FU2xYMWZSamlMdU8tTzFWRUVyOXZiR0RMWjlCNGVfNk5kdU8xaTVIcFpldkN0Z1dyTHRlalVacEFBSXc4bGJ2RjJUeXV2Nm1R?oc=5",
-   "utc": "2026-12-17T11:20:06Z",
+   "title": "Pakistan keeps airspace closed to Indian aircraft for another month",
+   "source": "Pakistan Connect",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMTJ1Slp6WlBwSlVBczhqZm5OclRPSXJqZmM0cUtFWFhwR1lIejN3Q2QzSllKVmVFYkFzLWg5SUtSYjZSSk1HMEdmTC1WTlNDUDFDdERhLVVZZTZIS05jQmZxX2tzTXllMnZsd0ZudXRPdm9sb29TeDBJU3Q0ZmRlTUxTOGM1VDNx?oc=5",
+   "utc": "2026-12-17T14:35:22Z",
    "tags": [
-    "NUKE"
+    "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 5.8,
+   "airspace": true
+  },
+  {
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-17T14:03:48Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "Oil Rebounds as Tanker Attacks Revive Hormuz Supply Fears; Gold Recovers From Two-Week Low",
+   "source": "Tekedia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPLW96aUhYUGh4RzFhbHdwMFROaVJtd1ZER202OWxjdFduWHZ0eE1qVlJSSzRlZ2lJTGlBTWxQY2lUWXE3dmdSWHBwRzB5UmFjeklfcE1GZW1OSXlDM2dEUHpMd2JPdnNiRkhjdXhXQ3o5bUVSSm9qdFhFR0ZuM1Y3S1RMbUdOSXNLdk1RcFJzRk5uQk80RFVRMWNuYkl5WjRaSFVCd0RXTGZ4SlBnZWplSTAwTDc?oc=5",
+   "utc": "2026-12-17T13:13:09Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -112,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -123,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.7,
+   "score": 6.5,
    "airspace": false
   },
   {
@@ -134,40 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Russia was 'ready for nuclear alert' over Crimea - Islam web - English",
-   "source": "إسلام ويب",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNek9Ga0VBNUI5QURSTFZvWXNDX3VNcEt5QmZmaGlzRnpyUlJCWTBGV3p1RGpQM2p0aUxnTi11LVU4M0gzQ3gwTVE0SGZxQUNqTV9MakUyZnpJLTVHV21MVG53U2ZXdDZnSWxZeFVjdFZWNnRRTFMxd0dhMEFQRGVVMUk4MDFXY0VBVk42MXd2RGlwOGs?oc=5",
-   "utc": "2026-12-16T22:52:12Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "IRGC reports explosions on four oil tankers in Strait of Hormuz as it begins a new phase in the management of maritime traffic in the key waterway, according to Press TV",
-   "source": "Newsquawk",
-   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxQYjVnOU1wWGprQXUtR0tXY1JleGhyOXJQb095bGxEWUVoNFhiX2YtN3MzeFpQUEQ2b2c5dmsyLTJxRzRCYTk4UE1ZUFRwemxLclY2aWZQZUFzU2E0aGh6a1ZqWTNudlRIdi1VYXpVak10SE9tdmhhUk9wYzNHbHBhS0F6R01xYjNMUnR5NkVfc3JNeWs0aU1sZ2xVMG1VWDZuZkFSTHUweldRYkpIT3g1amhEVllONzBMeXllX2RxYUt6c3hZN242Q1l4TXpScGM0aDcyQnM5Zng2R0VRdkVFNjJuZVRUYUVUWnZDV2JfbXBRVGg1TVppYTVZdWJZdlYtYS1MdXFHcGhqMDFya2lFWVBmbGxxV3pES05OZ3V6UE9lcnp2ZjZqenp1MFg?oc=5",
-   "utc": "2026-12-16T22:50:31Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Veson Nautical Releases 2026 End-of-Year Shipping Market Report as Hormuz Crisis Reshapes Tanker Sector",
-   "source": "Hellenic Shipping News",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPOGQ2SjJCYkhZTG5WWUlEWFg0Z2t0bWxMd3R3SFdSTlhkVTRTNXVSZEdiTDZQSkZzMUhqQWN4dmR1SzdYWVRBZ2l6RGpTT0dvQ1B5WEswMmUtalQzMzRjbGJkeDgxamxNZ1AzQ3ZVYW15M3JwSjJSVEVzWXJKTDFxTy1kRWkxU1o3S3NSNWU2VVJqOGIteDBJVTZkUDI4MTh0Q2lrblg1eTBvcm1uRGFvQ2dMN2xELW1XdnptSi1TVDAtd09seEZjenJPNTdzWU5zaFcxNnVrWTc?oc=5",
-   "utc": "2026-12-16T22:01:49Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -178,7 +168,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 8.3,
+   "score": 8.1,
    "airspace": false
   },
   {
@@ -189,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.5,
+   "score": 7.2,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 242,
+  "global": 429,
   "baseline": 0.9,
-  "samples": 19,
+  "samples": 20,
   "hist": [
-   [
-    "2026-11-02T07:44:31Z",
-    15
-   ],
    [
     "2026-11-02T18:29:10Z",
     0
@@ -869,6 +855,10 @@
    ],
    [
     "2026-12-17T13:20:28Z",
+    0
+   ],
+   [
+    "2026-12-17T19:05:38Z",
     0
    ]
   ],

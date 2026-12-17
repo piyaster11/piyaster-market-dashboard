@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:16:08Z",
+ "updated": "2026-12-17T06:10:13Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (38)"
+  "Nikkei Asia": "ok (35)"
  },
  "items": [
   {
-   "title": "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
+   "title": "Wall Street is growing wary of AI debt. Here’s what it will still finance",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/connected-vehicle-security-act-china-cars.html",
-   "utc": "2026-12-17T00:15:21Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Six Weeks That Will Decide Namibia's Oil Future",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Six-Weeks-That-Will-Decide-Namibias-Oil-Future.html",
-   "utc": "2026-12-17T00:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Why China’s $4bn Push Into the World’s Largest Gas Field Isn’t Paying Off",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Natural-Gas/Why-Chinas-4bn-Push-Into-the-Worlds-Largest-Gas-Field-Isnt-Paying-Off.html",
-   "utc": "2026-12-17T00:00:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Gold Edges Higher on Dip-Buying After Falling on Dollar Strength",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/gold-edges-higher-on-dip-buying-after-falling-on-dollar-strength",
-   "utc": "2026-12-16T23:54:50Z",
-   "tag": "GOLD",
-   "breaking": true
-  },
-  {
-   "title": "Pirro slams JPMorgan Chase, Capital One for debanking Trump but says no laws were broken",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/jeanine-pirro-jpmorgan-chase-capital-one-debanking-trump.html",
-   "utc": "2026-12-16T23:48:39Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Thursday's big stock stories: What’s likely to move the market in the next trading session",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/thursdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "utc": "2026-12-16T23:45:38Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Pipeline Firms Push Congress to Overhaul US Transport Rules",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/pipeline-firms-push-congress-to-overhaul-us-transport-rules",
-   "utc": "2026-12-16T23:36:41Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘We were basically flying blind’ — Schwab customers bristle as popular Thinkorswim desktop platform hit with outage",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-were-basically-flying-blind-schwab-customers-bristle-as-popular-thinkorswim-desktop-platform-hit-with-outage-ee7b726a?mod=mw_rss_topstories",
-   "utc": "2026-12-16T23:27:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Trump tells Reuters that he and Xi discussed AI guardrails",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/trump-tells-reuters-that-he-and-xi-discussed-ai-guardrails.html",
-   "utc": "2026-12-16T23:20:43Z",
+   "link": "https://www.cnbc.com/2026/12/17/ai-data-center-debt-financing-banks.html",
+   "utc": "2026-12-17T06:00:01Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Gov. Abbott looks to cement his legacy with TSMC’s $22 billion Texas buildout plan",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/abbott-cements-legacy-with-tsmcs-22-billion-texas-expansion-plan.html",
-   "utc": "2026-12-16T23:18:14Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Ex-Proskauer partner sues law firm over firing, seeks $100 million",
+   "title": "Dollar steady near 21-month peak ahead of ECB, BoE decisions",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVZNZHBfNURJRG1QUUthU1JfQVlZU0ZjSWdkY3pVbWlQY3pOOXM5a2drUFRQU2NkVEtqV2JBVVIxbUVnMzNyaWVRWTNZeXoxTVQzQTFyWUliS2dFbGtwQUx6Tjd0SFdCNnpGMUQ4Um5oVFMxdmNsb2pMb2dZeW5DbUtlY21jX0loYTdPRDZFQUpOaHAxRnM2S2lZRDRidnR4SUJSbE02QU1yVEpyV0hXMFgxRUFuczRU?oc=5",
-   "utc": "2026-12-16T23:15:45Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxON0dDYUZ2LVYtTWI5R2h3aFdKblR6a1UzMEVQakFSdkJZczJzdUM0ODlab2ptd1dKMnZjdThHV0dtYVBfTHBUTVFHZGNyQ0ZaV2dBTTVjY1ZYVVBrenNkZDJGQ0FYN3lmSU9XWnRiMDBTdkw5VF9hWXc3bjVrSUNGUkhaOVY3eHFack01UWp4OXhDYTBXVW9EWjBJbTc3N0pYOFkyQ19sV3BlTEc2cVE?oc=5",
+   "utc": "2026-12-17T05:48:59Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Italy's Comau selects Thailand as key hub",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/motoring/3373866/italys-comau-selects-thailand-as-key-hub",
-   "utc": "2026-12-16T23:15:00Z",
-   "tag": "THAI",
-   "breaking": false
-  },
-  {
-   "title": "Jim Cramer explains why Wall Street needs some bad news — but not too much of it",
+   "title": "Stock futures climb as S&P 500 fights to maintain 2026 gains: Live updates",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/cramer-why-wall-street-needs-some-bad-news-but-not-too-much-of-it.html",
-   "utc": "2026-12-16T23:14:02Z",
+   "link": "https://www.cnbc.com/2026/12/16/stock-market-today-live-updates.html",
+   "utc": "2026-12-17T05:41:55Z",
    "tag": "STOCKS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "$200 million worth of Nvidia chips found in stolen tractor-trailers in California",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/nvidia-chips-stolen-tractor-trailers.html",
-   "utc": "2026-12-16T23:11:24Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Dr. Oz missed ethics deadline, sold hospital bonds on day of federal funding announcement",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/16/dr-mehmet-oz-trump-medicare-jpmorgan-stock-ethics-disclosure.html",
-   "utc": "2026-12-16T23:10:02Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 17",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/latest-oil-market-news-and-analysis-for-dec-17",
-   "utc": "2026-12-16T23:01:30Z",
+   "title": "Oil prices extend gains as Middle East tanker attacks fan supply concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk?oc=5",
+   "utc": "2026-12-17T05:41:47Z",
    "tag": "OIL",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Chinese Bonds Set to Smash Records After Yields Dip Below 1.5%",
+   "title": "Oil Prices Rise as Tanker Attacks Overshadow Glut Fears",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Oil-Prices-Rise-as-Tanker-Attacks-Overshadow-Glut-Fears.html",
+   "utc": "2026-12-17T05:40:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
+   "utc": "2026-12-17T05:31:11Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Huawei IP chief expects rapid growth in its AI data center patents",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOY2FYUlh2STk0MUNOSVp6WUNxVC1EVlBJRG02ZU9iLTAzaHZabHU2OVctcWxpYU45SFJ4cmN2dExJbXE5cUN5d0xVZEZqS21nMmtNMGFhV2puQlRoRHZRaWdwVFphWGxEVjJaLUEzV0dwMXZNV0xBMjFkMEhiUzVKSHF1RVg2eDNUcndjTFRld3RtaUtkSTVKQklpYXhVUnN2clh3OGUwVllLUkJBMzJjZWZmVVhLdw?oc=5",
+   "utc": "2026-12-17T05:22:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Iran Broadens Tanker Attacks But Oil Flows Holding",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/chinese-bonds-set-to-smash-more-records-in-2027-with-easing-eyed",
-   "utc": "2026-12-16T23:00:00Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/iran-broadens-tanker-attacks-but-oil-flows-holding-video",
+   "utc": "2026-12-17T05:16:01Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Gold rebounds from two-week low as markets assess Fed rate outlook",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNbGVXb0VYbm9NejRFdkpmZ3BJN0pIU2JOcmtISS1xZVQtRkdMUmtBU2QzTWQtbjRHS3J3U25tNTc5Yk1yNXF4SVE3c1BzMjNVck9jTjBzTTE2LWJQYVA4RU9hbXZxMzE4YnlqYW9pS2FaUWJ5X3p6dUFQV1VFbkNEYmRMMGx3cjlUZ09xTUZzSUlfS3RKMmFNQWlvT080bmRBLWRzS1RZNVFuUQ?oc=5",
+   "utc": "2026-12-17T05:11:12Z",
    "tag": "FED",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Philippines Set to Hike Rate to Tame Inflation Despite Weak Growth, Uncertainty",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-16/philippines-set-to-hike-rate-to-tame-inflation-despite-weak-growth-uncertainty",
-   "utc": "2026-12-16T23:00:00Z",
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "utc": "2026-12-17T05:07:40Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Oil Glut Forecasts Face a Major Wild Card in 2027",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Oil-Glut-Forecasts-Face-a-Major-Wild-Card-in-2027.html",
-   "utc": "2026-12-16T23:00:00Z",
+   "title": "Former NATO Chief on War, Putin and Trump",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/former-nato-chief-on-war-putin-and-trump-video",
+   "utc": "2026-12-17T05:02:02Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Tourists Chasing Santa and Northern Lights Push One City to Its Limit",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-17/tourists-chasing-santa-and-northern-lights-push-one-city-to-its-limit",
+   "utc": "2026-12-17T05:00:12Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Shaires CEO says AI could create a $100 trillion company within five years",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/video/2026/12/17/shaires-ceo-vick-seth-ai-investing-2027-outlook.html",
+   "utc": "2026-12-17T05:00:01Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "South African Stocks Rebound Hinges on Precious-Metals Recovery",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/south-african-stocks-rebound-hinges-on-precious-metals-recovery",
+   "utc": "2026-12-17T05:00:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "China's CXMT to buy 3% stake in telecom supplier ZTE",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPaUxtUy1MaldUeTJoUGZnQkdHU0E1azNmSC1TUHBRX0w2WTc0WExTSXIyQ2ZKcEdkb0phdkp0UzRfbUZmMlZ6THFaeVB4QnpGc0wybzhYQU5NYjZidjFaQW9SWlpSWkxqX09sSUpsU0EwUW8tZDJmN2RrYlhVS01Uc0NsbnVsLXFidWJnengzd2JSVjFJSGE3MmZVdw?oc=5",
+   "utc": "2026-12-17T04:39:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "US Equity Futures Extend Gains as AI Deals Boost Sentiment",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/us-equity-futures-extend-gains-as-ai-deals-boost-sentiment",
+   "utc": "2026-12-17T04:25:18Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Israeli strike kills at least four Nepalese peacekeepers at UN facility in Syria",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/israel-strike-un-syria-nepal.html",
+   "utc": "2026-12-17T04:08:45Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Singapore non-oil exports growth plunges in November, missing expectations by a wide margin",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/singapore-nodx-exports-trade.html",
+   "utc": "2026-12-17T03:52:12Z",
    "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "Anthropic in talks for $17 billion financing to buy Nvidia chips, source says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPY1VaeFg4RjUwaDBiQ3I1TTl2VGFXNzh0enBhbk03Vm1EUEFIcXkxazE5aG5xNnN2VmkxY19mOGh6MHVJdjU1T08wckpVek1sQ3ZHb1pWUG0xdDZPYTFMMWMyNU90MldvTHZsMFJ2b2k2VTQwc3pELUh5M3VyQTh4TWE2V2FMSjQ3a2RCYjRxTVR5UzZwU1lHYkJTNnFzNGxrTUR2SDBkTXZkekJoYnJ4MjF5aDZRUmJBaklWa2FZTnRFRjJrcHg4a3NGZS1FdDJrN1E?oc=5",
-   "utc": "2026-12-16T22:58:44Z",
-   "tag": "AI",
+   "title": "Beyond the hype: The race to bring robots into everyday life in Asia",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/humanoid-robots-ai-china.html",
+   "utc": "2026-12-17T03:40:41Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Japan’s 20-Year Bond Sale Sees Weaker Demand on Lower Yields",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-17/japan-s-20-year-bond-sale-demand-weaker-than-12-month-average",
+   "utc": "2026-12-17T03:39:48Z",
+   "tag": "FED",
    "breaking": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T00:16:30Z",
+ "updated": "2026-12-17T06:10:39Z",
  "level": 65,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   26,
+   27,
    35,
    35,
    "1.5 pts per headline"
@@ -90,7 +90,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Japan to Diversify Crude Supplies, Back Pipelines That Bypass Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQRjUxUWlfZmR5QU8zdzRhZjZ4Y3dsdEp5SG53LVc3Q3IzZlhtNWFGOU5Nd0JXUnptUlpsRUl2S3FLbFNnV2JrMDByNmdrejlQSWp3LXkyTWRzWGJxOUpJTVotYk9jNWdFZGhlSWF1TGZWdHBoR01GaWs5SmQyaWdieUdxVTZIaWlkZW5KMXotSzhMMWRvMlJibDRXX25rNm8?oc=5",
+   "utc": "2026-12-16T22:38:05Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -101,7 +112,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
+   "source": "navy.mil",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNam1HalZRRnhsYnV3NVZSWG9DNDJXWUFKUDdpeEx1b1JWUmJHRDZSbGs3bV91YS15eGlOelRaSHktMEFkTkVCT2Z4VXRZdGdOU0d1M0NHbUZLWXZkS21hQ2tZU2tDc0lUTHp6a1MycW1PNHhLckZCMWVWTmFCWDA4eFZ2RTk0NGVNYlQzNU15Wlpjd0IxVGQwM0hDQTFYV2F2TjJmRElCeVhTSzRNUTZEX0lpM0hfdGNpYTA0NFloaWVLRHNsUGw4UVE2OUxSQVRtRy1lNmJWdWpFTFJEbUYtYllQNXhlNGkteks5aw?oc=5",
+   "utc": "2026-12-16T20:41:40Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 8.6,
    "airspace": false
   },
   {
@@ -112,7 +134,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -123,7 +145,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -134,29 +156,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Goldman Sachs expects pipelines bypassing the Strait of Hormuz to cover 80% of pre-war Gulf oil export volumes by the end of 2028",
-   "source": "Newsquawk",
-   "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxOMnRfbGFyQnpxTnpIM1NNdE1oRXZvMmh2alpRMTYxR3ppXy1TZXd1RnU5TlNzeGlhWC0yYXJZM3BnRnY2Q0Jjd2JhcTl6bjluT0lKTGM3Z3A4cXpmeVNwNkpzNGlKUUllYXZhZU8wZTVLenFaY3ZxczdXdE84N0VZMnVjZ0U3VGtHVVRWb1EwV0lGYjhPSDltSUlYbi1XZXItR0dCbkZGT1Z2eFM1cnR5aVRCY2pjN2FiUW0tSnRkanJwbVdlamN4MmdpOEtoYnVPZE5XQUt4UzBfMmZ5ZnJlSVY5SXVzLUg0LWQ5OWJyU3kwMmdZaEZB?oc=5",
-   "utc": "2026-12-16T12:53:51Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Goldman Sachs Predicts Global Energy Investment Boom After Hormuz Crisis",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPcTRXc1ZuRmFMQTZ5TE1vMWlaOGlVdmtNVUJYZkhSczdndXpBYy1SOW5NazNpWG54Q1pLa1otTmIzRmNMR2R2ck5FQnJvM29QaTM4MTNkTng4NTdPU3FqMmNmYUgxU3o1OTZlOVg0Z1BNdUlncWl3YnQyVmxJOENLUXJ5NE9mSHNZXzhET2N0djYxT0otQ1hBYTFYQ3hTanYwdC0yOGphay0zeDRwTWVLdjhsWktaTklYaGtNa1BodmROYnJLb2s1Q2930gHPAUFVX3lxTE5TWkxVSnF2UGlPZ3N6Y1hRUGktOE9sVDFzX0JndHpueXJMNlJ0cmkxTm5KRndhWS1tTkdNQkVIcWgyQkt3eG5MMFNMNEZEVk04VW05LVRlSi1NZnZHN19GVjhfc1kzTWxZU081YTJuNy05dnpvSVFFenU4Wm5Ob1NQeGhtV2QzX24yT3UwZGFBUXBBazNFcFY3VllMdW9aTHV3UjRreHFBOUZGcVVqbXptTHN6cHFnOWVRb2N5UkkxTXRDRXZUdTdLbmxQTWZ6cw?oc=5",
-   "utc": "2026-12-16T10:20:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -167,18 +167,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
-   "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
-   "source": "DVIDS",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQdWV5U0hOVFBTbkEtMUdnbk5tU2EyODUweUl5YnVwV0drMmRFX3J1QVh2NUlmNC1sQ3BSVGRZZkR0S3kzeF9xYTE2NkRFb2ltLU9ZQnhPVHVJLVVJQ0ZzdkhLLXlvQlAtbkVZUC1aQ1lkcEZQazlJVGYwUHBXU1RFaFpkem1vcnllUHRobU5sMDNSc1BmajJzX1REQ3ZCbzhudkFYc2xuT2R4dXFYdWYtbm5INXl3QU5reGJCU3Q3Q3VPTTBIR1laR0JFdzVRQzg?oc=5",
-   "utc": "2026-12-16T01:38:00Z",
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-16T00:26:03Z",
    "tags": [
-    "MIL"
+    "EVAC"
    ],
-   "score": 8.1,
+   "score": 7.8,
    "airspace": false
   },
   {
@@ -189,20 +189,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.4,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 257,
-  "baseline": 1.1,
+  "global": 107,
+  "baseline": 1.0,
   "samples": 18,
   "hist": [
-   [
-    "2026-11-02T00:00:14Z",
-    1
-   ],
    [
     "2026-11-02T00:52:26Z",
     2
@@ -869,6 +865,10 @@
    ],
    [
     "2026-12-17T00:16:30Z",
+    0
+   ],
+   [
+    "2026-12-17T06:10:39Z",
     0
    ]
   ],

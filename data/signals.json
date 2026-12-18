@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T02:27:29Z",
+ "updated": "2026-12-18T09:47:10Z",
  "level": 59,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   33,
+   39,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,28 @@
  ],
  "headlines": [
   {
+   "title": "Four Iranian-Linked Tanker Explosions Rock Strait of Hormuz as Blockade Tightens",
+   "source": "Head Topics",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEVoV0lVV1FLRERBanczSjd2Zy1ndWdQaEJPVlN0aGNieVYyeGJDQ194U08zTmVsaTl1QlRxQlk5RE15SVFLQTRNalFtMkVRRFJwZnYyWWNON0lQbXVQME92Nk9rZFBPTlBnUmgxV0JPOTk0ZElIYlVfNFBBbllLNnIwM0NfdEh4ZHBQSlZSbFJXdFZxclpLN3lOVDlwRkN1?oc=5",
+   "utc": "2026-12-18T09:08:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Four Oil Tankers Explode After Hitting Mines In Strait Of Hormuz",
+   "source": "Channels Television",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDRMdWNndUVQdWRqQm1ENTZEbjhMSlNTMHJYc1ZmTE5XMzlsOTFjWVdxS2YyYnR4NG1DM0JwSXBCYUliQ0NmYzlzMlpRUXdMc2V0MFRIN1pOTWZmSEhCSTVDNm9haUhGNEtQczJrM1ZMMVhlaTUtZFg0dXE0Nk9pOFRWRF9rZ25IVDVyU3dUYmpkN3A4cUJKbkhkVE1KNWJVLTVDT0lR?oc=5",
+   "utc": "2026-12-18T08:50:13Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
    "title": "[MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz",
    "source": "Newsquawk",
    "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaHp6MHlIekxoWU9CcHg5UkUtX19LRTNjQ3lCclVHMnNvdnYyMkdreExsbVRrYnlmWWtIVExRUy1OSjU0OTdoWXJWS0lvMjBTZXhVWU5PdFd0LUFSMTd6NF92MHlEakVGb19MWDB4TnpOZXZFZnN1eHQzQ1BlQ0xRWTdjZDdSRWJRd3hmN1Ixemk2OHVlQmlEV2RZZ1RvcE5uY04xRGZWeWVYWWpNQ0ZsU1RlX0NKdUpvZGcwcXM2Y3dDMElxMlNOYTY2SWZQamkxZllaNFdlUEhRZFNZNGQ0SUlnMUt0RVlHS1RUYWxPSkNjTmJTUEs0ZlUtUG1jbGpweUpCam9sMWhES19aUlZqakgwYmRYVjA?oc=5",
@@ -80,7 +102,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.0,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -91,7 +113,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -102,7 +124,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.5,
+   "score": 5.2,
    "airspace": true
   },
   {
@@ -113,7 +135,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.5,
+   "score": 5.2,
    "airspace": true
   },
   {
@@ -124,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -135,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -146,18 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Iran reports new tanker mine incidents near Strait of Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQd1BrRGduM3paOWtpeVZ1ZDhpakkxdDdLQXBLQjFhMzMtRGRXeGJVV1ItNWlBLThzYmNfLU5Zc3I3aFJjMVgxa1RzRW5yNXhvbkhDSXBMTWtIM3lCdUItZHFnbTBicC1EUE1Tek5vNHRkSU1xUmxDWEl5V0MtZU9YXy12U3NJOFlVandEY200ZTg5QWxxbThmSV9n?oc=5",
-   "utc": "2026-12-17T11:17:52Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -168,31 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.2,
-   "airspace": false
-  },
-  {
-   "title": "Four Tankers burst in flames in the Strait of Hormuz",
-   "source": "Al-Bawaba",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZmQVp3WF9Wd2dIZkJuZGcwNk04TWRaazZHYkJhc2RleV9EbE02aVpLbnZtRkxUaWVYc2hoSDBDV2h3b2ZKNjIteU5WajZwNXExaTc1WkNMMTdWVjl6dm9uZklRYmlxWVV0YWsxNWF3UmpDanBjcFF6T3drcl9tLUNJaw?oc=5",
-   "utc": "2026-12-17T06:42:38Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.2,
+   "score": 5.9,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 222,
-  "baseline": 0.9,
-  "samples": 21,
+  "count": 1,
+  "global": 177,
+  "baseline": 0.8,
+  "samples": 22,
   "hist": [
-   [
-    "2026-11-03T09:40:31Z",
-    5
-   ],
    [
     "2026-11-03T17:53:47Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-18T02:27:29Z",
     0
+   ],
+   [
+    "2026-12-18T09:47:10Z",
+    1
    ]
   ],
   "box": [

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T09:46:55Z",
+ "updated": "2026-12-18T16:19:51Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (37)"
+  "Nikkei Asia": "ok (32)"
  },
  "items": [
   {
-   "title": "Nasdaq-100 futures slide, dragged lower by Micron’s post-earnings slump: Live updates",
+   "title": "From AI euphoria to anxiety: Nvidia's turbulent 2026 in five charts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOdDd2clp3bTJiVklmbFJJOFppeHBTekEyNkFOcDVJUXdudURSLUt2akJneGVfMlZHR0hkaFVuVmlYU1ZwRHMwV3Zzc2Z4WHpOTF9lUFp5ZTMwbUxYWEtaZi13WVlid1Exbk1PaDc5Z2ZyLTRUa2o2WHdqVXRtY3lFeFF5QXk4Y0Z6SEh2Sk9aQmxNSkNPZjVTVnYzTTE3dndWM3o1blhadlp3SkE?oc=5",
+   "utc": "2026-12-18T16:07:07Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
+   "utc": "2026-12-18T16:03:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Google launches Gemini Helium AI model that can cut coding costs",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/17/stock-market-today-live-updates.html",
-   "utc": "2026-12-18T09:40:17Z",
+   "link": "https://www.cnbc.com/2026/12/18/google-gemini-helium-ai-model.html",
+   "utc": "2026-12-18T16:02:11Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Novo Wins Approval for Stronger Obesity Shot",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/novo-wins-approval-for-stronger-obesity-shot-video",
+   "utc": "2026-12-18T15:59:50Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Darden Restaurants stock rises on Uber Eats partnership, Olive Garden rebound",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/darden-restaurants-dri-q2-2027-earnings.html",
+   "utc": "2026-12-18T15:57:44Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "The ‘leading indicator of leading indicators’ is flashing warning signs for profit growth next year",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-leading-indicator-of-leading-indicators-is-flashing-warning-signs-for-profit-growth-next-year-41e945a5?mod=mw_rss_topstories",
-   "utc": "2026-12-18T09:36:00Z",
+   "title": "Stocks making the biggest moves Friday: Nike, Micron, Progress Software & more",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/stocks-moving-the-most-today-live-updates.html",
+   "utc": "2026-12-18T15:56:41Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Family offices butt heads as they try to boost headcount",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/family-offices-to-boost-salaries-and-hiring-in-2027-amid-talent-war.html",
+   "utc": "2026-12-18T15:54:28Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Europe Set to Cut Off Russian LNG Supplies on Jan. 1",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/europe-set-to-cut-off-russian-lng-supplies-on-jan-1-video",
-   "utc": "2026-12-18T09:30:30Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Brasília em Off",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/brasilia-em-off-video",
-   "utc": "2026-12-18T09:25:37Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Abu Dhabi Bets on Guggenheim to Boost Its Global Standing",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/abu-dhabi-bets-on-guggenheim-to-boost-global-standing-video",
-   "utc": "2026-12-18T09:24:24Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Yen Stuck as Ueda Fails to Out-Hawk Fed: Analysis",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/yen-stuck-as-ueda-fails-to-out-hawk-fed-3-minutes-mliv-video",
-   "utc": "2026-12-18T09:15:01Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Stocks mixed as AI concerns persist; ECB, BoJ lift euro, yen",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPSW1rQW01YVFydjN3WE9fZHBiNGhCSE5qbXRLbDEtU0trYjFNU0pFM2xmSWY2U2xPQ1Iwd2N0Uk5qNWdnaHdkNzlXcmxuU2JTYUpuM1JsdklEbC1UcUVwUWhocGp4Nmc5am1uUG1vbVhvQW5ER0x0UWRIbmw0ZENqNzI4RQ?oc=5",
-   "utc": "2026-12-18T09:12:18Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Turkey Eases Some Consumer Credit Rules as Bad Loans Mount",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/turkey-eases-some-consumer-credit-rules-as-bad-loans-mount",
-   "utc": "2026-12-18T09:12:07Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "China stocks lose their lustre as AI euphoria gives way to hard reality",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3374730/china-stocks-lose-their-lustre-as-ai-euphoria-gives-way-to-hard-reality",
-   "utc": "2026-12-18T09:12:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Why Micron’s stock is dropping after earnings — and weighing down the broader AI trade",
+   "title": "Why Micron’s stock is sliding after earnings — and weighing down the broader AI trade",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/why-microns-stock-is-dropping-after-earnings-and-weighing-down-the-broader-ai-trade-02995046?mod=mw_rss_topstories",
-   "utc": "2026-12-18T09:07:00Z",
+   "utc": "2026-12-18T15:51:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "BofA’s Hartnett Says Stocks Are Flashing a Contrarian Buy Signal",
+   "title": "US Senate Passes Long-Delayed Farm Bill in Win for Biofuels",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/bofa-s-hartnett-says-stocks-are-flashing-a-contrarian-buy-signal",
-   "utc": "2026-12-18T09:02:12Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/us-senate-passes-long-delayed-farm-bill-in-win-for-biofuels",
+   "utc": "2026-12-18T15:50:10Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Nike Slumps on Weak Sales; Mining Cycle Renews Caterpillar Hopes | Stock Movers",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/nike-weak-sales-mining-cycle-renews-caterpillar-hopes-video",
+   "utc": "2026-12-18T15:47:04Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Goldman’s Hatzius and Snider on What Stocks and the Economy Will Do in 2027",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-hatzius-and-snider-on-what-stocks-and-the-economy-will-do-in-2027",
-   "utc": "2026-12-18T09:00:18Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Odd Lots: Goldman’s Hatzius and Snider on 2027 Outlook (Podcast)",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-18/odd-lots-goldman-s-hatzius-and-snider-on-2027-outlook-podcast",
-   "utc": "2026-12-18T09:00:00Z",
+   "title": "Inside the intensive training NFL players endure — for second careers in broadcasting",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/inside-the-training-nfl-players-endure-for-careers-in-broadcasting.html",
+   "utc": "2026-12-18T15:41:19Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Bank of Japan raises rates to 31-year high, signals more hikes",
+   "title": "ECB policymakers sparred over higher inflation projections, sources say",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNcUZ2RDNfcXZPbkpRem55UzRlSEpneTh0T3JTem02dnRpcXJRMmllY2FlZGc4RG9yeWhzenFocERYdUc5X1h0ZnhaU0hsay1lUFV0UHcxYnhLWFdWMWZBUWd2ZjNTQ09vcXRITVVVYm9pWGMzZW5kNDQzZXpYcmpzM3Q5RlhJTS1FU2NhVU5uTmFmQjFDVjBTWW0yMk5fUzQ?oc=5",
-   "utc": "2026-12-18T08:56:59Z",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQMUNKSjhwMnJFaHltcTNuc2NERmE4YXR0RDkwN0ZZZTlSeDFQcXZSR1RVeGpyOE1wa2pmUjk2ZENfMzZ3anlPYzdHWnZQRm5qRGtwUHBueXc3aTg3TlI0QkQ2SVlUeFNQeUFENzltbmJZcjNxaEVzUGFzWWZpRUVYbjRiamhicVJWa1JBZEhaODhvc3BTV1RraHJLYTQ1NmN5SEc1SXc0RThnZmxvSjNaVzdIanZwOE1SVlBRVVdoaTk?oc=5",
+   "utc": "2026-12-18T15:34:35Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Strategists See European Stocks Gaining 10% in 2027",
+   "title": "Goldman’s Kaplan Says Fed Must Face Inflation Before AI Pays Off",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/strategists-see-european-stocks-gaining-10-in-2027-video",
-   "utc": "2026-12-18T08:51:03Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Kuala Lumpur Looks Beyond Skyscrapers in Urban Revival",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/kuala-lumpur-looks-beyond-skyscrapers-in-urban-revival-video",
-   "utc": "2026-12-18T08:49:55Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "India Readies Bill to Raise Foreign Stake in State-Run Banks",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/india-readies-bill-to-raise-foreign-stake-in-state-run-banks",
-   "utc": "2026-12-18T08:49:13Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Inflation-wary Germans keep wallets shut for Christmas in hit to retailers",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRVg1UmVidUpBNjdRRm54NzdzVktuUEJtcE1uUFN1YUpDRS1XV0tjMzFyNGVzN3lLMlpURTNXSGJZTnZDRFloa2FpaEppME8teDZ4WUtjT0xPaHdmTVptOTdUNkhmS3dDWlFGcUlqbVVEVjUtY1lfUHFPUEpobF9UMXp4YzVobmhZd002cHlJRXEwQXJFMzRMajJDNV9ORGU1dVRQLVl5d0Z1QWRDWi1BQlJ2UjRXclQtTnIxOHc5eGdHdjg?oc=5",
-   "utc": "2026-12-18T08:46:17Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Japan yields retreat from highs, yen pares gains on BOJ's measured tone",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQU9BLWg5akctcnM2SmwwVURGTkZpWGNVZkJWOUVPZ2JxSmtGY0tyOGVvNFc5WDRKS2hvR0U1T3V5WHh6aElFUzJ0NGJZVDRhNHd5X2dMQUZoT2p0YmZzRU1Za3Y4NmNfdkZDUGFsV2hMSXE2Y212SmxQaU50OXZiTnpGM1FmT0cxT2RWeHJnM0VzdVJBOUIwcVJPMlFwOWJzQWJSQUxLaTZia3o5eVVta0ttZFJHNk5kNEd0blAxcjU?oc=5",
-   "utc": "2026-12-18T08:46:01Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/goldman-s-kaplan-says-fed-must-face-inflation-before-ai-pays-off",
+   "utc": "2026-12-18T15:32:29Z",
    "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Angola’s Oil Production Dips Below Government Target",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Angolas-Oil-Production-Dips-Below-Government-Target.html",
+   "utc": "2026-12-18T15:30:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Airlines bet on the rich like never before to fuel profits for years to come",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/airlines-premium-seats-coach-cabins.html",
+   "utc": "2026-12-18T15:21:21Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "utc": "2026-12-18T15:18:00Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "UK PM Burnham wants consensus on new Senate after rare intervention by King",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQV3l6ekwwQ3dfaXByd3g0R2NWOVdzQnhwYVR2aFJRak1RcE5HUmRYSmdmU0NwOEo4QjlJY2J4ZmFaLUY0bTFYVzZqZm5YUmE1ak5lWFVFcTFUdDR2SHNnRnhLU2czZjdhNGltQzJJZVpDWWJNdnc0WGMyTlpvbFUtdDBsRzQ3MzA4c0RWWmRHZExnbklJR182NDFkSk9yWlRHVmkwag?oc=5",
-   "utc": "2026-12-18T08:30:08Z",
+   "title": "Gen Z and millennials are saving in their 401(k)s earlier than any generation before them. So why are they raiding them?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/gen-z-and-millennials-are-saving-in-their-401-k-s-earlier-than-any-generation-before-them-so-why-are-they-raiding-them-ab4a207e?mod=mw_rss_topstories",
+   "utc": "2026-12-18T15:17:00Z",
    "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "An eerie similarity to 1929 emerges as markets head toward record-breaking options expiry",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/an-eerie-similarity-to-1929-emerges-as-markets-head-toward-record-breaking-options-expiry.html",
+   "utc": "2026-12-18T15:15:23Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Congress passes bill to fix retirement rules, enhance taxpayer protections. Here's what to know",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/17/secure-2-0-retirement-irs-taxpayer-service-bill.html",
+   "utc": "2026-12-18T15:08:54Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Micron Tempers AI Optimism, Novo's New Obesity Shot Gets US Nod",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-18/the-opening-trade-12-18-2026-video",
+   "utc": "2026-12-18T15:06:55Z",
+   "tag": "AI",
    "breaking": false
   }
  ]

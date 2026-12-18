@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-18T09:47:10Z",
- "level": 59,
- "band": "Alert",
+ "updated": "2026-12-18T16:20:15Z",
+ "level": 47,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   1,
-   12,
+   0,
+   0,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   39,
+   34,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -41,16 +41,6 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Lebanon",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2026-12-15T15:54:55Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/lebanon",
-   "note": "Updated information about areas of Beirut and its southern suburbs where FCDO advises against all travel or all but essential travel, including Tariq el Jdideh,"
   },
   {
    "src": "US State",
@@ -73,14 +63,25 @@
  ],
  "headlines": [
   {
-   "title": "Four Iranian-Linked Tanker Explosions Rock Strait of Hormuz as Blockade Tightens",
-   "source": "Head Topics",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEVoV0lVV1FLRERBanczSjd2Zy1ndWdQaEJPVlN0aGNieVYyeGJDQ194U08zTmVsaTl1QlRxQlk5RE15SVFLQTRNalFtMkVRRFJwZnYyWWNON0lQbXVQME92Nk9rZFBPTlBnUmgxV0JPOTk0ZElIYlVfNFBBbllLNnIwM0NfdEh4ZHBQSlZSbFJXdFZxclpLN3lOVDlwRkN1?oc=5",
-   "utc": "2026-12-18T09:08:00Z",
+   "title": "America's banks under attack as cyber threats spark 'DEFCON 1' alarms",
+   "source": "Daily Mail",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZU5hMTBLNGFURUxXWlN3X3hUQjc1QUVZVTU4STBmS3VxR29EWFF6OHBKUkR6eUI5WTRycmRoVHRwU2VSY3VwTmp3c2RHbDF6UFVVSVdmdUlDbzY2SGFETDZxU1lkTVpINjAxVFVzRHJ6a2tpb2dNTElGR0h5cHVoMDNfTURRcW5rZ2pqLXotZHBlYzd4TGxTMDBpam1HNEta?oc=5",
+   "utc": "2026-12-18T14:29:11Z",
    "tags": [
-    "HORMUZ"
+    "NUKE"
    ],
-   "score": 6.0,
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Tom Hadley’s latest DefCon deep dive ahead of FPL Gameweek 16",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPdEdmVG15WF8wQ2t1dVVIMlE2Z3R6U1FTdTZ2U2YzZTVGQTloYzlLZTlleWZQN3FUdnVyUUFyZ2Q0QXMzcUw5Rk1Dem52cDRsVVpVUkR0UTRNUUFZY3V2Nl81SXNpQmF0S1FnbDZPak9zU0oxYkVJQzV4X19FcUtIVjgzWkxYX0p4TEd4M2M0TmhsN19CN0U3RVRGRng1NThvamU1amhKMTJHUFNxVnNNdA?oc=5",
+   "utc": "2026-12-18T11:49:08Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -91,7 +92,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.0,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -102,7 +103,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -113,7 +114,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -124,7 +125,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.2,
+   "score": 5.0,
    "airspace": true
   },
   {
@@ -135,7 +136,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.2,
+   "score": 4.9,
    "airspace": true
   },
   {
@@ -146,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -157,18 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "Iran says tankers in Hormuz on fire after attempting to skirt closure",
-   "source": "The Times of Israel",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEtjU1Y1el81QVhkdHkyRkN3YXB5NUZUVEJXS3NmakhGU0NJU0RkN1lFdlpMT2tWbW5xazYybG8zUEFrR2tEbFRUdGRBdHR2M0tzdFlITGd6LTVwQWZiSkl2bjYyWmJYcWs4Tlg0c1FkMWFDcTVURU5UTU1DQm1SQmxoMy1uX3BOdnZPcUcyamJ4SWJYRUFabE9wY2k3UkF6dWlPY2ZUX0l3VjRyazlxR3d1dmFDdw?oc=5",
-   "utc": "2026-12-17T12:10:45Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.1,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -179,20 +169,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.6,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 177,
+  "count": 0,
+  "global": 339,
   "baseline": 0.8,
   "samples": 22,
   "hist": [
-   [
-    "2026-11-03T17:53:47Z",
-    1
-   ],
    [
     "2026-11-03T23:28:45Z",
     0
@@ -860,6 +846,10 @@
    [
     "2026-12-18T09:47:10Z",
     1
+   ],
+   [
+    "2026-12-18T16:20:15Z",
+    0
    ]
   ],
   "box": [

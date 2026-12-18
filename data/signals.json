@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17T23:53:06Z",
+ "updated": "2026-12-18T02:27:29Z",
  "level": 59,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   30,
+   33,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "[MARKET ANALYSIS] Oil futures take a breather after surging nearly 4% on Thursday amid risk-on trade and further attacks on tankers in the Strait of Hormuz",
+   "source": "Newsquawk",
+   "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxQaHp6MHlIekxoWU9CcHg5UkUtX19LRTNjQ3lCclVHMnNvdnYyMkdreExsbVRrYnlmWWtIVExRUy1OSjU0OTdoWXJWS0lvMjBTZXhVWU5PdFd0LUFSMTd6NF92MHlEakVGb19MWDB4TnpOZXZFZnN1eHQzQ1BlQ0xRWTdjZDdSRWJRd3hmN1Ixemk2OHVlQmlEV2RZZ1RvcE5uY04xRGZWeWVYWWpNQ0ZsU1RlX0NKdUpvZGcwcXM2Y3dDMElxMlNOYTY2SWZQamkxZllaNFdlUEhRZFNZNGQ0SUlnMUt0RVlHS1RUYWxPSkNjTmJTUEs0ZlUtUG1jbGpweUpCam9sMWhES19aUlZqakgwYmRYVjA?oc=5",
+   "utc": "2026-12-18T01:53:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
    "title": "Restoration, digitisation and evacuation of archives: Suspilne Ukraine explores French practices",
    "source": "Корпоративний Сайт Суспільного",
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQMlBDNzZ4OEt4aTIyVC1hRU9peUZQeFZyVjNNZ2U0czlGTnlVdWlud3ZjTjRTcUV1aW84cXk2RXIxOHZzWDVTMG1YbnV0N3RvLUlwVnRkWHpFRnFZbmp2Y01TVzk4TlRnMDVkWURVTE9pb3lDMWxMVjk2ajllODdBWllIeXpsdUt4bFhRLWMtS1pjbUlHcHdEdVQ3ejBfM3V4VDIwOGdQM0RBU3RQb2VnMGM5Zk9VbUdWaEdaVm5ET1BlTHNrcm03V0Nqd2VjODlHeWNj?oc=5",
@@ -80,7 +91,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -91,7 +102,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": true
   },
   {
@@ -102,7 +113,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": true
   },
   {
@@ -113,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -124,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -135,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -146,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -157,42 +168,27 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.3,
+   "score": 6.2,
    "airspace": false
   },
   {
-   "title": "USNS Henry J. Kaiser earns Presidential Unit Citation for Abraham Lincoln Carrier Strike Group support",
-   "source": "navy.mil",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxNam1HalZRRnhsYnV3NVZSWG9DNDJXWUFKUDdpeEx1b1JWUmJHRDZSbGs3bV91YS15eGlOelRaSHktMEFkTkVCT2Z4VXRZdGdOU0d1M0NHbUZLWXZkS21hQ2tZU2tDc0lUTHp6a1MycW1PNHhLckZCMWVWTmFCWDA4eFZ2RTk0NGVNYlQzNU15Wlpjd0IxVGQwM0hDQTFYV2F2TjJmRElCeVhTSzRNUTZEX0lpM0hfdGNpYTA0NFloaWVLRHNsUGw4UVE2OUxSQVRtRy1lNmJWdWpFTFJEbUYtYllQNXhlNGkteks5aw?oc=5",
-   "utc": "2026-12-16T20:41:40Z",
+   "title": "Four Tankers burst in flames in the Strait of Hormuz",
+   "source": "Al-Bawaba",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPckZmQVp3WF9Wd2dIZkJuZGcwNk04TWRaazZHYkJhc2RleV9EbE02aVpLbnZtRkxUaWVYc2hoSDBDV2h3b2ZKNjIteU5WajZwNXExaTc1WkNMMTdWVjl6dm9uZklRYmlxWVV0YWsxNWF3UmpDanBjcFF6T3drcl9tLUNJaw?oc=5",
+   "utc": "2026-12-17T06:42:38Z",
    "tags": [
-    "MIL"
+    "HORMUZ"
    ],
-   "score": 7.9,
-   "airspace": false
-  },
-  {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-16T00:26:03Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 7.0,
+   "score": 5.2,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 255,
-  "baseline": 0.8,
+  "count": 0,
+  "global": 222,
+  "baseline": 0.9,
   "samples": 21,
   "hist": [
-   [
-    "2026-11-03T01:39:02Z",
-    2
-   ],
    [
     "2026-11-03T09:40:31Z",
     5
@@ -860,6 +856,10 @@
    [
     "2026-12-17T23:53:06Z",
     1
+   ],
+   [
+    "2026-12-18T02:27:29Z",
+    0
    ]
   ],
   "box": [

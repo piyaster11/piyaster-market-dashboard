@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T00:38:12Z",
+ "updated": "2026-12-19T06:23:49Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (32)"
+  "Nikkei Asia": "ok (25)"
  },
  "items": [
+  {
+   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
+   "utc": "2026-12-19T05:47:40Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Anthropic expands Claude safeguards on AI research",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNYjFsOWpZZmhyZEVFSTVtWnRpWVZfWXNXLTRpLXktd2c5cUUweC0xOEhiSEFqTWZydzAyaS1mRzZmUXJZNDg4a3VtMmJMQmFEeUpLRmdJOUlXYzZkeVRUZWdoMWtRYVVPdkh1QVRqODZvNUJiY0llOWtmX3BCUnBtQkdkNTkzM29YMmlocUNoNzd0S0dYWUwxLURNYkFsb3hjdzZSWjNFWFZhMTA?oc=5",
+   "utc": "2026-12-19T05:19:09Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Trump presses South Korea on trade gap, troop costs at summit",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWmJ2V1Nsel9BWjA2cVo5VmliaXVQcHltejFsUFpNVWtrRndsY1BFcWJlOGsxUnJ2VWZmSjR5RUVzakhVanhGR19tU2RQLXU3a3dxZnlFRGRmZFFDcmlPUW52UmxZYkhRNXQ2c0tVWTc5UWp0OE04Ukhtaml3a21RZU11Z2FGU1JxU3JwYi1mMTlXZ1J1UXNtMVB1RmRtTUhtR3RyWm9Bb3I1U3F5cmpGVDRPb3dqWV9s?oc=5",
+   "utc": "2026-12-19T05:12:23Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Rich tourists shun protest-prone Paris",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3375260/rich-tourists-shun-protestprone-paris",
+   "utc": "2026-12-19T04:36:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
+   "utc": "2026-12-19T04:28:46Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "First Brands’ Trustee Objects to Weil’s $165 Million Fees",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/first-brands-trustee-objects-to-weil-s-165-million-case-fees",
+   "utc": "2026-12-19T03:45:46Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Trump hints at possible meeting with North Korea's Kim next year",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3BTTl94M0RjN2NTd1BDdkozRWg4Mzc5eXBQYnFvVEQ3NTVNLXpCLUVwZldSYTloeUZWcFVkNW5ESTRZM0MwTHBCM0wtelk3R0FzeTJUZjVpYVkxSGM1OEhoeWNDb0Q3ZjN3RDlUWF9wSDFqdVY4eHZaRENib2RYdmZfaThDcDBPbVozak1naWZ5VjhMbFV4REttWndhalBYQnpLdUU3d3o0NlltMWZyVFl2NDV2Y1lZazkzVU1R?oc=5",
+   "utc": "2026-12-19T03:39:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "The many shades of Japan blue",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQNmltZ1BoQ3JFUElObkVpa2drRFp2SE1fc3ZiakJ4bEhPSkEwU01FSk5iZm5yVnZodml1T3gwdHZPRE5wb01mNWxVbUZqTXBXc1NHVnF6QV9YYkFGaWFvZDBZdUhpODN5bnhWTkJldFJyT3ZId2RwVERua0dsR2NnZW9aY21tQQ?oc=5",
+   "utc": "2026-12-19T03:11:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "FAA imposes ground stop at Los Angeles airport over radar outage",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxObnNoTTIwRVhPZjQyOHlRblFrejU1M2dQem92VGg4NkhlLWZlQk5HXzhtQ0JJMWFtdHRKS2U3V3BZemRNNWNpbU5YTC1sWFV2Z3A3aTNyemhOYVYwLTFtWGU0SUtoc1lab1BzUldMQ1U0eVhsNC15ZzlJWlZTdHE5cVZ4U21Udkh6eGRhazhOS3FiZGpNY1RRdDY3Q3VOejBQYXVucHoyZlREZw?oc=5",
+   "utc": "2026-12-19T02:34:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Wall St Week: Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
+   "utc": "2026-12-19T02:21:46Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "'Offered a job, not a war': Southeast Asians duped into Russia's fight",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSEVYemdocm1qVTJKam5QTk9NMjBrb0xxMzRHamZCak9GaE5EOS1FZXZXZzlCQ3dOWjJabm12OS1zdVhaLS1jV3FQcFBRNXR3eGUzSEExNmY3MmxhanpjRmRfSHc1aUx4MjV3bmpsRDFZd2dNVW9qTVlhUUZjNDczNnhoVWRqV1hLeHp1UjIxZ2VnSE92SlI1dFZ3RTlRRzlxaGJ2TkZBVHlfSGNadHl4SHlId1pteWs?oc=5",
+   "utc": "2026-12-19T02:15:49Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "VietJet to Take Delivery of 14 New Aircraft After Legal Dispute",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/vietjet-to-take-delivery-of-14-new-aircraft-after-legal-dispute",
+   "utc": "2026-12-19T02:11:55Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Myanmar's mushrooming private schools face tighter regulations",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNMURpa0NyWWpNWXlndE8zWGV6TC01MS01b0FoZEQzbTRZU29abFVaeUlFb25DUzVfeHI2NnNPajdnbFJJYy1qZVd3X3VpbkEtR05EMHVWNDB2RFlaUmdaRkJsR3hRdm9KYjllVXJ3X0x4cFNZZUZaMUJ6NGFsWDQ2TS1KYkQwRElwNXdFMnZfM2pDbG9KX1pxV3NwVW5TZXlYTEpNb0JDNzA?oc=5",
+   "utc": "2026-12-19T02:09:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Blackstone Mortgage Trust Foreclosing on Debt of NYC’s Terminal Warehouse",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-19/blackstone-mortgage-trust-foreclosing-on-debt-of-nyc-s-terminal-warehouse",
+   "utc": "2026-12-19T01:42:53Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Centara to open Cosi Nana hotel",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3375110/centara-to-open-cosi-nana-hotel",
+   "utc": "2026-12-19T01:27:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+   "utc": "2026-12-19T01:20:26Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Vietnam's Vietjet to take delivery of 14 new Airbus, Boeing aircraft over 2 weeks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNdmZmcktDbkpYeUc3X1hNYUpqck5JalRRVTZpS3ZLNFVyM05UTjNvckVIbFU5U3NON1Q5RkF6aW1RaUt5bFlrNlYzcnR4WEl0cnViQjduUEx6UkpTMVFTN0NkdGo2VWw3QjRPNjlTa3hpTGt1dTR2N1lhT015N0g5Qk1XQlRUYVhzejRhcjBxWnRhcW9GSm02enJ4dEdqX1hKNFB4UzBWRVpDNE1oRDF2U1Q1TTFoU0ptRHJSbXJUY0VRUjd3U3JfZ25DYndyQ0FXR1E?oc=5",
+   "utc": "2026-12-19T01:13:14Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Trump administration blacklists Megaspeed's Indonesian unit",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lCVmJ6MmI0V3lxWlhBXzNNSjhEWHF5X2hvUFo3b0lqcVF4NmI4SlVMUzRtOERUMXRjRXQ0Z3puaWNRNkd2STNGYVJrdlNlM3lZaU93V2RSODhLeUlLeEY0SDZDX04xLThFbENWZjdyeE1uTk81R0tUc1RmZEM3ekV2NkluelJDZVVjR2U0emduOUMzazFuSVg0dG1lcFNPVTVZ?oc=5",
+   "utc": "2026-12-19T01:10:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
   {
    "title": "Stocks close higher for third day but Micron weighs on chip rally",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
    "utc": "2026-12-19T00:26:16Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
    "utc": "2026-12-19T00:15:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "BBL sees gradual SME lending uptick",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3374925/bbl-sees-gradual-sme-lending-uptick",
-   "utc": "2026-12-19T00:15:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Cybersecurity push for everyday devices",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3375170/cybersecurity-push-for-everyday-devices",
-   "utc": "2026-12-19T00:09:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "AI supercharges cybercrime, putting Thai firms at risk",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3374955/ai-supercharges-cybercrime-putting-thai-firms-at-risk",
-   "utc": "2026-12-19T00:06:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Tourism, Culture ministries set to start controversial merger in April",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3374940/tourism-culture-ministries-set-to-start-controversial-merger-in-april",
-   "utc": "2026-12-19T00:03:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-   "utc": "2026-12-19T00:00:20Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
-   "utc": "2026-12-18T23:56:31Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Photo Essay: China's Guangzhou accelerates its urban village overhaul",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbk5jNkc0cHpCV2Z3UVZ6ZW5QUXhzb1l4QnZEeFBSLXpDdzh2MnUtVkY0dTV4QWZyc0hfTTNmZnc0Vk00U3JaOW1jcFI2M2Y5NVRsRldKWWN2bVBYZ2VBTnFhZGJNOWMtX0JvSUF0THBDUDkzWkw1blhFZFVuc1N6UnJDODhFTm9leFpCRktraENfbU1EN2t3T2tPQWRPSkZlLVpiZW9ZQUdHTUpEV3c?oc=5",
-   "utc": "2026-12-18T23:55:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Foreign bank rules under review",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3375080/foreign-bank-rules-under-review",
-   "utc": "2026-12-18T23:49:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Huawei bets on solar expansion",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3375095/huawei-bets-on-solar-expansion",
-   "utc": "2026-12-18T23:47:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
-   "utc": "2026-12-18T23:45:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Luigi Mangione sentenced to more than 35 years in prison for killing health insurance CEO",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/mangione-due-for-sentencing-in-health-insurance-ceo-killing-case.html",
-   "utc": "2026-12-18T23:42:32Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Final salute to Saiyud Kerdphol, Thailand's oldest general",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOUVFXbjdBOEZMelFkMDFXbVQyNGhPdk1sQVRqMWROS2xKb1FxSlFEa1ljT2hYczktdUozR2JEZXBUZFRIdWJtSWZCbm9uREFERFhPcWp2Qjhmb2ZwMVBzbGEwckxxdUwzc2JFcGVHLVhLTmpYVG1udzBOX3k5N2UwRXlQOHFPekhHNXRFT2F1UDB1VUtlZ0JLSVVWV1F5d3cyMEEwSQ?oc=5",
-   "utc": "2026-12-18T23:41:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
-   "utc": "2026-12-18T23:39:41Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
-   "utc": "2026-12-18T23:35:23Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "utc": "2026-12-18T23:32:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
-   "utc": "2026-12-18T23:28:20Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
-   "utc": "2026-12-18T23:27:43Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
-   "utc": "2026-12-18T23:15:50Z",
    "tag": "MARKETS",
    "breaking": false
   }

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-19T00:38:28Z",
- "level": 56,
+ "updated": "2026-12-19T06:24:05Z",
+ "level": 66,
  "band": "Alert",
  "components": [
   [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   40,
+   38,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
-   0,
+   3,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -80,18 +80,29 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": false
   },
   {
-   "title": "WARNING: Banks On High ‘DEFCON 1’ Alert As AI-Powered Cyberattacks Threatens Global Financial Stability",
-   "source": "LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzJKSHdwN005WnkxekV5b2wySDlnVnNTQ0F4WEdKUTZ0TmxicUtzczRKQk4yeldkbWUwZlU5VGhvWFMxZXBad3R6Q0ZZdkZiT3pPYXZYX2hZUnNPeTRrNGVFMjdWVDVrX3hsdFlzOUVyQVFraVZ0cFJKSzdXY25zdlRfOFZZczU5R282YjljTE05VmNYc21ka0Nn?oc=5",
-   "utc": "2026-12-18T22:37:14Z",
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-18T22:50:27Z",
    "tags": [
-    "NUKE"
+    "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-18T22:48:19Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -102,18 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
-   "airspace": false
-  },
-  {
-   "title": "‘DEFCON 1’ Fears Grip US Banks As AI Powered Cyberattacks Target Financial Infrastructure",
-   "source": "Times Now",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQM1pIOWZ2WW9wQWZiSXQ4dk9wa25ENG1veFdUcnFlbS1UY2M2QWx2U0dLeDVZblBtMW4tV0lKNHBNYlZMcEZPbDRIa2o0N3FhOW5LMHNIclRkcXlUdnJXVEdoaGVQMkVHaWlBOEpDT0xqMHZOaEQtVDJKZkNsZkVGbnZSZHVQTDFMdnJ3Ykg3VG82OGp0cDIzUGFwb1kxdWViN3U0Q0JBVExucGYwb1NkWmVEejd0eFRTNzVHRnpYUC1TNmVqbm9YSW1saXBQblJfaDliS0l0bFFDb1VWeDYwOWVMSFZiZ9IB6wFBVV95cUxOaEFrcnlMY2h3S1pJSDhIN2xSZjZtNnY1WU9pY1RfM0hhLUFRMmxxZFFIMGlMNk5NbVRDVWgzRWFmd2JxZU1zS0NuTXVIM1VCMWVwcjAyckdkaGo2T3lVellDTThQdHR2NUdzcnJfZnV6WkhPTi1OTjhRclhMMGRWczZTeUlwV3BBQThOU3RGNDluWFdfUzhmblJFbnVoRXNKM3FaVmtqZlRGOE5ub0Y2UzdxQlJ1MmJwQmJZaTNMRDgzaFJLZU4yQ3ptZ0t1UUVoeGpPaXJxWFdHSkoxMjlDRWp6MUNmOUdha3hB?oc=5",
-   "utc": "2026-12-18T20:43:30Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.8,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -124,18 +124,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 7.7,
-   "airspace": false
-  },
-  {
-   "title": "Four Iranian-Linked Tanker Explosions Rock Strait of Hormuz as Blockade Tightens",
-   "source": "Head Topics",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPeEVoV0lVV1FLRERBanczSjd2Zy1ndWdQaEJPVlN0aGNieVYyeGJDQ194U08zTmVsaTl1QlRxQlk5RE15SVFLQTRNalFtMkVRRFJwZnYyWWNON0lQbXVQME92Nk9rZFBPTlBnUmgxV0JPOTk0ZElIYlVfNFBBbllLNnIwM0NfdEh4ZHBQSlZSbFJXdFZxclpLN3lOVDlwRkN1?oc=5",
-   "utc": "2026-12-18T09:08:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
+   "score": 7.5,
    "airspace": false
   },
   {
@@ -146,7 +135,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
+   "score": 5.1,
+   "airspace": false
+  },
+  {
+   "title": "Iran says tankers in Hormuz on fire after attempting to skirt closure",
+   "source": "The Times of Israel",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPNEtjU1Y1el81QVhkdHkyRkN3YXB5NUZUVEJXS3NmakhGU0NJU0RkN1lFdlpMT2tWbW5xazYybG8zUEFrR2tEbFRUdGRBdHR2M0tzdFlITGd6LTVwQWZiSkl2bjYyWmJYcWs4Tlg0c1FkMWFDcTVURU5UTU1DQm1SQmxoMy1uX3BOdnZPcUcyamJ4SWJYRUFabE9wY2k3UkF6dWlPY2ZUX0l3VjRyazlxR3d1dmFDdw?oc=5",
+   "utc": "2026-12-18T05:09:40Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -157,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 110,
+  "count": 3,
+  "global": 64,
   "baseline": 0.8,
   "samples": 24,
   "hist": [
-   [
-    "2026-11-04T15:30:48Z",
-    1
-   ],
    [
     "2026-11-04T21:56:49Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-19T00:38:28Z",
     0
+   ],
+   [
+    "2026-12-19T06:24:05Z",
+    3
    ]
   ],
   "box": [

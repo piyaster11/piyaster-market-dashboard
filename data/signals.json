@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T18:31:51Z",
+ "updated": "2026-12-19T22:15:30Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   39,
+   41,
    35,
    35,
    "1.5 pts per headline"
@@ -73,10 +73,32 @@
  ],
  "headlines": [
   {
-   "title": "Shafaq News..Iran restricts maritime traffic in Hormuz over storm warnings",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMi1VS2NxTTJjVDFReGdNN01VTGE0QnJ2cndDX0JxQnd6RkcwRlk5N2VieV92czE1bkFlVnQweU5KLVI3T1otZ3lfakktNWFUd01jWHBJWDBTa25aMlJ2aWN2elhoZVdEVGo4U29xeU5TUDZpSnZfX0NMUUN2T3U5TEwxRjUza1VhQWtqWHhPWGRfNGs?oc=5",
-   "utc": "2026-12-19T16:55:17Z",
+   "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkVpSjRFcWN4ZFVKOTczSkFGTVFKc0lpcEd1OGhsU1dpYS1rVVVRNEdXdW1qOUwwdUlySUl5ZnZTdXE3Qkl3SUNfRzgxajRjOGc0VnRCTVVYbHEtMnppWWtlVXZCak84X2owZ3p1UEJHLUNqQkgyaXc1ZXFiakJDMkZzdjRUNFM0bkY3RFhwZkRGMVpHeHFrNWx1LWppd0o1U0NGZE9LakVaQV9iLWtKTg?oc=5",
+   "utc": "2026-12-19T21:45:00Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather",
+   "source": "The American Conservative",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnZkbi1vMzJwaURZaGNXaUluM2xtQThwLXBkU0VIRU1QbkJJbUNwdVc4Z2N4amRPcnUzVXoybDNUaWZkbXYwcl9LNjR0UmF0bHcwbUJ0a3lEUFdtb0NNTzFqOWZENlZiOTRRNlJ0OWF3a016ZXpvY1VqM2ttRm1CLUZqZTdHRmdyX1AyUEdRS0luaHJlVDB1NXl2YzNzMERCOGlBLV9PWVkwRUxMbVpSQTlqZw?oc=5",
+   "utc": "2026-12-19T21:38:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Why is Strait of Hormuz closed again? Here's what Iran authorities are saying",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5",
+   "utc": "2026-12-19T20:58:09Z",
    "tags": [
     "HORMUZ"
    ],
@@ -84,32 +106,10 @@
    "airspace": false
   },
   {
-   "title": "Hormuz tensions threaten alternative oil shipments",
-   "source": "Daily Observer",
-   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xNDlNWHFMWUVudVF1VkQtRUl0RmFJa0ozY2lWRWVnamYyU0w4c1dkRk1MYTlRakJzUGJFb082SzVucHRKVmc5cVZR?oc=5",
-   "utc": "2026-12-19T16:41:07Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Iran temporarily closes Strait of Hormuz to shipping amid severe weather warnings",
-   "source": "İlke Haber Ajansı",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDVRVWp3OEdhU3JKWllJVDYyOVk0VHJHc2I2OVpGM3lkcXp4R204cjBUVHplYUlPZWpSMWlsMEh4VHpMbFdzbWotaTF6Mkd2UDlzR0g3TzdGRWVYYVhNblVNNHl4eS1jVlh0UWRjM25PY1NjNU1QdFFuSHJ0NDd2OUtmQ2djT2tRZHpnUDM0MUUyOGUwZWFCZ3U0V2NNaEVVM2QwX1ozaWlzYU5JdlIwNU1FaDNZZGFKdmNLYw?oc=5",
-   "utc": "2026-12-19T16:30:32Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Iran halts Strait of Hormuz shipping until Sunday as storm warnings trigger maritime shutdown",
-   "source": "Business Upturn",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXR5TjZfRVdQX0VPS1hFRkxTa1l6RTNyZ3JoYlI2bHJfb3IzSnRFbERQaHJGZmxTUF9mSUNoTEM1R2w4VHBVMVNtQ0tRcV95djdGY2R0dU9qaktJSXkxR29KUW42TER6ams3RUtKWEZ2d1BVZl8zQWhxWkJ0TEF6aENBWXVtSkVDbkZlWlZnWEJ2TXBPUUk3amlwUlpyc3RyUUxUNlFYdFpVcUJXQmVTdWdNUlN1bTUxek9qTDB3dlJYTm9Dc1FwaTdEMWVJazRBdnh1SnhqaF9EUzM4TmRLTnRn?oc=5",
-   "utc": "2026-12-19T15:26:57Z",
+   "title": "India rides out historic Hormuz oil shock through deft diplomacy, but pays $41 bn price",
+   "source": "ET EnergyWorld",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMEs3R242b3lGbHRIWHVvWVA3cnVxc2RCTlo4YmtoWDBQNHRvMHB0QTQ0U2lHUmNIOUNlTEVpT2xjMmxDVXN3SXFWQi1hQXlDekxDRVA2ODN4djJjdTRtbUFDWnFUejhuTlR0ZTFIM3hMQUdJODRSNWp0YXFyREUtWWZvb2dHbjZsNDVsTDI3eFBTeUE3ZXRLdXFHTzdaT0JBZE9ZOUR3V3h3N2E4MGJhMWpSMTBkVGlleDJFOXpuRVM3OVNPSlQwalNuUnhrQVZtZl9fbW9YS1NYUEdjM21OQWhoT09MeWltTFU2atIB8gFBVV95cUxPTTFXTXVPeVhyT1lzV0h3REJRLWR3cUs1aHh2UWMtOFdjQ2J4b2h4ek5HRXd5X01yQXo5TE15UEgxMkRURlYzZVdabkFIVXRhRW4yLU9wNkZqaTlVajhMMTBmaThnZ0hteVM2ek81c2VaNUZUN19nM3A1RGliTjlqRUt1Qjl4LWVuaTA2N0tVa2JrY0doQV9mazhudGRLQ2pBZDR4MXQxdnV6Y1IzbjlLWUZDekx3NmRhN0dUNGhuUW14VmFwWVdVYXB0U3M5dUkwTUQ3bUpoUWtnQzN2SE8wQy1tS01CR3daX3dmVXRfM3oxUQ?oc=5",
+   "utc": "2026-12-19T20:46:32Z",
    "tags": [
     "HORMUZ"
    ],
@@ -124,7 +124,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.6,
+   "score": 8.5,
    "airspace": false
   },
   {
@@ -135,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -146,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -157,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 7.0,
+   "score": 6.8,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 96,
+  "global": 86,
   "baseline": 0.9,
-  "samples": 26,
+  "samples": 27,
   "hist": [
-   [
-    "2026-11-05T02:31:45Z",
-    0
-   ],
    [
     "2026-11-05T11:05:45Z",
     5
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-19T18:31:51Z",
+    0
+   ],
+   [
+    "2026-12-19T22:15:30Z",
     0
    ]
   ],

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T23:52:43Z",
+ "updated": "2026-12-19T00:38:12Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -12,6 +12,94 @@
   "Nikkei Asia": "ok (32)"
  },
  "items": [
+  {
+   "title": "Stocks close higher for third day but Micron weighs on chip rally",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+   "utc": "2026-12-19T00:26:16Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "utc": "2026-12-19T00:15:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "BBL sees gradual SME lending uptick",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3374925/bbl-sees-gradual-sme-lending-uptick",
+   "utc": "2026-12-19T00:15:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Cybersecurity push for everyday devices",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3375170/cybersecurity-push-for-everyday-devices",
+   "utc": "2026-12-19T00:09:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "AI supercharges cybercrime, putting Thai firms at risk",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3374955/ai-supercharges-cybercrime-putting-thai-firms-at-risk",
+   "utc": "2026-12-19T00:06:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Tourism, Culture ministries set to start controversial merger in April",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3374940/tourism-culture-ministries-set-to-start-controversial-merger-in-april",
+   "utc": "2026-12-19T00:03:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "US soldier convicted of wire fraud over Polymarket bets on Maduro's ouster",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
+   "utc": "2026-12-19T00:00:20Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Sanofi-Backed Biotech Diagonal Therapeutics Files for US IPO",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-18/sanofi-backed-biotech-diagonal-therapeutics-files-for-us-ipo",
+   "utc": "2026-12-18T23:56:31Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Photo Essay: China's Guangzhou accelerates its urban village overhaul",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbk5jNkc0cHpCV2Z3UVZ6ZW5QUXhzb1l4QnZEeFBSLXpDdzh2MnUtVkY0dTV4QWZyc0hfTTNmZnc0Vk00U3JaOW1jcFI2M2Y5NVRsRldKWWN2bVBYZ2VBTnFhZGJNOWMtX0JvSUF0THBDUDkzWkw1blhFZFVuc1N6UnJDODhFTm9leFpCRktraENfbU1EN2t3T2tPQWRPSkZlLVpiZW9ZQUdHTUpEV3c?oc=5",
+   "utc": "2026-12-18T23:55:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Foreign bank rules under review",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3375080/foreign-bank-rules-under-review",
+   "utc": "2026-12-18T23:49:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Huawei bets on solar expansion",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3375095/huawei-bets-on-solar-expansion",
+   "utc": "2026-12-18T23:47:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
   {
    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
    "source": "MarketWatch",
@@ -37,12 +125,20 @@
    "breaking": true
   },
   {
+   "title": "UN to pick caretaker chief after no deal on secretary-general, diplomat says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPMjVrcG00a3FQYjhSckFVYWVSeXhGcWE3WUZqeEtESE51dE5WaDJSNHJVZUVBbmJ0V1pCRmxuNjRkUF9Rb0RrTm9LdzVjdm5ERHk1bFFrRVY5Z2lYazd1WWxyem1aUXFKMUdteV92SjRqdWctczFDSzZ1bW8tTndEUzI1aVdmWWhUR2tiOW1SUzdtZHVIc3g4djJwRWRQTUxKdjBIQUpBbkRHNldmUjl4UTBpYVppVkYw?oc=5",
+   "utc": "2026-12-18T23:39:41Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
    "title": "U.S. soldier convicted of wire fraud in Polymarket bets case over Maduro raid",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/18/polymarket-maduro-raid-gannon-van-dyke-wire-fraud-verdict.html",
    "utc": "2026-12-18T23:35:23Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -50,7 +146,7 @@
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "utc": "2026-12-18T23:32:00Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Mangione Gets 35 Years in Prison for Killing Healthcare CEO",
@@ -58,7 +154,7 @@
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/mangione-gets-35-years-for-killing-healthcare-ceo-video",
    "utc": "2026-12-18T23:28:20Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Wall St Week Ahead Inflation data headlines holiday-shortened week as investors hope for Santa rally",
@@ -66,109 +162,13 @@
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNT0RiNWJzV0d5OTNlMF9sUGdnb0ppcEhNS2Jad0FOS2VTbUM4WjJUOWNzSWh5bmRkRW5vWFBnbjNzc1hsUTVKeEFieXVTalAwOHg5MkJvVUZXNmJtUERRMWh5R21KaWpMOFJfckp6TXVoeld5RklER1U1eExNTWtmN2FvZFFPblE0TWlqdnJrS2hDcGl4TVFUek5td0tKUWxCYUY5a1NQS0JWUF9mcURKNHo2SXE3dG9KSWVVazVR?oc=5",
    "utc": "2026-12-18T23:27:43Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Michaels CEO on Seasonal Crafts and Analog Experiences",
    "source": "Bloomberg",
    "link": "https://www.bloomberg.com/news/videos/2026-12-18/michaels-ceo-on-seasonal-crafts-and-analog-experiences-video",
    "utc": "2026-12-18T23:15:50Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Wall Street Regulator Scraps Equities Trade-Through Rule",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/wall-street-regulator-scraps-equities-trade-through-rule",
-   "utc": "2026-12-18T23:14:46Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Jim Cramer’s guide to investing: two lessons every investor should learn",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/jim-cramers-guide-to-investing-two-lessons-every-investor-should-learn.html",
-   "utc": "2026-12-18T23:14:06Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Anthropic is now in rarefied air as stock surge pushes valuation above $2 trillion",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/anthropic-is-now-in-rarefied-air-as-stock-surge-pushes-valuation-above-2-trillion-1bdc0dda?mod=mw_rss_topstories",
-   "utc": "2026-12-18T23:12:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Asian soccer ends a year to forget with hard lessons to learn",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPOXhqYjdLX0x2S2luUWQzekZxb3E2UlVVVnBXMUIyQ282a0VHc2ZRWWhpS0VTUmxORlpnMUpJSFpXa1FVMUZGblVQd2lDeGxfY0FfYU53bmpuSE1tR2FZNTVZTExXMy1Wc3k5WklkUHVOZFlaNUpjSzVORmpPS2Rkc25iYWs1UF9KeVRmYjV1YWJsLWZySDJTQmdoZGV3cHVqUkN3bw?oc=5",
-   "utc": "2026-12-18T23:11:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Can Elon Musk Really Launch Millions of Data Centers into Space?",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Can-Elon-Musk-Really-Launch-Millions-of-Data-Centers-into-Space.html",
-   "utc": "2026-12-18T23:00:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Paul Dergarabedian on Box Office Outlook for “Dunesday”",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/paul-dergarabedian-on-box-office-outlook-for-dunesday-video",
-   "utc": "2026-12-18T22:56:20Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Gopuff CEO on Partnership With Influencer IShowSpeed",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/gopuff-ceo-on-partnership-with-influencer-ishowspeed-video",
-   "utc": "2026-12-18T22:50:14Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US soldier convicted at trial over Polymarket bets on Maduro's ouster",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNFh3Mkl5Wk1ZeWhYcGZEcFdNYVoxeTctSTZ0U2NPMXlOa3h6UU04MUt5NHY1TXVCY01PQXYzWTRTRk94X2VhVVBwMkZwNDNHNTRFM0FsMzJqaW5IWWloTXJoUHN3M25GZkdQdTNGR3RkenQ5RGtXMG9ORTQ0dmpiZlpzNHAxamlFR3pSblk5R2FDVlQ5aVN1a1d0LWhPb3BIWHdrTV9oenp3V0E1QVhXbE5jdFNDZw?oc=5",
-   "utc": "2026-12-18T22:44:56Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Prediction market odds of Lutnick leaving Commerce fall after Senate hearing",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/18/howard-lutnick-kalshi-odds-senate-hearing.html",
-   "utc": "2026-12-18T22:43:03Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Soldier Found Guilty of Wire Fraud in Maduro Betting Case",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-18/soldier-found-guilty-of-wire-fraud-in-maduro-betting-case",
-   "utc": "2026-12-18T22:42:28Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump says a meeting with North Korean leader will be arranged next year",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNWjBjWGxkVmJ5ZS1mbVB1WW5CaGVpN29Fc284QkdEQWJ1dG0xOTYyRDI3UXJpOVF3Wlc4dTFER0MxdDBDV3BlREtXczgyN1pTdHh0eW1RaEVIRDR3T0ZFajlVeDRQWnBhczhkTUhib0ljM1N0RE9DZTFhWXgwOGdTcDJ6cGJJVnItaEFVWGRBQUI5TEJiYW5VaXpyZF96ekF4OWNpVmhIanFWalhvRGtKYlBicUxlSnVqY3o5aFR3RUQ0SVFQ?oc=5",
-   "utc": "2026-12-18T22:40:24Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Closing Out 2026, Riding Out Volatility, ‘Cash-Maxxxing’",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-18/bloomberg-money-12-18-2026-video",
-   "utc": "2026-12-18T22:37:50Z",
    "tag": "MARKETS",
    "breaking": false
   }

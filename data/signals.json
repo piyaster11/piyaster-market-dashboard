@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-18T23:53:29Z",
- "level": 59,
+ "updated": "2026-12-19T00:38:28Z",
+ "level": 56,
  "band": "Alert",
  "components": [
   [
@@ -12,15 +12,15 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   39,
+   40,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   4,
-   12,
+   3,
+   9,
    15,
    "3 pts each"
   ],
@@ -73,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "Broken water main causes large sinkhole in Brooklyn, leading to building evacuations",
+   "source": "The Northern Virginia Daily",
+   "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxNS01uWW1jam5MVUpmcFpDSzdBb3Vid3U4S0JQNTFDN3NsNm9fcFJLb29XdVh3YlkwQllacElBUWFMN3RmeHhONUh1UkF0R1hvamtkYmNnTWpMcDE1T1VlRUZJdU93OUN3akxmcDc4cG5hbGRycVgzZ3FEOWJJVks5SmNXcVlUVUN1Ui1OdmdhSnkwNzNuSU5FVnpJODhFVVJhd1Vja19GWUlxYzBmMmZ4Y0FzRjhGdmxYNU1WX05ZY3d3bkFmVjdMTWlWRjI0Q0VSMVFFNlNQb1BNdTVzQ2xTSFFCcWZWNmdUZFJsSlNqcWp5WXNEaGFOWTNNcWtiN0p5WmZ5OXhPenNSMm8tWlgwTQ?oc=5",
+   "utc": "2026-12-18T22:50:56Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "WARNING: Banks On High ‘DEFCON 1’ Alert As AI-Powered Cyberattacks Threatens Global Financial Stability",
    "source": "LinkedIn",
    "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPMzJKSHdwN005WnkxekV5b2wySDlnVnNTQ0F4WEdKUTZ0TmxicUtzczRKQk4yeldkbWUwZlU5VGhvWFMxZXBad3R6Q0ZZdkZiT3pPYXZYX2hZUnNPeTRrNGVFMjdWVDVrX3hsdFlzOUVyQVFraVZ0cFJKSzdXY25zdlRfOFZZczU5R282YjljTE05VmNYc21ka0Nn?oc=5",
@@ -102,17 +113,6 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Banks at DEFCON 1 Crisis as Crushing Wave of AI Cyberattacks Intensifies",
-   "source": "Futurism",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE13ZE9LTXA0dGhvUzJobThaZjJ3WWF6TVptUU8zbVAwRnd3WDJSLWNQWHNvdXlHVk9fczhwZzdLR3R6RkVuVkdXMHkzb1hPNGJQMkFseUhsd19FNUFja2l6NGpSd3VFcW5GWU5jb2s5eXVtb2pJMTdNMWZHVEIyZw?oc=5",
-   "utc": "2026-12-18T18:48:30Z",
-   "tags": [
-    "NUKE"
-   ],
    "score": 4.8,
    "airspace": false
   },
@@ -124,7 +124,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 7.8,
+   "score": 7.7,
    "airspace": false
   },
   {
@@ -146,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -157,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -185,14 +185,10 @@
  ],
  "mil": {
   "count": 0,
-  "global": 129,
+  "global": 110,
   "baseline": 0.8,
-  "samples": 23,
+  "samples": 24,
   "hist": [
-   [
-    "2026-11-04T06:36:35Z",
-    2
-   ],
    [
     "2026-11-04T15:30:48Z",
     1
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-18T23:53:29Z",
+    0
+   ],
+   [
+    "2026-12-19T00:38:28Z",
     0
    ]
   ],

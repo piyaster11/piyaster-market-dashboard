@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:15:08Z",
+ "updated": "2026-12-19T23:55:34Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -13,12 +13,92 @@
  },
  "items": [
   {
+   "title": "A slow cruise up the Mekong through Laos",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZJVUg5a2lNQlUyNkEwQ3ZTbWlXSTBwMDV6V2l4djdxRGtWVTFUcU9ycmhRX3A1M3FRNmp0eGpLTHpwOHJudEJER1c4YmdXQXI5SUFUMExaVkM3R0c3Qld0UG55MENBN0FldzNQSUZ6OXlSekRJR081NXczY1k2NEVlVEpEQVdzQVp2aW13MmJhZkhQRFhZ?oc=5",
+   "utc": "2026-12-19T23:35:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "5 killed as Bangladesh security forces clash with Hasina's supporters",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnBmUHQwUVI3ajRyNjZjSUNKZXBQM3poY0RiQ1FYSENPT0RUelp6ZGZiQmFlbUxuT1Z4RDFHcHZFbU1NcWZSRXhZcWdVX19uaWQ1c0FGTy1IVm4yc0hzOEpScGZQNWpCVG9OSXp2bzVrbkVwMEd3SzJ1ZEo2OTIxcC05dU5kekdUSWctNDhmcWlXN0tSYnluZlVXTy1yVGVVcGF4Xw?oc=5",
+   "utc": "2026-12-19T23:07:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
+   "utc": "2026-12-19T23:05:22Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
+   "utc": "2026-12-19T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Nepal pushes for UN probe of Israeli fire that killed 4 peacekeepers",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVRDeklzQWdRX1o3WDhhVFlSRzZDcnBJOGw0QTNEbzd1eTBFcENSOURJdlpqOURBbTRPcXcwRUFjQTB1YVNzeHh2Z28xVVRyUzNBRERSRlhZdkF1a0FOR1RyTWF1WGZXZk1Ca2laWTB2YW1JZnlsWmNLMERyYTlnWTYxMzJsU0MzTHZZQ0pmc00wRUJiVVBUVXZpbVNXTDFaMXpQTDhTOVd0bXdhcHVZUEt4aTNCMmMyMkJkUQ?oc=5",
+   "utc": "2026-12-19T22:43:00Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
+   "utc": "2026-12-19T22:42:47Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
+   "utc": "2026-12-19T22:28:59Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
+   "utc": "2026-12-19T22:28:08Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+   "utc": "2026-12-19T22:21:54Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Jordan to execute three men over deadly church attack, state media says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+   "utc": "2026-12-19T22:07:41Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
    "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
    "utc": "2026-12-19T22:01:18Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
@@ -26,7 +106,7 @@
    "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
    "utc": "2026-12-19T22:00:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -34,7 +114,7 @@
    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
    "utc": "2026-12-19T22:00:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "The AI Boom Is Fueling a New Copper Rush in Latin America",
@@ -42,23 +122,23 @@
    "link": "https://oilprice.com/Energy/Energy-General/The-AI-Boom-Is-Fueling-a-New-Copper-Rush-in-Latin-America.html",
    "utc": "2026-12-19T22:00:00Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
-   "utc": "2026-12-19T21:56:50Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Melania Trump accuses Republican lawmaker of 'baseless lies' about Epstein files",
+   "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdkY1SWEyXzRLN2k4TXZjQ2k5R2laTVZ1SDR4cWFIdlZSV3N1a1lhelRxWXNURGszSDVCcjdYalpxSnRyYXhoN3NsWjgyUTJEZFlNRE9HSFplejNmRXUyaEp5a3VNWGtfdGN3Q3FkTGRyMDlfSzNmT1lhSUtGbXNkY1NzMXhUMjJuSUF0RmxIVG5wUGhpYTgtcFZiTkppWjVhMERELWdtQnpmSTg3SFBXOGV4d2JDYlBheW9BMA?oc=5",
-   "utc": "2026-12-19T21:35:03Z",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0Z5Y3VCbVVpVU5VaXZ4UmphcXp5NWtvMEg5bkdsNmh3MWhDR0gzVC0xUWZ3a3p5SGl5OFoyb3h4NTB3ZE9CMHB1b3l2a1BXRUR3Mkh5UFlZekc1V3pwcFRIV3NIcXBBaGN6UTI3MVA2aWlHa05BUUxQSFNxZDNEMjJIdHFFSmRvajlVTHkyWHJucUcxcjV5aWFNdUE2VlVDM1haTUg3dk0wdjdBYUE?oc=5",
+   "utc": "2026-12-19T21:54:49Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
+   "utc": "2026-12-19T21:48:03Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
@@ -66,14 +146,14 @@
    "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
    "utc": "2026-12-19T21:30:00Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Vance tests 2028 message with young conservatives after Republican midterm losses",
+   "title": "Trump says he wants group probing alleged China interference to work longer",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-   "utc": "2026-12-19T21:10:28Z",
-   "tag": "MARKETS",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
+   "utc": "2026-12-19T21:13:06Z",
+   "tag": "CHINA",
    "breaking": false
   },
   {
@@ -90,86 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlh1T2RYc3VsTzdIVTkwbnF4anItelhMSjQ4cjhRTjBoanFLS2poY0daY3lkbVppQ0tKWjdxWDdaUHVsZm1TS2J3LU9yZnRkczNvZkNEM3BDVnVrTllMTFJIY2hXdG44eWhiOEVianJiYU9pOUgyNE9zU1hma2tMVWJaLWN3U0s0c1p5RGRhNDc2NlhxLXQ0c2Q0STg3U3c4U0lxd0FneWF5UUM0U3l5NDhMV3JwZGsxWXgwQg?oc=5",
    "utc": "2026-12-19T20:23:46Z",
    "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "US links Russia's GRU military intelligence to Serbia plant blasts, NYT reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQd0xYMHVGTEthc0tFVVhPNkx5RURQNnNBNHBqT3plbDJ5cGdpWE8wQzJGbGF0TjVkeVIwNldsV3FESUNrVmhzM3dndVB4Q1RQY3o3bkYyYWZnQ3psaTBrZzVidFg2VW44MHRmYW1IUjdOdFM5M2dqWjJJV0d2QUxjZXlHaVJCRjlsbkFsT3hNV1I4OFczQlZfdGtWQ1ExMGNIcEZoWTZXYllPQWIzcWZMYVdIZlJmRHc?oc=5",
-   "utc": "2026-12-19T20:21:06Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "utc": "2026-12-19T20:15:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "In an AI Debt Deluge, Hedge Funds Gain More Sway: Credit Weekly",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-19/in-an-ai-debt-deluge-hedge-funds-gain-more-sway-credit-weekly",
-   "utc": "2026-12-19T20:00:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "My late mother promised me her $20,000 jewelry collection 10 years ago. Now my sister wants proof it’s mine.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-mother-left-me-her-jewelry-10-years-ago-my-sister-now-wants-proof-its-mine-how-can-i-fight-back-b8d83d04?mod=mw_rss_topstories",
-   "utc": "2026-12-19T20:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "MIT Is Testing Additives That Could Stretch U.S. Uranium Fuel Further",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/MIT-Is-Testing-Additives-That-Could-Stretch-US-Uranium-Fuel-Further.html",
-   "utc": "2026-12-19T20:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Yemen's Houthis threaten Saudi ports after Ras Isa operation",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQZU1FZEtDTUFXOXFQR0JmN2d2aFpITTBtLTNrWTVQQ01ncld2WlhCSTF1NU91cGFGb3QyQnFlb0tIdzREY0lkSFVfNjlOdVFsOEtGQS13T1RJVEsxNEE1ekMyYl9uT2dmN1pwMFJiRlF0Q2k0V1prNHpVR0hhM1VGUUlRNnhwNG05Q2JiWWJtRXk5X2sxdzZGQVBPMXFDNS1hM1BoUl9BalM0ZkNQT29XOFJGZw?oc=5",
-   "utc": "2026-12-19T19:47:32Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Mexican waterways choked with waste from booming tequila industry",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPYnpGRWJWVlVmejBiRTdYd0I5cFRZcU9jZ2J1WktoeWtJTHA5ajMtRE5PekplUUpON2syTGVnMUtiRkJWQU5xcUNtZklqNmtVQS1QQlJFS2ZVQnJQdXV1OUFpWnRTaXViaktkRHNMTWg1bDd1TFJicUhRT2dYX2NQMEtIWUxrYWdZd2xicjFGc2lCemY2cGtpQ0lQZmk1R0ItemxSWjRUUUcwSkJrU005WGFySlB3UFRM?oc=5",
-   "utc": "2026-12-19T19:42:26Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Why cybersecurity stocks are a ‘contra-AI trade’ built to win in almost any scenario, according to BofA",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-cybersecurity-stocks-are-a-contra-ai-trade-built-to-win-in-almost-any-scenario-according-to-bofa-3e4ebaee?mod=mw_rss_topstories",
-   "utc": "2026-12-19T19:31:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZ01Rd05qV2Z0b2hmd2ZzMUdTX284STJVTzBGRmhkTFhSMmR1ekJELUozS1VhdC1pZzFvQmJxR2JNY2ZiWGczVTE5a2lpM0cxWlJaOTc2LUFrd0YzNnpZUmdydVlmY2Y5b0xHMkNHeHJUUEprSm52SE9WZ1ZYU180TlJjYnVlcEpDN0ZPemZ0U1dGOFBOTnpLOW01azBIVkhxLXhsRjN2R0N4Z0dkSE9rb2RXMEVRSWVSN1lLaGlHYw?oc=5",
-   "utc": "2026-12-19T19:26:20Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "7409.JNX - | Stock Price & Latest News",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPWUxZZTlENUZZWGp3MjEtLWZPV004bUc1Z1Uwdm0zMTJTYmZvRkduandYWHRTcmw3bmVQQmp1MlhUQTFJSmVCU1BLczJoZ3hULXd2RmN0YjFOUXFNOTIxd083T0poRk9ZLWpxeTBoQS1JdVIxNTJNb2FWVUdqYmRuOHVTcERTOFk?oc=5",
-   "utc": "2026-12-19T18:57:51Z",
-   "tag": "STOCKS",
    "breaking": false
   }
  ]

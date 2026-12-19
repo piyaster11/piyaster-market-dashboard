@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T22:15:30Z",
+ "updated": "2026-12-19T23:55:48Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -76,11 +76,11 @@
    "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
    "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkVpSjRFcWN4ZFVKOTczSkFGTVFKc0lpcEd1OGhsU1dpYS1rVVVRNEdXdW1qOUwwdUlySUl5ZnZTdXE3Qkl3SUNfRzgxajRjOGc0VnRCTVVYbHEtMnppWWtlVXZCak84X2owZ3p1UEJHLUNqQkgyaXc1ZXFiakJDMkZzdjRUNFM0bkY3RFhwZkRGMVpHeHFrNWx1LWppd0o1U0NGZE9LakVaQV9iLWtKTg?oc=5",
-   "utc": "2026-12-19T21:45:00Z",
+   "utc": "2026-12-19T22:18:00Z",
    "tags": [
     "NUKE"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -91,7 +91,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -124,7 +124,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.5,
+   "score": 8.4,
    "airspace": false
   },
   {
@@ -135,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -184,15 +184,11 @@
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 86,
-  "baseline": 0.9,
-  "samples": 27,
+  "count": 1,
+  "global": 85,
+  "baseline": 0.8,
+  "samples": 26,
   "hist": [
-   [
-    "2026-11-05T11:05:45Z",
-    5
-   ],
    [
     "2026-11-05T18:49:02Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-19T22:15:30Z",
     0
+   ],
+   [
+    "2026-12-19T23:55:48Z",
+    1
    ]
   ],
   "box": [

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-19T13:20:37Z",
- "level": 63,
- "band": "Alert",
+ "updated": "2026-12-19T18:31:51Z",
+ "level": 47,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   37,
+   39,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   2,
-   6,
+   0,
+   0,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   10,
+   0,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,6 +73,50 @@
  ],
  "headlines": [
   {
+   "title": "Shafaq News..Iran restricts maritime traffic in Hormuz over storm warnings",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQMi1VS2NxTTJjVDFReGdNN01VTGE0QnJ2cndDX0JxQnd6RkcwRlk5N2VieV92czE1bkFlVnQweU5KLVI3T1otZ3lfakktNWFUd01jWHBJWDBTa25aMlJ2aWN2elhoZVdEVGo4U29xeU5TUDZpSnZfX0NMUUN2T3U5TEwxRjUza1VhQWtqWHhPWGRfNGs?oc=5",
+   "utc": "2026-12-19T16:55:17Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Hormuz tensions threaten alternative oil shipments",
+   "source": "Daily Observer",
+   "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE8xNDlNWHFMWUVudVF1VkQtRUl0RmFJa0ozY2lWRWVnamYyU0w4c1dkRk1MYTlRakJzUGJFb082SzVucHRKVmc5cVZR?oc=5",
+   "utc": "2026-12-19T16:41:07Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran temporarily closes Strait of Hormuz to shipping amid severe weather warnings",
+   "source": "İlke Haber Ajansı",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPRDVRVWp3OEdhU3JKWllJVDYyOVk0VHJHc2I2OVpGM3lkcXp4R204cjBUVHplYUlPZWpSMWlsMEh4VHpMbFdzbWotaTF6Mkd2UDlzR0g3TzdGRWVYYVhNblVNNHl4eS1jVlh0UWRjM25PY1NjNU1QdFFuSHJ0NDd2OUtmQ2djT2tRZHpnUDM0MUUyOGUwZWFCZ3U0V2NNaEVVM2QwX1ozaWlzYU5JdlIwNU1FaDNZZGFKdmNLYw?oc=5",
+   "utc": "2026-12-19T16:30:32Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran halts Strait of Hormuz shipping until Sunday as storm warnings trigger maritime shutdown",
+   "source": "Business Upturn",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNSXR5TjZfRVdQX0VPS1hFRkxTa1l6RTNyZ3JoYlI2bHJfb3IzSnRFbERQaHJGZmxTUF9mSUNoTEM1R2w4VHBVMVNtQ0tRcV95djdGY2R0dU9qaktJSXkxR29KUW42TER6ams3RUtKWEZ2d1BVZl8zQWhxWkJ0TEF6aENBWXVtSkVDbkZlWlZnWEJ2TXBPUUk3amlwUlpyc3RyUUxUNlFYdFpVcUJXQmVTdWdNUlN1bTUxek9qTDB3dlJYTm9Dc1FwaTdEMWVJazRBdnh1SnhqaF9EUzM4TmRLTnRn?oc=5",
+   "utc": "2026-12-19T15:26:57Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
@@ -80,7 +124,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.8,
+   "score": 8.6,
    "airspace": false
   },
   {
@@ -91,29 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
-   "airspace": false
-  },
-  {
-   "title": "India's Hormuz Oil Shock: Diplomacy, Cost & Energy Security",
-   "source": "Rediff Money",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRGdMS2E2WVJNa2pSODMzeU96Q0JZU3RNM05STlEtOWZYbmhvV2VoVEctOTVrdEdGamsyNktQUXZVNTRCakFyZ29mTXU3VXBEdUVXLTBTRkFXaHg2SzZrZVA1RkR0MmNQQmVMOGRUTkNHSkN0Z1NlTUJVb3hOSzBlMXRwcVlVcWRVdVNiWE1TMXJPT0FLNDNqTldTeHFHLXQwZ2VKNHl5MWFZWUHSAbABQVVfeXFMTnZMblBZd04zRmNZV1A2OUZOQ0xVVW4ydWlpZlFUdUFfNUU5bFhJUG9PRDNqZnZpaEhEQWdPdWdWTUJnWjUzemRNQ0hjMGhJdTR4TDltUmotZHFkT1FPR3phSDh2ZFROZXhmekhmbHFDZVhaQlZELTJQOFhIWnhIOTJlOUItLUpsVFJEeUFMV1JvSUhlQWZpWG42WG9wQmw2QjVaLVkxenZUVVl3cFRVMFU?oc=5",
-   "utc": "2026-12-19T08:11:13Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "How AI-fueled cyberattacks on US banks have raised DEFCON 1 alarm among executives?",
-   "source": "ET Now",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxORy1LSi1oUlBCcWpZd1JqMGNtSkMwTERqWHJyazhxYWRTd2R6eEh1X2VaUWpNTXp2eDRGc0lmV2Q0dElzazQwRUh2bEk0NkdWbTZJN3lIaHEwNjVXVU96aVhxRGxHakljenZHay1HekhHNnl4Q084YWJSdkgzVndYUVdaUnpEUGZCNkp6elpBejZ3dlBkZmZrMmhNbTBMa2JHS0w3VXd2LXhqX0Q4dk9CM3FjRUNhUHluMmxyLTRyNkZqbFBTQm5PM0RRVdIB0AFBVV95cUxQYVE5cFFTUnliQTFpaFgzS3Bjd0ZBZWdELTNSQ3RvQU5vVFkzSk9xZGNnSTE1NGRWczlfeDF5V0R0RG5jTURDa1lvTnMyeUJpY1Q0ZVhOQTJPVzZwMGdmb2o4WEl2elF6NTVia3RUSkY5TDRrMTlBb3FNWFgyQmFFcHBkTjdsSTZpTGVYa3dMRzVKV0J3a1JiLXZCaDJVUE1hOEEyY2ZPdzBjU3o5T0lXa19RQ25vSUtuZUdMbzEzMGM4SGtXZlRNOS1BZ3lJM1VH?oc=5",
-   "utc": "2026-12-19T07:24:14Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.8,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -124,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -135,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -146,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -157,42 +179,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 7.2,
-   "airspace": false
-  },
-  {
-   "title": "Oil tanker targeted in Hormuz; all 15 Indian seafarers safe",
-   "source": "Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRUI5ZU1BTWdVTXRZOE5QY3dLTEh6a0RPSlpSQTVCNFp0UGtXY0ZJMGlweklkQkJsRHU2V0JCc3Eyb045bkpFVTdmOXd3UjdzTTV0M1JzSjI2NnJNdlM4bDdsRDBERnZtZGJJanpDbnJMYUhDd2ZpWmFDNElWcnpNenhMcWxOMmFCZUxoLVlzTHFFdVdfNS1MUGhBUUZIZTdLOGhNX245RVN1dTBGclZKNllLNzZxcGZyT29wb1RianlaQWdOUWZiYmdTX1JXQU5jbDZXZG9fdnNoZw?oc=5",
-   "utc": "2026-12-18T08:53:25Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Four Oil Tankers Explode After Hitting Mines In Strait Of Hormuz",
-   "source": "Channels Television",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPVDRMdWNndUVQdWRqQm1ENTZEbjhMSlNTMHJYc1ZmTE5XMzlsOTFjWVdxS2YyYnR4NG1DM0JwSXBCYUliQ0NmYzlzMlpRUXdMc2V0MFRIN1pOTWZmSEhCSTVDNm9haUhGNEtQczJrM1ZMMVhlaTUtZFg0dXE0Nk9pOFRWRF9rZ25IVDVyU3dUYmpkN3A4cUJKbkhkVE1KNWJVLTVDT0lR?oc=5",
-   "utc": "2026-12-18T08:50:13Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
+   "score": 7.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 83,
-  "baseline": 0.8,
-  "samples": 25,
+  "count": 0,
+  "global": 96,
+  "baseline": 0.9,
+  "samples": 26,
   "hist": [
-   [
-    "2026-11-05T00:21:15Z",
-    0
-   ],
    [
     "2026-11-05T02:31:45Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-19T13:20:37Z",
     2
+   ],
+   [
+    "2026-12-19T18:31:51Z",
+    0
    ]
   ],
   "box": [

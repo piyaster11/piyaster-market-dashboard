@@ -46,6 +46,7 @@ jobs:
         run: python scripts/refresh_holders.py --if-stale-hours 20
 
       - name: Commit if data changed
+        if: github.ref == 'refs/heads/main'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

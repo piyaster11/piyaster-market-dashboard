@@ -46,14 +46,35 @@ def get(sym):
             last = e; time.sleep(1.5 * attempt)
     raise last
 
+def fresh_enough(row, max_age_min=40):
+    """Skip a Yahoo refetch when the terminal sync already wrote a recent value."""
+    if not isinstance(row, dict) or row.get("stale") or not isinstance(row.get("v"), (int, float)):
+        return False
+    t = row.get("t")
+    if not t:
+        return False
+    try:
+        ts = datetime.fromisoformat(str(t).replace("Z", "+00:00"))
+    except Exception:
+        return False
+    age = (datetime.now(timezone.utc) - ts.astimezone(timezone.utc)).total_seconds()
+    return 0 <= age <= max_age_min * 60
+
 def main():
     import urllib.parse  # noqa
-    old = {}
+    old_doc, old = {}, {}
     if os.path.exists(OUT):
-        try: old = json.load(open(OUT)).get("q", {})
-        except Exception: pass
+        try:
+            old_doc = json.load(open(OUT))
+            old = old_doc.get("q", {})
+        except Exception:
+            old_doc, old = {}, {}
+    cache_fresh = fresh_enough({"t": old_doc.get("updated"), "v": 1, "stale": False})
+    synced = {"spx", "dow", "ndq", "y10", "wti", "gold"}
     q, ok = dict(old), 0
     for k, s in SYMS.items():
+        if cache_fresh and k in synced and isinstance(old.get(k), dict) and isinstance(old[k].get("v"), (int, float)):
+            print(f"{k:5} skip (fresh terminal/briefing cache)", file=sys.stderr); ok += 1; continue
         try: q[k] = get(s); q[k]["stale"] = False; ok += 1
         except Exception as e:
             if k in q: q[k]["stale"] = True

@@ -20,7 +20,7 @@ jobs:
       - name: Install Playwright (uses the runner's preinstalled Google Chrome)
         run: pip install --quiet playwright
         continue-on-error: true
-      - name: Fetch prices (Yahoo chart API)
+      - name: Fetch prices (Yahoo chart API; skips symbols the terminal refresh already cached)
         run: python scripts/fetch_prices.py
         continue-on-error: true
       - name: Fetch early warning signals

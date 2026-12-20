@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T18:32:54Z",
- "level": 55,
+ "updated": "2026-12-20T22:31:03Z",
+ "level": 50,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   34,
+   31,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   0,
-   0,
+   1,
+   3,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   8,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,6 +73,28 @@
  ],
  "headlines": [
   {
+   "title": "Iran Just Got Handed a Warning at Sea: US Destroyers Have Launched 'Thousands of Missiles to Protect International Shipping' in Hormuz",
+   "source": "National Security Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaDcxLXNIZ280dzRaZlJMcUFYMjcxM1FHMTRZMFBPOU9oTy05Q3ZmcmhZNDFVM3k3Rm1wU0ZaQWlRYVRCdW5vOUxCaV82Q3ZCMGQzYUR5US03UVVZSW5pUFplU0c4WFh5dlJVQlU0T29nc3E4U21qa2NGS3FiUXBCSFFkRTJySjRUNzlvTUs1VWREZ24yTVdwemh0RmE2U3FOMjRvNm9aVDl5WUkxWHlWVlR3WDNIN0cwbURSeHJrQXBMdUFESkxWZWlQY0dLdkpqVDh3Qlg1Y3BmbGpsamhhcVVfczNKTm9KQlJzbVpZTEg3aFFPMlJLZU1JZlY?oc=5",
+   "utc": "2026-12-20T20:54:47Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "A NOTAM has been issued for an area of 700 kilometers from Kırklareli to Sinop.",
+   "source": "Haberler.com",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPZHNrYXMyNFVQcUZndnlKNDRmNnA4SXpwbEZrWnlubTlWVkNReFVoNUltMlFrVS11c3pvd2dmZVo5QTF2UllUYTRGRlpBUGlwQlN1MTYwOGM5VldrOFJIRWpZdHN5SGt4WkFpQkhVTGxUeXdmMUlnVW1zaGZXSnlXUg?oc=5",
+   "utc": "2026-12-20T19:04:44Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.9,
+   "airspace": true
+  },
+  {
    "title": "pakistan solar boom strengthens energy security amid hormuz",
    "source": "NewzTodays",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzVNM2VmR0g2QzliMDczTXdOakZGb0FVZXJKVlhvQURsc29XZUN3QmZhWnQtVU12UmFxbFAtUVFEbTZzd2ptNUpGdW5hMEVVU1dBcGRoYnNQQTJnWURwMjRJcFVwa2tkZXRxTUlScmQzR0NiRXhub0lrUnlGVkVHQkV3bjNOcXFrSnNrSnVB?oc=5",
@@ -80,27 +102,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
-   "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONElLSU1kUzZGU09kX0Q5NXhNWVFUQU9kY0dCOEJvdjFiTkpuU0NTUnZBMDdDcTZadWU2cVNwczU2MmoyVHg1OVgybVY4dGM0UmMxdWhKZW5vRlpYMG9hTkxoaUc4NVJLRmtINXVCajgwdUVvSk1HRzBWWXBOYUp1UnJOUWhlQVBQZ0Foa0JodXhlUVpLMHVZVQ?oc=5",
+   "title": "Pakistan's Solar Boom Is Shielding It From the Hormuz Crisis",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOVnY5VnExNHoyWm1aVWExdGZHdm1hTng2dlQwbzlraWF1WmhpMVFNSDNGOWhGX1BVV0NqdTk1UnUtVmRBWVFSZnRmWV9QbFptdzZ3UnhQVV9hQWFZU2FVU3FfdGpwRzlUaXZ6NlJnaW1RUzc4MUxKQnNmVElZa0VuaGE3dmpQejVicmlDNG9oREpKMGFrXzJaQ0M0bnN1Wk9RTWNKeXhFLTcwSnM2N3BqV3RORTZKSlFk0gG-AUFVX3lxTE5Ld3FuTjJFNExmUlVzZjhfZC1EYVNTLVhPTURYQjRpbEp4TE1TNFBqYzVLZm95bmJJSUF3YjR5RXFYdHh3ejVKcUtIVUh6S0tKUFFNa3U1dG5IWUVBTnhCUnRDeVEyUS01MWhlYjQ2akZ3WE9iTlUtc01JLVhXOFktOXJHY3ZkV2sxSXZQWHdWcjdtb2k0WEFhYm45RnkxUkF1ZFl6M0xjV0lvUEdEZWs1R29GNlNwNkpua0xQS2c?oc=5",
    "utc": "2026-12-20T16:00:00Z",
    "tags": [
     "HORMUZ"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
-   "utc": "2026-12-20T11:40:38Z",
-   "tags": [
-    "NUKE"
    ],
    "score": 4.7,
    "airspace": false
@@ -113,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -124,7 +135,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.5,
+   "airspace": false
+  },
+  {
+   "title": "Oil Prices Up Over 3% Over Concerns About Prolonged Hormuz Disruption",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWU1mb2RuUzdVRV81T2J1UnFkcUNwVlpVT1Y2YzJma2RueGZxbHowQmJJSWg2a2ItWC1IUUpxUEMzNW5xS0RiWlZGMklDVUotczE2RmFrUUZIRE1PMDRuTVI5eHlRRkZNQlY3TFM3cXYzM3FleGk5cW1ZbF9NbHFEbmlfTEt6R0lmOU5hYmlscGpzYW9oUkRIT290MjVidzc1?oc=5",
+   "utc": "2026-12-20T09:15:48Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -135,18 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Nightmare winter: 26% energy hike hits Europe as Iran war and Hormuz crisis boomerang",
-   "source": "Bankingnews",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTJUazRrQTNSS1RPTkUtWUNuZVFmOXpuems1bHlRbFNsVXlpTUNoWGdxVUtMVEV3MFNCdm9sdGZRMUV6NC1rYVBQZVRDRnBteGlVTURoUFIyQzc3WTJBelJpMTlqSl9yeG4xcUJtOUE1RzdLbzk5aWdhREE3SmJRbTV4SkVtVGFRMTZUaWNKclhRNVJJYWo3VE01M1ltaUNjX1IycEd3Mm1PdkRfSE1kZEh4V1JxbWZpbzEzS0VhVEtpM1lCZWI3MGRTM2VPS2hIWXo5U2FwU1YwTUJSZEktS1JKM0FlQ1lOUVVMWmV3?oc=5",
-   "utc": "2026-12-20T03:31:13Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -157,7 +168,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.9,
+   "score": 7.7,
    "airspace": false
   },
   {
@@ -168,31 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Yet another violating oil tanker catches fire in east Hormuz",
-   "source": "نورنیوز",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZ08tVXRTN3pPNlV5NXpPTld0Y0IxSkw5T0NZSlUtUGFUcWw0SlE5UW5rN003YVViY1VVYWpxX01ZUjJ1cG11THc2WUpSS1FMWDBLU20zOFc4cENHNW5oZVR1ZWgxMVpWNldaQ3REM3ppN3ltaUtuQzFSTmoyNnZTR1BjZ0JWWXhDb09Dbzd6eTh5NG5WSWx4Y2FYbw?oc=5",
-   "utc": "2026-12-19T06:23:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
    "score": 4.5,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 111,
+  "count": 1,
+  "global": 78,
   "baseline": 1.1,
-  "samples": 30,
+  "samples": 31,
   "hist": [
-   [
-    "2026-11-06T21:35:05Z",
-    0
-   ],
    [
     "2026-11-07T00:06:25Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-20T18:32:54Z",
     2
+   ],
+   [
+    "2026-12-20T22:31:03Z",
+    1
    ]
   ],
   "box": [
@@ -872,7 +872,10 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "DEFCON: HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (9/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

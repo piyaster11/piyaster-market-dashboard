@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-20T22:31:03Z",
- "level": 50,
+ "updated": "2026-12-20T23:56:41Z",
+ "level": 57,
  "band": "Alert",
  "components": [
   [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   31,
+   32,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   2,
+   7,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 16: Sunday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOT1JMSzVuRV9uNm9KOTRCczJRU05HemlkWmZCaEM2S1V6TmxpYTF1bG5paHQyTEdmRUdDbmptUEczOFMyUlE5SkNkUUwxZm9SUEdGamdHeTBaTmtSUU9vSng5dTFFd2k1QmdFcFQ3ZjNKQWtBVXpxcDhFdzVyVTFtU1NVN1RSMS1RUHNEcmZySkxpX2tqSzEwRWtJYmdHUnZSdmpVVHVQUktlSWo0djhF?oc=5",
+   "utc": "2026-12-20T22:18:45Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "Iran Just Got Handed a Warning at Sea: US Destroyers Have Launched 'Thousands of Missiles to Protect International Shipping' in Hormuz",
    "source": "National Security Journal",
    "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaDcxLXNIZ280dzRaZlJMcUFYMjcxM1FHMTRZMFBPOU9oTy05Q3ZmcmhZNDFVM3k3Rm1wU0ZaQWlRYVRCdW5vOUxCaV82Q3ZCMGQzYUR5US03UVVZSW5pUFplU0c4WFh5dlJVQlU0T29nc3E4U21qa2NGS3FiUXBCSFFkRTJySjRUNzlvTUs1VWREZ24yTVdwemh0RmE2U3FOMjRvNm9aVDl5WUkxWHlWVlR3WDNIN0cwbURSeHJrQXBMdUFESkxWZWlQY0dLdkpqVDh3Qlg1Y3BmbGpsamhhcVVfczNKTm9KQlJzbVpZTEg3aFFPMlJLZU1JZlY?oc=5",
@@ -91,7 +102,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": true
   },
   {
@@ -102,7 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -117,10 +128,21 @@
    "airspace": false
   },
   {
-   "title": "Iran Shuts Strait of Hormuz Amid Storm Warnings, Rising Tensions",
-   "source": "Mena FN",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1EMU5kYzVlaDltaXlYYkdzX0syNkp6M29KTVVoNGY0NkxvLWtYdV9TODlta2FMWWo1ajVPX1hyakFxNktweXlhRl81STVuTWx1Qkt5Qm91RGdISGl3V251dGUyejV6dklpMHJ4Y25tZ0d4WFVYc281dEs2aXBLRUJFQUdVc2V2NVptMHFud2prUHNhV08yVw?oc=5",
-   "utc": "2026-12-20T11:33:23Z",
+   "title": "Tuncer Bakrhan: From Hormuz to Istanbul; The Consequences of War Do Not Stay Behind Borders",
+   "source": "کردپرس",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRWJ0WGVmdDNKbFlndUM1Q09MTHZtTjdFX2Znd1ZSX3ZoWXY0ZzBqZXRrRVJJMzFTbzRlaDNZRzFxcl9qMVc0X3ZlOGdvRmVScG5BUzFVRXpLZmVRSEpHcXM4ZzhfZTNSM1pkVENSMER0c0JOX3dFU2hQYlpLQ2dzSlJxUi1haVVldDR3OUVjOEdHVjZZaUNWa0phbGtESUk1bUc4aGhZU3JLTnl1WlZ6cU9jM3NnSEVoRDdFZW03WThUWEt1SUY2Y20zZFdxX0NBTThBZlVYQQ?oc=5",
+   "utc": "2026-12-20T14:05:07Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
+   "airspace": false
+  },
+  {
+   "title": "Year Ender 2026: From US to Hormuz, how Middle East crisis spiralled through the year",
+   "source": "News9live",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOR3lITVdJYV8zQWdzSHVFVzE1dlQ5RlppNGRBWmdQbjZQc2M2QmctZHdLdVZuVnBHSzBxSkdWMkZia2lWRlZ5MzdxSGFlVFk3TjJJSGdnX25VVjhmc2RFc3BDcENDR1JhR3RzUGxMOWUySm5ucnBhX1FHWHVRQ0VJazFKX2hYSVBUWDJ2blJudzRldUhmVHJieVhnZXVLUEhhdXZjUjBMNm0yVXprY3dsYjZsd3FEd1Q1RFUwS1Y3ejbSAcYBQVVfeXFMUFJjZlFIUGFUTFZJYjFFbktPNVpOeUJhUFhuVHFuUnFValBvaWQxbHRLUzQ0QTJSeU5CU3NjYnZLR3dvQmNoNXhBRzR5TTVDTmh2RXI1VmVselV1LTNsREZoemxybEtScXNGODNtSVM1MnpLWWozNldBaDdqRGtiUGNjSUx2ZEdnN2MzRWt3ZDZLcUxwR2FPX3hyT3p2bFloU0cwY2ExUWdCX0dSQmR6ZlY3SUJUbkY1X2ZXaTdkbWo1RWMwb2J3?oc=5",
+   "utc": "2026-12-20T11:43:43Z",
    "tags": [
     "HORMUZ"
    ],
@@ -128,25 +150,14 @@
    "airspace": false
   },
   {
-   "title": "Iran’s Hormuz Gamble Ushers in a Tense New Normal for Gulf Energy: Bousso",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQckNFUTVWYlA3MDIyWi1sUmd1NVdVbHlZdXVDamFxZk1qWTVRWkVBMm9fUmNJeDJfTndWcGtDcGtVaTRpMG1PS0NSMkxUai1HUTNzYVRKRlJaV0pjNTcyY3FsbWZtdEQxTnNpOG1vcU1HMEdBd1c0eXVySF9ER3BPUlNUbjA1YVJXQmlFdlcwV0NBR0w0eXFpNzBWZGcwSFI3VExZdg?oc=5",
-   "utc": "2026-12-20T09:26:56Z",
+   "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
+   "utc": "2026-12-20T11:40:38Z",
    "tags": [
-    "HORMUZ"
+    "NUKE"
    ],
    "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Oil Prices Up Over 3% Over Concerns About Prolonged Hormuz Disruption",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQWU1mb2RuUzdVRV81T2J1UnFkcUNwVlpVT1Y2YzJma2RueGZxbHowQmJJSWg2a2ItWC1IUUpxUEMzNW5xS0RiWlZGMklDVUotczE2RmFrUUZIRE1PMDRuTVI5eHlRRkZNQlY3TFM3cXYzM3FleGk5cW1ZbF9NbHFEbmlfTEt6R0lmOU5hYmlscGpzYW9oUkRIT290MjVidzc1?oc=5",
-   "utc": "2026-12-20T09:15:48Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
    "airspace": false
   },
   {
@@ -170,29 +181,14 @@
    ],
    "score": 7.7,
    "airspace": false
-  },
-  {
-   "title": "Shafaq News..IRGC: Two tankers hit mines in Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBtTTdQTFNNRlBpdC1LaEdCZm9mZ1JTcU9GcHF0WHBYM0FPQ0I3dFpKZWIxMVF5TXRjYkNQMUFFTGE3ZlRSSDI2U0Q1dk8wZVliQ3UzQjE2TzhhNmdUdjRXRGRUSUJPNjEzUmFSWFhhSmtTTmM5cjhCWXpn?oc=5",
-   "utc": "2026-12-19T09:28:24Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 78,
-  "baseline": 1.1,
+  "count": 2,
+  "global": 75,
+  "baseline": 1.2,
   "samples": 31,
   "hist": [
-   [
-    "2026-11-07T00:06:25Z",
-    1
-   ],
    [
     "2026-11-07T01:59:58Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-20T22:31:03Z",
     1
+   ],
+   [
+    "2026-12-20T23:56:41Z",
+    2
    ]
   ],
   "box": [
@@ -872,10 +872,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "DEFCON: HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (9/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:45:00Z",
+ "updated": "2026-12-20T06:31:15Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,16 +9,152 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (13)"
+  "Nikkei Asia": "ok (14)"
  },
  "items": [
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-20T03:11:36Z",
+   "utc": "2026-12-20T06:22:55Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "Essar Ports Wins Bid for $867-Million India Logistics Hub",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/essar-ports-wins-bid-for-867-million-india-logistics-hub",
+   "utc": "2026-12-20T05:20:28Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Three people survive strike on drug boat in Pacific, US military says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOT1lETGFGQnNWRWFDTGF4dG9heFd6ckVFS3A4QWFCNzZsTndZM0pXV0NDM2FzXzNfOThoT3NhUHROSERoTW0tSkVMNy1VcS13NGFqNTR2NXVkRnBBdktiVXQxWDdsUF8xN2pHTTh1ak1iZ2U1dkExUFB1YkpEeVY4bHl5WmtPdHVRbmJlZ29oYlZwUEFlcE9LZkNuTHBhbTBrT09nNWpzSkpWNi14QS1KOHA4NGhvQmFVMWRR?oc=5",
+   "utc": "2026-12-20T05:09:23Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+   "utc": "2026-12-20T04:58:53Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Japanese ramen chain puts chicken bone broth on menu in hopes of halal debut",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRDhabkg0TjFBVURVRzNjc3paUExJVXU4dlVXdWdGMGFHblkzLWQyWW9BWWo5QkN3RGpITlVsQ0xJbHloRGxXTUpWOURua05FU1A4a01VLVVkTUhRdm5MVXFtYzA3eVVOWERKQ2hQLWJpVS1qSkJGVm9fTXgyaUVyektaeWl0ZTFCUFlXUDVSVWk4QjZyaC13WGRHT3dEN1EwM1ZCTHlVc0tvRTRwSHQ5UU5MNUwtb2lUZkRn?oc=5",
+   "utc": "2026-12-20T04:23:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Army divers join India coal mine rescue, scant hope of survivors a week on",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
+   "utc": "2026-12-20T04:18:08Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Jordan executes three men over deadly church attack, state media says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
+   "utc": "2026-12-20T04:17:42Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "ALZN.B",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9KVDJCQ2IxbjJUR25oSnc4cU0xcjNvQ0YtRVV2WUZ3VGtsXzd1X3pRWGMtajVPXy1BYXpLV2xiQnBBYkZGRGtnZHVZSDJiZER5OExzWHMtckl6amtady16eWVtcjE5YWZsWF9HVFh3?oc=5",
+   "utc": "2026-12-20T04:07:09Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "JFIL.PK",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPUk5mN0w2akEzT1JyMWE0bFRNXzZncDFLckp0WGhLOVBqbkFPWEhVaDREX2VmLTZZOU9rMVZIbTBKcmZyZ3g0SzJncDkzak9kanpHZ0JjNER3R3VPS2laNDZKTmp4Nk5rTkNoNFI0X20zWGVKNHZNMFppcGR0WjlSVFhEX2tFdw?oc=5",
+   "utc": "2026-12-20T03:43:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "DRTTF.PK",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPMjQyZmtPUlE5enFTSDIxYVpreTNpTU5jRXU5WVl0S1VidVN0NWkzOFlUaGphZHJXNnhId1Qxb09zcnZaU1FQTHRWTzM0VDVrWmJRaVk4aHJUQnEzSF9IeUFsUjhmTHhSbWg3STN6REVWVTQ4TE5JWm5BVVhIQV91NFRQM05DRkE?oc=5",
+   "utc": "2026-12-20T03:41:55Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "3771.J2 - | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQVNzQUVLM2I4VkttR1NyUGZidFRTWGlhcWpjUXNPbGtSTmllaFpYMGpFYkNqbGJpRVVQYnJfeEdaNVc3RWl2U2tKalJ5VnZ3bnFtSkR4THFXREQ2UXJqbVIxN2tNMGdLQnYzZEdMRWZQOXJjdHBGeGVyalhBbGZZTW1YUk45UQ?oc=5",
+   "utc": "2026-12-20T03:38:19Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "4970JPY.JPx",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOMkpaLWo1RUpvSEpiZjRndFIzVFdOLXJUcHZCUG9iTU11XzVzZ2hXR1NqcUhHNkdrck9XdXZQUE45alNPS0dsUzMtcTA0T2stZ2lYSWhkcm45SXZOcnMzRmhQekNtMWdiU1V1bk5hTG56U3FYQlh5R3l5UUZBa1Y4bGh4TlZkWUlWaDhPdVFnZXNrdW1hREE?oc=5",
+   "utc": "2026-12-20T03:36:39Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "HNDA.NLB",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNR1JmWFFlLUN0bDBIejRKNURnWlNvQjhyLVZybkxwNGpBY2JwRDRUMHBQR0NKb05wTFFoQ0kzdFU2Z3B2dURrOVpHS2lBT0w2eHI0dmxaVmxJenJLYk9WTFUxd1pwcnhXekx5bHJpRkNTZTVva19mRmpBaU9OQXhjMzF4MF9CbTQ?oc=5",
+   "utc": "2026-12-20T03:36:20Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "PEL.CD",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPbzdRR1AyY0RxMV9qT0RsWkhpSndDX1Q3bUxmcUdYc2dOWGRTUV8tcTBNZXVPbXVwdFgyY2o2R0h6a1R5cWJ2QTgxR01qWWZ2VEVTd3VxV0JDVllDWXpLZHZHV0JIM0JqTy05NHdNN1N0RUZlVU9QWjJBc1pxcVVGeS1lM0k?oc=5",
+   "utc": "2026-12-20T03:33:45Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "OZV2.F",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE43Ym45N1VNSFNndkNpZ1lyUVlXdUNnTWxIV0VfdWZMaU9pLXlCX2xqNEV5YjFWRDJWVnJGYXc0TU5kQVJuTThTU0kzWEhBTGVqemtPOVM2b2RjUnpXZmlHT052dzBDU1F0?oc=5",
+   "utc": "2026-12-20T03:32:31Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "3438ta.TWO - | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOZmc5akQ3Z3BmdFVaajZ1dDczdURnUTkzZ2dpNURjZXdEU0VGZ1dBY0JLR2FabkZCclpzMzhXNldNRW1QZldkdzRZUDZ0SWVQN1dJSHNHbEk2eVVoQVNuTHJqQlFQZ1kyLWZrVHZKb2ZTNmgwWFFHUG9EYVRHVHRGLWpVQU0tQUtKT2c?oc=5",
+   "utc": "2026-12-20T03:32:29Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "US strike on alleged drug boat in Caribbean kills four",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQWG5Vbko1LVJnRXhmUU5ORjVRblVLMzdtYS12QnVkYjZ3MktHcUEtT09Rc09hZHRRdG03YW5fNTVkZkNKY3dUTEFfR2ROWm10XzlWZzAtdHBWVkU1WnJteC1QeXdSNGZiMU1veEgyaVVxbGJ5NWhJSnBWZDZfc0FTWWllNW9vcnEwdlZGWHBWVkhwNWk1?oc=5",
+   "utc": "2026-12-20T03:17:16Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "MNHL.KL",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBiNlVBTnhGSEctWU01M0NfTzV5QzZiWXBPQmdJVGhBNGJYYWF3LWtlbWJ0dnBEeWFjS1NKQjdab09WNk02dC1zckFlandOSlB1T3FuMlpuZW1Pc3FDQmpVbTZwREdtY2VuV3QwQkRTYw?oc=5",
+   "utc": "2026-12-20T03:11:15Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "XPeng-backed flying car maker eyes Indonesia launch as early as 2028",
@@ -26,150 +162,14 @@
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNNjdnMzc1TmJrWEVxamp2aVoyelpYa2sxS1YzNzdHejdZeWNzZ1c4NXN4aEFfaFI1WmJzX1ZGU1QwbGJOUmFYRkc2NmtZMFZpT2ZCV201a0V1ekxZX2lERTBoRmFEcXp3akJ6TGQ5LUI1YXpHVS1iY0lvU29CbUhrUlpVZlRLN3ZXd1daSnlxamI0dDdhQjJUYTlZRjNOaHRtYmZ6aF80bWlZMDlMVkE?oc=5",
    "utc": "2026-12-20T03:08:00Z",
    "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "LG pivots to physical AI as Chinese rivals surge in appliances",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxON2ZKUTBxZXJpMjhJeDYxcWlxVUdlcHRXeGNUZi1jcmE0TEVNdTlNeDFPWUs1RmFJSHlsSjQtUm9UelBMbmtYVTZveUktZ3FtMWpKTFFFQnJjRDNtLW1xdXJGZlVuWDFJenE1UXJkR3l0UFlWVy0zZEFiNFhXeDkwcjhCSlVqdWJsdnB6WFBCR1RkQmt4OXdzMEtKNk51MVRvUXQ0aFl0YXVCSEE?oc=5",
-   "utc": "2026-12-20T02:06:00Z",
-   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Australia's Department of Home Affairs hit by cyberattack",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNNzVmdlFZN0dsaWtGU0pldnFCN0c1Njlzb0U5d0Z1WUI5VEcxOHFLbHRVMmNVWTB1U0dJN1ZrMExhWE45bXNUTzRVTzlUUTFSVmg5ek1INU1CRS1NVm90aFlRSnR3S09lZ1AxcEhKcGhtOXBIY25fSDU4WGZsdjBvR0FmUWY3QmV3NEZnWmRDWUJjX0FWTUNHdHBqX0pkcHNNT2ROOXYxT1U?oc=5",
-   "utc": "2026-12-20T01:53:00Z",
+   "title": "Jordan executes perpetrators of deadly church attack, state TV says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaS1NNVhuV1BydDdYMjl3OHlwUHFoYy10RHA3YU9YSkNlNF9FMVZ2X2pVTzhhRDgyT3J5VGFYNEp3Y1dOcW52QkExc29oYm9NQVNHUkJiZmM4Q0V1RjVad1JYUHdjeE9jSFkzclZzaktNMHFFc1U2TUJoaGVRd1gyVWlIRW5ia0t2TURmYm5xSWJ6QllDbnZqRldScnIwbldNbXlKX2Y2bk5xSFZyTkN2ZExDdU4xaDdK?oc=5",
+   "utc": "2026-12-20T03:06:51Z",
    "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-   "utc": "2026-12-20T01:44:57Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Australia’s Home Affairs hit by cyber attack on online services",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOVjZaSExtZXlnZ3RMaGZGX3ZpMTF3b1V4TGNveE90MG5VcjRGc2FCLUVOSVVwcDg4UWpySkhIemZmNXFhSW1SNm5KUFBSZFMzbXpObmpES281MTluMUtwNlpFcThhSnYwUmVqdm1Wa3FHQjJTeWlwT01FNEZJRTUwdExHMFBaVEpyODcyQ1ZkVnkzd0pJdk55WWZjeVBaWEY2M3Bv?oc=5",
-   "utc": "2026-12-20T01:39:44Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "India coal mine disaster prompts review of private mining contract, safety audits",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZEJ2c2lldlVzYTNDamREbjJfUnBYel9pNnQzS3IwdEVpRHptNjhrbjBtTEF6ZVJ4Y21uWXRNTmRFTW96cUdERDh5VzZ3RkdwMkpGQTNEWTdZb3NKT2tlaXY2LVpfQ1NUYXBBUHp4a2FFbUo4Ym5vUF9EWlRwTjlnN0RZVVpBTEN0bHBZdG0xMDB4QU9HT0w4bXF0YW9mVjREQzBFWWlNT2xWeThxOGZxSlp2NkxVbXF2OWx5UVZVc0RWMUE?oc=5",
-   "utc": "2026-12-20T01:31:25Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "SHPP.NS",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9RM010N0M5NmhDcWIxaUY1MmpwX0hsMmVGX3FjeVJyRXBwTEdFOTRybHh5dV93ZGhZVFYtRVJDV0ExRjZJNUpfeUM5UTNaYVJmS0pfcElCYWxmMkRVaEF6cVB0UURnZGJ2Nl9XcGN0OA?oc=5",
-   "utc": "2026-12-20T01:21:54Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SUmhDNVlpb2JEM0UxSUxaY185clNiYTU2aDdVbkFKM3k1dTgyTm1FQWZiaTBPSUNaQjhxOFJ2UDZtaHYxV3kw?oc=5",
-   "utc": "2026-12-20T01:10:57Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-   "utc": "2026-12-20T01:03:33Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Hong Kong’s IPO Boom Loses Steam With 600 Deals in Waiting",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/hong-kong-s-ipo-boom-loses-steam-with-600-deals-in-waiting",
-   "utc": "2026-12-20T01:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXBxWmhyc1M0SmFZbElUbGlJV0c1c3lEdjhXdHdjSnlGZjJLUGtocFUwa0UtcXk3LVZWcmNHOUJCcko1MkV0cG1GU3h6d1NMckdBSmlrWkZMbkRiQTF1R0pEek9WalBLM0l0bjltTG1PbVY5enpINVY2ZWIxLXRVUHhzRE5yZ0dLNDd5RmtXZFNkMW8?oc=5",
-   "utc": "2026-12-20T00:48:18Z",
-   "tag": "THAI",
-   "breaking": false
-  },
-  {
-   "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
-   "utc": "2026-12-20T00:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
-   "utc": "2026-12-20T00:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "A slow cruise up the Mekong through Laos",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZJVUg5a2lNQlUyNkEwQ3ZTbWlXSTBwMDV6V2l4djdxRGtWVTFUcU9ycmhRX3A1M3FRNmp0eGpLTHpwOHJudEJER1c4YmdXQXI5SUFUMExaVkM3R0c3Qld0UG55MENBN0FldzNQSUZ6OXlSekRJR081NXczY1k2NEVlVEpEQVdzQVp2aW13MmJhZkhQRFhZ?oc=5",
-   "utc": "2026-12-19T23:35:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "5 killed as Bangladesh security forces clash with Hasina's supporters",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnBmUHQwUVI3ajRyNjZjSUNKZXBQM3poY0RiQ1FYSENPT0RUelp6ZGZiQmFlbUxuT1Z4RDFHcHZFbU1NcWZSRXhZcWdVX19uaWQ1c0FGTy1IVm4yc0hzOEpScGZQNWpCVG9OSXp2bzVrbkVwMEd3SzJ1ZEo2OTIxcC05dU5kekdUSWctNDhmcWlXN0tSYnluZlVXTy1yVGVVcGF4Xw?oc=5",
-   "utc": "2026-12-19T23:07:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
-   "utc": "2026-12-19T23:05:22Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
-   "utc": "2026-12-19T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Nepal pushes for UN probe of Israeli fire that killed 4 peacekeepers",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNaVRDeklzQWdRX1o3WDhhVFlSRzZDcnBJOGw0QTNEbzd1eTBFcENSOURJdlpqOURBbTRPcXcwRUFjQTB1YVNzeHh2Z28xVVRyUzNBRERSRlhZdkF1a0FOR1RyTWF1WGZXZk1Ca2laWTB2YW1JZnlsWmNLMERyYTlnWTYxMzJsU0MzTHZZQ0pmc00wRUJiVVBUVXZpbVNXTDFaMXpQTDhTOVd0bXdhcHVZUEt4aTNCMmMyMkJkUQ?oc=5",
-   "utc": "2026-12-19T22:43:00Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Chile orders suspension of Anglo American's Los Bronces copper mine over environmental damage",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQVmpwaDVhdy1WejhueHpEb2NOVnM4SjRsOV9kN0oxNW5XdUZ5X3NfcGdwYTAwSmV4OTlBRlRTVmNfQU9IY2FvNWZzY0lHRURacmFkeEpTMjZ1eWVkdEoxaTZmbjhPWjMzMzBsY1JoVHNhTFRlM0x0Y0V4NmFXZGpUcGxwRlVLWmhPQi1zSzdQOG84Ty1nc2dZLVJkNHROV2RzcDhoQXF6dF9nODdiQlh4UGNjMG1LOTI0ME1Wd21OdjdleG8?oc=5",
-   "utc": "2026-12-19T22:42:47Z",
-   "tag": "MARKETS",
    "breaking": false
   }
  ]

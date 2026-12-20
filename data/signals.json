@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T03:45:05Z",
+ "updated": "2026-12-20T06:31:40Z",
  "level": 57,
  "band": "Alert",
  "components": [
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   3,
+   9,
    10,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "Nightmare winter: 26% energy hike hits Europe as Iran war and Hormuz crisis boomerang",
+   "source": "Bankingnews",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTJUazRrQTNSS1RPTkUtWUNuZVFmOXpuems1bHlRbFNsVXlpTUNoWGdxVUtMVEV3MFNCdm9sdGZRMUV6NC1rYVBQZVRDRnBteGlVTURoUFIyQzc3WTJBelJpMTlqSl9yeG4xcUJtOUE1RzdLbzk5aWdhREE3SmJRbTV4SkVtVGFRMTZUaWNKclhRNVJJYWo3VE01M1ltaUNjX1IycEd3Mm1PdkRfSE1kZEh4V1JxbWZpbzEzS0VhVEtpM1lCZWI3MGRTM2VPS2hIWXo5U2FwU1YwTUJSZEktS1JKM0FlQ1lOUVVMWmV3?oc=5",
+   "utc": "2026-12-20T03:31:13Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
@@ -80,7 +91,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -91,7 +102,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -102,18 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "India rides out historic Hormuz oil shock through deft diplomacy, but pays $41 bn price",
-   "source": "ET EnergyWorld",
-   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOMEs3R242b3lGbHRIWHVvWVA3cnVxc2RCTlo4YmtoWDBQNHRvMHB0QTQ0U2lHUmNIOUNlTEVpT2xjMmxDVXN3SXFWQi1hQXlDekxDRVA2ODN4djJjdTRtbUFDWnFUejhuTlR0ZTFIM3hMQUdJODRSNWp0YXFyREUtWWZvb2dHbjZsNDVsTDI3eFBTeUE3ZXRLdXFHTzdaT0JBZE9ZOUR3V3h3N2E4MGJhMWpSMTBkVGlleDJFOXpuRVM3OVNPSlQwalNuUnhrQVZtZl9fbW9YS1NYUEdjM21OQWhoT09MeWltTFU2atIB8gFBVV95cUxPTTFXTXVPeVhyT1lzV0h3REJRLWR3cUs1aHh2UWMtOFdjQ2J4b2h4ek5HRXd5X01yQXo5TE15UEgxMkRURlYzZVdabkFIVXRhRW4yLU9wNkZqaTlVajhMMTBmaThnZ0hteVM2ek81c2VaNUZUN19nM3A1RGliTjlqRUt1Qjl4LWVuaTA2N0tVa2JrY0doQV9mazhudGRLQ2pBZDR4MXQxdnV6Y1IzbjlLWUZDekx3NmRhN0dUNGhuUW14VmFwWVdVYXB0U3M5dUkwTUQ3bUpoUWtnQzN2SE8wQy1tS01CR3daX3dmVXRfM3oxUQ?oc=5",
-   "utc": "2026-12-19T20:46:32Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -124,7 +124,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.2,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -135,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -146,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -157,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 6.6,
+   "score": 6.5,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 3,
-  "global": 53,
-  "baseline": 0.8,
-  "samples": 28,
+  "count": 9,
+  "global": 61,
+  "baseline": 0.9,
+  "samples": 29,
   "hist": [
-   [
-    "2026-11-06T00:23:18Z",
-    0
-   ],
    [
     "2026-11-06T07:59:04Z",
     4
@@ -860,6 +856,10 @@
    [
     "2026-12-20T03:45:05Z",
     3
+   ],
+   [
+    "2026-12-20T06:31:40Z",
+    9
    ]
   ],
   "box": [
@@ -872,7 +872,11 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "\"flights suspended\": HTTP Error 429: Too Many Requests",
+   "\"military aircraft\" surge OR \"tanker aircraft\" deployment: HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (8/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

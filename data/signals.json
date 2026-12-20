@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T06:31:40Z",
- "level": 57,
- "band": "Alert",
+ "updated": "2026-12-20T13:29:20Z",
+ "level": 47,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   9,
-   10,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,10 +73,21 @@
  ],
  "headlines": [
   {
-   "title": "Nightmare winter: 26% energy hike hits Europe as Iran war and Hormuz crisis boomerang",
-   "source": "Bankingnews",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTJUazRrQTNSS1RPTkUtWUNuZVFmOXpuems1bHlRbFNsVXlpTUNoWGdxVUtMVEV3MFNCdm9sdGZRMUV6NC1rYVBQZVRDRnBteGlVTURoUFIyQzc3WTJBelJpMTlqSl9yeG4xcUJtOUE1RzdLbzk5aWdhREE3SmJRbTV4SkVtVGFRMTZUaWNKclhRNVJJYWo3VE01M1ltaUNjX1IycEd3Mm1PdkRfSE1kZEh4V1JxbWZpbzEzS0VhVEtpM1lCZWI3MGRTM2VPS2hIWXo5U2FwU1YwTUJSZEktS1JKM0FlQ1lOUVVMWmV3?oc=5",
-   "utc": "2026-12-20T03:31:13Z",
+   "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
+   "utc": "2026-12-20T11:40:38Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran Shuts Strait of Hormuz Amid Storm Warnings, Rising Tensions",
+   "source": "Mena FN",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMW1EMU5kYzVlaDltaXlYYkdzX0syNkp6M29KTVVoNGY0NkxvLWtYdV9TODlta2FMWWo1ajVPX1hyakFxNktweXlhRl81STVuTWx1Qkt5Qm91RGdISGl3V251dGUyejV6dklpMHJ4Y25tZ0d4WFVYc281dEs2aXBLRUJFQUdVc2V2NVptMHFud2prUHNhV08yVw?oc=5",
+   "utc": "2026-12-20T11:33:23Z",
    "tags": [
     "HORMUZ"
    ],
@@ -84,47 +95,36 @@
    "airspace": false
   },
   {
-   "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
-   "utc": "2026-12-20T00:38:29Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Iran War Day 295: Iran Announces Hormuz Closure Because of Severe Weather",
-   "source": "The American Conservative",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNcnZkbi1vMzJwaURZaGNXaUluM2xtQThwLXBkU0VIRU1QbkJJbUNwdVc4Z2N4amRPcnUzVXoybDNUaWZkbXYwcl9LNjR0UmF0bHcwbUJ0a3lEUFdtb0NNTzFqOWZENlZiOTRRNlJ0OWF3a016ZXpvY1VqM2ttRm1CLUZqZTdHRmdyX1AyUEdRS0luaHJlVDB1NXl2YzNzMERCOGlBLV9PWVkwRUxMbVpSQTlqZw?oc=5",
-   "utc": "2026-12-19T21:38:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Why is Strait of Hormuz closed again? Here's what Iran authorities are saying",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOMDVkbzUxc1pjX01wYXk5ZjViVUE5QVcxenVnMHR2X2dYTUVJN0VVNGFmZGhENWZDcHVPLVliSllYNC1UaGxSMjZnSnRnc0Z5dF9USUZJbXpsaERSTDFsX0xEWUxPSUNzRm1zMzJMTGdpVTVxTGFrcTVMb2dxcXpxeFRHU1ZpUmJORTBvdE1sdnI5REZmTFp1RUtIS1E0LU9EUlprQldtX1hsSXN5OTlxTFdIdXVQVDJzQ0xtZWNIV1kzeENXbXg2RzM0a201OXdQSkNDX9IB2gFBVV95cUxNVHVZSkhfOXBabzZESmVKcXo1ckJvdmZJMHpHSC1oWUcwSko1Tm5QMFFvTjN4aVd2SHNYaEVIbjc1UUNHNE1RdG1Fb3JXZGFNYThCaXduR1ZUSExZVzI5aHhGaFhIY0Q1TThXR1g2TEdTLVFYRnJzQ2o0QkszZmVVVkt3TnV6dUg4TUpHcDlHbWFuVWwxVVRSQWpIOFppXzN1MXFSLUdZb0pyaHpnd094d2NQd0lONExISGtQbkRTT1p2RWxfRmVzOHpqYjNuOFpPeXhJZ1pFOEEzUQ?oc=5",
-   "utc": "2026-12-19T20:58:09Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
    "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
    "source": "ABC News - Breaking News, Latest News and Videos",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-19T09:39:01Z",
+   "utc": "2026-12-20T09:13:53Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.1,
+   "score": 8.8,
+   "airspace": false
+  },
+  {
+   "title": "Mines Hit More Tankers In Hormuz, Pushing Oil Prices Higher",
+   "source": "https://thefact.ng/",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQN1hobXBHWHpJZkt6LUxzQ3lDTUY1ai1ZSnRhcG92enltN3NueDNZTS1WQzVfOEg3SjhxR0ZOeF91eEVJVlE2TXRJRTlhbUFTTGFfdUlkX011MXRNQ0wwMEhVeHRnRUM3MEh6bkJKRExzSGFfeEZBblhVR1ZGdk1zSlBNaVk?oc=5",
+   "utc": "2026-12-20T04:06:50Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Nightmare winter: 26% energy hike hits Europe as Iran war and Hormuz crisis boomerang",
+   "source": "Bankingnews",
+   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVTJUazRrQTNSS1RPTkUtWUNuZVFmOXpuems1bHlRbFNsVXlpTUNoWGdxVUtMVEV3MFNCdm9sdGZRMUV6NC1rYVBQZVRDRnBteGlVTURoUFIyQzc3WTJBelJpMTlqSl9yeG4xcUJtOUE1RzdLbzk5aWdhREE3SmJRbTV4SkVtVGFRMTZUaWNKclhRNVJJYWo3VE01M1ltaUNjX1IycEd3Mm1PdkRfSE1kZEh4V1JxbWZpbzEzS0VhVEtpM1lCZWI3MGRTM2VPS2hIWXo5U2FwU1YwTUJSZEktS1JKM0FlQ1lOUVVMWmV3?oc=5",
+   "utc": "2026-12-20T03:31:13Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -135,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -146,7 +146,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Oil Climbs as Fresh Tanker Strike Highlights Risks Around Hormuz",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSkN5eWJ2dW5fQmJGa2gyUlJueDhha3dPenBvODJDWDhGYXlOT2NvVl9meEI5SXdFdzQ3ZmxaTFpFSmdHNjFEcmQzU3BuV1BnRXBXcEc3V0k0a201d2QtX2pJVDJnYlpQTFVxMEpkZWNGZ1JsOEw5amtObnFNOG56dDdxS1RocHVPQUJQTTZtUDk1b2JJb2R3R2dB?oc=5",
+   "utc": "2026-12-19T00:09:53Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -157,18 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Iran says two tankers hit mines near Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvbE5ZTmY0NDhJWEwwR2NfQ1pUTkYtSFo3TkQ5Y0RfYTMxa3U1Qmlnb0hhU3FfR2VJeDB2Y1J0ZU1CSkVpMjFmenQ3N0dKMGo0em9rNFFWTWVLVDJaMUIwV2c0OGV2dDFsSDR6VEN3ZmhaNWE0dmQ4WXRFYw?oc=5",
-   "utc": "2026-12-18T21:59:43Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 6.5,
+   "score": 6.2,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 9,
-  "global": 61,
-  "baseline": 0.9,
+  "count": 1,
+  "global": 77,
+  "baseline": 1.1,
   "samples": 29,
   "hist": [
-   [
-    "2026-11-06T07:59:04Z",
-    4
-   ],
    [
     "2026-11-06T15:59:17Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-20T06:31:40Z",
     9
+   ],
+   [
+    "2026-12-20T13:29:20Z",
+    1
    ]
   ],
   "box": [
@@ -872,11 +872,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "\"flights suspended\": HTTP Error 429: Too Many Requests",
-   "\"military aircraft\" surge OR \"tanker aircraft\" deployment: HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (8/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

@@ -1,0 +1,59 @@
+name: Refresh market data
+
+# Terminal cache about every 30 minutes (:08 and :38), plus manual dispatch.
+# Also copies overlapping quotes into data/prices.json so the hourly briefing
+# job can skip a second Yahoo fetch for those symbols.
+on:
+  schedule:
+    - cron: "8,38 * * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - "scripts/refresh_data.py"
+      - "scripts/sync_briefing_prices.py"
+      - ".github/workflows/refresh.yml"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: market-data-docs
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install
+        run: pip install --quiet yfinance ccxt feedparser pandas requests
+
+      - name: Fetch terminal data
+        run: python scripts/refresh_data.py
+
+      - name: Sync overlapping quotes into briefing prices.json
+        continue-on-error: true
+        run: python scripts/sync_briefing_prices.py
+
+      - name: Refresh holders if stale (once a day)
+        continue-on-error: true
+        run: python scripts/refresh_holders.py --if-stale-hours 20
+
+      - name: Commit if data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add docs/data data/prices.json
+          if git diff --staged --quiet; then
+            echo "No data changes"
+          else
+            git commit -m "Refresh market data"
+            git pull --rebase --autostash origin main
+            git push
+          fi

@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-20T13:29:20Z",
- "level": 47,
- "band": "Watch",
+ "updated": "2026-12-20T18:32:54Z",
+ "level": 55,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   40,
+   34,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   2,
+   8,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,6 +73,28 @@
  ],
  "headlines": [
   {
+   "title": "pakistan solar boom strengthens energy security amid hormuz",
+   "source": "NewzTodays",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQVzVNM2VmR0g2QzliMDczTXdOakZGb0FVZXJKVlhvQURsc29XZUN3QmZhWnQtVU12UmFxbFAtUVFEbTZzd2ptNUpGdW5hMEVVU1dBcGRoYnNQQTJnWURwMjRJcFVwa2tkZXRxTUlScmQzR0NiRXhub0lrUnlGVkVHQkV3bjNOcXFrSnNrSnVB?oc=5",
+   "utc": "2026-12-20T16:39:39Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Pakistan’s Solar Boom Is Shielding It From the Hormuz Crisis",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxONElLSU1kUzZGU09kX0Q5NXhNWVFUQU9kY0dCOEJvdjFiTkpuU0NTUnZBMDdDcTZadWU2cVNwczU2MmoyVHg1OVgybVY4dGM0UmMxdWhKZW5vRlpYMG9hTkxoaUc4NVJLRmtINXVCajgwdUVvSk1HRzBWWXBOYUp1UnJOUWhlQVBQZ0Foa0JodXhlUVpLMHVZVQ?oc=5",
+   "utc": "2026-12-20T16:00:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
@@ -80,7 +102,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -91,18 +113,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-20T09:13:53Z",
+   "title": "Iran’s Hormuz Gamble Ushers in a Tense New Normal for Gulf Energy: Bousso",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQckNFUTVWYlA3MDIyWi1sUmd1NVdVbHlZdXVDamFxZk1qWTVRWkVBMm9fUmNJeDJfTndWcGtDcGtVaTRpMG1PS0NSMkxUai1HUTNzYVRKRlJaV0pjNTcyY3FsbWZtdEQxTnNpOG1vcU1HMEdBd1c0eXVySF9ER3BPUlNUbjA1YVJXQmlFdlcwV0NBR0w0eXFpNzBWZGcwSFI3VExZdg?oc=5",
+   "utc": "2026-12-20T09:26:56Z",
    "tags": [
-    "EVAC"
+    "HORMUZ"
    ],
-   "score": 8.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -113,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -124,7 +146,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.4,
+   "airspace": false
+  },
+  {
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-19T15:43:53Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 7.9,
    "airspace": false
   },
   {
@@ -135,7 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -146,53 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Oil Climbs as Fresh Tanker Strike Highlights Risks Around Hormuz",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSkN5eWJ2dW5fQmJGa2gyUlJueDhha3dPenBvODJDWDhGYXlOT2NvVl9meEI5SXdFdzQ3ZmxaTFpFSmdHNjFEcmQzU3BuV1BnRXBXcEc3V0k0a201d2QtX2pJVDJnYlpQTFVxMEpkZWNGZ1JsOEw5amtObnFNOG56dDdxS1RocHVPQUJQTTZtUDk1b2JJb2R3R2dB?oc=5",
-   "utc": "2026-12-19T00:09:53Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-18T22:50:27Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "US bank executives say AI cyberattacks like 'DEFCON 1' level, enemy could be using it for major war: Repor",
-   "source": "The Economic Times",
-   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOLTl2bUt5WHRtQUhma212TlpDVU8xZVhmQWxNWDAtMFQ5cDVvUkVkTmR5VGlNRjgwVUduLVlfRmljSElXN0pkQnJiRFlXeFRpWHRBc054ajd0QVgyVmxDSFVoVXZleHBJNHR3NzZtTW5nM0tLMHFQbG93YzRxSEJYS0FrWWkxdkxkZWxqYUV0bW1wdDVpRS12VEZlRG1PMURXYnp4aHA0T3U4SVdfWWNqc1M5QlNZd2FWNDFvX2h0ZTJQQnUyWDFMWk5RNXV0anZ6eUIyNHJvNFRFcm90MGRKdjZvRDVJQWEzMnlRa21lMmlrcE1NNzY0MFpDeWlNNlhmQUFVdXR2d0FFeVBzeDA3NWRtSHRTUdIBmwJBVV95cUxPbEJ6MzVoc2oxNEZyVTF2Ymh3andRQldkVFA0UDRBeE0tcHlGWWd2REJSd1l4VGNfckJpX2FBZnZvSGtrZnoxMlhfUmk1WlQ1bFZWYlBheWtublVReDRLWmpaYjZaSlFrX3pIOVVvd3JoSVVtTW16aEM3aE9vUFBtWFZud2xwb3hXaW1FNXpkdXBlMmxURGM5anRmTy1UdFBJM3pzWnd0YjJSaXlyOXNkaVRKNlZsVlVVZk9RX2lBSktwM1hGYk5UbGppT3ZsQ1licUVtaUpwSDB6ZUJmVThRLXM2SG00bzlWTGF1VUhPbmtocHRGSHNmQUNqY1YxT25XbG9jVFRGaEVKQ1p1b1p4YlFoeUExWkd2RTYw?oc=5",
-   "utc": "2026-12-18T18:06:10Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 6.2,
+   "score": 4.5,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 77,
+  "count": 2,
+  "global": 111,
   "baseline": 1.1,
-  "samples": 29,
+  "samples": 30,
   "hist": [
-   [
-    "2026-11-06T15:59:17Z",
-    0
-   ],
    [
     "2026-11-06T21:35:05Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-20T13:29:20Z",
     1
+   ],
+   [
+    "2026-12-20T18:32:54Z",
+    2
    ]
   ],
   "box": [

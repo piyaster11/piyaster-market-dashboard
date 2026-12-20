@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
-"""Build preview.html: Morning Briefing + Market Terminal on one page.
+"""Build the live consolidated dashboard: Morning Briefing + Market Terminal.
 
-index.html stays the live briefing. This file is the review surface at
-/preview.html until the user says go live.
+Reads the briefing markup from scripts/briefing_source.html so later rebuilds
+do not depend on the already-consolidated index.html. preview.html redirects
+to index.html and keeps the query string and hash.
 """
 from __future__ import annotations
 
@@ -10,9 +11,10 @@ import re
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-INDEX = ROOT / "index.html"
+INDEX = ROOT / "scripts" / "briefing_source.html"
 TERMINAL = ROOT / "docs" / "index.html"
-OUT = ROOT / "preview.html"
+OUT = ROOT / "index.html"
+PREVIEW = ROOT / "preview.html"
 SCOPE = "#view-briefing"
 
 
@@ -114,11 +116,10 @@ def main() -> None:
     switcher = """
 <nav class="view-switch" role="tablist" aria-label="Dashboard view">
   <div class="view-switch-inner">
-    <span class="preview-pill">PREVIEW</span>
     <button type="button" role="tab" data-view="briefing" class="is-on" aria-selected="true">Morning Briefing</button>
     <button type="button" role="tab" data-view="terminal" aria-selected="false">Market Terminal</button>
   </div>
-  <div class="preview-note">Live site stays on index.html until you say go live. Type NVDA GP, AAPL HDS, or BTC BTST in the terminal.</div>
+  <div class="view-note">Type NVDA GP, AAPL HDS, or BTC BTST in the terminal.</div>
 </nav>
 """
     terminal_wrap = f'<div id="view-terminal" hidden>{app_html}</div>'
@@ -127,12 +128,11 @@ def main() -> None:
 .view-switch-inner{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
 .view-switch button{flex:1 1 140px;min-height:44px;border:1px solid #262626;background:#151515;color:#e8e8e8;border-radius:6px;font:700 14px ui-monospace,Menlo,monospace;cursor:pointer}
 .view-switch button.is-on{background:#ff9f1c;color:#000;border-color:#ff9f1c}
-.preview-pill{flex:none;background:#c8102e;color:#fff;font:700 11px ui-monospace,Menlo,monospace;padding:6px 8px;border-radius:4px;letter-spacing:.08em}
-.preview-note{color:#8a8a8a;font:12px/1.4 ui-monospace,Menlo,monospace;margin-top:6px}
+.view-note{color:#8a8a8a;font:12px/1.4 ui-monospace,Menlo,monospace;margin-top:6px}
 #view-terminal[hidden],#view-briefing[hidden]{display:none!important}
 #view-terminal{min-height:calc(100vh - 92px)}
 #view-terminal #app{min-height:calc(100vh - 92px)}
-@media(max-width:760px){.preview-note{font-size:11px}}
+@media(max-width:760px){.view-note{font-size:11px}}
 """
     extra_js = """
 <script>
@@ -164,7 +164,7 @@ def main() -> None:
 <meta name=theme-color content="#000000"><meta name=apple-mobile-web-app-capable content=yes>
 <meta name=apple-mobile-web-app-status-bar-style content=black-translucent>
 <link rel=apple-touch-icon href="icon.svg"><link rel=icon href="icon.svg">
-<title>PREVIEW · Piyaster 99/99 + Market Terminal</title>
+<title>Piyaster 99/99 Market Update</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -184,7 +184,20 @@ def main() -> None:
 """
     # The briefing scripts lived inside the original body; they are already in `body`.
     OUT.write_text(html, encoding="utf-8")
-    print(f"wrote {OUT} ({OUT.stat().st_size} bytes)")
+    PREVIEW.write_text(
+        """<!doctype html><html lang=en><head><meta charset=utf-8>
+<meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate">
+<meta name=viewport content="width=device-width,initial-scale=1">
+<title>Piyaster 99/99 Market Update</title>
+<link rel=canonical href="./">
+<script>location.replace("./"+location.search+location.hash);</script>
+</head><body>
+<p><a href="./">Open the live dashboard</a></p>
+</body></html>
+""",
+        encoding="utf-8",
+    )
+    print(f"wrote {OUT} ({OUT.stat().st_size} bytes) and redirect {PREVIEW}")
 
 
 if __name__ == "__main__":

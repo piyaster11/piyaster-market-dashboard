@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:55:34Z",
+ "updated": "2026-12-20T01:08:06Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -13,12 +13,60 @@
  },
  "items": [
   {
+   "title": "Through the Lens: BTS-mania sweeps Bangkok and Kuala Lumpur",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQTXBxWmhyc1M0SmFZbElUbGlJV0c1c3lEdjhXdHdjSnlGZjJLUGtocFUwa0UtcXk3LVZWcmNHOUJCcko1MkV0cG1GU3h6d1NMckdBSmlrWkZMbkRiQTF1R0pEek9WalBLM0l0bjltTG1PbVY5enpINVY2ZWIxLXRVUHhzRE5yZ0dLNDd5RmtXZFNkMW8?oc=5",
+   "utc": "2026-12-20T00:52:40Z",
+   "tag": "THAI",
+   "breaking": true
+  },
+  {
+   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
+   "utc": "2026-12-20T00:49:23Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Japan Lays Groundwork for Revival of Its Tiny Options Market",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-20/japan-lays-groundwork-for-revival-of-its-tiny-options-market",
+   "utc": "2026-12-20T00:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Germany May Need 50 New Power Plants to Keep the Lights On",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Germany-May-Need-50-New-Power-Plants-to-Keep-the-Lights-On.html",
+   "utc": "2026-12-20T00:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Vance calls out hecklers at conservative event, lambastes illegal immigrants, corporate America",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
+   "utc": "2026-12-19T23:52:25Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
    "title": "A slow cruise up the Mekong through Laos",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNSVZJVUg5a2lNQlUyNkEwQ3ZTbWlXSTBwMDV6V2l4djdxRGtWVTFUcU9ycmhRX3A1M3FRNmp0eGpLTHpwOHJudEJER1c4YmdXQXI5SUFUMExaVkM3R0c3Qld0UG55MENBN0FldzNQSUZ6OXlSekRJR081NXczY1k2NEVlVEpEQVdzQVp2aW13MmJhZkhQRFhZ?oc=5",
    "utc": "2026-12-19T23:35:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
+   "utc": "2026-12-19T23:20:11Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "5 killed as Bangladesh security forces clash with Hasina's supporters",
@@ -26,7 +74,7 @@
    "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOQnBmUHQwUVI3ajRyNjZjSUNKZXBQM3poY0RiQ1FYSENPT0RUelp6ZGZiQmFlbUxuT1Z4RDFHcHZFbU1NcWZSRXhZcWdVX19uaWQ1c0FGTy1IVm4yc0hzOEpScGZQNWpCVG9OSXp2bzVrbkVwMEd3SzJ1ZEo2OTIxcC05dU5kekdUSWctNDhmcWlXN0tSYnluZlVXTy1yVGVVcGF4Xw?oc=5",
    "utc": "2026-12-19T23:07:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Police arrest hundreds as anti-government protests erupt across France amid Christmas rush",
@@ -34,7 +82,7 @@
    "link": "https://www.cnbc.com/2026/12/19/france-anti-government-protests.html",
    "utc": "2026-12-19T23:05:22Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "My son will receive a $300,000 settlement from a lawsuit. How do we protect it from the IRS?",
@@ -42,7 +90,7 @@
    "link": "https://www.marketwatch.com/story/we-want-to-avoid-any-costly-mistakes-my-son-will-receive-300-000-from-a-lawsuit-how-can-he-minimize-his-taxes-13852aef?mod=mw_rss_topstories",
    "utc": "2026-12-19T23:00:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Nepal pushes for UN probe of Israeli fire that killed 4 peacekeepers",
@@ -77,27 +125,11 @@
    "breaking": false
   },
   {
-   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPVXFtM0RaVkZNN0ROcDkwMEZFY2JsZnYyNDduQzBpbkpBTkdMOG5pQVBBSkV6VmVsNElhRnQwbGxKQzJ6WFIyaWJBUnRWbXZwTnNvWUR3ZC1ST05wTDR3VlhNS2FDY1gyOVJCTkVoT0FpaGpCLTdCdWo3V3VOOTdXZTVKNDItUDVxY2ZsSmpwUVljc2tKQ3VZZTUxSGJXdkNlanlNZG1uQmRzTkxnWmQtNHlzMHA3X1VVVUpN?oc=5",
-   "utc": "2026-12-19T22:21:54Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
    "title": "Jordan to execute three men over deadly church attack, state media says",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPaEZBbmN3VFdnTkJVQkIxaktGRk9yX0tsWm0xN1VLUXAxcEdEcVdqbnc4dlVudTJvYTVSX1N3WkVtX1haZWtwRHdaVzR1cV9DakZxWVVWdEtsN3Btd1ZwSGdLejBUT1QwVWdDTENvRTkweXBMYU9pY1Y4dGtxSmRNQWIwRS15d1RqejhMODBhNjJfbGt2cmQ3M25sVk1lVWFFTEo5MmFrbW1xRnNiWXNnWXB6OTFPN21qaHV3T2xn?oc=5",
    "utc": "2026-12-19T22:07:41Z",
    "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Netanyahu calls for toppling of Eisenkot's government, as Tel Aviv protests again turn violent",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPV2R5Ymg4RVBQRHkzUkh6RHE1ZnBsVXRKMHg5X09VNFJoZ2lDOXhEcnpPSEJnMmxGWEg4NVR0aGJPS2JXR3Nvb2NQeFVqRkpvQm5lcGtHZl9aMXZnUnlhLTI0dENOU0plOFZnNTlwWTRrZ3o5ZHg2NUhPTjdub3ctX3dyR1JXQXlkRWd1d2NHRUMwTHJRU3pKYmRFWWY5bU5lSlpfdFRMYnVUWVNwMTBhZHRjcDJpdHBNakFwcUhsd2RQcTJONW8w?oc=5",
-   "utc": "2026-12-19T22:01:18Z",
-   "tag": "MARKETS",
    "breaking": false
   },
   {
@@ -125,51 +157,19 @@
    "breaking": false
   },
   {
+   "title": "Vance pitches populist message to divided young conservatives as 2028 race heats up",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/19/vance-young-conservatives.html",
+   "utc": "2026-12-19T21:56:50Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
    "title": "Vandals daub paint on mural at Ukraine's Babyn Yar, site of mass Nazi killings",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNY0Z5Y3VCbVVpVU5VaXZ4UmphcXp5NWtvMEg5bkdsNmh3MWhDR0gzVC0xUWZ3a3p5SGl5OFoyb3h4NTB3ZE9CMHB1b3l2a1BXRUR3Mkh5UFlZekc1V3pwcFRIV3NIcXBBaGN6UTI3MVA2aWlHa05BUUxQSFNxZDNEMjJIdHFFSmRvajlVTHkyWHJucUcxcjV5aWFNdUE2VlVDM1haTUg3dk0wdjdBYUE?oc=5",
    "utc": "2026-12-19T21:54:49Z",
    "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-19T21:48:03Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "utc": "2026-12-19T21:30:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Trump says he wants group probing alleged China interference to work longer",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWnRXX3FaV3RQN0R2VE5IOEtRSzFPQUpnenI4NWI1S253XzE1R3lMVWRxbTB6LU03NEkxYklBREJZRWtoY0xGUUoyMVJCXzJGdV9DRlIyMVR2SnF6NTZyd0pkazV3Mk9sY1NNbGtlaVI4M2tVM1J0RWlVQkxzdEJjYks5cHREMXl5c19GVzh5TWI0M3JMenhvaG8wYnZwM0hROHVUQkI3aC0xV3NPSEdDUXlYX1c?oc=5",
-   "utc": "2026-12-19T21:13:06Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Number of emerging firms on Tokyo bourse to fall for 1st time in JPX era",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNM2pmSmxRN2FpYkVGaUVnOFZOWlloQ2FrdjVrZXFqSzBjUU8yMUZ1T2tlQWhJZ1c3cXcwUjdTQUQxZC1qRXEzeklUeE1jMGdYUzBBdWFUSk9KMUd4ZG8tUUNqTFNlVGlFN2JqQm5FYndtS1E4UURqRlNzc3dUWUxhMzFEWnl3SDNkUzhhUWY5LTRacmNYZW8wbjFuYU83MDYwdEN5dkJxRFNmZzYyRXJra0JZUWc4THRK?oc=5",
-   "utc": "2026-12-19T21:01:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "PODCAST: Luigi Mangione, Rubio moves to deport Somali refugees and AI squeezes young workers",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNUlh1T2RYc3VsTzdIVTkwbnF4anItelhMSjQ4cjhRTjBoanFLS2poY0daY3lkbVppQ0tKWjdxWDdaUHVsZm1TS2J3LU9yZnRkczNvZkNEM3BDVnVrTllMTFJIY2hXdG44eWhiOEVianJiYU9pOUgyNE9zU1hma2tMVWJaLWN3U0s0c1p5RGRhNDc2NlhxLXQ0c2Q0STg3U3c4U0lxd0FneWF5UUM0U3l5NDhMV3JwZGsxWXgwQg?oc=5",
-   "utc": "2026-12-19T20:23:46Z",
-   "tag": "AI",
    "breaking": false
   }
  ]

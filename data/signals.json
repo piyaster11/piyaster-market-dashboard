@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T23:55:48Z",
+ "updated": "2026-12-20T01:08:28Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   41,
+   40,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -75,12 +75,12 @@
   {
    "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
    "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQUkVpSjRFcWN4ZFVKOTczSkFGTVFKc0lpcEd1OGhsU1dpYS1rVVVRNEdXdW1qOUwwdUlySUl5ZnZTdXE3Qkl3SUNfRzgxajRjOGc0VnRCTVVYbHEtMnppWWtlVXZCak84X2owZ3p1UEJHLUNqQkgyaXc1ZXFiakJDMkZzdjRUNFM0bkY3RFhwZkRGMVpHeHFrNWx1LWppd0o1U0NGZE9LakVaQV9iLWtKTg?oc=5",
-   "utc": "2026-12-19T22:18:00Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
+   "utc": "2026-12-20T00:33:45Z",
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -102,7 +102,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -113,7 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -135,7 +135,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -146,7 +146,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -157,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 6.8,
+   "score": 6.7,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 85,
-  "baseline": 0.8,
-  "samples": 26,
+  "count": 0,
+  "global": 68,
+  "baseline": 0.9,
+  "samples": 27,
   "hist": [
-   [
-    "2026-11-05T18:49:02Z",
-    0
-   ],
    [
     "2026-11-06T00:00:53Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-19T23:55:48Z",
     1
+   ],
+   [
+    "2026-12-20T01:08:28Z",
+    0
    ]
   ],
   "box": [

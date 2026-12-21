@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20T23:56:22Z",
+ "updated": "2026-12-21T02:16:13Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,14 +9,54 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (12)"
+  "Nikkei Asia": "ok (11)"
  },
  "items": [
   {
-   "title": "Ignore death crosses and other nonsense — signs of market resilience are everywhere",
+   "title": "Tokyo Condo Price Cuts Hit Record, Surpass Lehman-Era Levels",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/tokyo-condo-price-cuts-hit-record-surpass-lehman-era-levels",
+   "utc": "2026-12-21T02:03:40Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia customer Megaspeed could face further action in Singapore",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/20/cramer-ignore-death-crosses-other-nonsense-for-signs-of-market-grit.html",
-   "utc": "2026-12-20T23:45:53Z",
+   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
+   "utc": "2026-12-21T02:02:34Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Almonty’s South Korean Tungsten Plant Surpasses 55% of Capacity",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/almonty-s-south-korean-tungsten-plant-surpasses-55-of-capacity",
+   "utc": "2026-12-21T01:56:51Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "utc": "2026-12-21T01:55:30Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Malaysia’s Barisan Nasional Pulls Support for Anwar Government",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
+   "utc": "2026-12-21T01:50:57Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWXNnYnBIREc0WDhBT1BXSWFzRmNXZXNFcUFqRDJna2lmRll4MW1mOFgybkJpLVJfYVhlMmxieFh1Uk9FSnhCUE9oOFF0dEw4RGp5cHNETDVidFZpb2NQRWFpQy1kSko2cU03RDREcEJ2M0U0d1pZbTQxbkszeUc1c19McngtQk1xNVJIdm5VTC1jOWZqZU9nVDZyelV3WVVzZ0V0amx3cDMway1UTEI5bVkyNDZDQQ?oc=5",
+   "utc": "2026-12-21T01:49:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
@@ -24,152 +64,112 @@
    "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "utc": "2026-12-20T23:38:17Z",
+   "utc": "2026-12-21T01:41:42Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Growing with Thailand, and with the region",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376110/growing-with-thailand-and-with-the-region",
-   "utc": "2026-12-20T23:16:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "Medical AI emerges as new growth engine",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376100/medical-ai-emerges-as-new-growth-engine",
-   "utc": "2026-12-20T23:14:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Clean air pushback",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376090/clean-air-pushback",
-   "utc": "2026-12-20T23:09:00Z",
+   "title": "Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5",
+   "utc": "2026-12-21T01:36:28Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Latest Oil Market News and Analysis for Dec. 21",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/latest-oil-market-news-and-analysis-for-dec-21",
-   "utc": "2026-12-20T23:05:12Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Brokerages highlight central bank rate dilemma in 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376085/brokerages-highlight-central-bank-rate-dilemma-in-2027",
-   "utc": "2026-12-20T23:03:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Analysts upbeat on new Thai Airways chief",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376080/analysts-upbeat-on-new-thai-airways-chief",
-   "utc": "2026-12-20T23:00:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "Research offers shrimp disease breakthrough",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3375995/research-offers-shrimp-disease-breakthrough",
-   "utc": "2026-12-20T22:43:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "SpaceX aborts Starship test flight due to fuel leak",
+   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/20/spacex-elon-musk-starship-test-flight.html",
-   "utc": "2026-12-20T22:39:30Z",
-   "tag": "MARKETS",
-   "breaking": false
+   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+   "utc": "2026-12-21T01:35:58Z",
+   "tag": "AI",
+   "breaking": true
   },
   {
-   "title": "Hotels demand rules for online platforms",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376035/hotels-demand-rules-for-online-platforms",
-   "utc": "2026-12-20T22:39:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Nex Point targets commercial EVs amid fuel price volatility",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376025/nex-point-targets-commercial-evs-amid-fuel-price-volatility",
-   "utc": "2026-12-20T22:37:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Bitcoin likely to remain subdued in 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3375970/bitcoin-likely-to-remain-subdued-in-2027",
-   "utc": "2026-12-20T22:35:00Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "Bond market signals get harder to read",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376010/bond-market-signals-get-harder-to-read",
-   "utc": "2026-12-20T22:34:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-   "utc": "2026-12-20T22:33:00Z",
-   "tag": "AI",
-   "breaking": false
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
+   "utc": "2026-12-21T01:31:14Z",
+   "tag": "OIL",
+   "breaking": true
   },
   {
-   "title": "US Futures Advance as Chip Curbs Cloud AI Rally: Markets Wrap",
+   "title": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-20/stock-market-today-dow-s-p-live-updates",
-   "utc": "2026-12-20T22:04:44Z",
-   "tag": "AI",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-richest-city-body-eyes-foreign-debt-in-infrastructure-push",
+   "utc": "2026-12-21T01:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
+   "utc": "2026-12-21T01:11:13Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "How the Hormuz Crisis Is Redrawing India’s Energy Map",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/How-the-Hormuz-Crisis-Is-Redrawing-Indias-Energy-Map.html",
-   "utc": "2026-12-20T22:00:00Z",
+   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
+   "utc": "2026-12-21T01:06:03Z",
    "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "SpaceX postpones Starship test flight over launchpad glitch",
+   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQb3p1b3ZZb1hDWXRLODNTU2g5dlpPYmlJS09CcFowWEVYU20wb2JJU3BReWRjMmVGNGlIVmw1YTRPUWNFTnI0c0dNbGR1UmhSTkRJdUowYktzTXozV2pVNUszcnpOM2RCSUZLdTc2bGhXSmFOOEk5R09LWl9Da0p4NVR3X3ExeDVBM0pzS25KTFBjam5UVFVVSk9FLUZlWWcwOG9LMEp1SWtKU3ozaTJ2eG16OFVyLU84?oc=5",
-   "utc": "2026-12-20T21:36:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
+   "utc": "2026-12-21T01:00:31Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "'Dunesday' movie battle sets Hollywood record",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
+   "utc": "2026-12-21T01:00:01Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Eurostar reports data security incident involving supplier app",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5",
-   "utc": "2026-12-20T21:30:17Z",
+   "title": "Vanguard Australia Names Smith to Lead Asia-Pacific Business",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/vanguard-australia-names-smith-to-lead-asia-pacific-business",
+   "utc": "2026-12-21T00:58:35Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Japan's yen intervention makes 'Mrs. Watanabe' an unlikely winner",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNNlk5YklzTFFSODRxU3FGZ1lia3pNMlF6emFscjAyUkhTR1p4eW8yVDFvSE83aUZLRlJ2WWxRUk5yUTd0cnp6ZXNFZS1wU21GWExLS29WY2F1cmVPQUpkckZLbHNGemtpNktHVEdvamdsbjFKYkIzcngzZWRUSURYVXdSMHpROFpXODhWRDJTUHh5RnZKUXFRSWV1aHQycmE1S05HZ0F0eTM3Wi1oNU5aOVllcmhsOWRv?oc=5",
-   "utc": "2026-12-20T21:00:00Z",
+   "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
+   "utc": "2026-12-21T00:54:38Z",
    "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
+   "utc": "2026-12-21T00:34:20Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement",
+   "utc": "2026-12-21T00:05:31Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
+   "utc": "2026-12-21T00:00:00Z",
+   "tag": "CHINA",
    "breaking": false
   }
  ]

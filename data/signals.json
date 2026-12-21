@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-21T09:12:56Z",
- "level": 66,
- "band": "Alert",
+ "updated": "2026-12-21T19:09:58Z",
+ "level": 31,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   1,
-   12,
+   0,
+   0,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   35,
-   35,
+   8,
+   12,
    35,
    "1.5 pts per headline"
   ],
@@ -43,16 +43,6 @@
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
   },
   {
-   "src": "UK FCDO",
-   "country": "Colombia",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2026-12-18T16:59:31Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/colombia",
-   "note": "FCDO now advises against all travel to the Catatumbo region of Norte de Santander Department and against all but essential travel to the southern part of Cesar "
-  },
-  {
    "src": "US State",
    "country": "Haiti",
    "level": 4,
@@ -73,59 +63,26 @@
  ],
  "headlines": [
   {
-   "title": "Shafaq News..Projectile strikes tanker in Strait of Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZkXzR2WjVvNTBrSkFQVHFkX3VEX2hOV2w1clQ5aUxJOGJ5UHFIQ3dRRGx2Tk02R2YzbGQxUHh4dUpSWjl1THdraDFOTS1Qc2dRTmxwakRjSmJpdENzMkVfR2xnWWNCbHVYYTh1VmNtUThGSUUweWtYUE43RHEzZg?oc=5",
-   "utc": "2026-12-21T08:48:46Z",
+   "title": "FPL notes: £4.1m OOP defender, Mateta injury + £4.4m DefCon king",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNnloSm1NQ0psa3hzNWJhTzVpa2E1cVNiVTJ6TDdrUXpfdllmbE03OXB6QVphS1I0SmEwVjVTeVlNNVQ3Y0FSdVBPaDRLMnlLdERyOGhSNWI4UEk1WnlvQ3pPN3I1ZWd2czBEZlVUNkVsTkpnWWhibFpmaXZ0b3I4T0hwMlYxZWZIYk9OWURUTEZxT09IamxNWnRYbmVfSGFXblRIUXhvalJXRzRHVEE?oc=5",
+   "utc": "2026-12-21T09:31:46Z",
    "tags": [
-    "HORMUZ"
+    "NUKE"
    ],
-   "score": 6.0,
-   "airspace": false
-  },
-  {
-   "title": "Gold Outlook: Why the Hormuz Crisis Could Change Bullion’s Downtrend",
-   "source": "Investing.com Nigeria",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNeURvV2ZSS3FnNG1SdTZHSzE5TjlwSGJfckVQQUpNc3QyN3lIRVBfcHQyUTYzMEUwRlp1UG5CaFBmNGltV3ZXeVVXZXBwZDlKNkZMejJua3Jqa3U1SDcyTEpvS1Q1Rm93LXNWaXhXQVdDc2xyMkZhU0VnTWh6YWZpWjJFNFE4ZERZcHZDNWV2alVhWXBKcDIzbHZOZV9FRmVzaWhhSXRuODFyQ2FUdnc?oc=5",
-   "utc": "2026-12-21T08:39:29Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.0,
-   "airspace": false
-  },
-  {
-   "title": "Drones Hit Two Oil Tankers Off Iraq as Gulf Attacks Intensify",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQVjJhVkljblRSbmllcW85R05rdGRtR3RySUppYktYd2pLMkxKQlRIT3JIZXhRd2t0NVc1MWJnVVA2dE9YM3hVczNiaEJ6c3VMakx4bVphbHo3X3JkRlFYdDhYRW1ERjY4cXA2a1R2VnIzTnM3TkdQVzNEODNySWlLaE9XMVk5d1djUlQwRmJmNUVtS2MwSjNDQUVVaWQ4OE9xbVJNdldycm9YeXBaQVlNRnRhRkdiVEE30gG-AUFVX3lxTFBTTTdQWGNyVWlvQTV3V19sdUY4UG10Z0gzRUNucFhuV1NzRkVPWGZFOWlKZTFRcHRSaGktLTBMUVBYM1dtY1p4X2ZZOW5ZN1ZKdVpibkdZMnBFNjFRY3pqaUMyQzZhYlV4NUNMb3JGdENiMk5iV1ZTdTR5WFpLQUpYbkRNZFo3RmlvS0tZeWxzYnhFVEppWTNEYUhYOWxWelBNaHZrajdQeURmdWI2UV9IMnE4TW1qOWhuWkFHTUE?oc=5",
-   "utc": "2026-12-21T07:30:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
+   "score": 4.6,
    "airspace": false
   },
   {
    "title": "6 Air India Express flights cancelled at Srinagar airport due to weather",
    "source": "KashmirPEN",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeGE1ZFFLTE5Yb0xvbldOaGJqRUNiRnhDNVhsYmotMzNHbkVEZlRsYXdDWVJiY1Fja3VUclhNdHBEQ2ZRMmJERnF3OGlqNHlEaXVUUlZOakxHLU5DSGpFRFpiZlUxN2FJck1TcW9FNVZOWHY5M1FTVi13Tjk4RU1oLTBLMDhkWjBuOUtGX0NFcGRTNmUyNmZ4d2E3a3JYSzFt?oc=5",
-   "utc": "2026-12-21T07:20:46Z",
+   "utc": "2026-12-21T07:22:47Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.5,
    "airspace": true
-  },
-  {
-   "title": "Strait of Hormuz: Tanker and Cargo Ship Hit by Projectiles",
-   "source": "Daily Beirut",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOUGxjaFZHcUZFTzhINU1fc203NW96NkRHSWxyZWU5LXM4MkN5a2xkUHozV2lfR1BKSXN6UlVfZkRiMk9vcVZpeUdtSkJzVWJSeHM4aTUtV3RDemZJb0k0U2FGSXdXcWMzVzR2SGd1Y290bEltRnNLdHhrWE5pRWhXTUt2X0tXSWIzdmFYOVdNTVAzNlhXaVc0VmFTYjJoS3NkYjM4Q3o3RWJndTM4S2xRMWdnVkw?oc=5",
-   "utc": "2026-12-21T07:07:09Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.9,
-   "airspace": false
   },
   {
    "title": "FPL Gameweek 16: Sunday’s goals, assists, bonus + DefCon points",
@@ -135,7 +92,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -146,18 +103,29 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.4,
    "airspace": true
   },
   {
-   "title": "Strait of Hormuz: Iran targets a new link in the oil flow.",
-   "source": "Vietnam.vn",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdnVxOVVvVG82SEZvSDdkX0k4WUstQmhVVmFqWE1DUUxvckxtQklWeDYxMjJiTk1NRU1UVFRZUE9INTZTQkpHcnZvRnl1TjVfN1VvekJSRUJ4NkhDbkRnX1pnX2hGZVVsa2ZmZE5XdUdiUDJ1djdJbDVTeTk3OWpna3BnUzNTekpORUdtMlprSlVnQQ?oc=5",
-   "utc": "2026-12-21T05:40:03Z",
+   "title": "DEFCON ONE: Banks Say AI-Supercharged Hackers Are Mapping America’s Financial System",
+   "source": "Le·gal In·sur·rec·tion",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNV1RBLXVpVHBfU19sa1diVTJLcjNTTVZ6a2xnODFhaTkwbHNkRFg5WldvQlVoSFgtTGRUbXFnZFgwTjd2dEk0bVlHRDMwa0I3M09OQmVwUG1EMTRNZlBqckg1UHVaQWd6TzJhQ3o4cWtBenpVeXdCMWNNdkFrdXpLRURuS0VQYXJ0TW45aURad0E5Yk1hMjgxdkxHOC04YzZwTTVwbGQ5bFBvYzVWUFIycC1aMWJKa2daam82cmVn0gHDAUFVX3lxTE5Na3Z1UHdLNXFieGM0eWlVcVZwTGVUTWxoT09HRGpocmtQbHZCM05OYlhXNTYxUk9lMXkxb25ZY25OaTIySUg1b2tqVmJlYy1CYnZSVFIxUVBvMGktZl9pUDJYVV9LaF9DVkY2SDQ5cW9IbGRSVGhBQkhJUzJQaXJMYlRsY195eTdybTRRelk5aW1fbzYtOUs3S0FxVGxKLW1IMURHQUFoVVByZF9ZRnUtZTRCVGNlNXZjdDBycUxvQzVrNA?oc=5",
+   "utc": "2026-12-21T00:00:00Z",
    "tags": [
-    "HORMUZ"
+    "NUKE"
    ],
-   "score": 4.9,
+   "score": 4.2,
+   "airspace": false
+  },
+  {
+   "title": "Iran Just Got Handed a Warning at Sea: US Destroyers Have Launched 'Thousands of Missiles to Protect International Shipping' in Hormuz",
+   "source": "National Security Journal",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQaDcxLXNIZ280dzRaZlJMcUFYMjcxM1FHMTRZMFBPOU9oTy05Q3ZmcmhZNDFVM3k3Rm1wU0ZaQWlRYVRCdW5vOUxCaV82Q3ZCMGQzYUR5US03UVVZSW5pUFplU0c4WFh5dlJVQlU0T29nc3E4U21qa2NGS3FiUXBCSFFkRTJySjRUNzlvTUs1VWREZ24yTVdwemh0RmE2U3FOMjRvNm9aVDl5WUkxWHlWVlR3WDNIN0cwbURSeHJrQXBMdUFESkxWZWlQY0dLdkpqVDh3Qlg1Y3BmbGpsamhhcVVfczNKTm9KQlJzbVpZTEg3aFFPMlJLZU1JZlY?oc=5",
+   "utc": "2026-12-20T20:54:47Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 4.1,
    "airspace": false
   },
   {
@@ -168,31 +136,27 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.4,
+   "score": 5.0,
    "airspace": true
   },
   {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-19T15:43:53Z",
+   "title": "FPL Gameweek 16: Saturday’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNNHVBbnJOdzJDU2UtMDVveW10dnhGTzRONUZFTU5EMmthYkgtTkVUTExnSTlzNTFYSmZvRkVXNDJZMzktRzhPUUFVam1ELU9faGJILUpfMlpRZTdpekVUZ1A1VU5uWEY2VkRaM1RDZVdSYWV5b0g0MW91Qm92SW9hR2RsSXBudVFqVDNzODU2MlRhYXJtY3NHVjRwT0NMcHdVd1ZHckdsOVhLV1ZuQ2NPdEl3?oc=5",
+   "utc": "2026-12-20T11:40:38Z",
    "tags": [
-    "EVAC"
+    "NUKE"
    ],
-   "score": 7.3,
+   "score": 3.7,
    "airspace": false
   }
  ],
  "mil": {
   "count": 4,
-  "global": 135,
-  "baseline": 1.2,
+  "global": 215,
+  "baseline": 1.3,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-07T15:43:34Z",
-    2
-   ],
    [
     "2026-11-07T20:17:37Z",
     0
@@ -860,6 +824,10 @@
    [
     "2026-12-21T09:12:56Z",
     4
+   ],
+   [
+    "2026-12-21T19:09:58Z",
+    4
    ]
   ],
   "box": [
@@ -872,7 +840,10 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "Hormuz closure OR \"close the Strait of Hormuz\": HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (9/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

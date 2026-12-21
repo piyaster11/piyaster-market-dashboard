@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T09:12:34Z",
+ "updated": "2026-12-21T19:09:33Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,166 +9,166 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (18)"
+  "Nikkei Asia": "ok (25)"
  },
  "items": [
   {
-   "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
-   "utc": "2026-12-21T09:00:12Z",
-   "tag": "MARKETS",
+   "title": "How wealthy investors use stock market volatility to save on taxes",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/how-wealthy-investors-use-stock-market-volatility-to-save-on-taxes.html",
+   "utc": "2026-12-21T19:09:18Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Odd Lots: Tooze on Wages of Destruction 20 Years Later (Podcast)",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/audio/2026-12-21/odd-lots-tooze-on-wages-of-destruction-20-years-later-podcast",
-   "utc": "2026-12-21T09:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
-   "utc": "2026-12-21T08:47:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Treasury yields hold steady as holiday-shortened week begins",
+   "title": "10-year Treasury retakes 5%. Here’s why it’s rising before the holidays",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
-   "utc": "2026-12-21T08:41:15Z",
+   "utc": "2026-12-21T19:03:33Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
-   "utc": "2026-12-21T08:37:17Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Iran War Deepens China’s Dependence on U.S. Ethane",
+   "title": "Central Asia Faces a Winter Fuel Crisis as Supplies Run Short",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
-   "utc": "2026-12-21T08:30:00Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEVTZWRlTVRnemJXSFVvOW1NdFl3dF9iMzgzU0lJeV9IUExrek1ucGMzU3dFLVZUWWtPdzU1TDVUdmp4QjNhOHNnTDdFM3Q3X2JSWjJOclRlMzNfbUtQSVJXMmdfRnNiV01hbHE3NmwzYmZENURuU0NYNmdvNElicnFObUlCNHVnLXFIN3h4cTA0UzNzLUljMGJubzZTNXo3NVNkaVVSSDVHNmcyaWVhRUt3?oc=5",
-   "utc": "2026-12-21T08:29:59Z",
+   "link": "https://oilprice.com/Energy/Energy-General/Central-Asia-Faces-a-Winter-Fuel-Crisis-as-Supplies-Run-Short.html",
+   "utc": "2026-12-21T19:00:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+   "title": "Christmas tree indicator points to cautious consumer spending",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "utc": "2026-12-21T08:28:12Z",
-   "tag": "AI",
+   "link": "https://www.cnbc.com/2026/12/21/christmas-tree-sales-holiday-spending-2026.html",
+   "utc": "2026-12-21T18:50:52Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
-   "utc": "2026-12-21T08:26:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDJSWlJOVVZ2dUhzYkl0MFZYenNSTFBmMFZ2ckFnUWV1VGpFRVA3TGphb281MHlZZTJOcWtZZ3RydFBKZXhmenQ5OHAyYUVPRnlqQVRnOU1NSWhqNTBFcWJ1SkIyempNMDNFMnZoeVdfRG5nYVBQR3lOb1kyNDBSTFNWdXJhaWotaFJMb0dlUjNZMy1BMDBMOWVaelJHNml5cVF6QVhxN3BOVDZwLUE?oc=5",
-   "utc": "2026-12-21T08:24:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video",
-   "utc": "2026-12-21T08:22:58Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Investors sue Australian data centre developer NextDC over 42% share price crash",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
-   "utc": "2026-12-21T08:20:40Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+   "title": "Stocks rise to start holiday week as tech shares continue comeback: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "utc": "2026-12-21T08:19:57Z",
+   "utc": "2026-12-21T18:48:20Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Oil stable as caution remains over Middle East backdrop",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "utc": "2026-12-21T08:18:31Z",
-   "tag": "OIL",
+   "title": "Timothée Chalamet draws praise from Democrats after his 'SNL' call for AI guardrails",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/timothee-chalamet-snl-ai-guardrails-schumer-warren.html",
+   "utc": "2026-12-21T18:45:08Z",
+   "tag": "AI",
    "breaking": true
   },
   {
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "title": "SpaceX shares hit Trump Accounts on Monday, earlier than expected",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/spacex-trump-accounts.html",
+   "utc": "2026-12-21T18:37:32Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
+   "utc": "2026-12-21T18:32:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "ExxonMobil Wins Brazil's First Bacalhau Cargo Since Shutdown",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/ExxonMobil-Wins-Brazils-First-Bacalhau-Cargo-Since-Shutdown.html",
+   "utc": "2026-12-21T18:30:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Goldman and two other banks see a solar rebound in 2027. Here are their stock picks",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/solar-rebound-2027-favorite-stocks.html",
+   "utc": "2026-12-21T18:27:13Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "America’s Measles Outbreak Was Preventable",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/opinion-this-measles-outbreak-was-preventable-video",
+   "utc": "2026-12-21T18:18:39Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "More Epstein files may be released in days. Here’s how it could hit stocks.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/more-epstein-files-may-be-released-in-days-heres-how-it-could-hit-stocks-2599b0ea?mod=mw_rss_topstories",
+   "utc": "2026-12-21T18:16:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "utc": "2026-12-21T18:15:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Mineralys wins US approval for uncontrolled high blood pressure drug",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-   "utc": "2026-12-21T07:48:30Z",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZl93ajlDcWdpNG1fcW9GRnJETW9lMVFzeXNVTTBxa2NJVUtCNENWaEs4QldKYU5YOGVHNjhNQXlDYmIydXdTaS1WQ0dWcW1OWmlydkpQdHNPeV9lM0lZZGpaVVFKRzRuOWV2a2J1UDJOUF9JSldOTWtKWEtXR2pCOHRlOHJ2Qno4blV0dC1vNVY5TG96WjUzNHBuOGdfMFZBd1J4d3A5dC10Y0tNa0FRcGR2NDZJdlc3T0E?oc=5",
+   "utc": "2026-12-21T18:14:48Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Santa vs. the death cross: Typical year-end strength colliding with bearish S&P 500 pattern",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/santa-rally-vs-death-cross-market-pattern.html",
+   "utc": "2026-12-21T18:08:53Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "That pre-Christmas bump isn’t a ‘Santa Claus rally’ — here’s why the difference matters for your money",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/that-pre-christmas-bump-isnt-a-santa-claus-rally-heres-why-the-difference-matters-for-your-money-6c15acd0?mod=mw_rss_topstories",
+   "utc": "2026-12-21T18:03:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Alphabet’s stock gets a much-needed jolt from rapid-fire AI launches",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/alphabets-stock-gets-a-much-needed-jolt-from-rapid-fire-ai-launches-e8eedc5c?mod=mw_rss_topstories",
+   "utc": "2026-12-21T18:02:00Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
-   "utc": "2026-12-21T07:47:50Z",
+   "title": "Why Colombia Cannot Bomb Its Way Out of the Cocaine Crisis",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Geopolitics/South-America/Why-Colombia-Cannot-Bomb-Its-Way-Out-of-the-Cocaine-Crisis.html",
+   "utc": "2026-12-21T18:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
-   "utc": "2026-12-21T07:47:47Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Norway’s Wealth Fund Should Cut US Exposure, Its Former CEO Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/norway-s-wealth-fund-should-cut-us-exposure-its-former-ceo-says",
-   "utc": "2026-12-21T07:37:18Z",
+   "title": "Sotheby's, Christie's post record 2026 sales as demand surges for art, dinosaur fossils and other collectibles",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/sothebys-christies-post-record-2026-sales-as-collectibles-surge.html",
+   "utc": "2026-12-21T17:51:04Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
+   "title": "EU Set to Cut Tariffs on Venezuelan Goods as Trade Surges",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/ftse-100-shrinks-as-uk-takeover-bids-continue",
-   "utc": "2026-12-21T07:34:47Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
-   "utc": "2026-12-21T07:32:07Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/eu-set-to-cut-tariffs-on-venezuelan-goods-as-trade-surges",
+   "utc": "2026-12-21T17:49:26Z",
    "tag": "MARKETS",
    "breaking": false
   }

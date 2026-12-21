@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T02:16:13Z",
+ "updated": "2026-12-21T09:12:34Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,70 +9,62 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (11)"
+  "Nikkei Asia": "ok (18)"
  },
  "items": [
   {
-   "title": "Tokyo Condo Price Cuts Hit Record, Surpass Lehman-Era Levels",
+   "title": "Adam Tooze on the 20th Anniversary of Wages of Destruction",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/tokyo-condo-price-cuts-hit-record-surpass-lehman-era-levels",
-   "utc": "2026-12-21T02:03:40Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/adam-tooze-on-the-20th-anniversary-of-wages-of-destruction",
+   "utc": "2026-12-21T09:00:12Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Nvidia customer Megaspeed could face further action in Singapore",
+   "title": "Odd Lots: Tooze on Wages of Destruction 20 Years Later (Podcast)",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/audio/2026-12-21/odd-lots-tooze-on-wages-of-destruction-20-years-later-podcast",
+   "utc": "2026-12-21T09:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "China to replace over 20 airports in next decade to build regional hubs, unlock urban land",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3376281/china-to-replace-over-20-airports-in-next-decade-to-build-regional-hubs-unlock-urban-land",
+   "utc": "2026-12-21T08:47:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Treasury yields hold steady as holiday-shortened week begins",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/nvidia-megaspeed-action-singapore.html",
-   "utc": "2026-12-21T02:02:34Z",
+   "link": "https://www.cnbc.com/2026/12/21/treasury-yields-holiday-shortened-week.html",
+   "utc": "2026-12-21T08:41:15Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Anthropic Holds Key to How Far AI Rebound Runs: Market Analysis",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/anthropic-holds-key-to-how-far-ai-rebound-runs-mliv-video",
+   "utc": "2026-12-21T08:37:17Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Almonty’s South Korean Tungsten Plant Surpasses 55% of Capacity",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/almonty-s-south-korean-tungsten-plant-surpasses-55-of-capacity",
-   "utc": "2026-12-21T01:56:51Z",
-   "tag": "MARKETS",
+   "title": "Iran War Deepens China’s Dependence on U.S. Ethane",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-War-Deepens-Chinas-Dependence-on-US-Ethane.html",
+   "utc": "2026-12-21T08:30:00Z",
+   "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "US Senate passes export-control legislation amid Nvidia concerns",
+   "title": "Philippines' Marcos nominates veteran senator Vicente Sotto for vice president",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
-   "utc": "2026-12-21T01:55:30Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Malaysia’s Barisan Nasional Pulls Support for Anwar Government",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/malaysia-s-barisan-nasional-pulls-support-for-anwar-government",
-   "utc": "2026-12-21T01:50:57Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Schools become senior homes as Taiwan, Singapore adapt to low birth rates",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWXNnYnBIREc0WDhBT1BXSWFzRmNXZXNFcUFqRDJna2lmRll4MW1mOFgybkJpLVJfYVhlMmxieFh1Uk9FSnhCUE9oOFF0dEw4RGp5cHNETDVidFZpb2NQRWFpQy1kSko2cU03RDREcEJ2M0U0d1pZbTQxbkszeUc1c19McngtQk1xNVJIdm5VTC1jOWZqZU9nVDZyelV3WVVzZ0V0amx3cDMway1UTEI5bVkyNDZDQQ?oc=5",
-   "utc": "2026-12-21T01:49:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
-   "utc": "2026-12-21T01:41:42Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Malaysia's Barisan Nasional coalition withdraws support for PM, ministers to resign",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNLWlWLUhoWnhTcy1QejJ2WnVhWlUyX0htVENCQWh2aTRocEdLRHNjOGkyVi1fcFpIcXBiTDhySV9YVlpkOHBuYjFickl5eF9YN29Xb193M3lfYnJvWlhrcVBVOExuV2xzNk5tTlVSeTlkN2VyVWtDcVUzX2ZEZHlxRDVRZmxBbFk1T2R0Njd3V2htUllQeUJ2NkM3OW05RWdFVERBTGhEbTFrQlF6MHczaDRPTjMzeU9UM0JWaGRNUThJS0N0T0ExWg?oc=5",
-   "utc": "2026-12-21T01:36:28Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNTEVTZWRlTVRnemJXSFVvOW1NdFl3dF9iMzgzU0lJeV9IUExrek1ucGMzU3dFLVZUWWtPdzU1TDVUdmp4QjNhOHNnTDdFM3Q3X2JSWjJOclRlMzNfbUtQSVJXMmdfRnNiV01hbHE3NmwzYmZENURuU0NYNmdvNElicnFObUlCNHVnLXFIN3h4cTA0UzNzLUljMGJubzZTNXo3NVNkaVVSSDVHNmcyaWVhRUt3?oc=5",
+   "utc": "2026-12-21T08:29:59Z",
    "tag": "MARKETS",
    "breaking": true
   },
@@ -80,96 +72,104 @@
    "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
-   "utc": "2026-12-21T01:35:58Z",
+   "utc": "2026-12-21T08:28:12Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Oil prices rise on supply worries stoked by Middle East attacks",
+   "title": "OpenAI agents hold a virtual wedding and train a ‘daughter’ model — raising alarms about human control",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/openai-agents-go-rogue-in-bizarre-incident-that-raises-the-question-what-if-ai-puts-its-goals-ahead-of-ours-e0546bdc?mod=mw_rss_topstories",
+   "utc": "2026-12-21T08:26:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Shanghai ride-hailing clampdown puts gig economy in spotlight",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTDJSWlJOVVZ2dUhzYkl0MFZYenNSTFBmMFZ2ckFnUWV1VGpFRVA3TGphb281MHlZZTJOcWtZZ3RydFBKZXhmenQ5OHAyYUVPRnlqQVRnOU1NSWhqNTBFcWJ1SkIyempNMDNFMnZoeVdfRG5nYVBQR3lOb1kyNDBSTFNWdXJhaWotaFJMb0dlUjNZMy1BMDBMOWVaelJHNml5cVF6QVhxN3BOVDZwLUE?oc=5",
+   "utc": "2026-12-21T08:24:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Asian Investors Shrug Off New US AI Chip Restrictions on China",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/insight-with-haslinda-amin-12-21-2026-video",
+   "utc": "2026-12-21T08:22:58Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Investors sue Australian data centre developer NextDC over 42% share price crash",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxON3JlaHVJczRJQldqczN2VkhHRXU5MXBnUEExTlNLdEF1dlpzaWtwS1hQdF9qNFIxTlZaZkJySXBfem9tUzhCOXdVRDJFeThzOG1TQnlmVXRxdU9hTU1YRkctQjltWkZ2anZiTFRqNGlKN2psMkxfOFVVeloxZkFoT2ZJM1ZYWHhHYjlmVnczdHJJZ0JaVS1SNXM1UFBmbXAyR3NEd2VXYTlxVlpsWkV3dHkxMEFFcGowNHVBM2w5dGh5dEh2c3MwUmIwTGo?oc=5",
+   "utc": "2026-12-21T08:20:40Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Stock futures tick higher after Wall Street posts winning week: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/20/stock-market-today-live-updates.html",
+   "utc": "2026-12-21T08:19:57Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Oil stable as caution remains over Middle East backdrop",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQUHNlU3BuNXQ1OGE0LWNwOXEzVkR2Q210WF90RHFPaFkyOXFfM0pDZl9UMm1xeEFtczF2UWFmVHNkYUI0dDBPNURKOExSSG1BUXlXb0ZNc052WEtHV2dPYm9GWkNmclFKSURvSnBCWUVrX0lIZ0o0MXhvWFB6ZTRRX1k3WWM0SERsYXkzSi04WloydnNCc0hFRTdDdXkxdTBZZ2RCMEthdW1aX21hZFQwbC13?oc=5",
-   "utc": "2026-12-21T01:31:14Z",
+   "utc": "2026-12-21T08:18:31Z",
    "tag": "OIL",
    "breaking": true
   },
   {
-   "title": "India’s Richest City Body Eyes Foreign Debt in Infrastructure Push",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/india-s-richest-city-body-eyes-foreign-debt-in-infrastructure-push",
-   "utc": "2026-12-21T01:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Families prepare for worst as India coal mine rescue enters final phase",
+   "title": "US Senate passes export-control legislation amid Nvidia concerns",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQa2xEX2FtTmtwbUkyTDFPcDZYWnhXTHRGMWJJdDJaTC1Gd2laREVlY29jdXR5NGJ3Q3VaUGlndHh3MDJwZzRkeEZvbENRNVBuQ1F5VU9zQmt3X0tpenVaYmI1bmF3Z3ZVQlJaMldMT3lmZ1dYRlBUQWRJemRYSVU4TTI5MHFiaVE4QXg3S0otdjBJVnhScFAzU2kyc0RZQ01VdlBtQmlSMWgwM2huX1ZMSmhsRQ?oc=5",
-   "utc": "2026-12-21T01:11:13Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Two vessels struck by projectiles in Strait of Hormuz, UKMTO says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQnQxWFJGMHBCNjRrZm9Wc3pXMDZTaVRUX2tWMTdvSkZUVXdlSnpjRnZFU1pReHViamVweUh5RXdrbGpmWFZWMTNKejVVSjZwOTdqTE5zUENTamRxV2JTTE81Yy1UVFJJS2RrdVNkT1kwLU5OTk94NUJPOVNZbTV5RnhxYUIxTzhDZ3FDSDBYTzRmT0Q5QkI4M2xWOE1MdVdBZGdoZWx1RlFQdlMwYnV0a1RR?oc=5",
-   "utc": "2026-12-21T01:06:03Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Ukraine secures $3.15 billion from Canada for 2027 budget, Zelenskiy says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPREdqeWlsRi1XbGVkQTIxMlpNSGM0eFV5ZU9BbTdTakJZVnVsa093RDlBSFZETkdJRnQtSWpPajhFMXlIa1ExeVVOVDZGaUUxQnItWV92ZVMwcjhYWXNqeXVRUG1jNE1HSUR2SDZSTHhEZ2FjV09neWhBWWh5ajVPeGZwcnh2ZkRBei1GUTVLbE1LcENHV0d2NGROMUNpWTlkTHYyRkE0VHE3SFA2ZElLLUNOZWF5Unha?oc=5",
-   "utc": "2026-12-21T01:00:31Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "'Dunesday' movie battle sets Hollywood record",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORHpyUDUwS1J1T0ItejR5bzJHcmxhUDZLYmZWb0ZsblI2UnZUNFNEQU1EWFdYcHd0eVhVVFVxMlBIQjJyTGZMLVF6bnR6M2ZxenhENm82Y09COWhhcV9BWjkwcHI0R0puQnhtcHJ0dFI4ZGl1MW5vRDgzRGNNaTA0d1NKdTRueXRibVVnTlNJWmtnSGs?oc=5",
-   "utc": "2026-12-21T01:00:01Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Vanguard Australia Names Smith to Lead Asia-Pacific Business",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/vanguard-australia-names-smith-to-lead-asia-pacific-business",
-   "utc": "2026-12-21T00:58:35Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Australia Is Already in a ‘Mild Recession,’ AMP’s Mousina Says",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/australia-is-already-in-a-mild-recession-amp-s-mousina-says",
-   "utc": "2026-12-21T00:54:38Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "OpenAI halts AI experiment after agents begin pursuing own goals",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTmx2VGR2T0ZkYjNxd2ZWeHBGYlB1UVNwamt0T3ZFYWFvdDJWOVhlQ25oRlBIYlpGV3VVX1RISmM4YmFEdENjNDFJMENOTm5OS016aFRTOXd0ZW9PaGxUYWFqTFhfV3NXN3huZ2R0bjEzeWNMcjRXWW1BVWx0VFIwREloM3g1Skw5VDBnaDB4Ukd4ZzNYV19DUWZFYi1RU3hET3U3UURaTkNKQWJoaFE?oc=5",
-   "utc": "2026-12-21T00:34:20Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONG93STZKakpfLXJJbVdVZTJUYnRCbXQ2WnUzQTFnSjVITnhqLVNFYWRyejBxQnVTNnl2cDJMRl9DT0x1SEE2djRVVFVRZldMa2VXQlRrS0VSY3hFN0Z4cW53YXdNa0Faazl2dWFCUHFkWE9FS2NaYXkzc1QtR2JMZnlZZ2lkaWhTS09uOHA4R1BjQ1RscFZyRzlVZlF2aWlSQTdaaHVQUlgta0lhOWpFYlFVMFBxVnoz?oc=5",
+   "utc": "2026-12-21T07:48:30Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Brad Jacobs, CKX Said to Near $1.5 Billion Private Placement",
+   "title": "Altria, Japan Tobacco Submit New Bid for Imperial",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/brad-jacobs-ckx-said-to-near-1-5-billion-private-placement",
-   "utc": "2026-12-21T00:05:31Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-21/altria-japan-tobacco-submit-new-bid-for-imperial-video",
+   "utc": "2026-12-21T07:47:50Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Slump in China Tech Triggers Record Options Trading in Hong Kong",
+   "title": "GQG Said to Offload $1 Billion of Adani Flagship Shares",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/slump-in-china-tech-triggers-record-options-trading-in-hong-kong",
-   "utc": "2026-12-21T00:00:00Z",
-   "tag": "CHINA",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/gqg-said-to-offload-1-billion-of-adani-flagship-shares",
+   "utc": "2026-12-21T07:47:47Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Norway’s Wealth Fund Should Cut US Exposure, Its Former CEO Says",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/norway-s-wealth-fund-should-cut-us-exposure-its-former-ceo-says",
+   "utc": "2026-12-21T07:37:18Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "FTSE 100 Shrinks as UK Takeover Bids Continue",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-21/ftse-100-shrinks-as-uk-takeover-bids-continue",
+   "utc": "2026-12-21T07:34:47Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Rice Futures Surge to Highest Since 2008 in Fresh Inflation Risk",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/rice-futures-surge-to-highest-since-2008-in-fresh-inflation-risk",
+   "utc": "2026-12-21T07:32:07Z",
+   "tag": "MARKETS",
    "breaking": false
   }
  ]

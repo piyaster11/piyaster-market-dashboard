@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T22:06:20Z",
+ "updated": "2026-12-22T23:53:41Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -81,7 +81,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -92,7 +92,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -103,7 +103,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -114,7 +114,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -136,7 +136,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -158,7 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -169,20 +169,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 165,
+  "global": 146,
   "baseline": 1.4,
   "samples": 35,
   "hist": [
-   [
-    "2026-11-08T20:32:25Z",
-    1
-   ],
    [
     "2026-11-09T00:00:02Z",
     0
@@ -849,6 +845,10 @@
    ],
    [
     "2026-12-22T22:06:20Z",
+    1
+   ],
+   [
+    "2026-12-22T23:53:41Z",
     1
    ]
   ],

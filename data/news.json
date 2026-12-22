@@ -1,175 +1,175 @@
 {
- "updated": "2026-12-22T22:06:09Z",
+ "updated": "2026-12-22T23:53:18Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
-  "Reuters": "fail: HTTP Error 429: Too Many Requests",
+  "Reuters": "ok (100)",
   "Bloomberg": "ok (20)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "fail: HTTP Error 429: Too Many Requests"
+  "Nikkei Asia": "ok (29)"
  },
  "items": [
   {
-   "title": "What China Is Doing to Save Its Stock Market",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/china-s-market-rescue-squad-video",
-   "utc": "2026-12-22T22:00:59Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "BAAJA Puts Utilities’ Profit Machine Under Pressure",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/BAAJA-Puts-Utilities-Profit-Machine-Under-Pressure.html",
-   "utc": "2026-12-22T22:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Venezuela Grants Shell Exploration License for Offshore Field",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/venezuela-grants-shell-exploration-license-for-offshore-field",
-   "utc": "2026-12-22T21:59:22Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "US CDC sets out plan to regain measles elimination status",
+   "title": "Why wealthy Asian buyers are spending millions on homes in the Swiss Alps",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-cdc-sets-out-plan-to-regain-measles-elimination-status.html",
-   "utc": "2026-12-22T21:54:59Z",
+   "link": "https://www.cnbc.com/2026/12/23/swiss-alps-property-asian-buyers.html",
+   "utc": "2026-12-22T23:45:21Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "utc": "2026-12-22T21:45:00Z",
+   "title": "Stock futures tick higher as release of Fed’s preferred inflation gauge looms: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/stock-market-today-live-updates.html",
+   "utc": "2026-12-22T23:39:11Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "Grab to Hike Singapore Customer Fees to Fund Worker Pensions",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/grab-to-hike-singapore-customer-fees-to-fund-worker-pensions",
+   "utc": "2026-12-22T23:36:18Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "utc": "2026-12-22T21:30:00Z",
+   "title": "This Nvidia ETF is up about 40% in the quarter. Think twice before you hop in",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/nvidia-inverse-etf-performance-and-risks.html",
+   "utc": "2026-12-22T23:24:32Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "New Year tourism spending to hit B20.4bn",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3377458/new-year-tourism-spending-to-hit-b204bn",
+   "utc": "2026-12-22T23:22:00Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "Woodside Ships First LNG From $12.5 Billion Scarborough Project",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/woodside-ships-first-lng-from-12-5-billion-scarborough-project",
+   "utc": "2026-12-22T23:20:13Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Regulator orders checks of second-hand chips",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3377423/regulator-orders-checks-of-secondhand-chips",
+   "utc": "2026-12-22T23:19:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Screws tightened on buy now, pay later",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3377465/screws-tightened-on-buy-now-pay-later",
+   "utc": "2026-12-22T23:16:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Jim Cramer identifies 5 stock market ‘no-fly zones’ for investors to avoid",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/jim-cramer-5-stock-market-no-fly-zones-for-investors-to-avoid.html",
+   "utc": "2026-12-22T23:12:44Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 23",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/latest-oil-market-news-and-analysis-for-dec-23",
+   "utc": "2026-12-22T23:02:40Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Nvidia and other chip stocks slide after the Match Act passes. China’s next move is the big question.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/nvidia-and-asml-stock-fall-after-congress-passes-the-match-act-why-beijing-may-hold-its-fire-e17ea024?mod=mw_rss_topstories",
+   "utc": "2026-12-22T22:45:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "KB Home Sees Rocky Start to 2027 as Borrowing Costs Stay High",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/kb-home-sees-rocky-start-to-2027-as-borrowing-costs-stay-high",
+   "utc": "2026-12-22T22:39:05Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Stephen Yalof Says Shoppers Remain “Relentless” Despite Headwinds",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/yalof-says-shoppers-are-relentless-despite-headwinds-video",
+   "utc": "2026-12-22T22:38:32Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Trump leaves open whether he’ll sign AI chip export control bill",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/trump-ai-chip-export-controls-bill-china-nvidia.html",
+   "utc": "2026-12-22T22:38:03Z",
+   "tag": "BTC",
+   "breaking": false
+  },
+  {
+   "title": "Inside NATO, Palantir Faces Rivals and Mistrust Over AI-Assisted Targeting",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/inside-nato-palantir-faces-rivals-and-mistrust-over-ai-assisted-targeting",
+   "utc": "2026-12-22T22:34:42Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Rob Meyerson Calls SpaceX’s Starship Double Catch Transformational for Reusable Spaceflight",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/meyerson-spacex-double-catch-transforms-spaceflight-video",
+   "utc": "2026-12-22T22:32:44Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Stocks making the biggest moves Tuesday: Nvidia, Marvell, Cadence Design, ExxonMobil, SharkNinja & more",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
-   "utc": "2026-12-22T21:23:49Z",
+   "utc": "2026-12-22T22:23:26Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Israel's Eisenkot lands in Florida for first meeting with Trump",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/israel-eisenkot-trump.html",
-   "utc": "2026-12-22T21:22:48Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Nasdaq drops 1% to end four-day rally as chips sell off on export restrictions measure",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "utc": "2026-12-22T21:21:56Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "SpaceX recovers Starship’s booster and spacecraft for the first time in test flight",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/spacex-wraps-starship-test-flight-with-recovery-of-booster-and-rocket.html",
-   "utc": "2026-12-22T21:20:44Z",
+   "title": "Analysts expect BoT policy rate to remain unchanged",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3377479/analysts-expect-bot-policy-rate-to-remain-unchanged",
+   "utc": "2026-12-22T22:20:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Comcast co-CEO Brian Roberts to sell Versant stake to investor Len Blavatnik",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/comcast-brian-roberts-versant-stake-len-blavatnik.html",
-   "utc": "2026-12-22T21:19:22Z",
-   "tag": "MARKETS",
-   "breaking": true
+   "title": "Bitcoin rises 6% to $47,580",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE50T0NlcUVmVld5LU1jUXNuU21SdVhnalRUdlUtaGVuR0s4QU9EVXdiQXB6Tk5Ua1NYb1RjLWVENHNsaW9XWUo2QktYRDIxSGFtb2RQcEszRmZuNEI4cnBRdUVFdHpjN3dJbGxsamFRTXpyYW5GOHBB?oc=5",
+   "utc": "2026-12-22T22:11:43Z",
+   "tag": "BTC",
+   "breaking": false
   },
   {
-   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
-   "utc": "2026-12-22T21:18:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Nike May Cut Ties With NBA Star LeBron James",
+   "title": "Asian Stocks Set to Fall as US Chip Curbs Weigh: Markets Wrap",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/nike-may-cut-ties-with-nba-star-lebron-james-video",
-   "utc": "2026-12-22T21:16:16Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia credit rating cut by S&P on potential export violations and lack of executive oversight",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/nvidia-nvda-downgrade.html",
-   "utc": "2026-12-22T21:06:10Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/stock-market-today-dow-s-p-live-updates",
+   "utc": "2026-12-22T22:05:38Z",
    "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "utc": "2026-12-22T21:02:42Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Brookfield Sells Google-Tied Hydropower Stake for $3 Billion",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/brookfield-sells-google-tied-hydropower-stake-for-3-billion",
-   "utc": "2026-12-22T21:01:21Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "utc": "2026-12-22T21:00:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
-   "utc": "2026-12-22T21:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "SpaceX achieves its ‘holy grail’ — and Wall Street should pay attention",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/spacex-achieves-its-holy-grail-and-wall-street-should-pay-attention-cdfa384f?mod=mw_rss_topstories",
-   "utc": "2026-12-22T21:00:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "OPEC Loses Its Grip on Oil Markets After Iran War",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/OPEC-Loses-Its-Grip-on-Oil-Markets-After-Iran-War.html",
-   "utc": "2026-12-22T21:00:00Z",
-   "tag": "OIL",
    "breaking": false
   }
  ]

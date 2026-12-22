@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T09:04:25Z",
+ "updated": "2026-12-22T16:55:08Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,78 +9,110 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (31)"
+  "Nikkei Asia": "ok (25)"
  },
  "items": [
   {
-   "title": "EVs Close In on 25% of Europe’s New Car Market",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html",
-   "utc": "2026-12-22T08:45:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "title": "Stocks making the biggest moves Tuesday: Nvidia, AMD, Qualcomm, FMC, Amrize & more",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
-   "utc": "2026-12-22T08:42:47Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
-   "utc": "2026-12-22T08:39:46Z",
+   "link": "https://www.cnbc.com/2026/12/22/stocks-making-the-biggest-moves-premarket-tuesday-nvidia-amd-qualcomm-fmc-amrize.html",
+   "utc": "2026-12-22T16:53:48Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "'Guilty pleasure' foods gain popularity in Japan as consumers seek comfort",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376924/guilty-pleasure-foods-gain-popularity-in-japan-as-consumers-seek-comfort",
-   "utc": "2026-12-22T08:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-can-extend-higher-but-face-tough-2027-3-min-mliv-video",
-   "utc": "2026-12-22T08:28:57Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWNkUDF5a3Z3Sk5BZWptUXRkOXVjVHhBcWhneDNSZUN0N3BEN2RWUnJqODR2MXB0TXYxT0dkaW00bDRLWHhHNFRMaGFJTXJ5dk9EdXk4MmE4V0JiYko1UFhrcjRMa1dGdDAxR1dxbG4yTU1PZGxhLUM2T2dJQWZoaWFpLTlxUnFEbXRjREh0ekpqRWxXMVFOa1Bua1RPbnUxOXhtdjJ4TExsaU50WmV5ZHVNRFlxeW11R1dvcHd3M2xpdw?oc=5",
-   "utc": "2026-12-22T08:21:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
+   "title": "Jim Cramer says these 5 stocks are buys as China chip curbs rattle the market",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "utc": "2026-12-22T08:15:06Z",
+   "link": "https://www.cnbc.com/investingclub/2026/12/22/jim-cramer-says-these-5-stocks-are-buys-as-china-chip-curbs-rattle-the-market.html",
+   "utc": "2026-12-22T16:49:31Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Trump touts SpaceX stock gift. How Trump Accounts compare with 529s and custodial accounts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/trump-accounts-529-plans-custodial-accounts-year-end-gifts.html",
+   "utc": "2026-12-22T16:46:50Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Iran's security chief promises revenge for 'hasty assassinations'",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5",
-   "utc": "2026-12-22T08:12:14Z",
+   "title": "Senate Democrat calls Hegseth to testify before Congress on Iran war",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/senate-democrat-hegseth-testify-iran-war.html",
+   "utc": "2026-12-22T16:46:26Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
+   "title": "Baird’s favorite stocks for 2027 include chip and data center plays that could more than double",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/bairds-favorite-stocks-for-2027-include-chip-and-data-center-plays-that-could-more-than-double.html",
+   "utc": "2026-12-22T16:46:18Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Kevin Durant lawyer says Nike ‘will have to answer’ for terminating NBA star’s lifetime contract",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/kevin-durant-lawyer-lifetime-contract-terminated.html",
+   "utc": "2026-12-22T16:44:57Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Kast Scores Another Win as Chile Passes Capital Markets Overhaul",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/kast-scores-another-win-as-chile-passes-capital-markets-overhaul",
+   "utc": "2026-12-22T16:44:27Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Why Gold Could Rebound in 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/why-gold-could-rebound-in-2027-video",
+   "utc": "2026-12-22T16:41:44Z",
+   "tag": "GOLD",
+   "breaking": true
+  },
+  {
+   "title": "Cybersecurity is turning into the next big AI trade after an ‘unprecedented’ wave of attacks",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/cybersecurity-is-turning-into-the-next-big-ai-trade-after-an-unprecedented-wave-of-attacks-529e807c?mod=mw_rss_topstories",
+   "utc": "2026-12-22T16:40:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Brent Surges to $94 in Pre-Christmas Rally",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Brent-Surges-to-94-in-Pre-Christmas-Rally.html",
+   "utc": "2026-12-22T16:39:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Nasdaq falls for the first time in 5 days as chip stocks react to new restriction bill: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "utc": "2026-12-22T16:37:18Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Honda's GM projects wind down as need for new alliances grows",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOU9BazluTkVxR3FPNzJFQVZtSGNmc2twcElYbUNNeC1qTTloT09NX2hQRUdNZXBEbnBkS1VIQmF4eC1zelpNdjFoV0NRVjB4OUZZemo5N2doWWtoV2xBQnVKeEVSWklOQWs0Y2JaRndjOVhTSEJSMm1PVnBVbGVTWE5XZkU0RUJ0WG9LdGdrQU4xY0J1N1FPajBZY3R0ckU3RHhvaElzRQ?oc=5",
-   "utc": "2026-12-22T08:05:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQUFQMkhfQU1uZlZPcTYxQkZkYmpsMDNFY19QNnZCekgtT0RYbzJzOWtEb0pqcWhCNTByOXdUM1NUOGluNDExYjFRTjl4NWxKeWtjUThIaXgyUGVrUHdhQkJGRHhGZUI1ZFZOeWd3ZzhwT3gyOVVWOEw4Slp3YUpteDlDTTNhbnFCdVJJa2N6OERNdzBnbGVhSnUzT0IxdUMtRVpsbzF5ZmJDZw?oc=5",
+   "utc": "2026-12-22T16:35:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Peru Raises Deficit Ceiling as it Braces for El Niño Fallout",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/peru-raises-deficit-ceiling-as-it-braces-for-el-nino-fallout",
+   "utc": "2026-12-22T16:34:48Z",
    "tag": "MARKETS",
    "breaking": true
   },
@@ -88,89 +120,57 @@
    "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
-   "utc": "2026-12-22T08:03:00Z",
+   "utc": "2026-12-22T16:32:32Z",
    "tag": "AI",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Commerzbank CEO Offers to Step Down",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
-   "utc": "2026-12-22T08:01:59Z",
-   "tag": "STOCKS",
-   "breaking": false
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "utc": "2026-12-22T16:30:11Z",
+   "tag": "FED",
+   "breaking": true
   },
   {
-   "title": "UK Borrowing Figures Offer Support for Gilt Market",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
-   "utc": "2026-12-22T07:57:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
-   "utc": "2026-12-22T07:50:52Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "ASML to continue expansion plans despite US 'Match Act'",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
-   "utc": "2026-12-22T07:43:22Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
-   "utc": "2026-12-22T07:40:36Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
-   "utc": "2026-12-22T07:39:50Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "East Asia",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10SzU2X05Dc0ZvYzVpN3lMMUtvZDZDd2c4NVk2SklvcC1GdWM5NnR0MTRZQ0NlSk9pazlQQzdsU0s0UDRYQWROeGFkSVpkNzhjdFZnSw?oc=5",
-   "utc": "2026-12-22T07:38:14Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Oil prices little changed as rising supply in Middle East offsets shipping risks",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
-   "utc": "2026-12-22T07:34:14Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+   "title": "France Urges Fuel Retailers to Maintain Discounts until End of February",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
-   "utc": "2026-12-22T07:30:00Z",
-   "tag": "OIL",
-   "breaking": false
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/France-Urges-Fuel-Retailers-to-Maintain-Discounts-until-End-of-February.html",
+   "utc": "2026-12-22T16:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Reckitt Cuts Revenue Outlook on Demand Slump in China",
+   "title": "Paschi’s Biggest Investor Tenders Its Stake in Intesa Tender Bid",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
-   "utc": "2026-12-22T07:16:15Z",
-   "tag": "CHINA",
-   "breaking": false
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/paschi-s-biggest-investor-tenders-its-stake-in-intesa-tender-bid",
+   "utc": "2026-12-22T16:25:33Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "What happens if Jensen Huang gets ‘hit by a bus’? Nvidia now has a partial answer on succession.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/what-happens-if-jensen-huang-gets-hit-by-a-bus-nvidia-now-has-a-partial-answer-on-succession-0938d70b?mod=mw_rss_topstories",
+   "utc": "2026-12-22T16:25:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Bank Stocks Face Risks in 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/bank-stocks-face-risks-in-2027-video",
+   "utc": "2026-12-22T16:22:49Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Germany's Merz opposes push to examine AfD party ban",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQU0F0Vzc5Y0hmbVA2cjlOd3dSbnVhSHJvR05fNDdCLXFILU9lcUFqYWdhR3ppZTZDSjA1dkY1bjh5N0psN0xtUWxRZUdaaVplaWU4MXozWG85MjdYak4wVVZTbkJkeGUxNmU5SnNTY0QyWmM1bVo4QmZSUFVBUWV6SmVtNzJhM0hSWmRsMjVBVnV6cVZVTTB0a1ZOMGNwUGFMSzRvTEpJQS1NTElJdUVwb0NB?oc=5",
+   "utc": "2026-12-22T16:22:29Z",
+   "tag": "MARKETS",
+   "breaking": true
   }
  ]
 }

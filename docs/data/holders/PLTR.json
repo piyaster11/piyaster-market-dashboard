@@ -7,8 +7,8 @@
   "shares_outstanding": 2409153000,
   "shares_outstanding_date": "2026-09-30",
   "shares_outstanding_source": "SEC EDGAR companyfacts us-gaap:CommonStockSharesOutstanding",
-  "asof": "2026-12-21T20:16:04Z",
-  "asof_bangkok": "2026-12-22T03:16:04+07:00",
+  "asof": "2026-12-22T18:03:12Z",
+  "asof_bangkok": "2026-12-23T01:03:12+07:00",
   "available": true,
   "source_note": "Current holders combine 5%+ beneficial owners from SC 13D/13G with insider positions from the latest Form 4 for each reported person. This is not a complete 13F institutional cap table; funds below the 5% Schedule 13 threshold are not included.",
   "holders": [
@@ -68,9 +68,9 @@
     {
       "name": "Glazer David A.",
       "position": 638671.0,
-      "latest_chg": -40687.0,
-      "file_dt": "2026-11-24",
-      "tx_dt": "2026-11-23",
+      "latest_chg": 0.0,
+      "file_dt": "2026-12-21",
+      "tx_dt": "2026-12-17",
       "source": "Form 4",
       "type": "insider",
       "role": "Officer, See Remarks",
@@ -155,6 +155,34 @@
     }
   ],
   "insider_transactions": [
+    {
+      "date": "2026-12-17",
+      "filed": "2026-12-21",
+      "insider": "Glazer David A.",
+      "role": "Officer, See Remarks",
+      "code": "M",
+      "side": "Exercise",
+      "shares": 9000.0,
+      "price": 4.72,
+      "value": 42480.0,
+      "held_after": 647671.0,
+      "security": "Class A Common Stock",
+      "accession": "0001823940-26-000016"
+    },
+    {
+      "date": "2026-12-17",
+      "filed": "2026-12-21",
+      "insider": "Glazer David A.",
+      "role": "Officer, See Remarks",
+      "code": "S",
+      "side": "Sell",
+      "shares": 9000.0,
+      "price": 187.12,
+      "value": 1684080.0,
+      "held_after": 638671.0,
+      "security": "Class A Common Stock",
+      "accession": "0001823940-26-000016"
+    },
     {
       "date": "2026-12-15",
       "filed": "2026-12-17",
@@ -2924,34 +2952,6 @@
       "price": 154.653,
       "value": 957456.723,
       "held_after": 668860.0,
-      "security": "Class A Common Stock",
-      "accession": "0001824159-26-000011"
-    },
-    {
-      "date": "2026-08-06",
-      "filed": "2026-08-10",
-      "insider": "Sankar Shyam",
-      "role": "Officer, See Remarks",
-      "code": "S",
-      "side": "Sell",
-      "shares": 16063.0,
-      "price": 155.7404,
-      "value": 2501658.0452,
-      "held_after": 652797.0,
-      "security": "Class A Common Stock",
-      "accession": "0001824159-26-000011"
-    },
-    {
-      "date": "2026-08-06",
-      "filed": "2026-08-10",
-      "insider": "Sankar Shyam",
-      "role": "Officer, See Remarks",
-      "code": "S",
-      "side": "Sell",
-      "shares": 7976.0,
-      "price": 156.7791,
-      "value": 1250470.1016,
-      "held_after": 644821.0,
       "security": "Class A Common Stock",
       "accession": "0001824159-26-000011"
     }

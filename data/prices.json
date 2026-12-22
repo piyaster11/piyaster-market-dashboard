@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T08:46:47Z",
+ "updated": "2026-12-22T09:04:49Z",
  "ok": 9,
  "q": {
   "spx": {
@@ -43,10 +43,10 @@
    "stale": false
   },
   "brent": {
-   "v": 88.71,
-   "chg": -1.46,
-   "t": "2026-12-22T01:22:55Z",
-   "prev": 90.02,
+   "v": 89.06,
+   "chg": -1.71,
+   "t": "2026-12-22T08:54:36Z",
+   "prev": 90.61,
    "src": "Yahoo Finance BZ=F",
    "stale": false
   },
@@ -59,21 +59,20 @@
    "stale": false
   },
   "set": {
-   "v": 1451.74,
-   "chg": 0.73,
-   "t": "2026-12-21T09:51:16Z",
-   "prev": 1441.21,
+   "v": 1454.48,
+   "chg": 0.19,
+   "t": "2026-12-22T08:49:46Z",
+   "prev": 1451.74,
    "src": "Yahoo Finance ^SET.BK",
    "stale": false
   },
   "thb": {
-   "v": 34.17,
-   "chg": -0.13,
-   "t": "2026-12-22T01:33:33Z",
+   "v": 34.07,
+   "chg": -0.42,
+   "t": "2026-12-22T09:04:47Z",
    "prev": 34.215,
    "src": "Yahoo Finance THB=X",
    "stale": false
   }
- },
- "synced_from_terminal": 6
+ }
 }

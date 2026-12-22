@@ -1,7 +1,7 @@
 {
- "updated": "2026-12-22T01:33:35Z",
- "level": 51,
- "band": "Alert",
+ "updated": "2026-12-22T09:04:49Z",
+ "level": 47,
+ "band": "Watch",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   36,
+   38,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   4,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -70,7 +70,29 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.9,
+   "score": 4.6,
+   "airspace": false
+  },
+  {
+   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
+   "utc": "2026-12-21T22:13:50Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.5,
+   "airspace": false
+  },
+  {
+   "title": "Hormuz Closure Extends Well Beyond Oil to Threaten Chinese EVs: Russell",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQenFGeVI4UjJkYnYycUJZdEFQZW9jZTRPcmU5alR3dkt1N0hzS0JYZkFJNmo2NUxBRVpaUm52akNYb1RkelhuLVJNMDFKVVc3d1B3X1F3OHlwX0Q0eGE3VS1BSk1taERDQkpPblRhSzlTbXRQRm0tbWlGazBxdlVFXzhSbW10ZENVWWRfcEtqQURzY2xrYnFpOUhqUmdjSzdWTnc?oc=5",
+   "utc": "2026-12-21T21:58:28Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -81,7 +103,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -92,7 +114,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.7,
+   "score": 5.4,
+   "airspace": false
+  },
+  {
+   "title": "Indian Embassy coordinating with Omani Navy to evacuate MT Jalveer crew",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHlaN1BPTlZ2ekZSRWZUak5KTkxMSl9abnFhVFdCLS0yMFN4anEzeHZraV93WVdsdmREWG9ybEhWZThaSlZ5cF8wUWRySklZcDZ6UjhXRDExQXFpeVhxTnpDWkNRaDNkVEtlX3JiWG84U1dseGlHQVR0bDdKRHpGV0FvWkpQNUpxVFVZX2I4MmRINTZxT3lVdUNjenpZdw?oc=5",
+   "utc": "2026-12-21T18:40:35Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -103,41 +136,8 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.4,
    "airspace": true
-  },
-  {
-   "title": "From the Hormuz energy shock to fossil fuel phase-outs: The 12 biggest sustainability stories of 2026 (Part One)",
-   "source": "edie",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQZXpIN0RsOUNrWXJ4NVl3YjFTX1ZvU1NrY0lYNHhHcGRMU3A2clBRRTNLVWdiTW94dEdlQ2lrNl9meTltWmJIbWhJMEdqNXVNUEhYNVVSQjNwdE1FaDNMeDdVcmNqNWNZcWlpTGFyaEs5X0Z4QkwyZjQ5c3BlanV0dWhMSzFhbnVpbFplUkhDem1KbTV6YV92NnVEUXJHWnZxbkxYZlhCUWJHcHQwMUdMd0pMeDlLalA5MW10ZHFnWDVJN1h5MUc0alBNWdIB1wFBVV95cUxQYnVUSTNoZDQzeEtPVFYwYUgyYVpBWElPUDdQNUtjaEF2VHFueWpsY2FGWERHMDFxQzBORF9aUEo0aURIY0s0bnZEamtuWXZ6NGo3ekRsTHlQZUltWTNKeXpmUTFiN0JBUnZ1eGREQ3Z6dm5tVm41TUhQaGM1MkdrSE9FZ2JYZE5qcWg3bllFbHJvTXFFNXdiRmtFZl9NZTU4M2QxUm9MemdzVVpDMEZwNDNlWUZ6b29TUERiTDVTSE9vMzBSNEpiS3FoSExIYjJVMU5hYkVmYw?oc=5",
-   "utc": "2026-12-21T17:56:50Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Iran's war on shipping has spread beyond Hormuz to Djibouti",
-   "source": "qz.com",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9LUzRvVklNRWJiM1FVUFVvUGF6eFoxdXk1ZGtGTzY3Z1JIczVISEhvTXRMejFscHNVeU1mTURnZzM5TlEzTlYwT3kzR25rb1h2cVBEZkpZMFdOQ3FEanJQUTM1VFFDd2E1WVgxN3lwZlVxMmM?oc=5",
-   "utc": "2026-12-21T16:55:20Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-21T16:48:18Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.6,
-   "airspace": false
   },
   {
    "title": "Shafaq News..Projectile strikes tanker in Strait of Hormuz",
@@ -147,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -158,7 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -169,20 +169,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.7,
+   "score": 4.4,
    "airspace": true
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 139,
+  "count": 1,
+  "global": 128,
   "baseline": 1.4,
-  "samples": 33,
+  "samples": 34,
   "hist": [
-   [
-    "2026-11-08T00:43:21Z",
-    0
-   ],
    [
     "2026-11-08T07:27:34Z",
     7
@@ -850,6 +846,10 @@
    [
     "2026-12-22T01:33:35Z",
     2
+   ],
+   [
+    "2026-12-22T09:04:49Z",
+    1
    ]
   ],
   "box": [

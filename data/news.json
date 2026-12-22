@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T01:33:11Z",
+ "updated": "2026-12-22T09:04:25Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (30)"
+  "Nikkei Asia": "ok (31)"
  },
  "items": [
   {
-   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
-   "utc": "2026-12-22T01:14:14Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
-   "source": "CNBC Markets",
-   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
-   "utc": "2026-12-22T01:08:17Z",
+   "title": "EVs Close In on 25% of Europe’s New Car Market",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/EVs-Close-In-on-25-of-Europes-New-Car-Market.html",
+   "utc": "2026-12-22T08:45:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
+   "title": "10-year yield remains above 5% as investors look ahead to a key inflation gauge",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/us-treasury-yields-investors-key-inflation-gauge.html",
+   "utc": "2026-12-22T08:42:47Z",
+   "tag": "FED",
+   "breaking": true
+  },
+  {
+   "title": "ASML shares fall 3% after House passes bill tightening AI export controls",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/asml-us-export-chip-rules-match-act-china.html",
+   "utc": "2026-12-22T08:39:46Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "'Guilty pleasure' foods gain popularity in Japan as consumers seek comfort",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3376924/guilty-pleasure-foods-gain-popularity-in-japan-as-consumers-seek-comfort",
+   "utc": "2026-12-22T08:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Stocks Can Extend Higher but Face Tough 2027: Market Analysis",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
-   "utc": "2026-12-22T01:00:00Z",
-   "tag": "MARKETS",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/stocks-can-extend-higher-but-face-tough-2027-3-min-mliv-video",
+   "utc": "2026-12-22T08:28:57Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "SpaceX Starship blasts off, now hours from first full spacecraft recovery",
+   "title": "Toyota Tsusho joins China's Lizhong in Thai aluminum recycling venture",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREJYMDR2UFlsV0owZTRVMGxLdFl6aDM5cWFMVkNOVU5BbUpOeFozWUFSWWtpZnF3Y3ZXUWRubFFyamFRd2R0ZlhEZEN5c28zZmY5azYxaW8ydWtTZ3J5VFdQSExNeDlkd0hLZ0dHYWs4NzVid0IwRUJkOXFXdm50WndDdUFtU09uYjBPZkxjbkZURGdUTE5kVXdiaHVUc0F4ZC1zdmNjODA4TGVsd0J1M3ZHTE5lY0o2aHRCTC1Uc2RHY2RkQU5ZUEc5YWFnX2M?oc=5",
-   "utc": "2026-12-22T00:45:00Z",
-   "tag": "MARKETS",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWNkUDF5a3Z3Sk5BZWptUXRkOXVjVHhBcWhneDNSZUN0N3BEN2RWUnJqODR2MXB0TXYxT0dkaW00bDRLWHhHNFRMaGFJTXJ5dk9EdXk4MmE4V0JiYko1UFhrcjRMa1dGdDAxR1dxbG4yTU1PZGxhLUM2T2dJQWZoaWFpLTlxUnFEbXRjREh0ekpqRWxXMVFOa1Bua1RPbnUxOXhtdjJ4TExsaU50WmV5ZHVNRFlxeW11R1dvcHd3M2xpdw?oc=5",
+   "utc": "2026-12-22T08:21:00Z",
+   "tag": "THAI",
    "breaking": true
   },
   {
-   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "title": "Stock futures mixed as investors assess the tech rally's staying power: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "utc": "2026-12-22T08:15:06Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Iran's security chief promises revenge for 'hasty assassinations'",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
-   "utc": "2026-12-22T00:42:20Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVVNSeXJXMWdsTjN0TzFoZnR5Mm03b2txME8tc05RLVhia1BSMEF5ZlNuZVZoMC10WndCeHFaZjZvQnJ2OHZZRmRsdUhxN3ZmNTlCelo4RDhCWDI3T3JqNkhOc2xNTU5BV1BqeVIzZkI3dUVzVFd5MHp4M1pJRTdla0hBV0w4S1NIODJvNGhsdGVpcWhrREg3eGtQVzZud01QOEpWd0E1NWhhazNLT3RtSjln?oc=5",
+   "utc": "2026-12-22T08:12:14Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "utc": "2026-12-22T00:41:06Z",
+   "title": "Tower for trade deal: Vietnam takes advantage of Trump's private business",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQOU9BazluTkVxR3FPNzJFQVZtSGNmc2twcElYbUNNeC1qTTloT09NX2hQRUdNZXBEbnBkS1VIQmF4eC1zelpNdjFoV0NRVjB4OUZZemo5N2doWWtoV2xBQnVKeEVSWklOQWs0Y2JaRndjOVhTSEJSMm1PVnBVbGVTWE5XZkU0RUJ0WG9LdGdrQU4xY0J1N1FPajBZY3R0ckU3RHhvaElzRQ?oc=5",
+   "utc": "2026-12-22T08:05:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "title": "SAP looks to catch up in AI with Pigment deal. Source puts price at $3 billion",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
-   "utc": "2026-12-22T00:32:05Z",
-   "tag": "WAR",
+   "link": "https://www.cnbc.com/2026/12/22/sap-agrees-to-buy-ai-business-planning-startup-pigment.html",
+   "utc": "2026-12-22T08:03:00Z",
+   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "utc": "2026-12-22T00:18:46Z",
+   "title": "Commerzbank CEO Offers to Step Down",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/commerzbank-ceo-offers-to-step-down-video",
+   "utc": "2026-12-22T08:01:59Z",
    "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
-   "utc": "2026-12-22T00:15:15Z",
-   "tag": "GOLD",
-   "breaking": false
-  },
-  {
-   "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
-   "utc": "2026-12-22T00:04:07Z",
+   "title": "UK Borrowing Figures Offer Support for Gilt Market",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-22/uk-borrowing-figures-offer-support-for-gilt-market",
+   "utc": "2026-12-22T07:57:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
-   "utc": "2026-12-22T00:00:00Z",
-   "tag": "CHINA",
+   "title": "EXCLUSIVE: Intel wins major China AI chip commitments as Nvidia falters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVJ5V09vNHYtNnhyMEFZU0NKUndLcFVJZ2hMUThlVTBoR2NUZV9EeFp2a2JYVjM2eDNQWmcyeGN3SU9wZHF4RjN3aFNpS2tWOUhvc1UyYjEtRTJ2V3J2eXh3bXEzdVpSLWx5QkZYSkxqNWxRNHJiZzc1MEptWVlHVFBPR1kzU0FOeFdramNuYVpRVU5QU291VGJERkVkSGdMSzVlZ3ByazE?oc=5",
+   "utc": "2026-12-22T07:50:52Z",
+   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+   "title": "ASML to continue expansion plans despite US 'Match Act'",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOVDRHYTlNLVJGX25CZkZ4V09JLWNCNVg0ZkZ1cUM1b0xhZ2ZlamZpM25KbWpkcjA2T3RQQ0FyVEVvQmFvd3BITmlHQk5CcVd1eFlobjg0ejNaV0JBZjVCdU5UbEFaN2hObE43MmNrbUtWSmxSTmpRbWs0d1hlRk1rcjdhSzFwbENHRk9aNHlJclhZSlJ1WEhGeE5WX29kMGs?oc=5",
+   "utc": "2026-12-22T07:43:22Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China Warns Against 'Silicon Curtain' as US Tightens Chip Curbs",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
-   "utc": "2026-12-21T23:45:50Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-22/insight-with-haslinda-amin-12-22-2026-video",
+   "utc": "2026-12-22T07:40:36Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Inflation, AI and debt will test central bankers' mettle in 2027",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+   "utc": "2026-12-22T07:39:50Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "East Asia",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE10SzU2X05Dc0ZvYzVpN3lMMUtvZDZDd2c4NVk2SklvcC1GdWM5NnR0MTRZQ0NlSk9pazlQQzdsU0s0UDRYQWROeGFkSVpkNzhjdFZnSw?oc=5",
+   "utc": "2026-12-22T07:38:14Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Oil prices little changed as rising supply in Middle East offsets shipping risks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQWmZZeFBxZ1VIQVVBSk1CLTk4eTVNWnBrRi1oX2JFLU5vYUVpbS12QmxFVHBSTklEcm9haFVjQ0tSa1JhaDNGMEFBUC1rdHdId0otTDJfVzJ1ZlNuNzRucEdCa1B0RHNkWXEzUjBSU0MyOEIyT0pPS2o5Z0ZiQ3F1QmVDSUhpQ0RyenlKV0MzcjIxUmVFYk9nX1BaOVNyREZhemFWNHhYaGF6ZGM?oc=5",
+   "utc": "2026-12-22T07:34:14Z",
    "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
-   "utc": "2026-12-21T23:45:00Z",
-   "tag": "MARKETS",
+   "title": "RBC Challenges 2027 Oil Glut Forecasts and Warns of $120 Crude",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/RBC-Challenges-2027-Oil-Glut-Forecasts-and-Warns-of-120-Crude.html",
+   "utc": "2026-12-22T07:30:00Z",
+   "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
-   "utc": "2026-12-21T23:37:11Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
-   "utc": "2026-12-21T23:35:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
-   "utc": "2026-12-21T23:33:10Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "utc": "2026-12-21T23:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
-   "utc": "2026-12-21T23:25:01Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
-   "utc": "2026-12-21T23:25:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Dusit Central Park eyes sale of all units",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3376519/dusit-central-park-eyes-sale-of-all-units",
-   "utc": "2026-12-21T23:22:00Z",
-   "tag": "MARKETS",
+   "title": "Reckitt Cuts Revenue Outlook on Demand Slump in China",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/reckitt-trims-revenue-outlook-on-falling-demand-in-china",
+   "utc": "2026-12-22T07:16:15Z",
+   "tag": "CHINA",
    "breaking": false
   }
  ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21T23:51:22Z",
+ "updated": "2026-12-22T01:33:11Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -13,12 +13,108 @@
  },
  "items": [
   {
+   "title": "The price of risk: Insurers' 2027 outlook amid hurricanes, war and El Niño",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/22/insurers-outlook-hurricanes-war-el-nino.html",
+   "utc": "2026-12-22T01:14:14Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Small businesses are betting against their own losses. Here’s how it could pay off",
+   "source": "CNBC Markets",
+   "link": "https://www.cnbc.com/2026/12/17/prediction-market-small-business-hedges-risk-loss.html",
+   "utc": "2026-12-22T01:08:17Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Akasa Air Eyes New Jet Order Within Two Years, India IPO by 2030",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-22/akasa-air-eyes-new-jet-order-within-two-years-india-ipo-by-2030",
+   "utc": "2026-12-22T01:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "SpaceX Starship blasts off, now hours from first full spacecraft recovery",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPREJYMDR2UFlsV0owZTRVMGxLdFl6aDM5cWFMVkNOVU5BbUpOeFozWUFSWWtpZnF3Y3ZXUWRubFFyamFRd2R0ZlhEZEN5c28zZmY5azYxaW8ydWtTZ3J5VFdQSExNeDlkd0hLZ0dHYWs4NzVid0IwRUJkOXFXdm50WndDdUFtU09uYjBPZkxjbkZURGdUTE5kVXdiaHVUc0F4ZC1zdmNjODA4TGVsd0J1M3ZHTE5lY0o2aHRCTC1Uc2RHY2RkQU5ZUEc5YWFnX2M?oc=5",
+   "utc": "2026-12-22T00:45:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Iran's Revolutionary Guards says they struck US Patriot system at Kuwait airbase",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZlZjdHJyLVBYc0cyRU4tR0o3QkRuaEt1dmgtTUk0NHF3MmpqUm43VHIxSFAtSEMzaU1OZ1JyVG9UdTFyWWFyenZScHJSSlM0bHNSalFyd0NqOFAtdUw0UXQ3ZzZYY29mVEhCVnd1b3hlNzVjNWZSOHQ2azFzOGg4TTJKYm1ieVlWb2t4Ui1xM0Uxa0ttdjdBZ3BrQU9VVHZFaGRqSEhIMDczN3VsY1RjZE44OWxfUXFkMkE?oc=5",
+   "utc": "2026-12-22T00:42:20Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Nike ends lifetime deal with Kevin Durant",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
+   "utc": "2026-12-22T00:41:06Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Amazon strikes AI shopping deal with Instinct, ending ban on outside agents",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/amazon-instinct-ai-agent.html",
+   "utc": "2026-12-22T00:32:05Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
+   "utc": "2026-12-22T00:18:46Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "An Emirati firm with Trump family ties wanted a Venezuela gold mine. The White House's help sparked a fight",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQOG8xVmYxSXB2OVp2N2dqdHB2LThMZURKazRzM3VtR1U1MUFEMzVMREJLV0V5WmVKelhFRTJ4Z2kwdW0wTDFIRU1uWmhvOE9YQ1I4SVVBLU9jTk1lSE1LNm5TWVhnbXVLM25VdWlnMjVtMC1Sd1NrZGs5OEh4S2g3bkIydVpMQnJ3a1dpMmpoSWthR3lTOGtDRkVMNXNfNDNKYTV2bld5TTRuQXRKMFZ5b0VCYm9vV3FJSXdFcG5mV2dfTVJYR0p3MU5Zcw?oc=5",
+   "utc": "2026-12-22T00:15:15Z",
+   "tag": "GOLD",
+   "breaking": false
+  },
+  {
+   "title": "Wall St closes higher for fourth straight day as Alphabet, Meta climb",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWXk2dnJNUWtkYWdybzhjRHZERDdvY2tFYWphQTVaUU5henFWSGJWakF5ZklnZUtWS0k3dWxnNTk3aWNILUlKOFlqcmd6eHp6WUljWVJLaDlnZHV6VTJzSWUtSUd5ckJSYTNYYmJzQ21ZVGhQSnMxaDlIVzVWajc2Ukp6T0MxajVWaEc0MGpLMTU4T0RQdnVZUExDS0J2ZFFWcGU2bVRuX01TWjhINmc?oc=5",
+   "utc": "2026-12-22T00:04:07Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China Ships 505 Kilograms of Gallium to a U.S. Market That Needs 20 Tons",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Metals/Commodities/China-Ships-505-Kilograms-of-Gallium-to-a-US-Market-That-Needs-20-Tons.html",
+   "utc": "2026-12-22T00:00:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Gold Holds Loss as Rally in Crude Oil Revives Inflation Risks",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-21/gold-holds-loss-as-rally-in-crude-oil-revives-inflation-risks",
+   "utc": "2026-12-21T23:45:50Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
    "title": "I put $5,000 in a 529 plan for my nephew — his mother then adopted a $1,000 dog. Do I retaliate?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/i-almost-blew-a-gasket-i-put-5-000-in-a-529-for-my-nephew-his-mother-then-adopted-a-1-000-dog-do-i-retaliate-c0cb96fb?mod=mw_rss_topstories",
    "utc": "2026-12-21T23:45:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Congress passes bill to ban prediction market event contracts on terrorism, death, war and military operations",
@@ -26,15 +122,7 @@
    "link": "https://www.cnbc.com/2026/12/21/congress-passes-first-prediction-market-bill.html",
    "utc": "2026-12-21T23:37:11Z",
    "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Stock futures tick higher as investors assess the tech rally's staying power: Live updates",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/stock-market-today-live-updates.html",
-   "utc": "2026-12-21T23:36:37Z",
-   "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "My brother is broke. My parents are selling him their $850,000 house at a discount. Am I selfish to object?",
@@ -42,7 +130,15 @@
    "link": "https://www.marketwatch.com/story/my-brother-is-broke-my-parents-are-selling-him-their-850-000-house-at-a-discount-am-i-selfish-to-object-463404b8?mod=mw_rss_topstories",
    "utc": "2026-12-21T23:35:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "Tuesday's big stock stories: What’s likely to move the market in the next trading session",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/21/tuesdays-big-stock-stories-whats-likely-to-move-the-market.html",
+   "utc": "2026-12-21T23:33:10Z",
+   "tag": "STOCKS",
+   "breaking": false
   },
   {
    "title": "Is it fair to ask a family member for a loan right before Christmas?",
@@ -50,7 +146,7 @@
    "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
    "utc": "2026-12-21T23:30:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Jim Cramer breaks down the catalysts behind Wall Street’s remarkable turnaround",
@@ -58,7 +154,7 @@
    "link": "https://www.cnbc.com/2026/12/21/cramer-breaks-down-catalysts-behind-wall-streets-shocking-turnaround.html",
    "utc": "2026-12-21T23:25:01Z",
    "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "SpaceX shares are landing in ‘Trump accounts.’ This is the best way to use that investment.",
@@ -66,109 +162,13 @@
    "link": "https://www.marketwatch.com/story/spacex-shares-are-landing-in-trump-accounts-this-is-the-best-way-to-use-that-investment-a6094c69?mod=mw_rss_topstories",
    "utc": "2026-12-21T23:25:00Z",
    "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Nike ends lifetime deal with Kevin Durant",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/nike-ends-lifetime-deal-with-kevin-durant-.html",
-   "utc": "2026-12-21T23:13:58Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 22",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/latest-oil-market-news-and-analysis-for-dec-22",
-   "utc": "2026-12-21T23:02:32Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Korea Turns to CEO Behind 1,800% Rally to Fix Its Stock Market",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/korea-turns-to-ceo-behind-1-800-rally-to-fix-its-stock-market",
-   "utc": "2026-12-21T23:00:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Chinese-Built Railway Offers Hope to Malaysia’s Poor East Coast",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/chinese-built-railway-offers-hope-to-malaysia-s-poor-east-coast",
-   "utc": "2026-12-21T23:00:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "LNG Glut Fears Resurface With $300 Billion Investment Splurge",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-21/lng-glut-fears-resurface-with-300-billion-investment-splurge",
-   "utc": "2026-12-21T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Saudi Arabia Overtakes Russia as China’s Top Oil Supplier in November",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Saudi-Arabia-Overtakes-Russia-as-Chinas-Top-Oil-Supplier-in-November.html",
-   "utc": "2026-12-21T23:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Japan defense chief told of suspected foul play in SDF death, emails show",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEMwSjdVZzA1QXowSENYMWtSWURrZnlkTWZjYjRPSmxramx4cXFaSDE1QUFfS2RXTnBrYjBGRzEtQXI2VkV6VkJBYjVuSXB3YzRTWUV0YUFfNnpyb25kWlZoYnZCenVzS3ZUTWZVNU5kc0ZZSDhsYzZobUVLek83M0hCRDVqeExGd3hvZ19qMGpzaHVwN2R1UEwyTXRETXpvbW5LQ3pUcGJZTjZheUtOX1kyTQ?oc=5",
-   "utc": "2026-12-21T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Fate of Fed's rate-projection chart uncertain as Warsh retools public communications",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOMTVrTHRHa014dG13al9odFAta1ZITGE2M3Ftd2EwZzh1TUxtNE9hS1I3a1lSWV9VLTdULXVOaU9vNnExZEwzSzJhTXRsYk5SRVo2TWh1anNPSmRiUWVhRzBRQ3hURDdaRFEyT1lBaUJaTFlUS05XOHhpYklSUHZOZnh3RWNBMndoVUdGcUlkT3FlS2tNN2JMQ2FTMF9Rd21pUjZRcGluSTMzV3VHcUNseVYzLXkzLXpVbUtUZjBpbWNwWU9veVNjZnZB?oc=5",
-   "utc": "2026-12-21T22:58:03Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Anthropic slumps on first day in Nasdaq 100 as index-driven support put to test",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQM3RVMEU3NmRmbzdBYmVKQmRHSXp2a0w5dlNvQWc4MG9CNGVEMGZ0Y1JIcWR4dHlEUlp6SGtJZXU3Y1dORU0xQ2hvSDBfYTlMalZDNXNfYzJrM3JRR3JYaG0zczhGMUpWUG1KMVFKUHM3bDgtTGV1T1BoVVZrajd1bFhCNThvOGlKVjhzU2Q0Zm5kSEpOUFlUdk8wSDl0TzdRc3hTc1Z2NHNTbnkwV05fRkthWjRUSW9m?oc=5",
-   "utc": "2026-12-21T22:56:17Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Advanced drugs, AI tools shrink Japan's medical sales force",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOSVk1cGpQOVZMeUZuTkFjQVFqcXE5MkhhcXk5UXFQN29KQ2tYNVhmT1U3LW9QZlFwZ2loVHphQ2ZkT2lSTVl5Y0dGblhzdnBiRkI3Znc5dWRKQWNTWXBHekFlWksta3NXQTBtQVF6MWFfQVB0Q3NqcDJ1R3pTR3MzYjNoUGVRUFozaHR5MEs5QmR3M3Y0ZjZXdG04c0FDZDFpY0tZS1hTcm05VGs?oc=5",
-   "utc": "2026-12-21T22:50:00Z",
-   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Buy-now-pay-later may push teens to overspend. Here’s how to prepare them.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/buy-now-pay-later-is-a-slippery-slope-for-teens-learning-to-use-money-f8f56c24?mod=mw_rss_topstories",
-   "utc": "2026-12-21T22:47:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Netflix Conquered Everything But What’s Next?",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-21/netflix-conquered-everything-but-what-s-next-video",
-   "utc": "2026-12-21T22:32:30Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "SpaceX launches Starship in bid for first full rocket recovery",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/21/spacex-launches-starship-in-bid-for-first-full-rocket-recovery.html",
-   "utc": "2026-12-21T22:25:09Z",
+   "title": "Dusit Central Park eyes sale of all units",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3376519/dusit-central-park-eyes-sale-of-all-units",
+   "utc": "2026-12-21T23:22:00Z",
    "tag": "MARKETS",
    "breaking": false
   }

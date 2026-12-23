@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T23:53:41Z",
+ "updated": "2026-12-23T02:31:40Z",
  "level": 47,
  "band": "Watch",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   34,
+   26,
    35,
    35,
    "1.5 pts per headline"
@@ -70,7 +70,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -81,7 +81,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -92,7 +92,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -103,7 +103,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -114,7 +114,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -125,19 +125,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": true
-  },
-  {
-   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
-   "utc": "2026-12-21T22:13:50Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
-   "airspace": false
   },
   {
    "title": "A fire started on a non-compliant oil tanker east of the Strait of Hormuz after hitting a naval mine, according to Iranian media",
@@ -147,7 +136,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -158,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -169,20 +158,27 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.8,
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Shafaq News..Projectile strikes tanker in Strait of Hormuz",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZkXzR2WjVvNTBrSkFQVHFkX3VEX2hOV2w1clQ5aUxJOGJ5UHFIQ3dRRGx2Tk02R2YzbGQxUHh4dUpSWjl1THdraDFOTS1Qc2dRTmxwakRjSmJpdENzMkVfR2xnWWNCbHVYYTh1VmNtUThGSUUweWtYUE43RHEzZg?oc=5",
+   "utc": "2026-12-21T08:48:46Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.3,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 146,
+  "global": 118,
   "baseline": 1.4,
-  "samples": 35,
+  "samples": 36,
   "hist": [
-   [
-    "2026-11-09T00:00:02Z",
-    0
-   ],
    [
     "2026-11-09T00:58:44Z",
     1
@@ -850,6 +846,10 @@
    [
     "2026-12-22T23:53:41Z",
     1
+   ],
+   [
+    "2026-12-23T02:31:40Z",
+    1
    ]
   ],
   "box": [
@@ -862,7 +862,10 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "\"carrier strike group\": HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (9/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

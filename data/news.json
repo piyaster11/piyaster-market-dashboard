@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T10:18:53Z",
+ "updated": "2026-12-23T17:56:09Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -8,169 +8,169 @@
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
-  "Bangkok Post": "ok (10)",
+  "Bangkok Post": "fail: HTTP Error 451: ",
   "Nikkei Asia": "ok (34)"
  },
  "items": [
   {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "utc": "2026-12-23T10:15:00Z",
+   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
+   "utc": "2026-12-23T17:54:37Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Rupee dips as year-end flows, oil worries pinch",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOU1dNRWh3dmVzVGFTMzIxcGFMNlhFOU9xVFFSQmJVakdpb1RQT2pNc0ZvQlNxelpZM3QtNHJxVmM2cEVhMW9DTU5ZaHNFSm41UGR4VXZMRmdOTm5vQ2JuY2RNNEVuRXdXRUNiY0NrS09iVTJiRmRiLUR0VlJzVGRkVk10R3p5Mm53OTVXcm12OFdnQnVMdG9wZXpoTQ?oc=5",
-   "utc": "2026-12-23T10:08:07Z",
-   "tag": "OIL",
+   "title": "We're scooping up more of this unloved consumer staples stock",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
+   "utc": "2026-12-23T17:47:23Z",
+   "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Trump says, 'We'll see' when asked if he will sign AI chips export control bill",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOY3hIQjZrMFhHVXZRN3JveWhFR2d0OGxwa01nTzQ1UTJWcndjdVYwbW13TC1MdzA1WDZJMzdXQ3Nub1pLYURNRU9xanFXVmNtLWU3U1o0T0tBenFucFNrUHpYM0pYTXNWYWRMMFRwVnFuRTdweHdHQklYTW1lNkloWmEyZFg4QUNIaGpxR1Y2WENyWk5tbDJGc1ZoeVRETWRnRWRqT3R1VmNIM0xFSDFQWS1VZ3FIeU9J?oc=5",
-   "utc": "2026-12-23T10:06:32Z",
+   "title": "How AI helped us plan our 55th anniversary trip to Italy",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
+   "utc": "2026-12-23T17:44:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Treasury yields are little changed ahead of PCE inflation data",
+   "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
+   "utc": "2026-12-23T17:38:57Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
+   "utc": "2026-12-23T17:37:48Z",
+   "tag": "BTC",
+   "breaking": true
+  },
+  {
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "utc": "2026-12-23T17:36:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Stocks making the biggest moves Wednesday: Hub Group, Disney, Anthropic, rare earth miners & more",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
+   "utc": "2026-12-23T17:33:28Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Germany's Chemical Industry Braces for a Tougher 2027",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
+   "utc": "2026-12-23T17:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
+   "utc": "2026-12-23T17:24:55Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
+   "utc": "2026-12-23T17:21:47Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
+   "utc": "2026-12-23T17:17:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Myanmar military touts halt to offensives for 2 days over Christmas",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN09ZVnZ4UjJ5RlpZY2RZMnVrcV94UDhyRGRBVzlscmY4RHhZZFFXWk9vTHhna3Ixd2Vkd2dRLU9xWG5JLVQ1MDFvR012djVhYktVRWc2MWpwOV9zUFVWUkt0amZyVUZuWnlKVDVUdXZwNi01cHJqeE8yQlV6YzNDSFJZT1V0OEVWYXByd0xUeF84ajFUalFkN0JzOUpJLUdLSndRYW9JT0NFakhfanVWSHItbVlLNVk?oc=5",
+   "utc": "2026-12-23T17:16:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
+   "utc": "2026-12-23T17:12:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "utc": "2026-12-23T10:06:04Z",
+   "utc": "2026-12-23T17:10:51Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Iran Reports Another Oil Tanker Ablaze Near the Strait of Hormuz",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Iran-Reports-Another-Oil-Tanker-Ablaze-Near-the-Strait-of-Hormuz.html",
-   "utc": "2026-12-23T10:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Retired MLB star Clay Buchholz relists his Texas megamansion for a reduced $10.5 million",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/retired-mlb-star-clay-buchholz-relists-his-texas-megamansion-for-a-reduced-10-5-million-8941c2d7?mod=mw_rss_topstories",
-   "utc": "2026-12-23T09:59:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "The S&P 500 would be trading at 3,290 — if you take out all Fed decision days",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-s-p-500-would-be-trading-at-3-290-if-you-take-out-all-fed-decision-days-e3fc11cc?mod=mw_rss_topstories",
-   "utc": "2026-12-23T09:59:00Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Mizuho targets $18.6bn leveraged buyout fund, among Japan's largest",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc3Y3YnVFRFo4UmxnM0VxeGpVTGE5akZHdUltQTduNW5EZHczTS1sbEU2VVJsZV95bmZMem5xaTBtUlNCOFlCaTQzWktyeE9ZNXRUQVFIVXJ2dU8wRlRieGljNXVUelZUaXFVWE50NE15Z0N5Y2c5WTc5LUh6aTVyU2VDN3RkNWNrdFZibDRhajZlaVJaSnFEVW5tYlBkY0FpMWd1Wld1c2NxQQ?oc=5",
-   "utc": "2026-12-23T09:55:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Boeing Wins $6.8 Billion Jet Order From Taiwan’s Eva Air",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/boeing-wins-6-8-billion-jet-order-from-taiwan-s-eva-air",
-   "utc": "2026-12-23T09:47:52Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Ukrainian debt ‘unsustainable,’ IMF warns, ahead of holiday ceasefire with Russia",
+   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/imf-ukraine-debt-ceasfire-russia.html",
-   "utc": "2026-12-23T09:44:20Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Gold edges higher as oil prices ease; US inflation data eyed",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNRmJDVjB4WW5VUUtfX3ZFTE1mak9NTGg3YnRiTzNZMXBxRHNVM0diRURfQWJXZnYwVE9oU0MxSHNUZlptaHNFcmtKRFRKXzI5RURWMzNxRGtIQnhyemUxV0hkbFA3Ymk5ZlVDb09IRUpDSGFkM19GQS13dWdoSS1ZYmhnbGxiQ1NkODJfSzBBUmVoRmhSWXhiUWdKdUNpZw?oc=5",
-   "utc": "2026-12-23T09:44:12Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Global investors grow more bullish on China, fret tech disruptions, Teneo survey shows",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNZVRlVEx1MUZybzJuOFdhRFR0bThKTkZCY0JOd0RoNUNkbnpGclprcWRiOTk1TnVtdzdXY3d0Z0FVU05uNVZqZnJuNHM2b1hGWHBxODZ2cVZKU01ZTW55aU1WNWV2SVJBYnQyNTBPV0kyTmVKZ2IwYl9UVnNjRnpTanFMZFBpWThVQk51R3dFT2JyRi1kaTg3aVJTMHQ2c0JJZDZtb2xhZ0wwRHpsZDdjTVBGVUJCTm8xSmFtUWM3TVpIN2pSdWxkRnIydw?oc=5",
-   "utc": "2026-12-23T09:34:13Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "EXCLUSIVE: China weighs broader rare earth export curbs in showdown over US chip bill, sources say",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOQ3BseWtsOFN5NzhOcW1UMzVnMXE4RmlUWHluSlhweWtDMGNpOUQxaGRnYkJNUHpid2JmSldSeUV1SDBkWFVDZ1JfNnBWOGFCMzJwS1k4UHJjY2YwR3BaN3EweU9FbnVhSXl5SW9YMGNoamdhV3BvNE9JWjF0WVdXaDhLR1cwbEJrcjNEVVFZWDFIeGMzYlFJTDhEUzhwak9odEtBYno4akY0TGtmQTA1NWZRUl9MUWlCbjZCalFraTJGd19hMnc?oc=5",
-   "utc": "2026-12-23T09:26:22Z",
+   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
+   "utc": "2026-12-23T17:10:38Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Dollar holds near 21-month high ahead of final US inflation reading of the year",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-   "utc": "2026-12-23T09:22:33Z",
+   "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
+   "utc": "2026-12-23T17:10:02Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Russia launches heavy missile attack on Ukraine hours before Christmas ceasefire",
+   "title": "What Makes A \"Nollywood\" Film?",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
+   "utc": "2026-12-23T17:09:52Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
+   "utc": "2026-12-23T17:05:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "utc": "2026-12-23T09:20:49Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
+   "utc": "2026-12-23T17:00:23Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
+   "utc": "2026-12-23T16:59:00Z",
    "tag": "WAR",
    "breaking": true
-  },
-  {
-   "title": "EDC Thailand to return to Phuket in 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3377808/edc-thailand-to-return-to-phuket-in-2027",
-   "utc": "2026-12-23T09:19:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "Hong Kong Banks Take All 10 Billion Yuan in HKMA’s Debut Tender",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/hong-kong-banks-take-all-10-billion-yuan-in-hkma-s-debut-tender",
-   "utc": "2026-12-23T09:18:09Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "BOJ agreed to keep raising rates, some want hike to neutral 'soon', October minutes show",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ3BjZUQ5QUNwSTJ3ZVVnNVByYklQWHRfTkNSd3BfZllVVEkyODFOWXdreVcyNUVXYXllLUpFTngxa0lENXdrblVnV196N3U5WjVfLUtBTEc4SExLQ0FqSlR0a2Y4OXA4N1hqWUxLb0RPOHpVWXhUN1RKQkhSVlJkSmpveHdnNGZlUEZzUFpYM0FBMmVsQ19PMmNFVkN6WGlXNVdHUA?oc=5",
-   "utc": "2026-12-23T09:17:40Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Thailand auto sales rise 17% on year in November on strong EV demand",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDhMYmRUb1otbGM1ZjJTQlRhVHRSbkdKNVMzN1ByYnhia3R4YnVMcWl4ZzZpNFRwdDAtRkN5QURSLURKR1R2bTByZ1BTalhsbVJYU3dpZ3NMSmtEVjQtYzlKU25ETEZvWU5JV2Rzdl9FdGFjeTRQMzd4TnU5eFk4WXp2bmhSRTRhT0lhQ01lZERMS3ZTdER4M1NKVEJTaUFhWnZtTkJjMUhjQ0l2WjBrelBn?oc=5",
-   "utc": "2026-12-23T09:15:00Z",
-   "tag": "THAI",
-   "breaking": false
-  },
-  {
-   "title": "Japan Moves to Curb Shareholder Rights Amid Activist Concerns",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/japan-moves-to-curb-shareholder-rights-amid-activist-concerns",
-   "utc": "2026-12-23T09:01:53Z",
-   "tag": "MARKETS",
-   "breaking": false
   }
  ]
 }

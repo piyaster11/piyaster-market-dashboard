@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-23T10:19:06Z",
- "level": 46,
- "band": "Watch",
+ "updated": "2026-12-23T17:56:40Z",
+ "level": 63,
+ "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   0,
-   0,
+   1,
+   12,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   29,
+   26,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   5,
+   3,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -41,6 +41,16 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+  },
+  {
+   "src": "UK FCDO",
+   "country": "Ethiopia",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-12-23T16:58:30Z",
+   "link": "https://www.gov.uk/foreign-travel-advice/ethiopia",
+   "note": "FCDO now advises against all but essential travel to West Arsi Zone and the A7 road in East Shewa Zone. FCDO continues to advise against all travel and all but "
   },
   {
    "src": "US State",
@@ -63,6 +73,28 @@
  ],
  "headlines": [
   {
+   "title": "Lang's Locks: We're at DEFCON 3 as Roberto from Calle Ocho enlists help from his bro on South Beach",
+   "source": "The Shreveport-Bossier City Advocate",
+   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTVRWc3RqMVlDRW1kZjRrelpKbldITkhNUmk0UUkydlpWYmxNcXNJVWhNemtXYjdfRnc5bHpiN2V5ZFE1SWh5eG1uWGhEakZUNGZsV1lqUlVtbU00NHJOeHpWMlFhUVB0cEtDUHNpR2NqYmJkZnZzNldQWmN2MFVoS0Z0YS1wbmkzNzE4SHdoQTdXbzhtSTJqNTMxQ3FSQ1Ricm51dFVNcF9oc1I0ZDFlZHZ4dzZDbmxVMEV2a1ZaZzJPSjg2T0hDQV9KYjQ5djBaQk9rOXlIUS1rTlFGTU5UNEhfR2xPaURhd251TFV1bUNqVEE5U1AyNkQ4LURRdw?oc=5",
+   "utc": "2026-12-23T16:46:58Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "India has sufficient fertiliser supply despite West Asia and Hormuz disruptions: FM",
+   "source": "FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmpuNUN1bjFNMDNySFVBVWRrS0FraTZ6NlpHdkM4Q0xIc2VCMnVMT180ZEFhaTh0Q0tJcGNiRVhidkQyMFhCUktKT0NLcHlMRGY3RFg0cjgzdl9fQXkzX0MzeXBGVzRKMVR3eXY5UU5LX21ONnpodlR3MFFjZVhtWFEzUE9mSzZYd2p6M1hScF9GeXlTX1QzOV92b0p3VldYU2Y0a2l6eUNiTGVZcnc?oc=5",
+   "utc": "2026-12-23T14:46:03Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
    "title": "Kpler analyst expects Gulf oil exports to keep recovering after Hormuz shutdown",
    "source": "Digg",
    "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tcU5la2w0bk05bjhTZFNFMkZlaGdieDkwNWkwRWlrTHU1U0VPUnN3bHA3MjBfM2I4UmpxREo1R2F0Yk90TFFPQnd6OEx4bzRWUVE?oc=5",
@@ -70,7 +102,40 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Brace for a Flood of Oil as Soon as Hormuz Reopens - Energy News, Top Headlines, Commentaries, Features & Events",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5",
+   "utc": "2026-12-23T09:44:05Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-23T09:20:31Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
+   "airspace": false
+  },
+  {
+   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
+   "utc": "2026-12-23T09:07:43Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -81,7 +146,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -92,7 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.3,
    "airspace": false
   },
   {
@@ -103,29 +168,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
-   "utc": "2026-12-22T18:27:10Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy",
-   "source": "Arab News",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkVtckpndHo0S2VpVmV1eFlmNGUwZXRRVmFXNTM0LVdYa1hBMVg5Y0ZLM1BvbnVpTG14SGpsNl81b3Rvek1mX2VJWjZVd1FXdXhEaWwwanlHcmdMVkFwNzhpc1ZkZ0x5aktPdEJUTmhjdHoyYTVLRFlTbjNpd0FpUlFyNXJUZmNVLXFhWXkxNlFBUF81aE5fUXlqMFlxSkhKVEdrSWV0RGw4SU9wMHM4ZDlIN2otY3NoVGVFVkExbkc1RXE2SEJ2Tw?oc=5",
-   "utc": "2026-12-22T18:26:34Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -136,53 +179,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.9,
+   "score": 4.6,
    "airspace": true
-  },
-  {
-   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
-   "utc": "2026-12-21T22:13:50Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "A fire started on a non-compliant oil tanker east of the Strait of Hormuz after hitting a naval mine, according to Iranian media",
-   "source": "Newsquawk",
-   "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOdHN6MXNua0FOcnZlbjg3MDFEWjFxUGdzMmp2bUlJMlNJYVVMVUlFR0RKd2Q2ZnJCdEExYV9ZWS1LRk5tbmVocVpJblYxdmstaGRLMWw4ZW5mc011eDlBN1o5Qy1VdXI5c0tqMVVyNjA3d0tvOTlrbUNYUnVmYVhrWkplSVpISndZVFZOQlEwS29FWU1TTVFhbTlxbVJZek9jSmdpWVM0VVRwemppcTAwdzJhd1JUNTRaYk0zdllybHJYSXlPSFFSVVBnalpxaFc0YTJMZ2huVFJ1RDdwUUxUYnE3N2JfOXoyNWxkc05RVQ?oc=5",
-   "utc": "2026-12-21T20:29:34Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "Indian Embassy coordinating with Omani Navy to evacuate MT Jalveer crew",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVHlaN1BPTlZ2ekZSRWZUak5KTkxMSl9abnFhVFdCLS0yMFN4anEzeHZraV93WVdsdmREWG9ybEhWZThaSlZ5cF8wUWRySklZcDZ6UjhXRDExQXFpeVhxTnpDWkNRaDNkVEtlX3JiWG84U1dseGlHQVR0bDdKRHpGV0FvWkpQNUpxVFVZX2I4MmRINTZxT3lVdUNjenpZdw?oc=5",
-   "utc": "2026-12-21T18:40:35Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.3,
-   "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 112,
-  "baseline": 1.3,
-  "samples": 36,
+  "count": 3,
+  "global": 144,
+  "baseline": 1.4,
+  "samples": 37,
   "hist": [
-   [
-    "2026-11-09T08:03:59Z",
-    16
-   ],
    [
     "2026-11-09T18:53:08Z",
     1
@@ -850,6 +856,10 @@
    [
     "2026-12-23T10:19:06Z",
     2
+   ],
+   [
+    "2026-12-23T17:56:40Z",
+    3
    ]
   ],
   "box": [

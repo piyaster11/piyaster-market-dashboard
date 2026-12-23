@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:09:39Z",
+ "updated": "2026-12-23T23:54:07Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -12,6 +12,38 @@
   "Nikkei Asia": "ok (34)"
  },
  "items": [
+  {
+   "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
+   "utc": "2026-12-23T23:45:13Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "SpaceX just took a big step toward reusable rockets with historic double catch. Here's what analysts are saying",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/spacex-historic-double-catch-analyst-reaction.html",
+   "utc": "2026-12-23T23:31:24Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Latest Oil Market News and Analysis for Dec. 24",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/latest-oil-market-news-and-analysis-for-dec-24",
+   "utc": "2026-12-23T23:10:41Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "utc": "2026-12-23T23:10:24Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
   {
    "title": "China's local state-owned enterprises scrap $18bn in bond sales",
    "source": "Nikkei Asia",
@@ -50,7 +82,23 @@
    "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbDhlVjV5Ny1TTHhyWXRiczlfVWd1VzdUVVZpS0c5eW5FcDhHR2d3UFBqOEktRFc2YXI1OEo1MTFZc3kyWFVHS2QtVkFHcDFrbU1ZUFQ0M3pMVjdGemZwcHRSc2c3eU9uTFlZWExrR2VZaVZROV9oWFVwSXhUZHo4TGhoa2JpRVpzdERTS05IUE54N203Y3pTc1R2UWRKUkhfU09IeVVzOXNibGRXUDBpV3NjQUkxUHd5N3p2WXRZSW80N2N1NE83MWpjOVNTVENUNnYw?oc=5",
    "utc": "2026-12-23T22:43:00Z",
    "tag": "CHINA",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "US confirms death of missing Afghan-born American identified by DNA testing, family says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+   "utc": "2026-12-23T22:42:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Rest of the World",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMXFSX2EzTjlUb3I1VlJhVTVacGVabWFPVERQRU1peU5NRFNlY2ZaRWM2NmhBZkNNMTdod0dKVnlMc3JfcFEtUWNvT1lTRlRKRGVzUmtqaXJyTTJIVkxN?oc=5",
+   "utc": "2026-12-23T22:32:11Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
@@ -58,15 +106,7 @@
    "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
    "utc": "2026-12-23T22:23:07Z",
    "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-   "utc": "2026-12-23T22:21:11Z",
-   "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
@@ -74,7 +114,7 @@
    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
    "utc": "2026-12-23T22:19:53Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
@@ -82,7 +122,7 @@
    "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
    "utc": "2026-12-23T22:16:06Z",
    "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
@@ -90,7 +130,7 @@
    "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
    "utc": "2026-12-23T22:13:00Z",
    "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
@@ -98,7 +138,7 @@
    "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
    "utc": "2026-12-23T22:12:49Z",
    "tag": "AI",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
@@ -106,6 +146,14 @@
    "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
    "utc": "2026-12-23T22:03:00Z",
    "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+   "utc": "2026-12-23T22:00:38Z",
+   "tag": "FED",
    "breaking": false
   },
   {
@@ -122,54 +170,6 @@
    "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
    "utc": "2026-12-23T21:55:01Z",
    "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "US and China agree on 6-month extension of Busan trade pact",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "utc": "2026-12-23T21:51:56Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Afghan forces carry out strikes in Pakistan, ministry says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
-   "utc": "2026-12-23T21:46:53Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
-   "utc": "2026-12-23T21:46:48Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
-   "utc": "2026-12-23T21:44:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
-   "utc": "2026-12-23T21:37:12Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Rest of the World",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMXFSX2EzTjlUb3I1VlJhVTVacGVabWFPVERQRU1peU5NRFNlY2ZaRWM2NmhBZkNNMTdod0dKVnlMc3JfcFEtUWNvT1lTRlRKRGVzUmtqaXJyTTJIVkxN?oc=5",
-   "utc": "2026-12-23T21:32:01Z",
-   "tag": "MARKETS",
    "breaking": false
   }
  ]

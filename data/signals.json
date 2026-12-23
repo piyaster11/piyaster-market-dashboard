@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:10:00Z",
+ "updated": "2026-12-23T23:54:22Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   25,
+   24,
    35,
    35,
    "1.5 pts per headline"
@@ -102,18 +102,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
-   "airspace": false
-  },
-  {
-   "title": "Global Demand for Coal Rises Amid Hormuz Crisis, IEA Says",
-   "source": "StreetInsider",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTXo1ZjZMakVBSDFJRjduSTN3eHdLOUs4dlZJbWxkQnkySEpnZGV2a1h4YlZ3NEp6ZjVsb0dPb015eF9yMVJ5bnFyOVd5a3ZKMnR4TmJjYTBOZWV5RUtIWklUZkREdW9qTnlsY3gwUnNIUndJOHlrR3lJTE9jOE9odWhDclU1Wkc4UVdIQ3g1X2wwdTN5QVE4MExycERoLUYxb09hLVI0NGc1N0hHc2x1eWppMHB0MnhzZnhWcjJMVERIbmZq?oc=5",
-   "utc": "2026-12-23T19:35:38Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -146,7 +135,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 8.7,
+   "airspace": false
+  },
+  {
+   "title": "India has sufficient fertiliser supply despite West Asia and Hormuz disruptions: FM",
+   "source": "FlipItMoney",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmpuNUN1bjFNMDNySFVBVWRrS0FraTZ6NlpHdkM4Q0xIc2VCMnVMT180ZEFhaTh0Q0tJcGNiRVhidkQyMFhCUktKT0NLcHlMRGY3RFg0cjgzdl9fQXkzX0MzeXBGVzRKMVR3eXY5UU5LX21ONnpodlR3MFFjZVhtWFEzUE9mSzZYd2p6M1hScF9GeXlTX1QzOV92b0p3VldYU2Y0a2l6eUNiTGVZcnc?oc=5",
+   "utc": "2026-12-23T14:46:03Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -185,14 +185,10 @@
  ],
  "mil": {
   "count": 1,
-  "global": 83,
+  "global": 78,
   "baseline": 1.4,
   "samples": 37,
   "hist": [
-   [
-    "2026-11-10T00:01:12Z",
-    2
-   ],
    [
     "2026-11-10T02:12:43Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-23T23:10:00Z",
     1
+   ],
+   [
+    "2026-12-23T23:54:22Z",
+    1
    ]
   ],
   "box": [
@@ -872,11 +872,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "\"ordered departure\" OR \"authorized departure\": HTTP Error 429: Too Many Requests",
-   "\"military aircraft\" surge OR \"tanker aircraft\" deployment: HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (8/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T17:56:09Z",
+ "updated": "2026-12-23T23:09:39Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -8,169 +8,169 @@
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
-  "Bangkok Post": "fail: HTTP Error 451: ",
+  "Bangkok Post": "ok (10)",
   "Nikkei Asia": "ok (34)"
  },
  "items": [
   {
-   "title": "Trump set to sign farm bill into law, shoring up ag safety net and delaying SNAP cuts",
+   "title": "China's local state-owned enterprises scrap $18bn in bond sales",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQSzZKSlBpWkhlX0pXVzdPQnFLYWdkay1ROTVaa3NNd1hEMVk0NWpXYVA2RnUtT3FEcTFLQWgzaGVENlp5dVBOSkVmLXdmM1FnSnpzVnpITzRscVRTMmkzZGZmQ2FfNEdINTUtU044WGNsaElnd0w3RXRNQmpTNG42NTc0N1JCdm5VZUFZSmhCTXZJeHdmVXpKUjBaOEdwMXFvRjJsV1JHYUhZYkZtTm1GeDJSenpFM3Z2OFNHZml3?oc=5",
+   "utc": "2026-12-23T23:06:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Stake in Golden State Warriors parent company being sold at roughly $11 billion valuation",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/stake-in-golden-state-warriors-parent-company-being-sold-for-about-11-billion-valuation.html",
+   "utc": "2026-12-23T23:02:13Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "China's EV threat pushes Toyota and Nissan to look past 70-year rivalry",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNV3Myd3NlNzJyc3JXQ1ZfR0g4UjFFVHg2RnBpRVhZM3ZjRFdpNkVOM0k5OFRXWTBkTlkyZ1AxX1VwU1ZReHcwRHZnV0lqTEd4SnN5UnlIeFd3Mzd5dDZ4eC1XUGpSeXlkR1JsWGJWOE1mR2JhS083VHE3YU1kdldFa3laVHQ3dVpxTEVhczZnajk1TWV5eG1QeHB2V1NCaG1KcXZJZFlIZGFOMVhkRVRkSUhsZ1pCYTQ?oc=5",
+   "utc": "2026-12-23T23:01:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "$320 Billion LNG Investment Boom Revives Oversupply Fears",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Natural-Gas/320-Billion-LNG-Investment-Boom-Revives-Oversupply-Fears.html",
+   "utc": "2026-12-23T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "US-China trade truce extended 6 months to July 10, Bessent says",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNbDhlVjV5Ny1TTHhyWXRiczlfVWd1VzdUVVZpS0c5eW5FcDhHR2d3UFBqOEktRFc2YXI1OEo1MTFZc3kyWFVHS2QtVkFHcDFrbU1ZUFQ0M3pMVjdGemZwcHRSc2c3eU9uTFlZWExrR2VZaVZROV9oWFVwSXhUZHo4TGhoa2JpRVpzdERTS05IUE54N203Y3pTc1R2UWRKUkhfU09IeVVzOXNibGRXUDBpV3NjQUkxUHd5N3p2WXRZSW80N2N1NE83MWpjOVNTVENUNnYw?oc=5",
+   "utc": "2026-12-23T22:43:00Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Asian Stocks to Rise on Trade Truce, Tech Rebound: Markets Wrap",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-23/stock-market-today-dow-s-p-live-updates",
+   "utc": "2026-12-23T22:23:07Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
+   "utc": "2026-12-23T22:21:11Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Trump signs farm bill into law, shoring up ag safety net and delaying SNAP cuts",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/23/trump-farm-bill.html",
-   "utc": "2026-12-23T17:54:37Z",
+   "utc": "2026-12-23T22:19:53Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "We're scooping up more of this unloved consumer staples stock",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/investingclub/2026/12/23/were-scooping-up-more-of-this-consumer-staples-stock-as-it-drifts-lower.html",
-   "utc": "2026-12-23T17:47:23Z",
+   "title": "Stocks to End 2027 Up Significantly, Morgan Stanley's Entwistle Predicts",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-23/stocks-to-end-2027-up-significantly-morgan-stanley-video",
+   "utc": "2026-12-23T22:16:06Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "How AI helped us plan our 55th anniversary trip to Italy",
+   "title": "As Trump signs farm bill into law, there’s a boost in it for grocery stocks",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/how-ai-helped-us-plan-a-trip-to-italy-on-our-social-security-budget-and-save-hundreds-of-dollars-e9d73e0d?mod=mw_rss_topstories",
-   "utc": "2026-12-23T17:44:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "New Anthropic models impress Wall Street even as AI adoption, revenue growth slows",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/anthropic-claude-opus-sonnet-5-6-ai-adoption.html",
-   "utc": "2026-12-23T17:38:57Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "UAE Exits Trump-Linked Crypto Stake Ahead of Democrat Takeover",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/uae-exits-trump-linked-crypto-stake-ahead-of-democrat-takeover",
-   "utc": "2026-12-23T17:37:48Z",
-   "tag": "BTC",
-   "breaking": true
-  },
-  {
-   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
-   "utc": "2026-12-23T17:36:00Z",
+   "link": "https://www.marketwatch.com/story/as-trump-signs-farm-bill-into-law-theres-a-boost-in-it-for-grocery-stocks-f131e2ac?mod=mw_rss_topstories",
+   "utc": "2026-12-23T22:13:00Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Stocks making the biggest moves Wednesday: Hub Group, Disney, Anthropic, rare earth miners & more",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/stocks-making-the-biggest-moves-wednesday-rare-earth-miners-ai-chipmakers-anthropic-more.html",
-   "utc": "2026-12-23T17:33:28Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Germany's Chemical Industry Braces for a Tougher 2027",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Germanys-Chemical-Industry-Braces-for-a-Tougher-2027.html",
-   "utc": "2026-12-23T17:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Lennar Eyes Worst Year Since 2008 as Housing Recovery Stalls",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/lennar-eyes-worst-year-since-2008-as-housing-recovery-stalls",
-   "utc": "2026-12-23T17:24:55Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Russian Gasoline Price Rise Slows on Repairs to Some Refineries",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/russian-gasoline-price-rise-slows-on-repairs-to-some-refineries",
-   "utc": "2026-12-23T17:21:47Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "‘Jarring’ new forecast shows Social Security’s insolvency arriving even earlier in 2032, with deeper cuts",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/social-security-could-run-out-of-money-sooner-than-expected-heres-how-much-your-monthly-check-could-get-cut-75aefee5?mod=mw_rss_topstories",
-   "utc": "2026-12-23T17:17:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Myanmar military touts halt to offensives for 2 days over Christmas",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQN09ZVnZ4UjJ5RlpZY2RZMnVrcV94UDhyRGRBVzlscmY4RHhZZFFXWk9vTHhna3Ixd2Vkd2dRLU9xWG5JLVQ1MDFvR012djVhYktVRWc2MWpwOV9zUFVWUkt0amZyVUZuWnlKVDVUdXZwNi01cHJqeE8yQlV6YzNDSFJZT1V0OEVWYXByd0xUeF84ajFUalFkN0JzOUpJLUdLSndRYW9JT0NFakhfanVWSHItbVlLNVk?oc=5",
-   "utc": "2026-12-23T17:16:00Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Software engineers are having an identity crisis: ‘No one here is writing code anymore’",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/software-engineers-are-having-an-identity-crisis-no-one-here-is-writing-code-anymore-023ed473?mod=mw_rss_topstories",
-   "utc": "2026-12-23T17:12:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "10-year Treasury yield rises above 5.03% as inflation remains elevated",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/treasury-yields-bonds-fed.html",
-   "utc": "2026-12-23T17:10:51Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "ASML plans lobbying push against U.S. AI chip bill that targeted Nvidia",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/23/asml-ai-chip-export-bill-china.html",
-   "utc": "2026-12-23T17:10:38Z",
+   "link": "https://www.cnbc.com/2026/12/23/trump-china-trade-truce-extension-bessent-greer.html",
+   "utc": "2026-12-23T22:12:49Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Oaktree Braces for the Biggest Junk Maturity Wall It’s Ever Seen",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-23/oaktree-braces-for-the-biggest-junk-maturity-wall-it-s-ever-seen",
-   "utc": "2026-12-23T17:10:02Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "What Makes A \"Nollywood\" Film?",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-23/what-makes-a-nollywood-film-video",
-   "utc": "2026-12-23T17:09:52Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "EIA Shows US Petroleum Inventories Resume Their Climb",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/EIA-Shows-US-Petroleum-Inventories-Resume-Their-Climb.html",
-   "utc": "2026-12-23T17:05:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
-   "utc": "2026-12-23T17:00:23Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Rare-earth stocks surge as China weighs banning critical-mineral exports, threatening new U.S. trade war",
+   "title": "U.S. and China extend trade truce by six months as tensions mount over chip-export bill",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/rare-earth-stocks-surge-as-china-weighs-banning-critical-mineral-exports-threatening-new-u-s-trade-war-fe6a5c3f?mod=mw_rss_topstories",
-   "utc": "2026-12-23T16:59:00Z",
+   "utc": "2026-12-23T22:03:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "‘My wife thinks I’d be foolish to give him money’: My brother needs $2,000 to buy his kids Christmas gifts. Do I say yes?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-can-afford-it-my-brother-asked-me-for-2-000-to-buy-his-children-christmas-gifts-do-i-say-yes-1b8d78e5?mod=mw_rss_topstories",
+   "utc": "2026-12-23T22:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "SpaceX says it found ‘extensive’ unauthorized drone use by Ukraine after Starlink speed limits",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/spacex-starlink-ukraine-drone-use.html",
+   "utc": "2026-12-23T21:55:01Z",
    "tag": "WAR",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "US and China agree on 6-month extension of Busan trade pact",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
+   "utc": "2026-12-23T21:51:56Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Afghan forces carry out strikes in Pakistan, ministry says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPUkZpdkVGTmdEZ3d0QmRpRXVKQ1hEd05NNXlsbmZfdk13M1FGeXZoU2VzaUdueGtpSkFIbFliRjlXbTk0ZVhxVndkNkdzbkIzY1E3ckJvd0tOV043ckdNS3pieVFZNU94Z2FoYVBBcUVTTmp6SHFvc0VmNFVKbmROSnN0Nl85Ump1d281M1dJTjNGQ2NvR0NPUWl3Z3V6OXhuOEFqQkxiNmJ1Sngtakd6Mm5GV3FXdw?oc=5",
+   "utc": "2026-12-23T21:46:53Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "US confirms death of missing Afghan-born American by DNA testing, family says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOVkxIYXYyUzFpRVE0SUxNRjJsRUJMbW91UElOMUlRUHNJNkMxXzhWRGx0c1pLQm9nQ3V1QlQ2YTlRQzBfYVhoVFRpUHMwRVRBRm9IcUdoZXBSMDB0R09CM3cxbkt6VlRzUm9WUDU2Uy1kWVRuanotM0ZnNms4eGRLZ3hocGRmYWplMTBUZVR6Z1B5TzZwamJ2T2VFQjZ6bnVIRHo0RVlyTVlmTmttZnJKaFlUUFhCQXV3VnAyNFBjbmZpWnZkTDlN?oc=5",
+   "utc": "2026-12-23T21:46:48Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Anthropic’s stock jumps 10% as analysts chart a path to more gains in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/anthropics-stock-jumps-10-as-analysts-chart-a-path-to-more-gains-in-2027-5713d15e?mod=mw_rss_topstories",
+   "utc": "2026-12-23T21:44:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Altimeter’s Gerstner got back into buying Nvidia and CoreWeave after stocks got ‘too cheap to ignore’",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/23/nvidia-and-coreweave-too-cheap-to-ignore-says-altimeters-gerstner.html",
+   "utc": "2026-12-23T21:37:12Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Rest of the World",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5vMXFSX2EzTjlUb3I1VlJhVTVacGVabWFPVERQRU1peU5NRFNlY2ZaRWM2NmhBZkNNMTdod0dKVnlMc3JfcFEtUWNvT1lTRlRKRGVzUmtqaXJyTTJIVkxN?oc=5",
+   "utc": "2026-12-23T21:32:01Z",
+   "tag": "MARKETS",
+   "breaking": false
   }
  ]
 }

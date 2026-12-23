@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-23T02:31:40Z",
- "level": 47,
+ "updated": "2026-12-23T10:19:06Z",
+ "level": 46,
  "band": "Watch",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   26,
+   29,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   4,
-   12,
+   2,
+   6,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   2,
+   5,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -63,54 +63,65 @@
  ],
  "headlines": [
   {
+   "title": "Kpler analyst expects Gulf oil exports to keep recovering after Hormuz shutdown",
+   "source": "Digg",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4tcU5la2w0bk05bjhTZFNFMkZlaGdieDkwNWkwRWlrTHU1U0VPUnN3bHA3MjBfM2I4UmpxREo1R2F0Yk90TFFPQnd6OEx4bzRWUVE?oc=5",
+   "utc": "2026-12-23T09:48:13Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "Gorakhpur Man Stranded In Yemen After Missile Attack Destroys Ship; Family Seeks Evacuation",
+   "source": "ETV Bharat",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWJEb29xbHNWZ2UwUWxKdDBRUFgxeW80Q0p1dEdtNlR2T28zeEt1SC00NDNkZExvZi1HY0F4OUR5b1pIZmVQRzBmY1QwYlMyY2dwYlpZekZEVHplX3ZHRlUydS1kanZfbEE3Y25jbDdUWElVZXFzTDJKWnFUQi1pbkYtbzFVWllEa2NMb3luZ2p4dVpuOExoSnQzS1ZKa1E0X1JPSWFyNNIBrAFBVV95cUxQMHhhMXF2NzJRdUROamUtT2xocU9ZamN4ZkVsdTRMNzc5a2pZeU5ISTNzeUQzcXN0b0JUVDdRZ1VhdFlROG11aU10WlptYUJianlOMzR6QW91ZDRCRlFGbzBiek16ZUVQQUcwTVlSWEtVLVVBQV84eTNIR183a1FCdVNiSHpDamNlLTJldU90UGtRbHh2eW1vVTlObXJZZ3dsc3F3OHZRUkJTUWJj?oc=5",
+   "utc": "2026-12-23T08:15:27Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "The global energy shift in 2026: A turning point from the Hormuz shock.",
+   "source": "Vietnam.vn",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPN2drNFNtNVg0U3RmdW9XdGo2V3VRMWhQOFlkVFJhRW1VMW5JVmRYQmFzVGRkSzdNSzdNOXVlRDVXcWZCTG9EYldGVDJEMDJEVDMxLUN4UHBacGJGZm14UEQ1UUh4aUtIbDY4U3BhVV9LV3Z0X0V3NENUWGF1RFdNSnppaXM4andkQkpnU28xN3NqSUhJampIQWR3YlF4UQ?oc=5",
+   "utc": "2026-12-23T01:24:42Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
+   "airspace": false
+  },
+  {
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-22T19:03:15Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.4,
+   "airspace": false
+  },
+  {
+   "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
+   "utc": "2026-12-22T18:27:10Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.3,
+   "airspace": false
+  },
+  {
    "title": "2026 Year in Review: How closure of the Strait of Hormuz disrupted the global economy",
    "source": "Arab News",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOVkVtckpndHo0S2VpVmV1eFlmNGUwZXRRVmFXNTM0LVdYa1hBMVg5Y0ZLM1BvbnVpTG14SGpsNl81b3Rvek1mX2VJWjZVd1FXdXhEaWwwanlHcmdMVkFwNzhpc1ZkZ0x5aktPdEJUTmhjdHoyYTVLRFlTbjNpd0FpUlFyNXJUZmNVLXFhWXkxNlFBUF81aE5fUXlqMFlxSkhKVEdrSWV0RGw4SU9wMHM4ZDlIN2otY3NoVGVFVkExbkc1RXE2SEJ2Tw?oc=5",
    "utc": "2026-12-22T18:26:34Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Brace for a Flood of Oil as Soon as Hormuz Reopens - Energy News, Top Headlines, Commentaries, Features & Events",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNOTFYWVNsLXNBcUlydnp5UUdZdmpTczd3dlpPazc4NjhiUmxwX2d4RUZtSjBOY0E1cUdyVEdwNDktdm9OcXExSXY1YlRhbGdVMGV5NHZTQzZ5MVdsTnRST3dpOUQxQzl6OUJKa19xam5ZLWpLTzZLNHNWU2hOU0hOV3puT002NUZy?oc=5",
-   "utc": "2026-12-22T09:46:04Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "UAE Will Double Oil Export Capacity Bypassing Hormuz by 2027",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOUDdVbXk4SGlPWGZnYTdvTFMtNEI5NFA1UFVSWFJFb0JOZWhWMkR3UURzbHlpY3NuSmRGR2FaakZ2ZTZRU2ctQm5yMzlNakZfakVxOGpxZ2ZCTk4yRkhmbmJGR3VvU1I0WFVkZmx0c1JiZGNkNGVoNFBYN3h1cnlqdUpwaVdReU1YcVgzWDd6TEpVeFhsY2c?oc=5",
-   "utc": "2026-12-22T09:41:50Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "Middle East Oil Exports Drop at Least 60% as Hormuz Stays Mostly Closed, Data Shows",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZFpxOE81X2xtUmRpYzlreEtocU9VY0ZkeVp5UE9BYlFpNmFEMzRKTVcxNHhPeXR2UmFhVThXRk5iVTgwaXc4R01JeVNCQkNVUzkxN1NDeXdCcHk2YW1xelpiUF9lcGpnT1prUzJWTzlxSkNPRHc4dXprWElreXNxeHdmUDFGLXJMRDE2c2VBc1JnSkQ2SmVuaV84VjZleVR6YWJHSnF0WjJUTmxTOThIUTFB?oc=5",
-   "utc": "2026-12-22T09:33:59Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.3,
-   "airspace": false
-  },
-  {
-   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
-   "utc": "2026-12-22T09:22:02Z",
    "tags": [
     "HORMUZ"
    ],
@@ -125,8 +136,19 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.3,
+   "score": 4.9,
    "airspace": true
+  },
+  {
+   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
+   "utc": "2026-12-21T22:13:50Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.5,
+   "airspace": false
   },
   {
    "title": "A fire started on a non-compliant oil tanker east of the Strait of Hormuz after hitting a naval mine, according to Iranian media",
@@ -136,18 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-21T18:55:13Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -158,31 +169,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Projectile strikes tanker in Strait of Hormuz",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOZjZkXzR2WjVvNTBrSkFQVHFkX3VEX2hOV2w1clQ5aUxJOGJ5UHFIQ3dRRGx2Tk02R2YzbGQxUHh4dUpSWjl1THdraDFOTS1Qc2dRTmxwakRjSmJpdENzMkVfR2xnWWNCbHVYYTh1VmNtUThGSUUweWtYUE43RHEzZg?oc=5",
-   "utc": "2026-12-21T08:48:46Z",
-   "tags": [
-    "HORMUZ"
-   ],
    "score": 4.3,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 118,
-  "baseline": 1.4,
+  "count": 2,
+  "global": 112,
+  "baseline": 1.3,
   "samples": 36,
   "hist": [
-   [
-    "2026-11-09T00:58:44Z",
-    1
-   ],
    [
     "2026-11-09T08:03:59Z",
     16
@@ -850,6 +846,10 @@
    [
     "2026-12-23T02:31:40Z",
     1
+   ],
+   [
+    "2026-12-23T10:19:06Z",
+    2
    ]
   ],
   "box": [
@@ -862,10 +862,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "\"carrier strike group\": HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (9/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

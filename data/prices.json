@@ -1,45 +1,45 @@
 {
- "updated": "2026-12-22T23:53:40Z",
+ "updated": "2026-12-23T02:09:50Z",
  "ok": 9,
  "q": {
   "spx": {
    "v": 7318.07,
    "chg": -0.42,
    "t": "2026-12-22T21:36:55Z",
-   "prev": 7349.1602,
-   "src": "Yahoo Finance ^GSPC",
+   "prev": 7348.9355,
+   "src": "CNBC .SPX",
    "stale": false
   },
   "dow": {
    "v": 49781.23,
    "chg": -0.04,
-   "t": "2026-12-22T21:37:04Z",
-   "prev": 49799.8281,
-   "src": "Yahoo Finance ^DJI",
+   "t": "2026-12-22T21:37:05Z",
+   "prev": 49801.1505,
+   "src": "CNBC .DJI",
    "stale": false
   },
   "ndq": {
    "v": 24745.98,
    "chg": -1.08,
    "t": "2026-12-22T22:15:59Z",
-   "prev": 25017.2793,
-   "src": "Yahoo Finance ^IXIC",
+   "prev": 25016.1545,
+   "src": "CNBC .IXIC",
    "stale": false
   },
   "y10": {
-   "v": 5.011,
-   "chg": 0.02,
-   "t": "2026-12-22T19:59:54Z",
-   "prev": 5.01,
-   "src": "Yahoo Finance ^TNX",
+   "v": 5.03,
+   "chg": 0.38,
+   "t": "2026-12-23T02:09:06Z",
+   "prev": 5.011,
+   "src": "CNBC US10Y",
    "stale": false
   },
   "wti": {
-   "v": 84.34,
-   "chg": 2.93,
-   "t": "2026-12-22T23:42:48Z",
-   "prev": 81.94,
-   "src": "Yahoo Finance CL=F",
+   "v": 84.13,
+   "chg": -0.25,
+   "t": "2026-12-23T01:57:26Z",
+   "prev": 84.3409,
+   "src": "CNBC @CL.1",
    "stale": false
   },
   "brent": {
@@ -51,11 +51,11 @@
    "stale": false
   },
   "gold": {
-   "v": 3618.6,
-   "chg": -0.48,
-   "t": "2026-12-22T23:43:33Z",
-   "prev": 3635.8999,
-   "src": "Yahoo Finance GC=F",
+   "v": 3613.8,
+   "chg": 0.18,
+   "t": "2026-12-23T01:57:33Z",
+   "prev": 3607.3068,
+   "src": "CNBC @GC.1",
    "stale": false
   },
   "set": {
@@ -74,5 +74,6 @@
    "src": "Yahoo Finance THB=X",
    "stale": false
   }
- }
+ },
+ "synced_from_terminal": 6
 }

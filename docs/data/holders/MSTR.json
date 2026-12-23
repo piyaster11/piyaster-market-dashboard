@@ -7,8 +7,8 @@
   "shares_outstanding": 362441000,
   "shares_outstanding_date": "2026-09-30",
   "shares_outstanding_source": "SEC EDGAR companyfacts us-gaap:WeightedAverageNumberOfSharesOutstandingBasic (period average)",
-  "asof": "2026-12-22T18:08:07Z",
-  "asof_bangkok": "2026-12-23T01:08:07+07:00",
+  "asof": "2026-12-23T17:59:54Z",
+  "asof_bangkok": "2026-12-24T00:59:54+07:00",
   "available": true,
   "source_note": "Current holders combine 5%+ beneficial owners from SC 13D/13G with insider positions from the latest Form 4 for each reported person. This is not a complete 13F institutional cap table; funds below the 5% Schedule 13 threshold are not included.",
   "holders": [
@@ -131,17 +131,6 @@
       "pct": 0.02006974928333163
     },
     {
-      "name": "Shao Wei-Ming",
-      "position": 51753.0,
-      "latest_chg": 0.0,
-      "file_dt": "2025-11-20",
-      "tx_dt": "2025-11-18",
-      "source": "Form 4",
-      "type": "insider",
-      "role": "Officer, EVP & General Counsel",
-      "pct": 0.014279013687745042
-    },
-    {
       "name": "Montgomery Jeanine",
       "position": 16209.0,
       "latest_chg": 786.0,
@@ -154,14 +143,14 @@
     },
     {
       "name": "WINIARSKI GREGG",
-      "position": 11092.0,
-      "latest_chg": 406.0,
-      "file_dt": "2026-06-02",
-      "tx_dt": "2026-05-31",
+      "position": 11778.0,
+      "latest_chg": 686.0,
+      "file_dt": "2026-12-22",
+      "tx_dt": "2026-12-21",
       "source": "Form 4",
       "type": "insider",
       "role": "Director",
-      "pct": 0.0030603601689654317
+      "pct": 0.0032496323539555404
     },
     {
       "name": "GRAHAM STEPHEN X",
@@ -187,14 +176,14 @@
     },
     {
       "name": "Dietze Jane A",
-      "position": 4692.0,
-      "latest_chg": 406.0,
-      "file_dt": "2026-06-02",
-      "tx_dt": "2026-05-31",
+      "position": 5378.0,
+      "latest_chg": 686.0,
+      "file_dt": "2026-12-22",
+      "tx_dt": "2026-12-21",
       "source": "Form 4",
       "type": "insider",
       "role": "Director",
-      "pct": 0.0012945555276582948
+      "pct": 0.0014838277126484035
     },
     {
       "name": "Chow Thomas C.",
@@ -209,17 +198,59 @@
     },
     {
       "name": "BROOKS BRIAN P",
-      "position": 1092.0,
-      "latest_chg": 406.0,
-      "file_dt": "2026-06-02",
-      "tx_dt": "2026-05-31",
+      "position": 1778.0,
+      "latest_chg": 686.0,
+      "file_dt": "2026-12-22",
+      "tx_dt": "2026-12-21",
       "source": "Form 4",
       "type": "insider",
       "role": "Director",
-      "pct": 0.00030129041692303024
+      "pct": 0.000490562601913139
     }
   ],
   "insider_transactions": [
+    {
+      "date": "2026-12-21",
+      "filed": "2026-12-22",
+      "insider": "WINIARSKI GREGG",
+      "role": "Director",
+      "code": "M",
+      "side": "Exercise",
+      "shares": 686.0,
+      "price": null,
+      "value": null,
+      "held_after": 1778.0,
+      "security": "Class A Common Stock",
+      "accession": "0001193125-26-506821"
+    },
+    {
+      "date": "2026-12-21",
+      "filed": "2026-12-22",
+      "insider": "BROOKS BRIAN P",
+      "role": "Director",
+      "code": "M",
+      "side": "Exercise",
+      "shares": 686.0,
+      "price": null,
+      "value": null,
+      "held_after": 1778.0,
+      "security": "Class A Common Stock",
+      "accession": "0001193125-26-506825"
+    },
+    {
+      "date": "2026-12-21",
+      "filed": "2026-12-22",
+      "insider": "Dietze Jane A",
+      "role": "Director",
+      "code": "M",
+      "side": "Exercise",
+      "shares": 686.0,
+      "price": null,
+      "value": null,
+      "held_after": 1778.0,
+      "security": "Class A Common Stock",
+      "accession": "0001193125-26-506818"
+    },
     {
       "date": "2026-12-16",
       "filed": "2026-12-17",
@@ -2977,54 +3008,12 @@
       "held_after": 28000.0,
       "security": "Class A Common Stock",
       "accession": "0001193125-26-131743"
-    },
-    {
-      "date": "2026-03-24",
-      "filed": "2026-03-25",
-      "insider": "Montgomery Jeanine",
-      "role": "Officer, VP & CAO",
-      "code": "S",
-      "side": "Sell",
-      "shares": 250.0,
-      "price": 137.73,
-      "value": 34432.5,
-      "held_after": 10643.0,
-      "security": "Class A Common Stock",
-      "accession": "0001193125-26-124639"
-    },
-    {
-      "date": "2026-03-24",
-      "filed": "2026-03-25",
-      "insider": "Montgomery Jeanine",
-      "role": "Officer, VP & CAO",
-      "code": "S",
-      "side": "Sell",
-      "shares": 201.0,
-      "price": 138.976,
-      "value": 27934.176,
-      "held_after": 10442.0,
-      "security": "Class A Common Stock",
-      "accession": "0001193125-26-124639"
-    },
-    {
-      "date": "2026-03-24",
-      "filed": "2026-03-25",
-      "insider": "Montgomery Jeanine",
-      "role": "Officer, VP & CAO",
-      "code": "S",
-      "side": "Sell",
-      "shares": 19.0,
-      "price": 139.453,
-      "value": 2649.607,
-      "held_after": 10423.0,
-      "security": "Class A Common Stock",
-      "accession": "0001193125-26-124639"
     }
   ],
   "summary": {
-    "insider_count": 12,
-    "insider_shares": 627101.0,
-    "insider_pct": 0.17302154005755419,
+    "insider_count": 11,
+    "insider_shares": 577406.0,
+    "insider_pct": 0.1593103429247795,
     "institutional_13g_count": 6,
     "institutional_13g_shares": 108444185.9,
     "institutional_13g_pct": 29.92050731015531,

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T18:52:56Z",
- "level": 59,
+ "updated": "2026-12-24T23:33:23Z",
+ "level": 63,
  "band": "Alert",
  "components": [
   [
@@ -19,15 +19,15 @@
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   3,
-   9,
+   2,
+   6,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   3,
+   5,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -83,6 +83,28 @@
  ],
  "headlines": [
   {
+   "title": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage",
+   "source": "Crude Oil Prices Today | OilPrice.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3JlNzZLTkt5cjRkSVV1VFZHYnZJRmxENGxLZE8wbk81RlZkZFFDN1kyZGIyZFQ3WjBDRFFjOEZmc0FTSkFmbWN6b1lHRUhOTWlxVXFENDNlaVZaUU1sa09jTF9vTGl1S1RGZWUxYXhUMjU1dHBfNk9jSk13d1ZfZGRYWHM3Z2NjMlJFbWlBYnE2Qnp0RXdfSDZvbzZqOEp2MzA3ak11VXlQZFNfVmdSMDFTWdIBuAFBVV95cUxQd0ZiS1ZscnlwX1FOSW9DNER6emxMLU80MG91aTJyV0xZN3BHak5ON000eG9ad2JCWS16SzVVNXNuU0ppMjY4TG9BbUk4cWR6R0ZwQnJfVHpNdUxxWVdHckxjNHdpQnVQZDExOC15MmZKUEFHRFB0cGw2S0cwNTY2eVRkX3A1WWQwVDh0RmwxRFhYWGJFd2ppejQ0c1dMdGluX09XTDByRGZOelliZjhPUHl2cm55OWY1?oc=5",
+   "utc": "2026-12-24T22:00:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "EXPLAINER-Hormuz crisis throws spotlight on world’s largest ‘chokepoint’ – the Malacca Strait",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2V0bzNxcXZEWkZtbjRlVXZKOVhLMExPUWpBYURjenFfNl9NWUxpWlN1NEU0TDlYc0ZORXp6ODhaNFdJckN1SzhnbFJjTE4wU0thblA5U3NINjdIR3JrTG1fS3NYTVd3VUY2bDk0THhpbFhEUkktS2p2T2ZlU1pWeEd1elJfNmc0Uzl2clVBZFdIaG1Nc2Jmbjl0QkJBR0NvX3VvTlNYMVluMFBNX19nYjJyb3Y?oc=5",
+   "utc": "2026-12-24T18:40:47Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
    "title": "About last night: the Sixers are approaching DEFCON 1",
    "source": "Howl.link",
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WamRzMmhQMGRoZmZ1My1aRFRNYWR6UVducUQzQkVnSFU0RWlYa3J4U3BIMDZoVUFubGJV?oc=5",
@@ -90,7 +112,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -101,7 +123,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -112,19 +134,8 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.7,
+   "score": 4.5,
    "airspace": false
-  },
-  {
-   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
-   "utc": "2026-12-24T10:53:59Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.7,
-   "airspace": true
   },
   {
    "title": "A year that proved one thing: NO ONE IS SPARED 2026 was a stark reminder that in aviation, size is no shield against turbulence. When fuel prices pinched so hard and airspace closed, several airlines worried about their survival. Madeeha Mujawar recaps th",
@@ -134,7 +145,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.6,
+   "score": 5.4,
    "airspace": true
   },
   {
@@ -145,7 +156,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.4,
+   "score": 8.2,
    "airspace": false
   },
   {
@@ -156,18 +167,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
-   "airspace": false
-  },
-  {
-   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
-   "utc": "2026-12-23T21:21:25Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.1,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -178,7 +178,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.1,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -189,20 +189,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.1,
+   "score": 5.9,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 52,
-  "baseline": 1.5,
-  "samples": 37,
+  "count": 5,
+  "global": 42,
+  "baseline": 1.6,
+  "samples": 36,
   "hist": [
-   [
-    "2026-11-10T23:28:17Z",
-    0
-   ],
    [
     "2026-11-11T00:03:16Z",
     0
@@ -870,6 +866,10 @@
    [
     "2026-12-24T18:52:56Z",
     2
+   ],
+   [
+    "2026-12-24T23:33:23Z",
+    5
    ]
   ],
   "box": [

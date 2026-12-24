@@ -1105,11 +1105,13 @@
     });
     TAPE_EXTRA.forEach((r) => items.push(r[0]));
     const seen = new Set();
+    let count = 0;
     const html = items.filter((sym) => {
       if (seen.has(sym)) return false;
       seen.add(sym);
       return true;
     }).map((sym) => {
+      count++;
       const q = quote(sym);
       if (!q || q.last == null) return "<span class='tape-item'>" + sym + " —</span>";
       const dir = clsDir(q.pct);
@@ -1118,9 +1120,37 @@
     }).join("");
     const track = $("tapeTrack");
     if (track.dataset.sig !== html) {
-      track.innerHTML = html + html;
+      const kids = track.children;
+      const fresh = track.dataset.sig === undefined || kids.length === 0;
+      if (!fresh && kids.length === count * 2) {
+        // Same symbols: update text in place so the scroll animation keeps running (no restart or jump).
+        const tmp = document.createElement("div");
+        tmp.innerHTML = html;
+        const next = tmp.children;
+        for (let i = 0; i < count; i++) {
+          const h = next[i].innerHTML;
+          if (kids[i].innerHTML !== h) kids[i].innerHTML = h;
+          if (kids[i + count].innerHTML !== h) kids[i + count].innerHTML = h;
+        }
+      } else {
+        track.innerHTML = html + html;
+      }
       track.dataset.sig = html;
+      tuneTapeSpeed();
     }
+  }
+
+  // Keep the bottom ticker at a calm reading pace regardless of how many symbols it holds.
+  function tuneTapeSpeed() {
+    const track = $("tapeTrack");
+    if (!track || !track.children.length) return;
+    const halfWidth = track.scrollWidth / 2;
+    if (!halfWidth) return;
+    const speed = window.innerWidth <= 768 ? 38 : 44; // px per second
+    const secs = Math.max(90, Math.round(halfWidth / speed));
+    const cur = parseFloat(track.style.animationDuration);
+    // Only change the duration when it moves by more than 3s, so live price updates never stutter the tape.
+    if (!cur || Math.abs(secs - cur) > 3) track.style.animationDuration = secs + "s";
   }
 
   function renderAlerts() {
@@ -2066,6 +2096,7 @@
       });
     });
     window.addEventListener("resize", () => {
+      tuneTapeSpeed();
       drawPriceChart();
       if (state.candles.vap) drawVap(volumeAtPrice(state.candles.vap, 18));
       if (state.fn === "HEAT") drawHeat();
@@ -2082,6 +2113,8 @@
       if (!document.hidden) pollCnbc();
     });
   }
+
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(() => tuneTapeSpeed());
 
   async function boot() {
     bind();

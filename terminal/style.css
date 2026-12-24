@@ -396,14 +396,19 @@ td.big { background: #3a3408; color: var(--yellow); }
   border-top: 1px solid var(--grid);
   white-space: nowrap;
 }
+/* Tape speed is set in app.js from the measured track width so it stays calm (~44 px/s desktop, ~38 px/s mobile). */
 .tape-track {
-  display: inline-block;
-  padding-left: 100%;
-  animation: tape 60s linear infinite;
+  display: inline-flex;
+  white-space: nowrap;
+  will-change: transform;
+  padding-left: 0;
+  animation: tape 320s linear infinite;
 }
-.tape:hover .tape-track { animation-play-state: paused; }
-@keyframes tape { to { transform: translateX(-100%); } }
-.tape-item { margin-right: 18px; color: var(--amber); }
+.tape:hover .tape-track,
+.tape:active .tape-track { animation-play-state: paused; }
+@keyframes tape { to { transform: translateX(-50%); } }
+.tape-item { margin-right: 22px; color: var(--amber); flex: 0 0 auto; }
+.clk-short { display: none; }
 .tape-item .up { color: var(--up); }
 .tape-item .down { color: var(--down); }
 
@@ -483,4 +488,164 @@ td.big { background: #3a3408; color: var(--yellow); }
   .news-item .src { display: none; }
   .fn-panel { min-height: 280px; }
   #panelHEAT, #panelBT, #panelPANIC { min-height: 320px; }
+}
+
+/* ---------- Mobile (phones and small tablets) ---------- */
+@media (max-width: 768px) {
+  html, body { height: auto; }
+  body { overflow-x: hidden; overflow-y: auto; height: auto; -webkit-text-size-adjust: 100%; }
+
+  /* Command bar: row 1 = < > ticker VAP Help, row 2 = full-width input + GO */
+  .bar {
+    display: grid;
+    grid-template-columns: 40px 40px minmax(0, 1fr) auto auto;
+    grid-template-areas:
+      "back fwd sec fn help"
+      "cmd cmd cmd cmd go";
+    gap: 4px;
+    padding: 4px;
+  }
+  #btnBack { grid-area: back; }
+  #btnFwd { grid-area: fwd; }
+  .sec-box { grid-area: sec; max-width: none; overflow: hidden; text-overflow: ellipsis; }
+  .fn-box { grid-area: fn; min-width: 44px; }
+  .help-btn { grid-area: help; }
+  .cmd-wrap { grid-area: cmd; min-width: 0; }
+  .go-btn { grid-area: go; min-width: 64px; }
+  .bar button, .sec-box, .fn-box { min-height: 38px; }
+  .nav-btn, .help-btn { font-size: 14px; padding: 0 8px; }
+  .cmd-input {
+    font-size: 16px; /* stops iOS Safari auto-zoom on focus */
+    min-height: 38px;
+    padding: 4px 8px;
+  }
+  .go-btn { font-size: 14px; }
+
+  /* World clocks: one horizontally scrollable line with short city codes */
+  .clocks {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    gap: 0 14px;
+    padding: 4px 8px;
+    font-size: 11px;
+    white-space: nowrap;
+  }
+  .clocks::-webkit-scrollbar { display: none; }
+  .clock { flex: 0 0 auto; white-space: nowrap; }
+  .clk-full { display: none; }
+  .clk-short { display: inline; }
+  .upd { margin-left: 0; flex: 0 0 auto; white-space: nowrap; }
+
+  /* Stacked panes with natural page scroll */
+  main { grid-template-columns: 1fr; height: auto; }
+  .pane { min-height: 0; }
+  .pane.left { border-right: 0; border-bottom: 2px solid var(--toolbar); }
+
+  /* Tab bars: single swipeable rows with comfortable tap targets */
+  .tabs.slant, .sector-filters, .tf-btns, .ct-btns {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    overflow-y: hidden;
+    -webkit-overflow-scrolling: touch;
+    scrollbar-width: none;
+    max-width: 100%;
+  }
+  .tabs.slant::-webkit-scrollbar, .sector-filters::-webkit-scrollbar,
+  .tf-btns::-webkit-scrollbar, .ct-btns::-webkit-scrollbar { display: none; }
+  .tabs .tab {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-height: 34px;
+    padding: 6px 12px 6px 10px;
+    font-size: 12px;
+    align-items: center;
+  }
+  .sector-filters button {
+    flex: 0 0 auto;
+    white-space: nowrap;
+    min-height: 34px;
+    padding: 6px 12px;
+    font-size: 12px;
+  }
+  .tf-btns button, .ct-btns button {
+    flex: 0 0 auto;
+    min-height: 32px;
+    min-width: 38px;
+    padding: 4px 9px;
+    font-size: 12px;
+  }
+  .chart-tools { gap: 6px; }
+  .linkish { display: inline-flex; align-items: center; min-height: 32px; padding: 4px 2px; }
+
+  /* Watchlist: capped, touch-scrollable box; hide Time / Bid / Ask */
+  .monitor-wrap {
+    max-height: 380px;
+    overflow: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .monitor-wrap table.grid { font-size: 12px; }
+  .monitor-wrap table.grid th, .monitor-wrap table.grid td { padding: 7px 5px; }
+  .monitor-wrap table.grid tbody tr td { height: 34px; }
+  .monitor-wrap .col-time,
+  .monitor-wrap td.tm,
+  .monitor-wrap th:nth-child(6),
+  .monitor-wrap td.bid,
+  .monitor-wrap th:nth-child(7),
+  .monitor-wrap td.ask { display: none; }
+
+  .chart-box { min-height: 230px; height: 230px; flex: 0 0 230px; }
+
+  /* Right-hand panels grow with content instead of clipping */
+  .fn-panel { min-height: 0; overflow: visible; }
+  #panelHEAT, #panelBT, #panelPANIC { min-height: 0; }
+  #heatChart { flex: 0 0 300px; height: 300px; min-height: 300px; }
+  #btChart, #panicChart { flex: 0 0 240px; height: 240px; min-height: 240px; }
+  .quad { grid-template-columns: 1fr; grid-template-rows: none; }
+  .quad-cell { min-height: 170px; overflow: hidden; }
+  .quad-cell .book, .quad-cell .trades { max-height: 220px; }
+  .movers { flex-direction: column; }
+  .movers-col { overflow: visible; border-right: 0; }
+
+  /* Summary VWAP table: swipe sideways if wider than the screen; long notes wrap */
+  #panelVAP { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .vap-table { table-layout: fixed; }
+  table.grid.vap-table { font-size: 10px; }
+  table.grid.vap-table th, table.grid.vap-table td { padding: 3px 2px; }
+  table.grid.vap-table td[colspan] { font-size: 11px; }
+  .vap-table th:first-child, .vap-table td:first-child { width: 27%; white-space: normal; }
+  table.grid.vap-table td[colspan] { white-space: normal; text-align: left; width: auto; }
+
+  .bt-form { gap: 8px; }
+  .bt-form label { display: inline-flex; align-items: center; gap: 4px; }
+  .bt-form input { width: 60px; min-height: 34px; font-size: 16px; padding: 4px; }
+  .bt-form .go-btn { min-height: 34px; }
+
+  .news-item { grid-template-columns: 56px 1fr; padding: 6px 8px; }
+  .news-item .src { display: none; }
+
+  /* Bottom tape, alerts, news strip */
+  .tape { flex: 0 0 28px; height: 28px; line-height: 28px; font-size: 12px; }
+  .alerts { font-size: 12px; flex-wrap: wrap; }
+  .newsstrip { font-size: 12px; }
+  .ns-row { align-items: baseline; }
+  .ns-n { width: 32px; flex: 0 0 auto; }
+  .ns-t { width: auto; max-width: 64px; flex: 0 0 auto; }
+  .ns-h {
+    white-space: normal;
+    overflow: hidden;
+    text-overflow: clip;
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    min-width: 0;
+  }
+  .disclaimer { padding-bottom: calc(6px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 420px) {
+  .monitor-wrap table.grid th, .monitor-wrap table.grid td { padding: 7px 4px; }
+  .sec-box { padding: 3px 6px; }
 }

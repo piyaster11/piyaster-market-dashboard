@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
   <title>Broke Terminal</title>
   <meta name="description" content="Broke Terminal — Hyperliquid 24/7 perps, CNBC public SET/Asia/FX quotes, Yahoo Finance candles, and Bluesky newsroom feeds." />
   <link rel="stylesheet" href="style.css" />
@@ -15,18 +15,18 @@
     <div class="sec-box" id="secBox">NVDA US Equity</div>
     <div class="fn-box" id="fnBox">VAP</div>
     <div class="cmd-wrap">
-      <input id="cmdInput" class="cmd-input" type="text" spellcheck="false" autocomplete="off" placeholder="Enter ticker or function" aria-label="Command" />
+      <input id="cmdInput" class="cmd-input" type="text" spellcheck="false" autocomplete="off" placeholder="Ticker or function" aria-label="Command" />
     </div>
     <button type="button" class="go-btn" id="btnGo">&lt;GO&gt;</button>
     <button type="button" class="help-btn" id="btnHelp">Help</button>
   </header>
 
   <div class="clocks" id="clocksStrip">
-    <span class="clock" data-tz="Asia/Bangkok"><b>Bangkok</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
-    <span class="clock" data-tz="America/New_York"><b>New York</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
-    <span class="clock" data-tz="Europe/London"><b>London</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
-    <span class="clock" data-tz="Asia/Hong_Kong"><b>Hong Kong</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
-    <span class="clock" data-tz="Asia/Tokyo"><b>Tokyo</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Asia/Bangkok"><b><span class="clk-full">Bangkok</span><span class="clk-short">BKK</span></b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="America/New_York"><b><span class="clk-full">New York</span><span class="clk-short">NY</span></b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Europe/London"><b><span class="clk-full">London</span><span class="clk-short">LDN</span></b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Asia/Hong_Kong"><b><span class="clk-full">Hong Kong</span><span class="clk-short">HK</span></b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Asia/Tokyo"><b><span class="clk-full">Tokyo</span><span class="clk-short">TYO</span></b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
     <span class="upd" id="updRate"><i class="dot"></i> <span id="updCount">0</span> updates a second</span>
   </div>
 

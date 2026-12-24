@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Broke Terminal</title>
+  <meta name="description" content="Broke Terminal — Hyperliquid 24/7 perps, CNBC public SET/Asia/FX quotes, Yahoo Finance candles, and Bluesky newsroom feeds." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><rect width='16' height='16' fill='%23000'/><rect x='1' y='1' width='14' height='3' fill='%23ffa028'/><rect x='1' y='6' width='9' height='2' fill='%231ca34a'/><rect x='1' y='10' width='14' height='2' fill='%23a3101f'/></svg>" />
+</head>
+<body>
+  <header class="bar" id="commandBar">
+    <button type="button" class="nav-btn" id="btnBack" title="Back" aria-label="Back">&lt;</button>
+    <button type="button" class="nav-btn" id="btnFwd" title="Forward" aria-label="Forward">&gt;</button>
+    <div class="sec-box" id="secBox">NVDA US Equity</div>
+    <div class="fn-box" id="fnBox">VAP</div>
+    <div class="cmd-wrap">
+      <input id="cmdInput" class="cmd-input" type="text" spellcheck="false" autocomplete="off" placeholder="Enter ticker or function" aria-label="Command" />
+    </div>
+    <button type="button" class="go-btn" id="btnGo">&lt;GO&gt;</button>
+    <button type="button" class="help-btn" id="btnHelp">Help</button>
+  </header>
+
+  <div class="clocks" id="clocksStrip">
+    <span class="clock" data-tz="Asia/Bangkok"><b>Bangkok</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="America/New_York"><b>New York</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Europe/London"><b>London</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Asia/Hong_Kong"><b>Hong Kong</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="clock" data-tz="Asia/Tokyo"><b>Tokyo</b> <span class="clk-time">--:--:--</span> <span class="clk-st">—</span></span>
+    <span class="upd" id="updRate"><i class="dot"></i> <span id="updCount">0</span> updates a second</span>
+  </div>
+
+  <main id="workspace">
+    <section class="pane left" id="leftPane">
+      <div class="quote" id="leftQuote">
+        <div class="q-row1">
+          <span class="q-name" id="lqName">Nvidia $</span>
+          <span class="q-px" id="lqPx">—</span>
+          <span class="q-chg" id="lqChg">—</span>
+          <svg class="spark" id="lqSpark" viewBox="0 0 88 22" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <span class="q-ba" id="lqBa">— / —</span>
+        </div>
+        <div class="q-row2">
+          <span id="lqTime">At —</span>
+          <span id="lqVol">Vol —</span>
+          <span id="lqAgo">24h ago —</span>
+          <span class="live" id="lqLive">Live 24/7</span>
+        </div>
+        <div class="ohlc-strip" id="lqOhlc" hidden></div>
+      </div>
+
+      <div class="crimson">
+        <span id="leftCrimsonTitle">NVDA US Equity</span>
+        <span class="crimson-right">Market Monitor</span>
+      </div>
+
+      <div class="tabs slant" id="groupTabs">
+        <button type="button" class="tab active" data-group="stocks"><span>Stocks</span></button>
+        <button type="button" class="tab" data-group="indices"><span>Indices and Oil</span></button>
+        <button type="button" class="tab" data-group="crypto"><span>Crypto</span></button>
+        <button type="button" class="tab" data-group="thai"><span>Thai</span></button>
+        <button type="button" class="tab" data-group="asia"><span>Asia &amp; FX</span></button>
+      </div>
+
+      <div class="sector-filters" id="sectorFilters" hidden>
+        <button type="button" data-sector="all" class="active">All</button>
+        <button type="button" data-sector="fnb">F&amp;B</button>
+        <button type="button" data-sector="banks">Banks</button>
+        <button type="button" data-sector="energy">Energy</button>
+        <button type="button" data-sector="tech">Tech/Health</button>
+      </div>
+
+      <div class="monitor-wrap">
+        <table class="grid" id="monitorTable">
+          <thead>
+            <tr>
+              <th class="desc">Description</th>
+              <th>Last</th>
+              <th id="chgHead">Chg 24h</th>
+              <th id="pctHead">%24h</th>
+              <th class="col-time">Time</th>
+              <th>Bid</th>
+              <th>Ask</th>
+              <th>Value</th>
+            </tr>
+          </thead>
+          <tbody id="monitorBody"></tbody>
+        </table>
+      </div>
+
+      <div class="chart-tools">
+        <span class="chart-sym" id="chartSym">Nvidia</span>
+        <div class="tf-btns" id="tfBtns">
+          <button type="button" data-tf="1H">1H</button>
+          <button type="button" data-tf="1D" class="active">1D</button>
+          <button type="button" data-tf="1W">1W</button>
+          <button type="button" data-tf="1M">1M</button>
+          <button type="button" data-tf="300D">300D</button>
+        </div>
+        <div class="ct-btns" id="ctBtns">
+          <button type="button" data-ct="line">Line</button>
+          <button type="button" data-ct="area" class="active">Area</button>
+          <button type="button" data-ct="candles">Candles</button>
+        </div>
+        <span class="chart-asof" id="chartAsOf"></span>
+      </div>
+
+      <div class="chart-box" id="chartBox">
+        <canvas id="priceChart"></canvas>
+        <div class="chart-legend" id="chartLegend" hidden></div>
+        <div class="tv-wrap" id="tvWrap" hidden>
+          <div class="tv-note" id="tvNote"></div>
+          <div id="tvChart"></div>
+        </div>
+        <div class="unavail" id="chartUnavail" hidden>Chart unavailable</div>
+      </div>
+    </section>
+
+    <section class="pane right" id="rightPane">
+      <div class="quote" id="rightQuote">
+        <div class="q-row1">
+          <span class="q-name" id="rqName">Nvidia $</span>
+          <span class="q-px" id="rqPx">—</span>
+          <span class="q-chg" id="rqChg">—</span>
+          <svg class="spark" id="rqSpark" viewBox="0 0 88 22" preserveAspectRatio="none" aria-hidden="true"></svg>
+          <span class="q-ba" id="rqBa">— / —</span>
+        </div>
+        <div class="q-row2">
+          <span id="rqTime">At —</span>
+          <span id="rqVol">Vol —</span>
+          <span id="rqAgo">24h ago —</span>
+          <span class="live" id="rqLive">Live 24/7</span>
+        </div>
+        <div class="ohlc-strip" id="rqOhlc" hidden></div>
+      </div>
+
+      <div class="crimson">
+        <span id="rightCrimsonTitle">NVDA US Equity</span>
+        <span class="crimson-right">
+          <button type="button" class="linkish" id="btnHelp98">98) Help</button>
+          <button type="button" class="linkish" id="btnSound">99) Sound off</button>
+          <span id="dashTitle">Price and Volume Dashboard</span>
+        </span>
+      </div>
+
+      <div class="tabs slant wrap" id="fnTabs">
+        <button type="button" class="tab active" data-fn="VAP"><span>1) Summary</span></button>
+        <button type="button" class="tab" data-fn="HEAT"><span>2) Heatmap</span></button>
+        <button type="button" class="tab" data-fn="MOV"><span>3) Movers</span></button>
+        <button type="button" class="tab" data-fn="BT"><span>4) Backtest</span></button>
+        <button type="button" class="tab" data-fn="NEWS"><span>5) News</span></button>
+        <button type="button" class="tab" data-fn="PANIC"><span>6) Should I Panic?</span></button>
+      </div>
+
+      <div class="fn-panel" id="panelVAP">
+        <table class="grid vap-table" id="vapTable">
+          <thead>
+            <tr>
+              <th>Calculation</th>
+              <th>VWAP</th>
+              <th>Volume</th>
+              <th>Value</th>
+              <th>Trades</th>
+              <th>Avg Size</th>
+              <th>Std Dev</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr data-win="24h"><td>Last 24 hours</td><td colspan="6" class="muted">Loading…</td></tr>
+            <tr data-win="1h"><td>Last hour</td><td colspan="6" class="muted">Loading…</td></tr>
+            <tr data-win="15m"><td>Last 15 minutes</td><td colspan="6" class="muted">Loading…</td></tr>
+          </tbody>
+        </table>
+
+        <div class="quad">
+          <div class="quad-cell">
+            <div class="quad-h">Volume at Price, 24h</div>
+            <canvas id="vapChart"></canvas>
+            <div class="unavail sm" id="vapUnavail" hidden>Volume profile unavailable</div>
+          </div>
+          <div class="quad-cell">
+            <div class="quad-h">Order Book <span class="spread" id="spreadLbl"></span></div>
+            <div class="book" id="orderBook"><div class="muted pad">Loading book…</div></div>
+          </div>
+          <div class="quad-cell">
+            <div class="quad-h"><i class="led" id="tradeLed"></i> Trades, Live <span id="tpsLbl" class="muted"></span></div>
+            <div class="trades" id="liveTrades"><div class="muted pad">Waiting for trades…</div></div>
+          </div>
+          <div class="quad-cell">
+            <div class="quad-h">Top Trades</div>
+            <div class="trades" id="topTrades"><div class="muted pad">No large trades yet</div></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="fn-panel" id="panelHEAT" hidden>
+        <div class="panel-h" id="heatNote">Heatmap — tracked names by 24h notional, colored by % change. Click a tile to load.</div>
+        <canvas id="heatChart"></canvas>
+        <div class="unavail" id="heatUnavail" hidden>Heatmap unavailable</div>
+      </div>
+
+      <div class="fn-panel movers" id="panelMOV" hidden>
+        <div class="movers-col">
+          <div class="quad-h up">Top Gainers (24h)</div>
+          <table class="grid" id="gainTable"><thead><tr><th>Name</th><th>Last</th><th>%24h</th><th>Value</th></tr></thead><tbody></tbody></table>
+        </div>
+        <div class="movers-col">
+          <div class="quad-h down">Top Losers (24h)</div>
+          <table class="grid" id="loseTable"><thead><tr><th>Name</th><th>Last</th><th>%24h</th><th>Value</th></tr></thead><tbody></tbody></table>
+        </div>
+      </div>
+
+      <div class="fn-panel" id="panelBT" hidden>
+        <form class="bt-form" id="btForm">
+          <label>Fast <input id="btFast" type="number" min="2" max="80" value="10" /></label>
+          <label>Slow <input id="btSlow" type="number" min="3" max="200" value="30" /></label>
+          <label>Fee % <input id="btFee" type="number" min="0" max="5" step="0.01" value="0.05" /></label>
+          <button type="submit" class="go-btn sm">&lt;GO&gt;</button>
+          <span class="muted" id="btMeta"></span>
+        </form>
+        <table class="grid" id="btTable">
+          <thead><tr><th></th><th>Return</th><th>Worst drop</th><th>Trades</th></tr></thead>
+          <tbody>
+            <tr><td>Strategy</td><td id="btStratRet">—</td><td id="btStratDd">—</td><td id="btStratN">—</td></tr>
+            <tr><td>Buy &amp; Hold</td><td id="btHoldRet">—</td><td id="btHoldDd">—</td><td id="btHoldN">—</td></tr>
+          </tbody>
+        </table>
+        <canvas id="btChart"></canvas>
+        <div class="unavail" id="btUnavail" hidden>Backtest unavailable</div>
+      </div>
+
+      <div class="fn-panel" id="panelNEWS" hidden>
+        <div class="panel-h">Public Bluesky newsroom feeds — click a headline to open the source.</div>
+        <div class="news-list" id="newsList"><div class="muted pad">Loading headlines…</div></div>
+      </div>
+
+      <div class="fn-panel" id="panelPANIC" hidden>
+        <div class="panic-readout" id="panicReadout">Breadth —</div>
+        <canvas id="panicChart"></canvas>
+        <p class="panic-sum" id="panicSum">Waiting for live quotes…</p>
+      </div>
+    </section>
+  </main>
+
+  <div class="tape" id="tapeBar" title="Ticker tape">
+    <div class="tape-track" id="tapeTrack"></div>
+  </div>
+
+  <div class="alerts" id="alertBar">
+    <span class="alert-lbl">ALERT</span>
+    <span id="alertText">Waiting for large trades (≥ $25K) and sharp moves…</span>
+  </div>
+
+  <div class="newsstrip" id="newsStrip">
+    <div class="ns-row"><span class="ns-n">1001</span><span class="ns-t" id="ns1t">—</span><span class="ns-h" id="ns1h">Loading news…</span></div>
+    <div class="ns-row"><span class="ns-n">1002</span><span class="ns-t" id="ns2t">—</span><span class="ns-h" id="ns2h"></span></div>
+    <div class="ns-row"><span class="ns-n">1003</span><span class="ns-t" id="ns3t">—</span><span class="ns-h" id="ns3h"></span></div>
+  </div>
+
+  <footer class="disclaimer">
+    Broke Terminal is an independent replica. Hyperliquid quotes are 24/7 perpetual mid/mark prices.
+    SET, Asia, and FX last prices come from CNBC public quotes and may be delayed.
+    Historical candles are Yahoo Finance bars refreshed on a schedule.
+    Headlines come from public Bluesky newsroom feeds.
+    Not affiliated with Bloomberg L.P. Not financial advice.
+  </footer>
+
+  <div class="modal" id="helpModal" hidden>
+    <div class="modal-card" role="dialog" aria-labelledby="helpTitle" aria-modal="true">
+      <div class="crimson"><span id="helpTitle">Broke Terminal Help</span><button type="button" class="linkish" id="helpClose">Close</button></div>
+      <div class="help-body">
+        <p>Type a ticker, alias, company name, monitor row (<b>21</b>–<b>32</b>), or function, then press <b>&lt;GO&gt;</b> or Enter.</p>
+        <table class="grid">
+          <thead><tr><th>Command</th><th>Action</th></tr></thead>
+          <tbody>
+            <tr><td>NVDA, BTC, GOLD…</td><td>Load that Hyperliquid perpetual</td></tr>
+            <tr><td>MALEE, SET, PTT, OSP…</td><td>Load a Thai SET name from CNBC quotes</td></tr>
+            <tr><td>N225, HSI, KOSPI, USDTHB…</td><td>Load an Asia index or THB FX cross</td></tr>
+            <tr><td>SPX / SPY</td><td>SP500</td></tr>
+            <tr><td>QQQ / NDX</td><td>XYZ100</td></tr>
+            <tr><td>OIL / WTI</td><td>CL</td></tr>
+            <tr><td>BRENT</td><td>BRENTOIL</td></tr>
+            <tr><td>XAU</td><td>GOLD</td></tr>
+            <tr><td>GOOG</td><td>GOOGL</td></tr>
+            <tr><td>21–32</td><td>Open the numbered Market Monitor row</td></tr>
+            <tr><td>VAP / 1 / SUM</td><td>Summary dashboard</td></tr>
+            <tr><td>HEAT / 2</td><td>Heatmap</td></tr>
+            <tr><td>MOV / 3</td><td>Movers</td></tr>
+            <tr><td>BT / 4</td><td>SMA crossover backtest</td></tr>
+            <tr><td>NEWS / 5</td><td>News</td></tr>
+            <tr><td>PANIC / 6</td><td>Should I Panic?</td></tr>
+            <tr><td>HELP / ? / 98</td><td>This help screen</td></tr>
+            <tr><td>99</td><td>Toggle trade tick sound</td></tr>
+          </tbody>
+        </table>
+        <p class="muted">Unknown equity tickers that are not listed on Hyperliquid or the Thai/Asia cash lists open a TradingView chart. Missing markets show as unavailable — prices are never invented. Level 2 books and live trade ticks are Hyperliquid-only.</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

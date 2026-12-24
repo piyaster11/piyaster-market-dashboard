@@ -1,0 +1,47 @@
+name: Refresh Thai / Asia candles
+
+# SET cash session is about 10:00–16:30 ICT (03:00–09:30 UTC).
+# Every 30 minutes Mon–Fri 02:00–10:00 UTC ≈ 09:00–17:00 ICT, plus manual dispatch.
+on:
+  schedule:
+    - cron: "0,30 2-10 * * 1-5"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: thai-candles
+  cancel-in-progress: false
+
+jobs:
+  candles:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Playwright (Yahoo 429 fallback)
+        run: |
+          pip install --quiet playwright
+          python -m playwright install chromium
+
+      - name: Fetch Thai / Asia / FX candles
+        run: python scripts/fetch_thai_candles.py
+
+      - name: Commit if candles changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add terminal/thai-candles.json
+          if git diff --staged --quiet; then
+            echo "No candle changes"
+          else
+            git commit -m "Refresh Thai / Asia candle cache"
+            git pull --rebase --autostash origin "${GITHUB_REF_NAME}"
+            git push
+          fi

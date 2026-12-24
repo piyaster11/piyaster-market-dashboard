@@ -1,61 +1,61 @@
 {
- "updated": "2026-12-24T16:24:44Z",
+ "updated": "2026-12-24T18:52:56Z",
  "ok": 9,
  "q": {
   "spx": {
-   "v": 7431.53,
-   "chg": 0.72,
-   "t": "2026-12-24T16:21:27Z",
-   "prev": 7378.4055,
-   "src": "CNBC .SPX",
+   "v": 7430.93,
+   "chg": 0.71,
+   "t": "2026-12-24T18:41:06Z",
+   "prev": 7378.4399,
+   "src": "Yahoo Finance ^GSPC",
    "stale": false
   },
   "dow": {
-   "v": 50500.25,
-   "chg": 0.79,
-   "t": "2026-12-24T16:21:27Z",
-   "prev": 50104.425,
-   "src": "CNBC .DJI",
+   "v": 50539.15,
+   "chg": 0.86,
+   "t": "2026-12-24T18:50:51Z",
+   "prev": 50106.4609,
+   "src": "Yahoo Finance ^DJI",
    "stale": false
   },
   "ndq": {
-   "v": 25238.754,
-   "chg": 0.84,
-   "t": "2026-12-24T16:21:27Z",
-   "prev": 25028.5145,
-   "src": "CNBC .IXIC",
+   "v": 25187.15,
+   "chg": 0.63,
+   "t": "2026-12-24T18:52:49Z",
+   "prev": 25028.9609,
+   "src": "Yahoo Finance ^IXIC",
    "stale": false
   },
   "y10": {
    "v": 5.028,
    "chg": 0.0,
-   "t": "2026-12-24T16:23:36Z",
+   "t": "2026-12-24T18:37:44Z",
    "prev": 5.028,
-   "src": "CNBC US10Y",
+   "src": "Yahoo Finance ^TNX",
    "stale": false
   },
   "wti": {
-   "v": 80.77,
-   "chg": -0.64,
-   "t": "2026-12-24T16:12:13Z",
-   "prev": 81.2903,
-   "src": "CNBC @CL.1",
+   "v": 80.93,
+   "chg": -0.44,
+   "t": "2026-12-24T18:42:40Z",
+   "prev": 81.29,
+   "src": "Yahoo Finance CL=F",
    "stale": false
   },
   "brent": {
-   "v": 88.35,
-   "chg": -2.54,
-   "t": "2026-12-24T11:28:29Z",
+   "v": 88.22,
+   "chg": -2.68,
+   "t": "2026-12-24T18:41:25Z",
    "prev": 90.65,
    "src": "Yahoo Finance BZ=F",
    "stale": false
   },
   "gold": {
-   "v": 3649.3,
-   "chg": 0.85,
-   "t": "2026-12-24T16:12:16Z",
-   "prev": 3618.5424,
-   "src": "CNBC @GC.1",
+   "v": 3646.7,
+   "chg": 0.78,
+   "t": "2026-12-24T18:42:42Z",
+   "prev": 3618.6001,
+   "src": "Yahoo Finance GC=F",
    "stale": false
   },
   "set": {
@@ -67,13 +67,12 @@
    "stale": false
   },
   "thb": {
-   "v": 33.92,
-   "chg": -0.35,
-   "t": "2026-12-24T11:38:40Z",
+   "v": 33.9,
+   "chg": -0.41,
+   "t": "2026-12-24T18:52:47Z",
    "prev": 34.04,
    "src": "Yahoo Finance THB=X",
    "stale": false
   }
- },
- "synced_from_terminal": 6
+ }
 }

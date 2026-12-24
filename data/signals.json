@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-24T11:38:42Z",
- "level": 50,
+ "updated": "2026-12-24T18:52:56Z",
+ "level": 59,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   26,
+   31,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   1,
    3,
+   9,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   2,
+   3,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -41,6 +41,16 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+  },
+  {
+   "src": "UK FCDO",
+   "country": "Mozambique",
+   "level": 3,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-12-24T12:59:53Z",
+   "link": "https://www.gov.uk/foreign-travel-advice/mozambique",
+   "note": "FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential trave"
   },
   {
    "src": "UK FCDO",
@@ -73,15 +83,48 @@
  ],
  "headlines": [
   {
-   "title": "FPL Gameweek 17: Players with the best chance of DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXRiSDZLNVFCc2dXeEhHT0JWWFlzTE9NVkxwdVgxd2c0NjFqd2xXQzdwMzVPMVVra1NFT1VQZUd2YWpuM2I5VFlpcU5PcVFWVDUzR2V4UFJrYk5PR0VoMkJKa0RIQUVGdGF5eVpWR1EzVXN4QWo1QkhSMDFKQ04yUUptdTQyVEt5Z2VITGdhRFhwUWh2cG96ZVB5Uy1QUDI3Z0wtaVREWTJSLWJaSzVEcg?oc=5",
-   "utc": "2026-12-24T11:33:22Z",
+   "title": "About last night: the Sixers are approaching DEFCON 1",
+   "source": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1WamRzMmhQMGRoZmZ1My1aRFRNYWR6UVducUQzQkVnSFU0RWlYa3J4U3BIMDZoVUFubGJV?oc=5",
+   "utc": "2026-12-24T15:43:44Z",
    "tags": [
     "NUKE"
    ],
-   "score": 5.0,
+   "score": 4.9,
    "airspace": false
+  },
+  {
+   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
+   "utc": "2026-12-24T11:49:34Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "FPL Gameweek 17: Players with the best chance of DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOUWVPSVdMUkc0bEpQZzRtU1IyeVJaSjNUWjJ6dngyM1JyeTgtQVBXVDFYY2VtUVk1aGdIU2twRzQ3UGx3Z01sdFJndWZDbl9zWXQ3d1lGWjUzOFlmQzVWRXNFWkFQTWlPT3FmUC11eWtYQUFGSUtVaTRBZWRaTURXSHg5M2JHMVAxQzBfbF9NOUNQR1ZLbTdsM1dScVExemUxZ1JJaDBuaThubW9Pd3kxUF9n?oc=5",
+   "utc": "2026-12-24T11:34:32Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.7,
+   "airspace": false
+  },
+  {
+   "title": "Fire near Dubai airport under control after drone attack, flights suspended",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPWWJ4TGJfYjZncVdFcVJuaU1DRVRQLVNxN2pEaVJ1UkQ3RDIxMjc5ZlZ3Rk1waUV2alhfTERvSnlhcGNDQ0FpbmlLdWdWOHdJdzllSFl4b2pMNTlDbmF6SW96VDR0eVg5akthUXNRX2JOa0xZM3k3NFlLd2lrQ0Fid2tIeXNOUjNSOXZEckFDMHRVM3pFOXJPbk1kd3llTC1fWlE?oc=5",
+   "utc": "2026-12-24T10:53:59Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.7,
+   "airspace": true
   },
   {
    "title": "A year that proved one thing: NO ONE IS SPARED 2026 was a stark reminder that in aviation, size is no shield against turbulence. When fuel prices pinched so hard and airspace closed, several airlines worried about their survival. Madeeha Mujawar recaps th",
@@ -91,18 +134,18 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 5.6,
    "airspace": true
   },
   {
-   "title": "IEA Report: Hormuz Closure Drives Global Coal Demand Higher",
-   "source": "citybuzz -",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZlZVdzZVYjRjNXpic2hPdHY2dlI5OVFmQlFaUFZ4SDVyalVra0d5d09xdXMyWWdMVzdleGRBQXNZeDNyV19HMWNkOTh0djVZUW83MG4zMzcxb3F2Sk9CejZQNkdHU3dHbjdvSzlBT20yYll3eFB3bGtzNWtqZ1hCODBlWmZMRDNtaGloSUcwWkwxenl6eW1QcHdn?oc=5",
-   "utc": "2026-12-24T02:14:34Z",
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-24T04:44:32Z",
    "tags": [
-    "HORMUZ"
+    "EVAC"
    ],
-   "score": 4.6,
+   "score": 8.4,
    "airspace": false
   },
   {
@@ -113,18 +156,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
-   "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
+   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
    "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
-   "utc": "2026-12-23T21:44:37Z",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
+   "utc": "2026-12-23T21:21:25Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -135,7 +178,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.4,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -146,53 +189,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.4,
-   "airspace": false
-  },
-  {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-23T15:52:26Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 8.2,
-   "airspace": false
-  },
-  {
-   "title": "Gorakhpur Man Stranded In Yemen After Missile Attack Destroys Ship; Family Seeks Evacuation",
-   "source": "ETV Bharat",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPLWJEb29xbHNWZ2UwUWxKdDBRUFgxeW80Q0p1dEdtNlR2T28zeEt1SC00NDNkZExvZi1HY0F4OUR5b1pIZmVQRzBmY1QwYlMyY2dwYlpZekZEVHplX3ZHRlUydS1kanZfbEE3Y25jbDdUWElVZXFzTDJKWnFUQi1pbkYtbzFVWllEa2NMb3luZ2p4dVpuOExoSnQzS1ZKa1E0X1JPSWFyNNIBrAFBVV95cUxQMHhhMXF2NzJRdUROamUtT2xocU9ZamN4ZkVsdTRMNzc5a2pZeU5ISTNzeUQzcXN0b0JUVDdRZ1VhdFlROG11aU10WlptYUJianlOMzR6QW91ZDRCRlFGbzBiek16ZUVQQUcwTVlSWEtVLVVBQV84eTNIR183a1FCdVNiSHpDamNlLTJldU90UGtRbHh2eW1vVTlObXJZZ3dsc3F3OHZRUkJTUWJj?oc=5",
-   "utc": "2026-12-23T08:15:27Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "Iran says two oil tankers hit mines in Strait of Hormuz",
-   "source": "Digg",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsSnRiNHhubE1KQlk5Y0VQTlpiTmhqdlQzaFVXYmN6Q0RfZnpmSFpLWktGSFJpbUNCRF82ZVJSQXkwSjJpLXI0U2M1OWdfT0pLUXc?oc=5",
-   "utc": "2026-12-23T07:38:46Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
+   "score": 6.1,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 55,
+  "count": 2,
+  "global": 52,
   "baseline": 1.5,
   "samples": 37,
   "hist": [
-   [
-    "2026-11-10T17:55:35Z",
-    2
-   ],
    [
     "2026-11-10T23:28:17Z",
     0
@@ -860,6 +866,10 @@
    [
     "2026-12-24T11:38:42Z",
     1
+   ],
+   [
+    "2026-12-24T18:52:56Z",
+    2
    ]
   ],
   "box": [

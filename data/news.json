@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:24:28Z",
+ "updated": "2026-12-24T11:38:17Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (33)"
+  "Nikkei Asia": "ok (34)"
  },
  "items": [
   {
-   "title": "Malaysia's king says resigned ministers must stay in government",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPcFl0anNKM09ONUVReUJNZEtnR1BDQXYxNGRxSUE0QndZNmNzb29SclA1MW9waW00eG95cTA2al9BZVJVVDJGM3pqODIxdWdSNEJFUWpIYWRELVZ0dzl0cDVGdkVIWWh1Qm1RTWVwNlUtdGFZUU5nZjRRcm8wVmZlcnNPZ2stdUVHOHdYMVZXZEZKLVE5RUIxNldIUW0?oc=5",
-   "utc": "2026-12-24T03:10:00Z",
+   "title": "12 anonymous executives predict the events that will shake up sports and media in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/24/12-executives-predict-events-that-will-shake-up-sports-media-in-2027.html",
+   "utc": "2026-12-24T11:30:34Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Russian missile attacks on Ukraine kill at least 20 people, hours before Christmas ceasefire",
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "utc": "2026-12-24T11:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "US-China trade truce gives stocks Christmas lift",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPelVOcUJIZU1CdndDc0kweGRNUkxSUWdFUjZrUWUzUFpYekhMSEdxa3Mta0NLLTdvQmpGdWUwNks5d3p4MHZJME1KZHl1Z1dadzJ4Y1VmVW5JLXo0V0h5STJ1Mk5LbVVYTGJWNjhQbElRSjF6QW1FS2RTQW5sdHl6LXlweVdCa1lPSW5NREI3Nmd4NHRUZFllT3VMeXdMYXFmZE1udXpCMmlNdDBkY1AwSVBoQ201N2lDaWZZeUZ3N09VSjB6?oc=5",
-   "utc": "2026-12-24T03:08:34Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Nissan shares jump 14% on report of engine tie-up talks with Toyota",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPTHRmcXZ6QTc3cG55WXlRb2dVZUhINDRmSlVwblMyY2NMUll0eHR3dnQ3TVQ5a3dCV3dmN3pNbEpRT0ZYYUF5anRxY3A2Y3RreFZGYjhPT2pRWU5iUFZLb3Fhc1dlOFljRlZ6RTVQMHV5WXp0X0tMb2p5dERBbHFEdm9GUUw0VFcyQ1g4RGhZUW5jU3JFNVVnVTJuN2otZWwyMF9VYThjSHA1bGc?oc=5",
-   "utc": "2026-12-24T03:07:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Rare-Earth Stocks Retreat After US-China Trade Truce Extension",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/rare-earth-stocks-retreat-after-us-china-trade-truce-extension",
-   "utc": "2026-12-24T03:02:48Z",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5xUTFCaXFpbEhvRjl1TjE1MGR3c2tRVm5IeFlIaVctanoxbk1rYlBsVXYtcnUyWnBwbGJrUXlVb1hmMnU5MUZ2UWlJRXl3d0lDYWFTQXNaeDVqY2d2RTlyWDAwV0Y0aDlrYUJPWHZfeWRsbGptRzJzUy1pWQ?oc=5",
+   "utc": "2026-12-24T11:22:23Z",
    "tag": "CHINA",
    "breaking": true
   },
   {
-   "title": "AI is getting smarter than people, Sam Altman warns — as he pitches new federal guardrails",
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ai-is-getting-smarter-than-people-sam-altman-warns-as-he-pitches-new-federal-guardrails-7d327936?mod=mw_rss_topstories",
-   "utc": "2026-12-24T02:52:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Nvidia in crisis, AI fears outweigh fervor: Top tech stories of 2026",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQZ190RlEwNTdYcFhoWjAzeGdLejR0OU5vOHUyNUNZUEhQWjZkYXFYdXFXZWJOTU84cFpVdXktaG5GYUNJb1FBMERJVERCcnF5MGJRbTBYZTNxU2RDTVZ2RlRIQWg0QUtyZ3h1bWxxam5paGlXdEJDMmFWU2s3VnhlNWF3aEZTeUdHenQ1Zm5xRXlGMFdYZGoyelRCZHlYeTU2dUNhTE5XWlB6VENoc0RjazZGOVBGSG9jQlE?oc=5",
-   "utc": "2026-12-24T02:50:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "India Stock Turnover Trails Record as Retail Investors Stay Wary",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/india-stock-turnover-trails-record-as-retail-investors-stay-wary",
-   "utc": "2026-12-24T02:34:18Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "South Korean students march on parliament for democracy over judge impeachment",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNZE1rek9NcnJkQWRES3hvamhIN0NHUUNhSW4zZkN0N2N5TXBtb1AySHlTNXUyUVNJSzE0WFdjeEtObDZ5bkFNYjBiLU1VeW5xWVhqNEZHVlE0UnRBZjg0aWctSWNyeE84WGlpa21Md0dCbFpISkozZXhaTHJsbUdzc3FDUEVKaVIzNERBM24yUGsyQnd4MUVRYUNRT0doOTY2MldqcUhLVmlhV1lVM3BUWXJUX3hpWmNfNUgxaWtPc1dlZFk?oc=5",
-   "utc": "2026-12-24T02:34:15Z",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "utc": "2026-12-24T11:15:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "US, China to extend trade truce for six months despite chip tensions",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSU9ady1hTzdBNUE3cnp3SXNCd1JhV3BhX2g2RUg5ZG81RXZVTC13V0xTOElyMUNzcUp3bzhxUG8zYWVxX2JtUHU4UnllY3dEVXFMcHRHVEVKaGJjRTFJYlFXM0dINjVUdG0weTRPdE9ZVkp0M2VxTzBRTHBZSXlQOFFKTWJ1STBRS3FnVlpoV1ZUYVk5VXZ5WDJyZEJKZw?oc=5",
-   "utc": "2026-12-24T02:29:16Z",
-   "tag": "AI",
+   "title": "Bitcoin Climbs Above $48,000 as Oil Drops, Quantum Concerns Ease",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/bitcoin-climbs-above-48-000-as-oil-drops-quantum-concerns-ease",
+   "utc": "2026-12-24T11:13:44Z",
+   "tag": "OIL",
    "breaking": true
+  },
+  {
+   "title": "Oil steadies as Trump eases Iran fears amid tanker attacks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNRGNNWTJFb0VDQUZrQTJmYjJoQ0RGMUJSbU5ZQzliQXowcnpnMlRlWVk5dXhNaVEzaUluWkw2OExTSFdsVm91Tm0zZmx5dy1Valpxb1JzLWNQWVVQNk42M3JQTW41cjdveUg1ajJNb3hTRmxqc1YxRG1sU2ZJYnFxQnJEdTVJdU53UlhDbnNmZ1hNbTJDRXY1ZnM3U3daOWkyYUFoUTNOazhycDhhX2V5ZmRna1oySTUtc09XMVlDWDE1cF9oNlVKbnBpaw?oc=5",
+   "utc": "2026-12-24T11:08:20Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Bitcoin’s $9 Billion Christmas Options Expiry Puts Traders on Edge",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/newsletters/2026-12-24/bitcoin-s-9-billion-christmas-options-expiry-puts-traders-on-edge",
+   "utc": "2026-12-24T11:04:03Z",
+   "tag": "BTC",
+   "breaking": true
+  },
+  {
+   "title": "2 tax moves that millions of retirees still need to make before the Dec. 31 deadline",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/2-tax-moves-that-millions-of-retirees-still-need-to-make-before-the-dec-31-deadline-c30ed1da?mod=mw_rss_topstories",
+   "utc": "2026-12-24T11:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Bombing at funeral in northwest Pakistan kills at least 19, police say",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNWU50YzRjQl9BcWFTMGhrMTRXXzl3WHVzNmxUZEVuVjQ1TVJaY2I5NFA0R1kwdmtXdDAyX1FUNEJGMjdJd2U2bnIxMTltOXBmUFJMNWREUEp1Ni11U3ZDQ2h1dVBqMFlDRS1UNFRiS1ZCSk90YnktdW55QTh3NFowemlURXBrZVJ3S0Y1UHFBV200aTdJOXR6TEhENTJoOGJoc2tmU2oyeHY2blRDWU0xWk1DODI?oc=5",
+   "utc": "2026-12-24T10:50:03Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "This bullish set-up for gold and silver has only occurred twice in 27 years. Here’s what could trigger it.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-bullish-set-up-for-gold-and-silver-has-only-occurred-twice-in-27-years-heres-what-could-trigger-it-349e1d49?mod=mw_rss_topstories",
+   "utc": "2026-12-24T10:37:00Z",
+   "tag": "GOLD",
+   "breaking": false
+  },
+  {
+   "title": "Big Short’s Michael Burry Places a Bet on British Housing Market",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/big-short-s-michael-burry-places-a-bet-on-british-housing-market",
+   "utc": "2026-12-24T10:32:04Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Odd Lots: Why Sports Fans Tell Pablo Torre to Leave Their Team Alone",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/odd-lots-why-sports-fans-tell-pablo-torre-to-leave-their-team-alone",
+   "utc": "2026-12-24T10:31:50Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "EM Stocks, Currencies Gain as US-China Trade Truce Extended",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-24/em-stocks-currencies-gain-as-us-china-trade-truce-extended",
+   "utc": "2026-12-24T10:31:09Z",
+   "tag": "CHINA",
+   "breaking": false
   },
   {
    "title": "SK Hynix says it will invest $10 billion in AI, semiconductors",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/24/sk-hynix-says-it-will-invest-10-billion-in-ai-semiconductors.html",
-   "utc": "2026-12-24T02:20:30Z",
+   "utc": "2026-12-24T10:21:21Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Japan to keep annual government bond sales steady at $1 trillion in next fiscal year, document shows",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/24/japan-to-keep-annual-government-bond-sales-steady-at-1-trillion-in-next-fiscal-year-document-shows.html",
-   "utc": "2026-12-24T02:18:09Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US, China trade truce lends Christmas lift to stocks",
+   "title": "Oil prices, corporate flows push rupee to sharpest weekly fall in sixteen",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
-   "utc": "2026-12-24T02:13:43Z",
-   "tag": "CHINA",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPLWh6WUc0YzFZOERlTktPVXQwWTFwelJZdXcxTGwyLXgxRzBrNUxwanZuekZMazNoZ1JLZ09UQ3NnYTNnR1B3X1JUQkctMTVGMmpYMEV2by1OMnN0aHRYZkJqUHVNanRrOFJFcXB1NWhWbmFaVFRrVnk4SGpQRG1iS2ZmWmN0QU0xRkVKV3Uyby1xcnFibmtvUkRvWkZuSFI0dUN5VGFjZldLZEgzemc?oc=5",
+   "utc": "2026-12-24T10:07:48Z",
+   "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "Date set for decision on Sarana's criminal case",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378065/date-set-for-decision-on-saranas-criminal-case",
-   "utc": "2026-12-24T02:04:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "HD Hyundai targets 30 ships a year in $100mn Vietnamese expansion",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSXhvMkJlNnUwWWR1bUpIa3VPT0FiaEZodGlqbGRfRTB6Q0x2Rks2TDBENTVyT2V0bUkySGhCNFZrelRjNldGbnpvTS1wZUFPSWF3OVI4Nm5FMFVLZGROZjg4UkJjZTFxQzNnaWhiSXVCRmdLOFRxUnpldG03QWIyWFBRWUdvVWROMS1yNzVzLTM3cEJoSDlzZWFwT0J5eFE5ck10dG9ibGN6UktVeXFhdg?oc=5",
-   "utc": "2026-12-24T01:53:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Hong Kong airport lounge operator eyes demand beyond just flights in Asia",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOcDRNYzVETFpxeW9ucy1EcTFnc0V3NGxuejFydWMzT2NyMU02OV84M0ZEMG5LOEd4STAxSVBCdzZHUUVJRU5mRkN2T09ZczdSMGY2elh6QTA0Y3oxSElvdnNuOHJBQnEwNlY4WWNEUW1IMk16UWxpNUxTX05qOXpCb3BFamNhZUFpUkxiLV9jSVRXLXFURFppSWVrOExZVEtybmczQUVIR25adHB1dElfLURaeklHcDRQZkVVM1Jn?oc=5",
-   "utc": "2026-12-24T01:35:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Carlsberg India Set to Debut as Liquor Makers Line Up IPOs",
+   "title": "Pablo Torre: How Investigative Reporting is an Investment",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-24/carlsberg-india-set-to-debut-as-liquor-makers-line-up-ipos",
-   "utc": "2026-12-24T01:30:00Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-24/pablo-torre-how-investigative-reporting-is-an-investment",
+   "utc": "2026-12-24T10:06:14Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Bloomberg News Now",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-24/bloomberg-news-now-video",
-   "utc": "2026-12-24T01:27:03Z",
+   "title": "ECB likely to pause rate hikes at next meeting, Stournaras says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQdkc3ejIyYk85alpraENzbFh5QWhtVE5SbWxTbjVFSHNtMjRPSjd5Mk9UNWZJcHlGdlNqb2ZwY2tPTjVmSU1RMUM4bXBUc1huRElWaFYwUkhqUV8zdlVvN1NwNTZEUi1PUlM0eVdMT0Z2RllHeF9JUGdqVHM3d3M1MU8wMHdSTGJFZ1B1cW9YNmZ5QUNJN0tMTzVPZ0dfMU9ydXhvSW9Sa3RPb0phYkE?oc=5",
+   "utc": "2026-12-24T10:01:22Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Hockey star Artemi Panarin sells $6.8 million mansion in Connecticut",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/hockey-star-artemi-panarin-sells-6-8-million-mansion-in-connecticut-83310604?mod=mw_rss_topstories",
+   "utc": "2026-12-24T10:01:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Ministry urged to revise platform draft",
+   "title": "Kourtney Kardashian and Travis Barker’s $43 million property portfolio",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/kourtney-kardashian-and-travis-barkers-43-million-property-portfolio-2f63f125?mod=mw_rss_topstories",
+   "utc": "2026-12-24T09:59:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Charter court rejects NBTC chief’s challenge",
    "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378137/ministry-urged-to-revise-platform-draft",
-   "utc": "2026-12-24T01:09:00Z",
+   "link": "https://www.bangkokpost.com/business/general/3378241/charter-court-rejects-nbtc-chiefs-challenge",
+   "utc": "2026-12-24T09:47:00Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump signs first US farm bill since 2018 as growers struggle with high costs",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPeDVZVVBzbW5oZmR1d0RLVExBSDlhQ0ZESXlMYm1fMzQ3QWZKdWFSb3RaNjV2VWhMZnJ0a1o5Sjc4S0xhdnZob2RTYTkwNUYxdGx5cUdKeElUVjNhaVFRYUgyTEY4YzFqMmt1N3hyRWVsR3pJbnpHVWZTQXFGb1V3MzU5LXZZbEtEcWdlS3Q4a0w4UGFMR2ZNNkRnb0xtd1B3WnlF?oc=5",
-   "utc": "2026-12-24T01:04:45Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "One miner dies, 26 rescued from flooded Bolivia gold mine, local media says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPMzlmdHdHa3cxQURuTXliZGF0VEsyNl9mU3dNczAxQ0tTSzEwV01Qd3ZIeHg3MnFpLUtfNGd1N0pqTWlvNlpXUnhsRmVnMlRaQktCZzN0ZXphVGJfelItUGF4TV9sUDRCSUtpUXROMkk5TWlCZVBzWUxBU3lwck93QjlNVVdFSE9CNl9FMURfWXluRjlJQWlXRG9fbm1SV0xD?oc=5",
-   "utc": "2026-12-24T01:04:12Z",
-   "tag": "GOLD",
    "breaking": false
   }
  ]

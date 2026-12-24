@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T03:24:45Z",
+ "updated": "2026-12-24T11:38:42Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   27,
+   26,
    35,
    35,
    "1.5 pts per headline"
@@ -73,6 +73,39 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 17: Players with the best chance of DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPQXRiSDZLNVFCc2dXeEhHT0JWWFlzTE9NVkxwdVgxd2c0NjFqd2xXQzdwMzVPMVVra1NFT1VQZUd2YWpuM2I5VFlpcU5PcVFWVDUzR2V4UFJrYk5PR0VoMkJKa0RIQUVGdGF5eVpWR1EzVXN4QWo1QkhSMDFKQ04yUUptdTQyVEt5Z2VITGdhRFhwUWh2cG96ZVB5Uy1QUDI3Z0wtaVREWTJSLWJaSzVEcg?oc=5",
+   "utc": "2026-12-24T11:33:22Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
+   "title": "A year that proved one thing: NO ONE IS SPARED 2026 was a stark reminder that in aviation, size is no shield against turbulence. When fuel prices pinched so hard and airspace closed, several airlines worried about their survival. Madeeha Mujawar recaps th",
+   "source": "LinkedIn",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2w1MHNCRGl0VkZYYUhUN21mbWJHRTVjLUhGYzBnOWxXd0RINU8tOTRRVVNfZHdjR2lidE9WdGJtZWhhcF9VdjFWek9WODJrUDRXWURLTm5GMGhTVmNTNWlYemI4NmdwaTRCYjZYd1BESHE1b1dWenExNVRhR25ncFIyS05fclM2SE0ydk9VWmdhQUp2OFhmb0JSaHhLaW5uYkFtMHdwc0R2T1REZkJpRFJLbGNPX3J6ZDZNaw?oc=5",
+   "utc": "2026-12-24T09:16:02Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "IEA Report: Hormuz Closure Drives Global Coal Demand Higher",
+   "source": "citybuzz -",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZlZVdzZVYjRjNXpic2hPdHY2dlI5OVFmQlFaUFZ4SDVyalVra0d5d09xdXMyWWdMVzdleGRBQXNZeDNyV19HMWNkOTh0djVZUW83MG4zMzcxb3F2Sk9CejZQNkdHU3dHbjdvSzlBT20yYll3eFB3bGtzNWtqZ1hCODBlWmZMRDNtaGloSUcwWkwxenl6eW1QcHdn?oc=5",
+   "utc": "2026-12-24T02:14:34Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
+   "airspace": false
+  },
+  {
    "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
@@ -80,7 +113,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -91,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -102,7 +135,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -113,29 +146,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.7,
-   "airspace": false
-  },
-  {
-   "title": "Aston Villa 1-4 Chelsea | Premier League Highlights Carrier Strike Group",
-   "source": "Fathom Journal",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFBjZjd0NjA3NU5nREhnZGhMNlprUXlpY2hXVnhqUmZnWHhwNThObTZHcHd5SXVXNFZwRGMwUXFWU2UxZEcwc25LNC1ENmQ1NlFGell1UXd3blJXU2M0?oc=5",
-   "utc": "2026-12-23T18:24:18Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Lang's Locks: We're at DEFCON 3 as Roberto from Calle Ocho enlists help from his bro on South Beach",
-   "source": "The Shreveport-Bossier City Advocate",
-   "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPTVRWc3RqMVlDRW1kZjRrelpKbldITkhNUmk0UUkydlpWYmxNcXNJVWhNemtXYjdfRnc5bHpiN2V5ZFE1SWh5eG1uWGhEakZUNGZsV1lqUlVtbU00NHJOeHpWMlFhUVB0cEtDUHNpR2NqYmJkZnZzNldQWmN2MFVoS0Z0YS1wbmkzNzE4SHdoQTdXbzhtSTJqNTMxQ3FSQ1Ricm51dFVNcF9oc1I0ZDFlZHZ4dzZDbmxVMEV2a1ZaZzJPSjg2T0hDQV9KYjQ5djBaQk9rOXlIUS1rTlFGTU5UNEhfR2xPaURhd251TFV1bUNqVEE5U1AyNkQ4LURRdw?oc=5",
-   "utc": "2026-12-23T16:46:58Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 4.6,
+   "score": 6.4,
    "airspace": false
   },
   {
@@ -146,18 +157,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.5,
-   "airspace": false
-  },
-  {
-   "title": "India has sufficient fertiliser supply despite West Asia and Hormuz disruptions: FM",
-   "source": "FlipItMoney",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObmpuNUN1bjFNMDNySFVBVWRrS0FraTZ6NlpHdkM4Q0xIc2VCMnVMT180ZEFhaTh0Q0tJcGNiRVhidkQyMFhCUktKT0NLcHlMRGY3RFg0cjgzdl9fQXkzX0MzeXBGVzRKMVR3eXY5UU5LX21ONnpodlR3MFFjZVhtWFEzUE9mSzZYd2p6M1hScF9GeXlTX1QzOV92b0p3VldYU2Y0a2l6eUNiTGVZcnc?oc=5",
-   "utc": "2026-12-23T14:46:03Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
+   "score": 8.2,
    "airspace": false
   },
   {
@@ -168,7 +168,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.2,
+   "score": 4.9,
    "airspace": false
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.2,
+   "score": 4.8,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 61,
-  "baseline": 1.4,
+  "global": 55,
+  "baseline": 1.5,
   "samples": 37,
   "hist": [
-   [
-    "2026-11-10T09:58:42Z",
-    4
-   ],
    [
     "2026-11-10T17:55:35Z",
     2
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-24T03:24:45Z",
+    1
+   ],
+   [
+    "2026-12-24T11:38:42Z",
     1
    ]
   ],

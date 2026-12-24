@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24T23:33:23Z",
+ "updated": "2026-12-24T23:53:27Z",
  "level": 63,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   31,
+   30,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   5,
+   6,
    10,
    10,
    "10 pts per +100% above baseline"
@@ -194,15 +194,11 @@
   }
  ],
  "mil": {
-  "count": 5,
-  "global": 42,
-  "baseline": 1.6,
+  "count": 6,
+  "global": 40,
+  "baseline": 1.7,
   "samples": 36,
   "hist": [
-   [
-    "2026-11-11T00:03:16Z",
-    0
-   ],
    [
     "2026-11-11T06:37:46Z",
     1
@@ -870,6 +866,10 @@
    [
     "2026-12-24T23:33:23Z",
     5
+   ],
+   [
+    "2026-12-24T23:53:27Z",
+    6
    ]
   ],
   "box": [

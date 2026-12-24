@@ -8,7 +8,6 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="docs/css/terminal-embed.css">
 <style>
 :root{--a:#ff9f1c;--g:#19e07a;--r:#ff4d4d;--b:#000;--c:#0d0d0d;--l:#262626;--t:#e8e8e8;--m:#8a8a8a}*{box-sizing:border-box}body{margin:0;background:var(--b);color:var(--t);font:16px/1.5 -apple-system,Helvetica,Arial,sans-serif;padding:env(safe-area-inset-top) env(safe-area-inset-right) env(safe-area-inset-bottom) env(safe-area-inset-left)}#view-briefing .mono,#view-briefing .tick,#view-briefing .val{font-family:ui-monospace,Menlo,Consolas,monospace}#view-briefing header{padding:16px;border-bottom:2px solid var(--a)}#view-briefing h1{margin:0;color:var(--a);font:700 22px ui-monospace,Menlo,monospace;letter-spacing:1px}#view-briefing .asof{color:var(--m);font-size:13px}#view-briefing .tape{overflow:hidden;background:#111;border-bottom:1px solid var(--l);white-space:nowrap}#view-briefing .tick{display:inline-block;padding:10px 0;animation:s 40s linear infinite}#view-briefing .tick span{margin-right:28px;font-size:14px}#view-briefing .tick b{color:var(--a)}@keyframes s{from{transform:translateX(0)}to{transform:translateX(-50%)}}#view-briefing main{max-width:1100px;margin:auto;padding:12px;display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){#view-briefing main{grid-template-columns:repeat(2,1fr)}#view-briefing .wide{grid-column:1/-1}}#view-briefing .card{background:var(--c);border:1px solid var(--l);border-left:3px solid var(--a);border-radius:6px;padding:14px 16px}#view-briefing h2{margin:0 0 8px;color:var(--a);font:700 14px ui-monospace,Menlo,monospace;text-transform:uppercase;letter-spacing:1px;display:flex;justify-content:space-between;align-items:center;gap:8px}#view-briefing ul{margin:0;padding-left:18px}#view-briefing li{margin:6px 0}#view-briefing .up{color:var(--g)}#view-briefing .dn{color:var(--r)}#view-briefing .badge{font-size:12px;padding:4px 10px;border-radius:4px;white-space:nowrap}#view-briefing .BULLISH{background:#0b3d22;color:var(--g)}#view-briefing .MILDLY{background:#123a26;color:#7fe3a9}#view-briefing .NEUTRAL{background:#3a2c0b;color:var(--a)}#view-briefing .BEARISH{background:#3d0b0b;color:var(--r)}#view-briefing .bottom{font-size:17px}#view-briefing .gauge{display:block;margin:auto;max-width:340px;width:100%}#view-briefing .score{text-align:center;font:700 44px ui-monospace,Menlo,monospace;margin-top:-8px}#view-briefing .band{text-align:center;color:var(--a);font-weight:700;margin-bottom:10px}#view-briefing table{width:100%;border-collapse:collapse;font-size:14px}#view-briefing td{overflow-wrap:anywhere;padding:8px 4px;border-top:1px solid var(--l);vertical-align:top}#view-briefing td.val{text-align:right;white-space:nowrap}#view-briefing .r{color:var(--m);font-size:12px}#view-briefing .disc{color:var(--m);font-size:12px;margin-top:10px}#view-briefing .bands{display:flex;flex-wrap:wrap;gap:6px;justify-content:center;font-size:11px;margin:6px 0}#view-briefing .meters{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){#view-briefing .meters{grid-template-columns:repeat(2,minmax(0,1fr))}}#view-briefing .bands span{padding:3px 8px;border-radius:3px;background:#1a1a1a}#view-briefing .todo{background:#1f1400;border:1px solid var(--a);border-left:6px solid var(--a);border-radius:8px;padding:16px}#view-briefing .todo h2{font-size:15px}#view-briefing .todo li{margin:10px 0;font-size:16px}#view-briefing .todo .r{margin-top:8px}#view-briefing .tip{display:inline-flex;align-items:center;justify-content:center;font-style:normal;color:var(--a);font-size:13px;margin-left:4px;min-width:24px;min-height:24px;cursor:help;vertical-align:middle;-webkit-tap-highlight-color:transparent}#tt{position:fixed;z-index:99;max-width:min(300px,calc(100vw - 24px));background:#1a1200;color:#f3e6cc;border:1px solid var(--a);border-radius:8px;padding:10px 12px;font:14px/1.45 -apple-system,Helvetica,sans-serif;box-shadow:0 6px 24px #000c;display:none;pointer-events:none}#view-briefing .lnk{color:#6fb3ff;font-size:12px;text-decoration:none;margin-left:4px;white-space:nowrap}#view-briefing .disc .lnk{white-space:normal}#view-briefing .lnk:hover{text-decoration:underline}#view-briefing .sum{border-left-color:#6fb3ff}#view-briefing .nums{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-top:10px}#view-briefing .num{min-width:0;overflow-wrap:anywhere;background:#151515;border-radius:6px;padding:8px 4px;text-align:center;font-family:ui-monospace,Menlo,monospace}#view-briefing .num b{display:block;color:var(--m);font-size:11px;font-weight:400}#view-briefing .num .v{font-size:13px}#view-briefing .num small{font-size:11px}#view-briefing .ai{display:grid;gap:12px;grid-template-columns:minmax(0,1fr)}@media(min-width:760px){#view-briefing .ai{grid-template-columns:repeat(2,minmax(0,1fr))}}#view-briefing .ai h3{color:var(--a);font:700 13px ui-monospace,Menlo,monospace;margin:12px 0 4px}#view-briefing .chartwrap{width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;touch-action:pan-x pan-y pinch-zoom}#view-briefing .chartwrap svg{display:block;width:100%;min-width:340px;height:auto}#view-briefing .hlvals{font-family:ui-monospace,Menlo,monospace;font-size:14px;margin:4px 0 8px}#view-briefing .tblwrap{overflow-x:auto;-webkit-overflow-scrolling:touch;max-width:100%;border:1px solid var(--l);border-radius:6px}#view-briefing .dtbl{border-collapse:separate;border-spacing:0;min-width:640px;font-size:13px}#view-briefing .dtbl th{color:var(--a);font:600 11px ui-monospace,Menlo,monospace;text-align:left;padding:8px 6px;background:#111;white-space:nowrap}#view-briefing .dtbl td{padding:8px 6px;border-top:1px solid var(--l);white-space:nowrap}#view-briefing .dtbl .n{text-align:right;font-family:ui-monospace,Menlo,monospace}#view-briefing .dtbl .st{position:sticky;left:0;background:#0d0d0d;z-index:1;box-shadow:2px 0 0 #222}#view-briefing .dtbl th.st{background:#111}#view-briefing .dtbl a{color:#6fb3ff;text-decoration:none;font-weight:700}#view-briefing .bk{background:#c8102e;color:#fff;display:flex;align-items:center;overflow:hidden;white-space:nowrap;font:700 14px ui-monospace,Menlo,monospace}#view-briefing .bk b{background:#000;color:#ff3b3b;padding:10px 12px;flex:none;letter-spacing:1px;animation:bl 1.2s steps(2) infinite}@keyframes bl{50%{color:#fff}}#view-briefing .bk .run{display:inline-block;padding-left:100%;animation:s 60s linear infinite}#view-briefing .bk a{color:#fff;text-decoration:none;margin-right:40px}#view-briefing .nw{list-style:none;padding:0;margin:0}#view-briefing .nw li{border-top:1px solid var(--l);margin:0}#view-briefing .nw a{display:block;padding:12px 2px;color:var(--t);text-decoration:none;min-height:44px}#view-briefing .nw .tt{font-size:16px;line-height:1.35}#view-briefing .nw .mt{color:var(--m);font:12px ui-monospace,Menlo,monospace;margin-top:4px;display:flex;gap:8px;flex-wrap:wrap;align-items:center}#view-briefing .chip{background:#2a1c00;color:var(--a);border-radius:3px;padding:1px 6px}#view-briefing .chip.br{background:#c8102e;color:#fff}#view-briefing .bkh{color:#ff3b3b;display:inline-flex;align-items:center;gap:8px}#view-briefing .dot{width:10px;height:10px;border-radius:50%;background:#ff3b3b;animation:pu 1.2s ease-in-out infinite}@keyframes pu{0%,100%{opacity:1;box-shadow:0 0 0 0 #ff3b3b88}50%{opacity:.35;box-shadow:0 0 0 6px #ff3b3b00}}#view-briefing .more{overflow:hidden;max-height:0;transition:max-height .45s ease}#view-briefing .more.open{max-height:4000px}#view-briefing .mbtn{display:flex;align-items:center;justify-content:center;gap:8px;width:100%;min-height:44px;margin-top:6px;background:#151515;color:var(--a);border:1px solid var(--l);border-radius:6px;font:700 14px ui-monospace,Menlo,monospace;cursor:pointer}#view-briefing .mbtn .chev{display:inline-block;transition:transform .3s}#view-briefing .mbtn[aria-expanded=true] .chev{transform:rotate(180deg)}#view-briefing .live{display:inline-flex;align-items:center;gap:6px;color:#19e07a;font:700 12px ui-monospace,Menlo,monospace;margin-left:8px}#view-briefing .live i{width:8px;height:8px;border-radius:50%;background:#19e07a;animation:pu2 1.6s infinite}@keyframes pu2{50%{opacity:.3}}#view-briefing .lv{border-bottom:1px dotted #19e07a}#view-briefing .lvt{color:var(--m);font-size:10px;margin-left:4px;font-weight:400;font-family:ui-monospace,Menlo,monospace}#view-briefing .lvc{margin-left:6px}#view-briefing .zero{color:var(--m)}#view-briefing footer{text-align:center;color:var(--m);font-size:13px;padding:20px}#view-briefing .ew .bar{position:relative;height:14px;border-radius:7px;background:linear-gradient(90deg,#19e07a 0 25%,#ff9f1c 25% 50%,#ff6a1c 50% 75%,#ff4d4d 75%);margin:8px 0 4px}#view-briefing .ew .pin{position:absolute;top:-5px;width:4px;height:24px;background:#fff;border-radius:2px;transform:translateX(-2px)}#view-briefing .ew .lvl{font:700 36px ui-monospace,Menlo,monospace}#view-briefing .ew .bl{display:flex;justify-content:space-between;font-size:11px;color:var(--m)}#view-briefing .ew .adv td{font-size:13px}#view-briefing .ew h3{color:var(--a);font:700 12px ui-monospace,Menlo,monospace;margin:14px 0 4px;letter-spacing:1px}#view-briefing .ew .od{color:var(--r);font-weight:700}#view-briefing .wm{border-left-color:#6fb3ff}#view-briefing .wm h2 .t3{font:600 11px ui-monospace,Menlo,monospace;color:#6fb3ff;border:1px solid #6fb3ff55;border-radius:3px;padding:1px 6px;text-transform:none;letter-spacing:0;white-space:nowrap}#view-briefing .wm .wl{list-style:none;padding:0;margin:8px 0}#view-briefing .wm .wl li{margin:0;padding:8px 0;border-top:1px solid var(--l);font-size:14px;line-height:1.4}#view-briefing .wm .wl b{color:var(--t)}#view-briefing .wm .wl span{color:var(--m)}#view-briefing .wm .wbtn{display:flex;align-items:center;justify-content:center;width:100%;min-height:44px;background:#0e1b2e;color:#6fb3ff;border:1px solid #6fb3ff;border-radius:6px;font:700 14px ui-monospace,Menlo,monospace;text-decoration:none}#view-briefing .wm .wv{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#view-briefing .wm .wv a{flex:1 1 90px;min-height:40px;display:flex;align-items:center;justify-content:center;background:#151515;border:1px solid var(--l);border-radius:6px;color:var(--t);text-decoration:none;font:600 13px ui-monospace,Menlo,monospace}
 
@@ -18,8 +17,8 @@
 .view-switch button.is-on{background:#ff9f1c;color:#000;border-color:#ff9f1c}
 .view-note{color:#8a8a8a;font:12px/1.4 ui-monospace,Menlo,monospace;margin-top:6px}
 #view-terminal[hidden],#view-briefing[hidden]{display:none!important}
-#view-terminal{min-height:calc(100vh - 92px)}
-#view-terminal #app{min-height:calc(100vh - 92px)}
+#view-terminal{min-height:calc(100vh - 92px);background:#000}
+#terminal-frame{display:block;width:100%;height:calc(100vh - 92px);border:0;background:#000}
 @media(max-width:760px){.view-note{font-size:11px}}
 
 </style></head><body>
@@ -29,7 +28,7 @@
     <button type="button" role="tab" data-view="briefing" class="is-on" aria-selected="true">Morning Briefing</button>
     <button type="button" role="tab" data-view="terminal" aria-selected="false">Market Terminal</button>
   </div>
-  <div class="view-note">Type NVDA GP, AAPL HDS, or BTC BTST in the terminal.</div>
+  <div class="view-note">Type MALEE, SET, PTT, or NVDA in the terminal, then press GO.</div>
 </nav>
 
 <div id="view-briefing">
@@ -186,149 +185,9 @@ document.addEventListener('click',e=>{const t=e.target.closest('.tip');if(t){e.p
 addEventListener('scroll',hide,{passive:true})})()}catch(e){ERR(e)}
 requestAnimationFrame(()=>setTimeout(()=>{document.querySelectorAll('#view-briefing .needle').forEach(n=>n.style.transform=`rotate(${n.dataset.s*1.8}deg)`);document.querySelectorAll('#view-briefing .score').forEach(e=>{const t=+e.dataset.s;let n=0;const iv=setInterval(()=>{n=Math.min(t,n+t/40);e.textContent=Math.round(n);if(n>=t)clearInterval(iv)},40)})},200));
 </script></div>
-<div id="view-terminal" hidden><div id="app">
-    <header class="topbar">
-      <div class="cmd-row">
-        <span class="cmd-key" aria-hidden="true"></span>
-        <form id="cmd-form" autocomplete="off">
-          <input id="cmd" type="text" spellcheck="false" maxlength="40"
-            placeholder="TICKER HDS  ·  TICKER GP  ·  click a key stock for holders  ·  Esc returns">
-        </form>
-        <button type="submit" form="cmd-form" id="go" title="Run command">GO</button>
-      </div>
-      <div class="snapshot">
-        DATA SNAPSHOT &nbsp;·&nbsp; <span id="clock">—</span>
-        <span id="clock-zone" class="zone-lab"></span>
-        <span class="tz-toggle" id="tz-toggle" role="group" aria-label="Time zone">
-          <button type="button" data-tz="local" title="Browser time zone">LOCAL</button>
-          <button type="button" data-tz="bkk" title="Asia/Bangkok, ICT (UTC+7)">BKK</button>
-          <button type="button" data-tz="utc" title="Coordinated Universal Time">UTC</button>
-        </span>
-      </div>
-    </header>
-
-    <nav class="menubar" aria-label="Main">
-      <button class="menu-item is-active" data-jump="board">Global Markets</button>
-      <button class="menu-item" data-jump="stories">QuickTake</button>
-      <button class="menu-item" data-jump="indices">Markets</button>
-      <button class="menu-item" data-jump="news">News</button>
-      <button class="menu-item" data-jump="chart">Research</button>
-      <button class="menu-item" data-jump="chart">Analytics</button>
-      <button class="menu-item" id="menu-hds" title="Holders / insider filings">Holders</button>
-      <button class="menu-item" disabled title="Not available in this public build">Portfolios</button>
-      <span class="menu-spacer"></span>
-      <button class="menu-item" id="btn-refresh" title="Reload cached data">Options</button>
-    </nav>
-
-    <div class="hours-strip" id="hours-strip" aria-label="Market hours"></div>
-
-    <main class="board" id="board">
-      <section class="panel" id="indices">
-        <h2><i></i>GLOBAL EQUITIES <span>| MAJOR INDICES</span></h2>
-        <div class="tbl-wrap" id="tbl-indices"><div class="empty">Loading…</div></div>
-      </section>
-
-      <section class="panel" id="stocks">
-        <h2><i></i>GLOBAL EQUITIES <span>| KEY STOCKS (US)</span></h2>
-        <div class="tbl-wrap" id="tbl-stocks"><div class="empty">Loading…</div></div>
-      </section>
-
-      <section class="panel" id="impact">
-        <h2><i></i>GLOBAL MARKETS <span>| MARKET IMPACT</span></h2>
-        <div class="map-tabs" id="map-tabs">
-          <button data-map="equity" class="is-on">World Map</button>
-          <button data-map="equity">Equity Move</button>
-          <button data-map="fx">Currency Move</button>
-          <button data-map="commodity">Commodity Move</button>
-        </div>
-        <div class="map-body">
-          <div class="map-legend" id="map-legend"></div>
-          <svg id="world-map" role="img" aria-label="World market map"></svg>
-          <div class="map-msg" id="map-msg" hidden></div>
-        </div>
-        <div class="map-foot" id="map-foot">Global equity markets</div>
-      </section>
-
-      <section class="panel" id="macro">
-        <h2><i></i>GLOBAL MACRO INDICATORS <span>| RATES · FX · COMMODITIES · CRYPTO</span></h2>
-        <div class="tbl-wrap" id="tbl-macro"><div class="empty">Loading…</div></div>
-      </section>
-
-      <section class="panel" id="chart">
-        <h2><i></i><span id="chart-title">GOLD SPOT</span> <span id="chart-sub">| XAU/USD  INTRADAY  ·  5M</span></h2>
-        <div class="chart-tabs" id="chart-tabs">
-          <button data-range="1D" class="is-on">1D</button>
-          <button data-range="5D">5D</button>
-          <button data-range="1M">1M</button>
-          <button data-range="6M">6M</button>
-          <button data-range="YTD">YTD</button>
-          <button data-range="1Y">1Y</button>
-          <button data-range="BTST">BTST</button>
-          <button data-range="HDS">HDS</button>
-        </div>
-        <div class="chart-stage">
-          <canvas id="plot"></canvas>
-          <div class="chart-quote" id="chart-quote"></div>
-          <div class="chart-empty" id="chart-empty" hidden></div>
-        </div>
-      </section>
-
-      <section class="panel" id="stories">
-        <h2><i></i>GLOBAL MARKET THEMES <span>| TOP STORIES</span></h2>
-        <ol class="stories" id="top-stories"><li class="empty">Loading…</li></ol>
-      </section>
-
-      <section class="panel panel-news" id="news">
-        <div class="news-head">
-          <h2><i></i>LATEST GLOBAL NEWS <span>&amp; MARKET IMPACT</span></h2>
-          <div class="news-tabs" id="news-tabs">
-            <button data-filter="all" class="is-on">ALL News</button>
-            <button data-filter="equities">Equities</button>
-            <button data-filter="macro">Macro</button>
-            <button data-filter="commodities">Commodities</button>
-            <button data-filter="crypto">Crypto</button>
-          </div>
-        </div>
-        <div class="news-table" id="news-table"><div class="empty">Loading…</div></div>
-      </section>
-
-      <section class="panel panel-hds" id="hds" hidden>
-        <div class="hds-top">
-          <h2><i></i><span id="hds-title">HOLDERS</span> <span id="hds-sub">| HDS</span></h2>
-          <div class="hds-tabs" id="hds-tabs">
-            <button data-hds="current" class="is-on">Current</button>
-            <button data-hds="insiders">Insider Transactions</button>
-            <button data-hds="summary">Ownership Summary</button>
-          </div>
-        </div>
-        <div class="hds-picker" id="hds-picker">
-          <label class="hds-pick-label" for="hds-select">Ticker</label>
-          <select id="hds-select" aria-label="Select a US-listed stock for holders"></select>
-          <div class="hds-ticker-tabs" id="hds-ticker-tabs" role="tablist" aria-label="Key stocks"></div>
-        </div>
-        <div class="hds-meta" id="hds-meta"></div>
-        <div class="hds-body" id="hds-body"><div class="empty">Type a key-stock ticker and HDS, e.g. NVDA HDS.</div></div>
-        <div class="hds-foot" id="hds-foot"></div>
-      </section>
-    </main>
-
-    <footer class="foot">
-      <div>
-        Not investment advice. Figures are from public sources and may be delayed or fail.
-        Crypto quotes refresh in the browser about every 5 seconds; everything else is cached
-        in <code>docs/data/</code> by a GitHub Actions job (about every 30 minutes).
-      </div>
-      <div class="foot-meta">
-        <span id="data-asof">data as of —</span>
-        · <span id="crypto-asof">crypto —</span>
-        · <a href="https://github.com/piyaster11/piyaster-market-dashboard">source</a>
-        · <span id="tz-note">times in BKK · ICT (UTC+7)</span> · stored as UTC
-      </div>
-    </footer>
-  </div></div>
-<script>window.TERMINAL_DATA_BASE = "docs/";</script>
-<script src="https://cdn.jsdelivr.net/npm/d3@7/dist/d3.min.js"></script>
-<script src="docs/js/terminal.js"></script>
+<div id="view-terminal" hidden>
+  <iframe id="terminal-frame" src="terminal/index.html" title="Broke Terminal" loading="eager"></iframe>
+</div>
 
 <script>
 (function(){
@@ -341,7 +200,7 @@ requestAnimationFrame(()=>setTimeout(()=>{document.querySelectorAll('#view-brief
     buttons.forEach(b=>{const on=b.dataset.view===name;b.classList.toggle('is-on',on);b.setAttribute('aria-selected',on?'true':'false')});
     const hash=term?'#terminal':'#briefing';
     if(location.hash!==hash) history.replaceState(null,'',hash);
-    if(term) requestAnimationFrame(()=>{window.dispatchEvent(new Event('resize')); if(window.TERMINAL_REDRAW) window.TERMINAL_REDRAW();});
+    if(term){const f=document.getElementById('terminal-frame'); if(f&&f.contentWindow) f.contentWindow.dispatchEvent(new Event('resize'));}
   }
   buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
   const start=(location.hash||'').replace('#','').toLowerCase();

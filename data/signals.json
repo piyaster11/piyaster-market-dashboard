@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T23:54:22Z",
+ "updated": "2026-12-24T03:24:45Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   24,
+   27,
    35,
    35,
    "1.5 pts per headline"
@@ -73,6 +73,28 @@
  ],
  "headlines": [
   {
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-23T22:07:22Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
+   "utc": "2026-12-23T21:44:37Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
    "title": "Egyptian sailors remain stranded on damaged tanker · Near East News",
    "source": "Yakın Doğu Haber",
    "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONDlFNFdNVk9JWUFPVGlGU1RHM01CMUVKdmU0RERjTG1yZWpWTk9ieEVQZmhXX0RqQzRraGItOGs2eTNNY25XWWxVWVlQSkZaaTlZN1Q4aDRPMFZ4QjdldDNhWnpyaUJjWldpQk1XUGtEOTBiT2c3UjgwaDBFSDdEcmRrXzQwRkk?oc=5",
@@ -80,7 +102,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -91,18 +113,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.9,
-   "airspace": false
-  },
-  {
-   "title": "Two more oil tankers catch fire after hitting sea mines in Strait of Hormuz: IRGC Navy",
-   "source": "PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNSVlaUTEydE0yQkY1T3dhTFdfZGlOU2c0V0psOWYyQkJvUzFpRXhxcU1LTVE3M2o4Y1M0cVRsNmphazhlLTZuVmdrWkRHVmN0SmZWQVl6NU55dkZ0N2ZMTmZEOVFrYl9qU0NMZHF4MFJxWTNBUk1PUXRNd0FsMFJlUW4tNWlOcW9wRXRtZ1k1dXBfTGFGYWlYRnBVY2dvWTNRaENocl9NZkNfNVhsMTltRzZRTjhlR1JFRlozX3BTQldobWliS3pzTjVZZ29MOFlBeUE?oc=5",
-   "utc": "2026-12-23T20:07:22Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.8,
+   "score": 6.7,
    "airspace": false
   },
   {
@@ -113,7 +124,7 @@
    "tags": [
     "MIL"
    ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -124,7 +135,7 @@
    "tags": [
     "NUKE"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -135,7 +146,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.7,
+   "score": 8.5,
    "airspace": false
   },
   {
@@ -146,18 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
-   "airspace": false
-  },
-  {
-   "title": "Six tankers ablaze after breaching rules in Hormuz Strait, Oman Sea: Iranian Navy",
-   "source": "PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPcGtPbVNySmJ1UkpIUUlBamkyYl9YdG1FbHY3NVNaSW5TSVRjalJDYThWNHF3LVpZaDUxbmhMejVrRk41blNnQXUxeXZjb292dTN2R215SVNMMTJKdmk5TVVZaUFLZUJmeDJWVGhwSWtGYVdxTmQtS3hSVGJoOU8yUGR2dmx5UDQ2anRqVi10c0ljQ1pTTkdweEtRNDlkOXg3cjBhZGJrbFdMMUhQeklOVV9xQzU1emtDbWJab0NwUUFSZjNUcDFSM2xDaDl2T2IwaTFtdmdZSm5kdzAz?oc=5",
-   "utc": "2026-12-23T14:08:15Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.6,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -168,31 +168,27 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.3,
+   "score": 5.2,
    "airspace": false
   },
   {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-22T19:03:15Z",
+   "title": "Iran says two oil tankers hit mines in Strait of Hormuz",
+   "source": "Digg",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBsSnRiNHhubE1KQlk5Y0VQTlpiTmhqdlQzaFVXYmN6Q0RfZnpmSFpLWktGSFJpbUNCRF82ZVJSQXkwSjJpLXI0U2M1OWdfT0pLUXc?oc=5",
+   "utc": "2026-12-23T07:38:46Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 5.2,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 78,
+  "global": 61,
   "baseline": 1.4,
   "samples": 37,
   "hist": [
-   [
-    "2026-11-10T02:12:43Z",
-    0
-   ],
    [
     "2026-11-10T09:58:42Z",
     4
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-23T23:54:22Z",
+    1
+   ],
+   [
+    "2026-12-24T03:24:45Z",
     1
    ]
   ],

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T06:20:03Z",
- "level": 66,
+ "updated": "2026-12-25T14:51:04Z",
+ "level": 65,
  "band": "Alert",
  "components": [
   [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   35,
+   33,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   8,
-   10,
+   4,
+   9,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -83,6 +83,50 @@
  ],
  "headlines": [
   {
+   "title": "Strait of Hormuz blockade hands oil traders record payday",
+   "source": "Le Monde.fr",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5",
+   "utc": "2026-12-25T13:00:07Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Iran says facilitated Chinese ships’ passage through Hormuz",
+   "source": "Inquirer.net",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPak0yQUp3c01OZWk3djNRemFkSnUzbXAxd19xa2l6eG5IdzJ5MHVNV05yYVlEYnRFc3RpSHMyaDYzOWNrUVBncmxxX0haVmN2YkZ3LWYzekdTSHZJQ1A3U1dmM2RkRDdCcHJSdkN5bnJiWGxtM3VsQU9tbC1kWldLUTd5WTY5Q29QSE1RM3F4V1ZPd2tqRXNSM0NOX3VjQU150gGmAUFVX3lxTE1uXy1sSXdaSUtVY1pmR1gxSm53UjZzQmZqMHVVYzdjSWlGLVdISVB3cWlEV3p5MHpnakRaSjZMLWFkRThKdHVYcW5tRkgyVHEyNk5UT0U1blNZVnF5dUlNR2ZHZFZleC1Jb2Nsb3NCUXBIZFZvZ3QzLVI3a3R1a1N6SVRiUkhxdE5Ubjc3R0l0OGdqdEpjOW9XOGRCczBEcEVyZVBnQkE?oc=5",
+   "utc": "2026-12-25T11:44:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "From diplomatic gains to economic ruin: The winners and losers of the Hormuz crisis",
+   "source": "Middle East Eye",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1p2TllWZzBXS1o4ckhWR3NYRlg2cDZSdE10SHdaUHNDZ1VZQ0tDckJwUVlGSzFkV2hFS3RxYklFb241NkxRS0VvYXVFU0IzNzhVekpoUUFvUk5DMDhMWk5PdHlrbkVhSVNGeGFxZzlQLXFuV0c0aDZWZFNhZDZJaXJvRkRINFVwMTA1a0RKbkdxVmp5NmhOdkdB?oc=5",
+   "utc": "2026-12-25T11:20:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
+   "source": "upi",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGRKRGFuRmQ5dXRkcEFNREhhYkZHY3l5WHZSc3VBR2RPVnd6LVBSM0lrcEdITm5HMS1iVjdnTEQxOXRVTTRQMEUwXzdZa1F0Y21icllNNHBrNE5hczJIU0FEZW93c01MT0VyekQtREFrMUJoTHdrXzRCZGFiTFI4UENqaDJzRlpIRUw2bEZiNjBwUHl4dElIdWczYVp0M1VvUjVKbE9oenl0ZTEzMHfSAbMBQVVfeXFMUGlEbHZ2cHVwc1J3bDZFbEtuaWJCMlZFcXVTdkphTFhxNHRPd25HODdXOVRoekRSZmtsVUlGdUlSMFllSXZTOGlvbmhNMnR4MThzcVdZNDY5bDFJVFRPNFpzbEhTaTA1SFhzSjNiRzgyeEtrV2RRcXR5ZXJlQW5HM3NmNDItOExJaFBWbVpWeUZOYjJmNFpvNEhuNGdHdU9maFlyN3MtTW53Qzd6RGpEMVZEUmc?oc=5",
+   "utc": "2026-12-25T09:03:30Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
    "title": "Two more violating tankers catch fire in Strait of Hormuz",
    "source": "Mehr News Agency",
    "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUW9iZU1jS2pBcWE2NTVmY21lZjNtckczNmVMWXk3OUZqMUUwZUVoOUZzSl96ekNjWFAzdFphbjJlb0dYX0FId0pSeFZuREJTV3FFQW4zLXREYUo0Q1hFUVgxVWJfV0daU3RVVWZrUkZmUFhKaDhkcnJJdFZNNWt3OVZydVB4VnpxLXN0NTJNOGY5QlZwVmdKXw?oc=5",
@@ -90,51 +134,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 6.0,
+   "score": 7.6,
    "airspace": false
   },
   {
-   "title": "3 Energy Infrastructure Stocks Investors Are Watching After The Strait Of Hormuz Closure",
-   "source": "Simply Wall St",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPM1FRS29OdVdOV0wzR3N1VHNlWi1ZY0k2V2VGcE5lMGpWa3N4OFV5RGhQQVcwRnZfWEFpU0FOOEtCLWJIY09HS2Z0V1BzV0lXN2hObFVnLUpqN1dhel9IcXluU0xxQWtYenBwWTdSdlBVOVJyaThvSVFGME5lUVFNRFBXeWtmREFLNmhzbDNycVhmVmgxRXZMOEJ0cW5scXJIM2ZMY3c0a2gwS1Q4V1IzcWVISFZZemk0enJjeElMdlZzb2pNMGJCejhyaC14LWtSckJXUEJydkhEbEs1a0pGYkw5YWVNMVlPODhYSjZnRVZVRFhsRlV1cERCUGbSAYICQVVfeXFMTUxxQ1lxSkV6SVdUN3dHMkdhQzZFM0tqMjZQb3VkaHZWbUx3M3ZEWWdpcWZmVVFmbVFEWjQ4MzF6dE14U0JhNVZuRGVUTTlOaXBGeVJ2ejJQYUNUdHloU0RxRTRaQ1pfbGNZSkRjRXpmUVBIeFdQbi1aSlRtc2tuUWt3V3N3ZWNFUm5ZRUJMTVlFUVFCemVFUmxGUm4yVXBGdzI4b2ZjRUZlU2taNTBvbl9uU25RdEZCbEhsUElWSTJZbmhEZjQwWERhMGdFLUpYUUFxOGxPa0l0eXAxemZrVEN6RlN6QjR1NUdoS1FEdjd5QXc5MUFsbDdhR3A2ZkNoaG9R?oc=5",
-   "utc": "2026-12-25T00:14:00Z",
+   "title": "Hormuz blockade and global energy markets: what next?",
+   "source": "Yahoo Finance Singapore",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnlEVkNhVFFRZ0NTM2ZZSjVRYTVxSXh5Ti1aWkxiMzFEanU2TzN1bkotMkJDYmxFUGw5R2VUb0hFYS1PbEhKWTRTSGFkcVlzOFYtb2JXYXZWM0J5RGx2M2ZhRTB3VmwzQ1JvSUpCbmllQ2NETmszTU1kZ2drUmpEQTlENjBianEwbDNRZWhwWQ?oc=5",
+   "utc": "2026-12-24T09:30:49Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Beyond Hormuz The Chokepoints Still Holding Global Energy Hostage",
-   "source": "Crude Oil Prices Today | OilPrice.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNV3JlNzZLTkt5cjRkSVV1VFZHYnZJRmxENGxLZE8wbk81RlZkZFFDN1kyZGIyZFQ3WjBDRFFjOEZmc0FTSkFmbWN6b1lHRUhOTWlxVXFENDNlaVZaUU1sa09jTF9vTGl1S1RGZWUxYXhUMjU1dHBfNk9jSk13d1ZfZGRYWHM3Z2NjMlJFbWlBYnE2Qnp0RXdfSDZvbzZqOEp2MzA3ak11VXlQZFNfVmdSMDFTWdIBuAFBVV95cUxQd0ZiS1ZscnlwX1FOSW9DNER6emxMLU80MG91aTJyV0xZN3BHak5ON000eG9ad2JCWS16SzVVNXNuU0ppMjY4TG9BbUk4cWR6R0ZwQnJfVHpNdUxxWVdHckxjNHdpQnVQZDExOC15MmZKUEFHRFB0cGw2S0cwNTY2eVRkX3A1WWQwVDh0RmwxRFhYWGJFd2ppejQ0c1dMdGluX09XTDByRGZOelliZjhPUHl2cm55OWY1?oc=5",
-   "utc": "2026-12-24T22:00:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "EXPLAINER-Hormuz crisis throws spotlight on world’s largest ‘chokepoint’ – the Malacca Strait",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNN2V0bzNxcXZEWkZtbjRlVXZKOVhLMExPUWpBYURjenFfNl9NWUxpWlN1NEU0TDlYc0ZORXp6ODhaNFdJckN1SzhnbFJjTE4wU0thblA5U3NINjdIR3JrTG1fS3NYTVd3VUY2bDk0THhpbFhEUkktS2p2T2ZlU1pWeEd1elJfNmc0Uzl2clVBZFdIaG1Nc2Jmbjl0QkJBR0NvX3VvTlNYMVluMFBNX19nYjJyb3Y?oc=5",
-   "utc": "2026-12-24T18:40:47Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
-  },
-  {
-   "title": "Three Ships Appear to Exit Hormuz by New Oman Coast Route",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOTi05a20zY0pzZ3NvZE5SUW0tUEdqbUVUZl8yYmliNGFZdjYxTjhIakU5VzkwemFicTZweDhjNmREWVhzZTQ0UW83eTFLMGZHYm5uR3BRNEpuN3BOb3BCU2RscVRpSG1vazljam1NTmlxQk0yZEk2aWpTVXkxLVhuWVRxWUpCaDJ0a3hVcWlxUjB6QQ?oc=5",
-   "utc": "2026-12-24T16:27:19Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -145,7 +156,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.1,
+   "score": 4.8,
    "airspace": true
   },
   {
@@ -156,29 +167,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.9,
+   "score": 7.6,
    "airspace": false
   },
   {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "title": "US May Remove Sanctions on Iranian Oil Stranded in Tankers, Bessent Says",
    "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-23T22:07:22Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWJLOVRKR0lZUkcyaEw2OGFiOXpqLTJ4djM4QVU1VXozYURuaVQtUE9fRXdaSF9jaTB5WDNCVVNIZ3pZdHNzUkdjQ3Y5MktaalFucVRqWDJRZXBpZ0hmT2lmQmJ5allId2xOR2l4elAzSW9tVHltMEczNW5ka3FwUHZWREphVVZBYU1LenNYejctM0oza3BmVVhHbjh4amI5MUFraQ?oc=5",
+   "utc": "2026-12-23T21:32:32Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
-   "airspace": false
-  },
-  {
-   "title": "Egyptian sailors remain stranded on damaged tanker · Near East News",
-   "source": "Yakın Doğu Haber",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxONDlFNFdNVk9JWUFPVGlGU1RHM01CMUVKdmU0RERjTG1yZWpWTk9ieEVQZmhXX0RqQzRraGItOGs2eTNNY25XWWxVWVlQSkZaaTlZN1Q4aDRPMFZ4QjdldDNhWnpyaUJjWldpQk1XUGtEOTBiT2c3UjgwaDBFSDdEcmRrXzQwRkk?oc=5",
-   "utc": "2026-12-23T21:05:46Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.6,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -189,20 +189,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.2,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 8,
-  "global": 51,
-  "baseline": 1.9,
+  "count": 4,
+  "global": 41,
+  "baseline": 2.1,
   "samples": 36,
   "hist": [
-   [
-    "2026-11-11T15:20:43Z",
-    3
-   ],
    [
     "2026-11-11T22:45:14Z",
     2
@@ -870,6 +866,10 @@
    [
     "2026-12-25T06:20:03Z",
     8
+   ],
+   [
+    "2026-12-25T14:51:04Z",
+    4
    ]
   ],
   "box": [

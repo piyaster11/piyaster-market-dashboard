@@ -371,7 +371,9 @@
       },
       rightPriceScale: {
         borderColor: "#262930",
-        scaleMargins: { top: 0.08, bottom: 0.2 }
+        scaleMargins: { top: 0.08, bottom: 0.2 },
+        minimumWidth: isMobileLayout() ? 64 : 58,
+        autoScale: true
       },
       timeScale: {
         borderColor: "#262930",
@@ -383,8 +385,13 @@
       localization: {
         timeFormatter: (t) => formatBkkFromSec(t, true) + " ICT"
       },
-      handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: false },
-      handleScale: { axisPressedMouseMove: true, mouseWheel: true, pinch: true }
+      handleScroll: { mouseWheel: true, pressedMouseMove: true, horzTouchDrag: true, vertTouchDrag: true },
+      handleScale: {
+        axisPressedMouseMove: { time: true, price: true },
+        axisDoubleClickReset: { time: true, price: true },
+        mouseWheel: true,
+        pinch: true
+      }
     });
 
     chart.timeScale().subscribeVisibleLogicalRangeChange((range) => {
@@ -405,7 +412,7 @@
       renderOverlay();
     });
     ro.observe($("chart-wrap"));
-    window.addEventListener("resize", () => { resizeCharts(); renderOverlay(); });
+    window.addEventListener("resize", () => { resizeCharts(); layoutOverlay(); renderOverlay(); });
   }
 
   function ensureRsiChart() {
@@ -449,6 +456,282 @@
         syncingRange = false;
       }
     });
+  }
+
+  function isMobileLayout() {
+    return window.innerWidth <= 768 || (window.matchMedia && window.matchMedia("(pointer: coarse)").matches);
+  }
+
+  // ---------- Price axis scaling ----------
+  // manualPriceRange holds the visible price range (top/bottom of the plot) while the
+  // user has scaled the right price axis by touch. Lightweight Charts v4 has no
+  // priceScale().setVisibleRange, so a manual range is applied through the series'
+  // autoscaleInfoProvider with zero scale margins (autoScale stays true).
+  const priceAxis = {
+    manualRange: null,   // { top, bottom } visible prices while touch-scaled
+    providerSeries: null,
+    drag: null,
+    lastTap: 0,
+    lastTapX: 0,
+    lastTapY: 0,
+    watchUntil: 0,
+    watching: false,
+    lastSig: ""
+  };
+  const DEFAULT_SCALE_MARGINS = { top: 0.08, bottom: 0.2 };
+
+  function plotSize() {
+    if (!chart) return null;
+    const el = $("tv-chart");
+    const r = el.getBoundingClientRect();
+    let psW = 0, tsH = 0;
+    try { psW = chart.priceScale("right").width() || 0; } catch {}
+    try { tsH = chart.timeScale().height() || 0; } catch {}
+    return { rect: r, psW, tsH, plotW: Math.max(0, r.width - psW), plotH: Math.max(0, r.height - tsH) };
+  }
+
+  // Keep the drawing overlay exactly over the plot area so the right price axis
+  // and the bottom time axis stay directly draggable even while a drawing tool is active.
+  function layoutOverlay() {
+    const svg = $("draw-overlay");
+    const ps = plotSize();
+    if (!svg || !ps) return;
+    const wrap = $("chart-wrap").getBoundingClientRect();
+    const left = ps.rect.left - wrap.left;
+    const top = ps.rect.top - wrap.top;
+    svg.style.left = left + "px";
+    svg.style.top = top + "px";
+    svg.style.right = "auto";
+    svg.style.bottom = "auto";
+    svg.style.width = ps.plotW + "px";
+    svg.style.height = ps.plotH + "px";
+  }
+
+  function visiblePriceRange() {
+    const ps = plotSize();
+    if (!ps || !mainSeries || ps.plotH <= 0) return null;
+    const top = mainSeries.coordinateToPrice(0);
+    const bottom = mainSeries.coordinateToPrice(ps.plotH);
+    if (top === null || bottom === null || !isFinite(top) || !isFinite(bottom)) return null;
+    return { top: Number(top), bottom: Number(bottom) };
+  }
+
+  function priceScaleIsAuto() {
+    if (!chart) return true;
+    if (priceAxis.manualRange) return false;
+    try { return chart.priceScale("right").options().autoScale !== false; } catch { return true; }
+  }
+
+  function updateAutoButton() {
+    const btn = $("btn-auto-scale");
+    if (!btn) return;
+    const auto = priceScaleIsAuto();
+    btn.classList.toggle("is-auto", auto);
+    btn.classList.toggle("is-manual", !auto);
+    btn.setAttribute("aria-pressed", auto ? "true" : "false");
+  }
+
+  function applyManualRange(range) {
+    if (!chart || !mainSeries || !range) return;
+    priceAxis.manualRange = { top: range.top, bottom: range.bottom };
+    const series = mainSeries;
+    try {
+      chart.priceScale("right").applyOptions({ autoScale: true, scaleMargins: { top: 0, bottom: 0 } });
+      series.applyOptions({
+        autoscaleInfoProvider: () => {
+          const m = priceAxis.manualRange;
+          if (!m) return null;
+          return { priceRange: { minValue: Math.min(m.top, m.bottom), maxValue: Math.max(m.top, m.bottom) } };
+        }
+      });
+      priceAxis.providerSeries = series;
+    } catch {}
+    updateAutoButton();
+  }
+
+  function clearManualProvider() {
+    const series = priceAxis.providerSeries;
+    priceAxis.manualRange = null;
+    priceAxis.providerSeries = null;
+    if (series) {
+      // Lightweight Charts ignores `undefined` here, so restore the default
+      // behaviour with a pass-through provider instead.
+      try { series.applyOptions({ autoscaleInfoProvider: (original) => original() }); } catch {}
+    }
+  }
+
+  function resetPriceScaleAuto() {
+    if (!chart) return;
+    clearManualProvider();
+    try {
+      chart.priceScale("right").applyOptions({ autoScale: true, scaleMargins: DEFAULT_SCALE_MARGINS });
+    } catch {}
+    requestAnimationFrame(() => {
+      renderOverlay();
+      updateAutoButton();
+    });
+    renderOverlay();
+    updateAutoButton();
+  }
+
+  // Watch the vertical price scale: subscribeVisibleLogicalRangeChange does not fire
+  // when only the price axis is scaled, so poll priceToCoordinate while the user
+  // interacts with the chart and re-render drawings whenever the mapping changes.
+  function scaleSignature() {
+    const ps = plotSize();
+    if (!ps || !mainSeries) return "";
+    const a = mainSeries.priceToCoordinate(0);
+    const b = mainSeries.priceToCoordinate(1);
+    const c = mainSeries.coordinateToPrice(ps.plotH / 2);
+    return [a, b, c, ps.plotW, ps.plotH, ps.psW, ps.tsH].map((v) => (v === null ? "n" : Number(v).toFixed(3))).join("|");
+  }
+
+  function scaleWatchTick() {
+    const sig = scaleSignature();
+    if (sig !== priceAxis.lastSig) {
+      priceAxis.lastSig = sig;
+      layoutOverlay();
+      renderOverlay();
+      updateAutoButton();
+    }
+    if (performance.now() < priceAxis.watchUntil || priceAxis.drag) {
+      requestAnimationFrame(scaleWatchTick);
+    } else {
+      priceAxis.watching = false;
+      // final sync after the interaction settles
+      layoutOverlay();
+      renderOverlay();
+      updateAutoButton();
+    }
+  }
+
+  function kickScaleWatch(ms) {
+    priceAxis.watchUntil = Math.max(priceAxis.watchUntil, performance.now() + (ms || 700));
+    if (!priceAxis.watching) {
+      priceAxis.watching = true;
+      requestAnimationFrame(scaleWatchTick);
+    }
+  }
+
+  function axisHit(clientX, clientY) {
+    const ps = plotSize();
+    if (!ps) return null;
+    const x = clientX - ps.rect.left;
+    const y = clientY - ps.rect.top;
+    if (x >= ps.plotW && x <= ps.rect.width && y >= 0 && y <= ps.plotH) return { x, y, ps };
+    return null;
+  }
+
+  function setupPriceAxis() {
+    const wrap = $("chart-wrap");
+    if (!wrap) return;
+
+    // Any interaction may change the vertical scale (mouse axis drag, wheel, pinch, touch).
+    ["pointerdown", "pointermove", "wheel", "touchstart", "touchmove", "dblclick"].forEach((type) => {
+      wrap.addEventListener(type, () => kickScaleWatch(type === "pointermove" || type === "touchmove" ? 400 : 900), { capture: true, passive: true });
+    });
+    ["pointerup", "pointercancel", "touchend", "touchcancel"].forEach((type) => {
+      window.addEventListener(type, () => kickScaleWatch(700), { capture: true, passive: true });
+    });
+
+    // Touch / pen drag on the right price axis (native axis touch scaling does not
+    // respond reliably on mobile). Mouse drags are left to Lightweight Charts.
+    wrap.addEventListener("pointerdown", (e) => {
+      if (e.pointerType === "mouse") return;
+      const hit = axisHit(e.clientX, e.clientY);
+      if (!hit) return;
+      const range = visiblePriceRange();
+      if (!range || !(range.top > range.bottom)) return;
+      e.preventDefault();
+      e.stopPropagation();
+      priceAxis.drag = {
+        id: e.pointerId,
+        startY: hit.y,
+        startClientX: e.clientX,
+        startClientY: e.clientY,
+        startFromBottom: hit.ps.plotH - hit.y,
+        plotH: hit.ps.plotH,
+        range,
+        moved: false
+      };
+      try { wrap.setPointerCapture(e.pointerId); } catch {}
+      kickScaleWatch(900);
+    }, { capture: true });
+
+    wrap.addEventListener("pointermove", (e) => {
+      const d = priceAxis.drag;
+      if (!d || e.pointerId !== d.id) return;
+      e.preventDefault();
+      e.stopPropagation();
+      const ps = plotSize();
+      if (!ps) return;
+      const y = e.clientY - ps.rect.top;
+      if (!d.moved && Math.abs(e.clientY - d.startClientY) < 3 && Math.abs(e.clientX - d.startClientX) < 3) return;
+      d.moved = true;
+      // Same scaling curve Lightweight Charts uses for mouse drags on the price axis.
+      const h = d.plotH;
+      const cur = Math.max(0, h - y);
+      let factor = (d.startFromBottom + 0.2 * (h - 1)) / (cur + 0.2 * (h - 1));
+      factor = Math.max(factor, 0.1);
+      const mid = (d.range.top + d.range.bottom) / 2;
+      const half = (d.range.top - d.range.bottom) / 2 * factor;
+      applyManualRange({ top: mid + half, bottom: mid - half });
+      layoutOverlay();
+      renderOverlay();
+    }, { capture: true });
+
+    // Lightweight Charts also receives the raw touch events on the axis canvas and,
+    // once a manual range is applied, its own touch handling switches autoScale off,
+    // which would override the manual range. Keep those touch events away from the
+    // chart while a touch drag on the right price axis is in progress.
+    const blockAxisTouch = (e) => {
+      const t = e.touches && e.touches[0] ? e.touches[0] : (e.changedTouches && e.changedTouches[0]);
+      const onAxis = t ? !!axisHit(t.clientX, t.clientY) : false;
+      if (e.type === "touchstart") priceAxis.blockTouch = onAxis && e.touches.length === 1;
+      if (!priceAxis.blockTouch) return;
+      e.stopPropagation();
+      if (e.cancelable) e.preventDefault();
+      if (e.type === "touchend" || e.type === "touchcancel") priceAxis.blockTouch = false;
+    };
+    ["touchstart", "touchmove", "touchend", "touchcancel"].forEach((type) => {
+      wrap.addEventListener(type, blockAxisTouch, { capture: true, passive: false });
+    });
+
+    const endTouchDrag = (e) => {
+      const d = priceAxis.drag;
+      if (!d || e.pointerId !== d.id) return;
+      priceAxis.drag = null;
+      try { wrap.releasePointerCapture(e.pointerId); } catch {}
+      if (!d.moved && e.type === "pointerup") {
+        const now = performance.now();
+        if (now - priceAxis.lastTap < 350 && Math.abs(e.clientX - priceAxis.lastTapX) < 30 && Math.abs(e.clientY - priceAxis.lastTapY) < 30) {
+          priceAxis.lastTap = 0;
+          resetPriceScaleAuto();
+        } else {
+          priceAxis.lastTap = now;
+          priceAxis.lastTapX = e.clientX;
+          priceAxis.lastTapY = e.clientY;
+        }
+      }
+      kickScaleWatch(700);
+      updateAutoButton();
+    };
+    wrap.addEventListener("pointerup", endTouchDrag, { capture: true });
+    wrap.addEventListener("pointercancel", endTouchDrag, { capture: true });
+
+    // Double-click on the right price axis restores auto-scale (native reset handles
+    // mouse scaling; this also clears a touch-applied manual range).
+    wrap.addEventListener("dblclick", (e) => {
+      if (!axisHit(e.clientX, e.clientY)) return;
+      if (priceAxis.manualRange) resetPriceScaleAuto();
+      else {
+        try { chart.priceScale("right").applyOptions({ autoScale: true, scaleMargins: DEFAULT_SCALE_MARGINS }); } catch {}
+      }
+      kickScaleWatch(700);
+    }, { capture: true });
+
+    const autoBtn = $("btn-auto-scale");
+    if (autoBtn) autoBtn.addEventListener("click", () => resetPriceScaleAuto());
   }
 
   function resizeCharts() {
@@ -597,6 +880,13 @@
   }
 
   async function loadSymbolData(sym, tf, autoFallback) {
+    if (chart && (priceAxis.manualRange || sym !== state.symbol || tf !== state.tf)) {
+      const hadManual = !!priceAxis.manualRange;
+      clearManualProvider();
+      if (hadManual) {
+        try { chart.priceScale("right").applyOptions({ autoScale: true, scaleMargins: DEFAULT_SCALE_MARGINS }); } catch {}
+      }
+    }
     state.symbol = sym;
     state.tf = tf;
     state.selectedId = null;
@@ -854,6 +1144,16 @@
   }
 
   function renderSeries() {
+    // Series are rebuilt here; keep a touch-applied manual price range across
+    // chart-type / indicator changes (symbol or timeframe changes reset it).
+    let keepManual = priceAxis.manualRange;
+    if (!keepManual && chart && mainSeries) {
+      let nativeManual = false;
+      try { nativeManual = chart.priceScale("right").options().autoScale === false; } catch {}
+      if (nativeManual) keepManual = visiblePriceRange();
+    }
+    priceAxis.manualRange = null;
+    priceAxis.providerSeries = null;
     clearAllSeries();
     const candles = state.candles;
 
@@ -943,6 +1243,8 @@
     }
 
     chart.timeScale().fitContent();
+    if (keepManual && mainSeries) applyManualRange(keepManual);
+    updateAutoButton();
   }
 
   function updateLegend(param) {
@@ -1303,6 +1605,7 @@
   function renderOverlay() {
     const svg = $("draw-overlay");
     if (!svg || !chart || !mainSeries) return;
+    layoutOverlay();
     const rect = svg.getBoundingClientRect();
     const w = rect.width || 0;
     const h = rect.height || 0;
@@ -2032,6 +2335,7 @@
     initCharts();
     bindUi();
     setupOverlayEvents();
+    setupPriceAxis();
     await loadSymbolData(state.symbol, state.tf, true);
   }
 

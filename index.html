@@ -16,18 +16,20 @@
 .view-switch button{flex:1 1 140px;min-height:44px;border:1px solid #262626;background:#151515;color:#e8e8e8;border-radius:6px;font:700 14px ui-monospace,Menlo,monospace;cursor:pointer}
 .view-switch button.is-on{background:#ff9f1c;color:#000;border-color:#ff9f1c}
 .view-note{color:#8a8a8a;font:12px/1.4 ui-monospace,Menlo,monospace;margin-top:6px}
-#view-terminal[hidden],#view-briefing[hidden]{display:none!important}
+#view-terminal[hidden],#view-briefing[hidden],#view-tradingview[hidden]{display:none!important}
 #view-terminal{min-height:calc(100vh - 92px);background:#000}
 html,body{height:100%}
 body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidden}
 #view-briefing{flex:1 1 auto;min-height:0;overflow-y:auto;-webkit-overflow-scrolling:touch}
 #view-terminal{flex:1 1 auto;min-height:0;height:auto}
-#terminal-frame{display:block;width:100%;height:100%;border:0;background:#000}
+#view-tradingview{flex:1 1 auto;min-height:0;height:auto;background:#000}
+#terminal-frame,#tradingview-frame{display:block;width:100%;height:100%;border:0;background:#000}
 .view-switch{flex:0 0 auto;top:0}
 @media(max-width:768px){
 .view-switch{padding:6px max(8px,env(safe-area-inset-right)) 6px max(8px,env(safe-area-inset-left))}
 .view-switch-inner{flex-wrap:nowrap;gap:6px}
-.view-switch button{flex:1 1 0;min-width:0;min-height:40px;font-size:13px;padding:6px 8px}
+.view-switch button{flex:1 1 0;min-width:0;min-height:40px;font-size:12px;line-height:1.15;padding:6px 6px}
+@media(max-width:420px){.view-switch button{font-size:11.5px;padding:5px 4px;white-space:normal}}
 .view-note{margin-top:4px;font-size:11px;line-height:1.3}
 }
 
@@ -39,6 +41,7 @@ body{display:flex;flex-direction:column;height:100vh;height:100dvh;overflow:hidd
   <div class="view-switch-inner">
     <button type="button" role="tab" data-view="briefing" class="is-on" aria-selected="true">Morning Briefing</button>
     <button type="button" role="tab" data-view="terminal" aria-selected="false">Market Terminal</button>
+    <button type="button" role="tab" data-view="tradingview" aria-selected="false">TradingView</button>
   </div>
   <div class="view-note">Type MALEE, SET, PTT, or NVDA in the terminal, then press GO.</div>
 </nav>
@@ -200,27 +203,60 @@ requestAnimationFrame(()=>setTimeout(()=>{document.querySelectorAll('#view-brief
 <div id="view-terminal" hidden>
   <iframe id="terminal-frame" src="terminal/index.html" title="Broke Terminal" loading="eager"></iframe>
 </div>
+<div id="view-tradingview" hidden>
+  <iframe id="tradingview-frame" src="tradingview/index.html" title="TradingView Chart" loading="lazy"></iframe>
+</div>
 
 <script>
 (function(){
   const buttons=[...document.querySelectorAll('.view-switch [data-view]')];
   const briefing=document.getElementById('view-briefing');
   const terminal=document.getElementById('view-terminal');
-  function show(name){
-    const term=name==='terminal';
-    briefing.hidden=term; terminal.hidden=!term;
-    buttons.forEach(b=>{const on=b.dataset.view===name;b.classList.toggle('is-on',on);b.setAttribute('aria-selected',on?'true':'false')});
-    const hash=term?'#terminal':'#briefing';
-    if(location.hash!==hash) history.replaceState(null,'',hash);
-    if(term){const f=document.getElementById('terminal-frame'); if(f&&f.contentWindow) f.contentWindow.dispatchEvent(new Event('resize'));}
+  const tv=document.getElementById('view-tradingview');
+  const note=document.querySelector('.view-note');
+  const NOTES={
+    briefing:'Daily market update, macro gauges, and live Thai & global prices.',
+    terminal:'Type MALEE, SET, PTT, or NVDA in the terminal, then press GO.',
+    tradingview:'Draw trendlines, Fib, channels & zones — auto-saved per symbol. Export JSON or PNG to share.'
+  };
+  let tvQueryApplied='';
+  function parseHash(){
+    const raw=(location.hash||'').replace(/^#/,'');
+    const qIdx=raw.indexOf('?');
+    const base=(qIdx>=0?raw.slice(0,qIdx):raw).toLowerCase();
+    const qs=qIdx>=0?raw.slice(qIdx+1):'';
+    if(base==='tradingview'||base==='tv'||base==='chart') return {view:'tradingview',qs};
+    if(base==='terminal'||base==='gp'||base==='hds'||base==='btst') return {view:'terminal',qs};
+    return {view:'briefing',qs:''};
   }
-  buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.view)));
-  const start=(location.hash||'').replace('#','').toLowerCase();
-  show(start==='terminal'||start==='gp'||start==='hds'||start==='btst'?'terminal':'briefing');
-  window.addEventListener('hashchange',()=>{
-    const h=(location.hash||'').replace('#','').toLowerCase();
-    show(h==='terminal'||h==='gp'||h==='hds'||h==='btst'?'terminal':'briefing');
-  });
+  function show(name,qs){
+    const view=(name==='terminal'||name==='tradingview')?name:'briefing';
+    briefing.hidden=view!=='briefing';
+    terminal.hidden=view!=='terminal';
+    tv.hidden=view!=='tradingview';
+    buttons.forEach(b=>{const on=b.dataset.view===view;b.classList.toggle('is-on',on);b.setAttribute('aria-selected',on?'true':'false')});
+    if(note&&NOTES[view]) note.textContent=NOTES[view];
+    const hash='#'+view+(view==='tradingview'&&qs?'?'+qs:'');
+    if(location.hash!==hash) history.replaceState(null,'',hash);
+    if(view==='terminal'){
+      const f=document.getElementById('terminal-frame');
+      if(f&&f.contentWindow) f.contentWindow.dispatchEvent(new Event('resize'));
+    }
+    if(view==='tradingview'){
+      const f=document.getElementById('tradingview-frame');
+      if(f){
+        if(qs&&qs!==tvQueryApplied){
+          tvQueryApplied=qs;
+          f.src='tradingview/index.html?'+qs;
+        }
+        setTimeout(()=>{if(f.contentWindow) f.contentWindow.dispatchEvent(new Event('resize'));},60);
+      }
+    }
+  }
+  buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.view,'')));
+  const init=parseHash();
+  show(init.view,init.qs);
+  window.addEventListener('hashchange',()=>{const p=parseHash();show(p.view,p.qs);});
 })();
 </script>
 

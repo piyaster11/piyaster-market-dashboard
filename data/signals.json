@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T14:51:04Z",
- "level": 65,
+ "updated": "2026-12-25T20:37:00Z",
+ "level": 59,
  "band": "Alert",
  "components": [
   [
@@ -19,15 +19,15 @@
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   3,
-   9,
+   4,
+   12,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   4,
-   9,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -83,6 +83,39 @@
  ],
  "headlines": [
   {
+   "title": "Beyond Hormuz: Energy beneath our seas and above our fields",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2R6b2YzOTdXQUxDallvVXVkV1NZSW9lQzJmcGs5RVpOMWhKTkozWVdmQ01ycVFicmwwZUk3VVZTQzVXUW1xM2x5OG14dUNWZGhhRHBPWVNBcEh4bk9jUm5FWFlpMGFpcXozWDhCazY4c1JtaEtic3FoMGlZZnlPTE0tQ3h1Z1lUSHFQSW43S0ZxdHFyaGQyTjhLUGE4b2N6M1J4NG81dzRjd2p0NndqaTVBcHp4UWlNREpGUHVia281ajlESFBpSTk3UnBsN3VydFhfODJ3Y3ZBVGRGdDVwS2c3QkprNHBsNDZJS1RLbnZtcVZYNW54TmFENXJVOFnSAYQCQVVfeXFMUDFYaktJQmp0WDFJZmFTWnVQY0ZGYkFEOEJzWXI1cWQ1bDVnRThFY1h6MXVnd3JGT3RaVlhUOFBUQmpkUVFqa3NWUVlTYXVXbFpwSWRycEVWc3VVLW5tVm9FS2Z5QXlCTkluT3ZEaFNPSzg0SWNGVVF1cTRCcGs5X2dBLVJwTGZ4cWxJVUpaLUI1LUUxamctbmYzd3VKcktpdlh0WEJsM3RFczQ2YWFkYmJTTlk2dnF1MWdsd1JSSEpDeDE1ajRDV3hOUjQxeXQ4eENtblJuYTNWWnF0Zmd6bkJ6a1BnajhFQXljQXR5OUFWbFM5VTJNeUh2TEY2azRLVXJRSnE?oc=5",
+   "utc": "2026-12-25T18:59:48Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Kashmir Hit By Heavy Snowfall, Highways Shut, Flights Suspended",
+   "source": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNTHR6NUJBMmJNb25KMVYybTRJR0Rpb3NoczNyN2NhdUY4YVB2T1F1SmxtdC1EenZ4MVVwM081WTZOMnh3U2sxbmVVZE1HQm1SaHFJbG9TTlo1d2d1ZHBCZV9PS05Kb1Jaelo2eVRiVnUyS1Y3Y3VFRTB1RXhaTURMWFlpVTE5NUlCc2xGSTlSSTh5UU5sNjlvX1pYMHhwU1hvYnVuU0x5MTYyMW4xZzU5LVVheUJ4b0w2NjRmR1dqMldMV3lE0gHMAUFVX3lxTE16cGhsSV9LNjhZbHZGYUpmRTBzWTBvcTJvVGRtQnJNbW1feUNSZlJXdVRJTk96UW1yelV0cnJHUTJrZ245Q2VleWNNakIyQU9QNkFOem4zdlB0TFZOM1F4dFV6U09xdUpLZ3dRNEpfTTJpY3ZWc1VMMnR0aG1CeGtNbXpaRlZoMkxmS1ZQcEpYYWxhMnJucHNLenNlbm55TzFuVkY2S25aaHpmUlV1eDY5YWppTjMwRk5qb2haTVh1MnVtbjBVdG9aRlh5YQ?oc=5",
+   "utc": "2026-12-25T16:19:42Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.8,
+   "airspace": true
+  },
+  {
+   "title": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz",
+   "source": "The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWRSZGpIWjdBR3lIbkg4alpucnJPUDRiaXByb1V3bnFoMXdFNHpjYjVaMGxUNXVnQzVIRHZKUGJfQll1c0NtcWlKU2x5RzAyUUR4NU5SZGw0cFoxZHltZWx6Y1J4WW11X3I5WlFwTGtXTXR3SnJsVjkzMXRQZm1Mdkl5X1lFb2FZcFVpRVdrTVlSWU40X1ZNeEI1ZHdaeHNRZDluNEhVOV9vTXF5?oc=5",
+   "utc": "2026-12-25T13:07:02Z",
+   "tags": [
+    "MIL"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
    "title": "Strait of Hormuz blockade hands oil traders record payday",
    "source": "Le Monde.fr",
    "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5",
@@ -90,7 +123,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -101,7 +134,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.6,
+   "airspace": false
+  },
+  {
+   "title": "Iran Says Reopening Strait of Hormuz Depends on US Ending Hostilities",
+   "source": "Aik News",
+   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fN21meEtLUnY0NEUzTmZ0WHh2N3drZ2FETzkzRHVfcmpwV1JtWl9pVFdQTjBfUzhLVUtwRUk0cVlwVklxNWlGNU01X1ZJM0x4?oc=5",
+   "utc": "2026-12-25T11:44:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -112,18 +156,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
-   "airspace": false
-  },
-  {
-   "title": "2 tankers collide off S. Korea's southwestern coast, causing oil spill",
-   "source": "upi",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOGRKRGFuRmQ5dXRkcEFNREhhYkZHY3l5WHZSc3VBR2RPVnd6LVBSM0lrcEdITm5HMS1iVjdnTEQxOXRVTTRQMEUwXzdZa1F0Y21icllNNHBrNE5hczJIU0FEZW93c01MT0VyekQtREFrMUJoTHdrXzRCZGFiTFI4UENqaDJzRlpIRUw2bEZiNjBwUHl4dElIdWczYVp0M1VvUjVKbE9oenl0ZTEzMHfSAbMBQVVfeXFMUGlEbHZ2cHVwc1J3bDZFbEtuaWJCMlZFcXVTdkphTFhxNHRPd25HODdXOVRoekRSZmtsVUlGdUlSMFllSXZTOGlvbmhNMnR4MThzcVdZNDY5bDFJVFRPNFpzbEhTaTA1SFhzSjNiRzgyeEtrV2RRcXR5ZXJlQW5HM3NmNDItOExJaFBWbVpWeUZOYjJmNFpvNEhuNGdHdU9maFlyN3MtTW53Qzd6RGpEMVZEUmc?oc=5",
-   "utc": "2026-12-25T09:03:30Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
+   "score": 4.6,
    "airspace": false
   },
   {
@@ -134,30 +167,8 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 7.6,
+   "score": 5.4,
    "airspace": false
-  },
-  {
-   "title": "Hormuz blockade and global energy markets: what next?",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcnlEVkNhVFFRZ0NTM2ZZSjVRYTVxSXh5Ti1aWkxiMzFEanU2TzN1bkotMkJDYmxFUGw5R2VUb0hFYS1PbEhKWTRTSGFkcVlzOFYtb2JXYXZWM0J5RGx2M2ZhRTB3VmwzQ1JvSUpCbmllQ2NETmszTU1kZ2drUmpEQTlENjBianEwbDNRZWhwWQ?oc=5",
-   "utc": "2026-12-24T09:30:49Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.8,
-   "airspace": false
-  },
-  {
-   "title": "A year that proved one thing: NO ONE IS SPARED 2026 was a stark reminder that in aviation, size is no shield against turbulence. When fuel prices pinched so hard and airspace closed, several airlines worried about their survival. Madeeha Mujawar recaps th",
-   "source": "LinkedIn",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS2w1MHNCRGl0VkZYYUhUN21mbWJHRTVjLUhGYzBnOWxXd0RINU8tOTRRVVNfZHdjR2lidE9WdGJtZWhhcF9VdjFWek9WODJrUDRXWURLTm5GMGhTVmNTNWlYemI4NmdwaTRCYjZYd1BESHE1b1dWenExNVRhR25ncFIyS05fclM2SE0ydk9VWmdhQUp2OFhmb0JSaHhLaW5uYkFtMHdwc0R2T1REZkJpRFJLbGNPX3J6ZDZNaw?oc=5",
-   "utc": "2026-12-24T09:16:02Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.8,
-   "airspace": true
   },
   {
    "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
@@ -167,7 +178,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.6,
+   "score": 7.3,
    "airspace": false
   },
   {
@@ -178,31 +189,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Egyptian sailors appeal for evacuation after drone attack on oil tanker off Iraq",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYjVPUlRLOTg1ejI0eURvRmdldzBSZFBQUVNwMzF1ZGZTcDRHazJERnJQOTZBOHZueEZGUmtTVEZSaFFZQkIzU3l5MExid2pLXzdHNXFTRm1vdHFvbWZhZHo1Y2tUcUdGZkMyQTJLUjBSM2c2a3pXblJVWWRsWmJzVWxGOXJwdFB6WUYyWEh6Y3FJcXQwUDhURm9XcTRQcXNwVzJfWmpEb0NWSUU5SXp1OQ?oc=5",
-   "utc": "2026-12-23T20:19:53Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.2,
+   "score": 5.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 4,
-  "global": 41,
-  "baseline": 2.1,
+  "count": 1,
+  "global": 45,
+  "baseline": 2.2,
   "samples": 36,
   "hist": [
-   [
-    "2026-11-11T22:45:14Z",
-    2
-   ],
    [
     "2026-11-12T00:05:52Z",
     2
@@ -870,6 +866,10 @@
    [
     "2026-12-25T14:51:04Z",
     4
+   ],
+   [
+    "2026-12-25T20:37:00Z",
+    1
    ]
   ],
   "box": [

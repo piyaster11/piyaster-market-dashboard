@@ -1,175 +1,175 @@
 {
- "updated": "2026-12-25T14:50:44Z",
+ "updated": "2026-12-25T20:36:35Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (20)",
+  "Bloomberg": "ok (12)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (32)"
+  "Nikkei Asia": "ok (28)"
  },
  "items": [
   {
-   "title": "Is it fair to ask a family member for a loan right before Christmas?",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
-   "utc": "2026-12-25T14:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Thai Airways board makes new CEO’s appointment official",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378592/thai-airways-board-makes-new-ceos-appointment-official",
-   "utc": "2026-12-25T14:17:00Z",
-   "tag": "THAI",
-   "breaking": true
-  },
-  {
-   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-   "utc": "2026-12-25T14:13:51Z",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "utc": "2026-12-25T20:30:00Z",
    "tag": "AI",
    "breaking": true
   },
   {
-   "title": "Sudan repels RSF cross-border attack from Ethiopia, military says",
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-   "utc": "2026-12-25T13:56:44Z",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+   "utc": "2026-12-25T20:25:38Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "utc": "2026-12-25T13:56:40Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-   "utc": "2026-12-25T13:51:27Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "utc": "2026-12-25T13:30:00Z",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "utc": "2026-12-25T20:12:00Z",
    "tag": "MARKETS",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Vessel struck at Yemen's Ras Isa port, military sources say",
+   "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
+   "utc": "2026-12-25T20:00:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-   "utc": "2026-12-25T13:15:12Z",
+   "utc": "2026-12-25T19:19:51Z",
    "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Ousted Bangladeshi PM Hasina to return on December 28, party says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPS1ZUaHRtT01fZl9XUXdtWmx4QllRTXNaanNlSXZJYUZIRlBjQUF3X1JVcEYzOW5lWGVJaFo1WEQyNVdrV1JMWjNPQUlHSGJNa01VUjFHYnlKU1ctMFpobWFYTzZVR2REVUVLMFdxbkxmUHpRMVJJb0Y0R2RqM0xIWF83djJGWE9uZWtGSVd5WE1MVGVpSWJMR1dtMWJKOG5ia3hDeHJ1di02UlltQ29QWTBNZw?oc=5",
-   "utc": "2026-12-25T13:10:44Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Thai Airways appoints company veteran as first female CEO",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOSmNGeEVZdFB3N1RjNXVFdjNlRS1HYnFBSWtISVd0TmpheWFfamlDUWlUc2M1RHpLTXMxT2lBMHZyWEVGcEdSRmUyckZqWTJmS3RsVUFJVFY5RGU4QzNKeGhOajROczFBRktrX0twUzlfeDh0ZkJ6bEhjVUlrajdySm5MNHFBSFQ4cHRQNG5KU0Z3ejY0SVhHTlpxMk5GMjNFMUdUdHp6RTU?oc=5",
-   "utc": "2026-12-25T12:45:00Z",
-   "tag": "THAI",
-   "breaking": false
-  },
-  {
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "utc": "2026-12-25T12:30:34Z",
-   "tag": "AI",
    "breaking": false
   },
   {
    "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
    "source": "MarketWatch",
    "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "utc": "2026-12-25T12:30:00Z",
+   "utc": "2026-12-25T19:15:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "AI is accelerating cyberattacks. The playbook looks familiar",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/25/ai-cyberattacks-stolen-credentials-phishing.html",
-   "utc": "2026-12-25T12:00:01Z",
+   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
+   "utc": "2026-12-25T19:11:13Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "King Charles leads royal family to Christmas church service without flu-hit Camilla",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOTE9sNjRRUHZ0RjR3cURnT20wa1ptRGQ0WS1nLUxuQnB4R0wtS21TYlVUb3dBRG5IcDZTWVhTbnBlSHBxQWVjZGFZUVJyckVJaFVHbnRReFBfazk3UldseDBncjFUNzRVemxqbjdKSVdRUi03YnhlcmxzZUt1d3VxWUQ2RVlwc1p5S1FxeHNZTTdIQ3FqWEV0a3BmaGJOaFNJNS1fU19jbTgtTDlMVW5GdjdqMVc?oc=5",
-   "utc": "2026-12-25T11:37:43Z",
+   "title": "Japan eyes $3.7bn in investment to revive LNG carrier construction",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQYjlzdkkyNEliX3VwRkc5MnRlMTlvZTFicmdDYXI3cXpZUFFVQ015ZDhoRjVNLWRUTkExQ19IUk44Wm51NDdqVzR3NjA1Q0NKSkUzM0lrczI1N3FqLWlrbVVFUTFKblE3Ynl3SVQzZmV1T3dQdWtlZ29zWGgyd1V5cExsa2JuVmNUWXZFME1Td25KLUxoWFhFNXhaVndYN2lLdTAxRHQzaTVLTFNCQmxCMlJ1TQ?oc=5",
+   "utc": "2026-12-25T18:38:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "title": "Tokyo, Washington weigh moving U.S. Forces Japan headquarters",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNNTZ5WW40RWZIRGREWFZhdHZnU1NuWHZWUkdrU1lNbHlQakdCbWNxY1BQMXY0NUpwOUdZUE95TjFPUUpVT2lTLVk1cC1CRmFFZzZ6ZUt1ZUV3NkRXNnZiS0pRay1CNUtUQWRpbFN2aXIya3plRU9Pd2J5X3Q1M3RfeVhvekMwRERNQ1Jqd2JENm9WVkdpU0dHZkdkZG5RejhUN0hz?oc=5",
+   "utc": "2026-12-25T18:34:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Is it fair to ask a family member for a loan right before Christmas?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "utc": "2026-12-25T11:30:00Z",
+   "link": "https://www.marketwatch.com/story/is-it-fair-to-ask-a-family-member-for-a-loan-right-before-christmas-4c069cfd?mod=mw_rss_topstories",
+   "utc": "2026-12-25T18:33:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Russia and Ukraine swap accusations over Christmas ceasefire",
+   "title": "Finland says object it shot down was likely to have been a Russian cruise missile",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
-   "utc": "2026-12-25T11:16:01Z",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
+   "utc": "2026-12-25T18:11:14Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Everybody’s Business: In a Year of Runaway Inflation, Oil Prices Cool",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/in-a-year-of-runaway-inflation-oil-prices-cool-video",
-   "utc": "2026-12-25T11:10:06Z",
-   "tag": "OIL",
+   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
+   "utc": "2026-12-25T18:04:32Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "China's central bank vows to maintain financial market stability",
+   "title": "Sudan's military and rival RSF battle near Ethiopian border",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPclh6eXhEMjI4eUl0NWZWUktpUVN0akdhNjhiTnA0RVhPYXZlWURZUHlSSkI4NGdvMDhYbngxb1pMSVdqMl9MWFl1NmppdHQycnJzMFp3dkNrZHhoZXFYTE5WbDdrNlVsTkhhUzdsSUdrZkFGUUZZZ1cyUzRILXFRSXdaeWlOMzFmbkJnWVBRa2tGaFpPa1pRVlgzMmtMdmRlUVdOVA?oc=5",
-   "utc": "2026-12-25T11:06:20Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
+   "utc": "2026-12-25T18:00:42Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Japan greenlights draft budget with record spending hikes",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPRW5xSmhUNUZIU191RklfcGpPN0Z6NzFHUFctaUN6cGNxTEMzMEg4b3VzZXFDLWNSa1FVZzd1Y0JnUWo3RTZaTlAwYVZiWENmeWx3aEp4c3U2Ri1hQVh3LXJkMHZyYlZqLWhMWVZkZ19NSTljR2xQamQwOFA3UkhEdncxWXh0bUJwRThZWmR2TU03V0hE?oc=5",
+   "utc": "2026-12-25T17:37:15Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
+   "utc": "2026-12-25T17:35:44Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Mazda seeks new sea routes to Southeast Asia as China crowds ports",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPX2pRbVROWjl3YzM1VUc4WktiMDlNSFJ6d3kyQUhXaTlDX2FGRDVwaGN4MlpUYlFOcXhvckk2UUJaRWs0LW5QM3cwQUNoVW01UVZfdzRPZW1GbXE2dVE3bG5ySlREQ0ZIUUpYbmxQVHo0T2xmSUtTclRyZTJUcWl3cVlvcmhjbG1IaFVrWmFzQUxHNWY5eTNVajVCZ3dVYndaLWo4ZmxQNzVTQWNMci1vbQ?oc=5",
+   "utc": "2026-12-25T17:17:00Z",
    "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "China’s Central Bank Flags Bond-Market Risks After Yields Slide",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-25/china-s-central-bank-flags-bond-market-risks-after-yields-slide",
-   "utc": "2026-12-25T11:06:16Z",
-   "tag": "FED",
+   "title": "US military says no major long-range attacks reported during Ukraine ceasefire",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPcS1XMG82dGJZRHlTdzBCWmhIajJteDBFZjhZSDhILU9IUGlKSV84QmVWN1lpV3ZaUlFHTWZGWkZvNzlXZGJWSC05aVZ6MkZMLWVYc1RJQjlrdzd4aWpoQ1EwUzdfU3VGVnJxOG9kY3N0V0daV2p0a09KRGs3VmFpR2pHNTF4NFRVWmVnVFRpRTNQWWxiRDRvQ3hSZW9JWXRiT0RndzdwUThZT0Fsd0cwN01BZFFVTUZP?oc=5",
+   "utc": "2026-12-25T17:15:02Z",
+   "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "CDs make unlikely comeback as Gen Z buys music it may never play",
+   "title": "Finland says object it shot down earlier this week was likely a Russian cruise missile",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/25/finland-says-object-it-shot-down-earlier-this-week-was-likely-a-russian-cruise-missile.html",
+   "utc": "2026-12-25T16:38:12Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Hackers stole payment data in cyber incident at Italy's Nexi, company blog says",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOS0ZPbnVVUnFtQVdkZDFlTFJrcGQ5Q1ZrSjRETG1wVTlBWjJmQTVVS2tEU2hnMVozZnVyZzEyczlSY2xtY0J5a0VNTmRxcGlZZjJTYzBBNjlMWml2UUc0elBqVl8td1gyUEFrMGtRZDZJX0I2YTBuY3FSSm45YVlJVUU4OGFSak9PYklYaTItZXlPNTh5NWVWd2JJLV95dDhfZS1kaS15WlpJeWp2LXBuVmJKcmlhODJMSHcxZw?oc=5",
-   "utc": "2026-12-25T11:03:43Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPTXI4TzgycDdSQnppVFkzYmpBaTlfSnB1a1d2cGF4WnZZa0xFVWtWRzlsT1JJUlV4bEg3Y0puTHF3Vk9BSTVjUmp5R2x6SDJfbnZxcHI1bTJnQlZTRFRHQjczUElzd2lBTkJvUVByVmI5UlRjMjVmbURxV2VoSWNCWVpaWDV6cXBnWXJQUGhfcS1URmVHT0w2amtpcWNSNG1pUkE2SFRvZ3R2QzJOQl82TnBzSUkyVzRlVTdqeGlDQmN2dw?oc=5",
+   "utc": "2026-12-25T16:35:43Z",
    "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Japan automakers log record China investment deficit as sales drop",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNNWtadXB6Z25VaTlTdWo3dV81U1ZjeTd5UFg1dV9weEVJRlktbmtoY2RRM3BmWFBuRUhwNllUWjI4U0JOTEtnSkZHLVFpeXowWnMzdlN6Q01RNXpSd2pkeGU0dUJXWE1FRXBwdDFjWU9qbE1qLXNIUTh5WW1zalhCb3Z5TnJrTTRPQmJMS3hhdWllaFA2alhqd1dNMzZXbEhXdC1INlJFZkkwRzktaEpoTQ?oc=5",
+   "utc": "2026-12-25T16:31:00Z",
+   "tag": "CHINA",
    "breaking": false
   }
  ]

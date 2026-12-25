@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T20:37:00Z",
+ "updated": "2026-12-25T23:56:46Z",
  "level": 59,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   33,
+   29,
    35,
    35,
    "1.5 pts per headline"
@@ -90,7 +90,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.9,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -101,19 +101,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": true
-  },
-  {
-   "title": "US Says Iran Is Lying About Tankers Hitting Mines in Strait of Hormuz",
-   "source": "The Defense Post",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOWRSZGpIWjdBR3lIbkg4alpucnJPUDRiaXByb1V3bnFoMXdFNHpjYjVaMGxUNXVnQzVIRHZKUGJfQll1c0NtcWlKU2x5RzAyUUR4NU5SZGw0cFoxZHltZWx6Y1J4WW11X3I5WlFwTGtXTXR3SnJsVjkzMXRQZm1Mdkl5X1lFb2FZcFVpRVdrTVlSWU40X1ZNeEI1ZHdaeHNRZDluNEhVOV9vTXF5?oc=5",
-   "utc": "2026-12-25T13:07:02Z",
-   "tags": [
-    "MIL"
-   ],
-   "score": 5.7,
-   "airspace": false
   },
   {
    "title": "Strait of Hormuz blockade hands oil traders record payday",
@@ -123,7 +112,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -134,7 +123,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -145,7 +134,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -156,7 +145,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.6,
+   "score": 4.5,
+   "airspace": false
+  },
+  {
+   "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
+   "utc": "2026-12-25T10:12:02Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -167,7 +167,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.2,
+   "airspace": false
+  },
+  {
+   "title": "Iran Reports Tanker Fires as US Disputes Mine Claims in Hormuz",
+   "source": "cwibc.co.id",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBGcDRFVHhsVjJ4d1JFOG9ZZkZ3RFgwZUpYTTI1NmpQNEpkVXN4NTBfNXVRS0IwWEdCVkdZM0NvTEZYVEZMVjJwcVBwSkpqaWROMkdxOTFKVmlXb1VRNVBpbXZBRUFhdw?oc=5",
+   "utc": "2026-12-25T02:01:57Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -178,31 +189,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.3,
-   "airspace": false
-  },
-  {
-   "title": "US May Remove Sanctions on Iranian Oil Stranded in Tankers, Bessent Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQeWJLOVRKR0lZUkcyaEw2OGFiOXpqLTJ4djM4QVU1VXozYURuaVQtUE9fRXdaSF9jaTB5WDNCVVNIZ3pZdHNzUkdjQ3Y5MktaalFucVRqWDJRZXBpZ0hmT2lmQmJ5allId2xOR2l4elAzSW9tVHltMEczNW5ka3FwUHZWREphVVZBYU1LenNYejctM0oza3BmVVhHbjh4amI5MUFraQ?oc=5",
-   "utc": "2026-12-23T21:32:32Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.0,
+   "score": 7.2,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 45,
+  "global": 53,
   "baseline": 2.2,
-  "samples": 36,
+  "samples": 35,
   "hist": [
-   [
-    "2026-11-12T00:05:52Z",
-    2
-   ],
    [
     "2026-11-12T03:52:12Z",
     2
@@ -869,6 +865,10 @@
    ],
    [
     "2026-12-25T20:37:00Z",
+    1
+   ],
+   [
+    "2026-12-25T23:56:46Z",
     1
    ]
   ],

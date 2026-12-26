@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-25T23:56:46Z",
- "level": 59,
+ "updated": "2026-12-26T01:17:00Z",
+ "level": 56,
  "band": "Alert",
  "components": [
   [
@@ -12,15 +12,15 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   29,
+   27,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   4,
-   12,
+   3,
+   9,
    15,
    "3 pts each"
   ],
@@ -90,7 +90,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.8,
+   "score": 4.7,
    "airspace": false
   },
   {
@@ -101,7 +101,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.7,
+   "score": 4.6,
    "airspace": true
   },
   {
@@ -123,7 +123,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -134,7 +134,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -145,7 +145,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.5,
+   "score": 4.4,
    "airspace": false
   },
   {
@@ -178,7 +178,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.1,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -189,20 +189,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.2,
+   "score": 7.1,
    "airspace": false
   }
  ],
  "mil": {
   "count": 1,
-  "global": 53,
-  "baseline": 2.2,
+  "global": 48,
+  "baseline": 2.3,
   "samples": 35,
   "hist": [
-   [
-    "2026-11-12T03:52:12Z",
-    2
-   ],
    [
     "2026-11-12T12:51:53Z",
     4
@@ -869,6 +865,10 @@
    ],
    [
     "2026-12-25T23:56:46Z",
+    1
+   ],
+   [
+    "2026-12-26T01:17:00Z",
     1
    ]
   ],

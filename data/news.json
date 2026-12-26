@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-25T23:56:30Z",
+ "updated": "2026-12-26T01:16:32Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (12)",
+  "Bloomberg": "ok (13)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
@@ -13,12 +13,52 @@
  },
  "items": [
   {
+   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
+   "utc": "2026-12-26T00:34:22Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
+   "utc": "2026-12-26T00:01:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Commission highlights insurance reform for 2027",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3378744/commission-highlights-insurance-reform-for-2027",
+   "utc": "2026-12-26T00:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Stronger cryptography is key to building US alliances in Asia and beyond",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDAxY0c5Y2ZEN3dFczBGajNNcUdWRVZhUlUxUmlqVzBJX2xfUGZmM2Z5UER6RWZ0dENMTU9zemc0Wmx1NVVaSjZQTzdZMXFWU0NreFdzdEhGVndiYUVGRU9NS3FQb1ZpalBHbG5hb09KbTIwbkN2Tm05NlY3ejlhZ1BRclJGb0FWMFJqUWNFVHlnZF9vN1VveDRpZlFkOXVEdjZ0LTZXVFNPX1Q1U2N4WU10ZTA?oc=5",
+   "utc": "2026-12-25T23:57:00Z",
+   "tag": "BTC",
+   "breaking": false
+  },
+  {
+   "title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUdvNjRSZmxxU0pWLXhIdldTN242WllwdGVCQmJRRUpZZkw1QzBXcXdxNGpuX1BuTlBydDRVWEc3a0JRTGtYZi1aNi1uX2RCR0dnVUlVdG9UU3EySzRDNFBKRk8tV25hMEFyMTJBblJ1NjRlMXdRcG9hTnVRXzA1VU9uOW9kckR2WFV6SWVNd3RHb2lHZ0I0dGdjREdndnJBOFZySlMyaGtiUVk?oc=5",
+   "utc": "2026-12-25T23:56:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
    "title": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSS1SRFZvY2FOOTR2b0d1bzhfN2dNcXZaZ2RjSlJ6VndTdW54aGJRS2FhRnRnNWZXYllYN3VhYmN4dmRjTlhIb1BLZHQ3T1lUaWxNNWJ1clpvYmhrLVBSX3E4cXltRngwMlBBZEhnQ0VlcDd6d080NkZtMDdTRTAtU3FtY21MVk5TcWdVOFNLbzZWb25GSDNtQXo0eXJwQQ?oc=5",
    "utc": "2026-12-25T23:48:00Z",
    "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Highlighting Japan's role in the Thai economy",
@@ -26,7 +66,7 @@
    "link": "https://www.bangkokpost.com/business/general/3378771/highlighting-japans-role-in-the-thai-economy",
    "utc": "2026-12-25T23:25:00Z",
    "tag": "THAI",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
@@ -34,7 +74,7 @@
    "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlctNUloTVgtREVuQWtxVE1tZWxfLUc4M2hNV1JZNzVhWDRpaHcwTG9EaXBRYlpESFNiWnVoREw1VGZYZEdXNWhYd3NPRTloQ0JpbFdONl9TdkVRMnBXT1U5Vkh4ZnMtSWNQNEI2R1ZCTlhoWU11NmhOXzZnUmVFaHlHR3Vjc3VFUGlodFFDbWg1VFFwVllkNEVnZVZNTU80ZXBCU1BhaDlKSFVTQ3diRzJudEQ4Y3ZH?oc=5",
    "utc": "2026-12-25T23:19:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Turkish coffee holds its own in the age of espresso",
@@ -42,13 +82,45 @@
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM0tkRGVtRzJZR3pzN25aSl9iNV9KTGViUFlWTGVnRlQxWWwxTWtDU05TVVVOOGEwZ0k1MnFyMHphSDNPQW00YUtsaHVwS3NlSmQ5eUpIUGtmT01kN0s4YjMyelVPYXRJMzQweHlsVUZBV0I5dHNjTTc2c0VNa0ZlRDROWUlXaFNCRm95LUltcURLbkZ6R2t1X1FvYWtwNmJfcGxz?oc=5",
    "utc": "2026-12-25T23:17:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "7792.JNU - | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUhRYkY4MXFjOXRScGhGNWJodFFjbzh2Q1RMNzhPVk5Ib05MRURKWm5GQUtQQS1FSjNsSUs4NEdTeHp2NWxtc0o0Q3R5S3hhcmhSZ0tvYzQ3NHhLX2duYlBKLXpsdXIxbkdnUldmMGFBb25DTl92ODl6Sy1XZUhad3VsZHVDczJHaUE?oc=5",
+   "utc": "2026-12-25T22:38:28Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "301622.SZh - | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZURfd25TdHZrM3Q3UVN1enZxZDZsOFBWZ2JtV0pPU0JtYm55bEw1SGZSdzlOVzRQZmxMdW9Pc0paUVk5VnlzN2ZucDhFWV9mclVESlg2MDdBSmp5SlZqdkV6czh4NVIwdXM0bzVKbGhXM2ZUeFdYZVVHQ01QLTU2Wlg2Mi1DdzVRZlE?oc=5",
+   "utc": "2026-12-25T22:35:45Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Ekniti vows to address uneven recovery",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3378675/ekniti-vows-to-address-uneven-recovery",
+   "utc": "2026-12-25T22:16:00Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
    "source": "Bloomberg",
    "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
    "utc": "2026-12-25T22:13:06Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Tourism council candidates make their pitch to lead",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3378726/tourism-council-candidates-make-their-pitch-to-lead",
+   "utc": "2026-12-25T22:04:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
@@ -77,6 +149,14 @@
    "breaking": false
   },
   {
+   "title": "Exports record robust November expansion",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3378669/exports-record-robust-november-expansion",
+   "utc": "2026-12-25T21:26:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
    "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
@@ -90,86 +170,6 @@
    "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
    "utc": "2026-12-25T21:20:09Z",
    "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Pope Leo issues Christmas 'wake-up' call over AI and global wars",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNU2RRZlBoVWt1VllULW5TN1BPNDZXX3RTRjd6eVJyVDRzMl9GMmtwS01XRFlxWi1ESTN1cERFWlFKSFZVdlkyREdKbGlCYVdLV3VIVUcyNTNTLW5Ub2NVZXQ1VWt5VEdyRGVQZWJnbmVKOVVfYmw5VGlDVHVfTXNIWTA4WW1SSTJ1NjZCeThnRVF5V2Z3X0tDejZQMEk?oc=5",
-   "utc": "2026-12-25T21:18:05Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Taiwan's 'family friendly' tech industry holds back working moms",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNTDhoMkZKNWlsUGRMS1RGeTgyN2c3NlZWYlcyVmtYNjNzaS1NRzZST3B0NXBUZWZuRkNpMXBSamxEc3JzdjZ2Mmt4TWxJZURsejI3VnhrZ1V6Qy1mSnNueEdzRm0zTTdqeUJlN21LbVkwbmtqdUNPRmdIOUR2TUlzN1pibkFGNEVaN0dOZTBHVlFKSUNmLXhSZnA2TE9ZdS1oQ1c3RXNUR3lvYTlX?oc=5",
-   "utc": "2026-12-25T21:05:22Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump to sign bill restricting China's access to AI chips; Beijing threatens retaliation",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQVGUzaHMzTlBpejdiQzZQU1VYUUZWdUpPTDdpR0U4ZmpvLUlxb3lxY2VYV2F5WmdmZDNDcGMtaURZUFpqVkFLOXgtRTBHaF9JQkh4ZWN0aHQ4eThKZ3VOZjA5NlM0cjhqb0NFNXAxbkVyT1IyWmZNTzZpU3FYMDFaSnM3OTktYU1pOEpoUWhJcWtlTExleGxhaWxSekZ3enlwZVBDcGNoWQ?oc=5",
-   "utc": "2026-12-25T20:56:06Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Ukraine truce lets Davyd, 6, marvel at his first big Christmas tree",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTGJqcFpuQnhPa2dTS0VlZ0ZrZDNYU21RZTZaaXRKQVNIN0h5Ulpnbmw0MEtuWEdoZnpSd3NJczI5dnRmU2VsN0xzVTk0WV8xRDVpS09GWXhjTnZ4elZoclJpYmJiS2RIVnZsbFl2WWdXVE5QVkRzejZfSWotWkV0R0J3dms1Z1ZCQUYyQWRKQ2MzbXJCankxc0dOY0RzSjdMZXJqNkg4VQ?oc=5",
-   "utc": "2026-12-25T20:49:29Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-   "utc": "2026-12-25T20:32:24Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
-   "utc": "2026-12-25T20:30:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Vessel was struck at Yemen's Ras Isa port, Yemeni government military sources say",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRUhIMTRiSnZ1OW9yWFpsVWhCQTBqU3NJRHRMVnc2U0c2RVVVWVdySHViQVhDek53Mi1kRHkzX1QxTGV0cXp1cFB3cG1PcTJCVzdfUjRsQUM3dFNDM0RRbTIzRkd5aEtmR01tMHFMc2NVMlhUQ0ZBb3JNM0VzdnAxcUU3Yl9JMVZDeWxYV2otSFFNMW9QZDIwMjVyX3hYLU5DdDlORWNuSXR3MjNN?oc=5",
-   "utc": "2026-12-25T20:18:51Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "utc": "2026-12-25T20:12:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Can Nigeria Become an Oil Powerhouse and a Clean Energy Leader?",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Can-Nigeria-Become-an-Oil-Powerhouse-and-a-Clean-Energy-Leader.html",
-   "utc": "2026-12-25T20:00:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
-   "utc": "2026-12-25T19:15:00Z",
-   "tag": "MARKETS",
    "breaking": false
   }
  ]

@@ -1,86 +1,126 @@
 {
- "updated": "2026-12-26T07:25:09Z",
+ "updated": "2026-12-26T14:56:49Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (14)",
+  "Bloomberg": "ok (7)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (21)"
+  "Nikkei Asia": "ok (17)"
  },
  "items": [
+  {
+   "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFFOMUhhZEI3Y0paalRxOUVObUNMZjVONEppSnk5aUpqSmtGd1Vjd2NCNVlCY3RNcG5VTUFYRktwVW1lb1BfaHJUZTV2SnJ1czdFc0p4SXAydjVpVHMwVXNya0EybEx4VnZscFhmNEl4ZXNDV1h0VjBUZ0cwazlzNGhGR2kwUVZiWkJfS2UyemtOd0JrTHlGdzJMNERUdzBENnpfR1htajUxaHM?oc=5",
+   "utc": "2026-12-26T14:44:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
+   "utc": "2026-12-26T14:43:11Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
+   "utc": "2026-12-26T14:13:39Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
+   "utc": "2026-12-26T14:06:01Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
+   "utc": "2026-12-26T14:04:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-26T07:16:52Z",
+   "utc": "2026-12-26T13:57:51Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
+   "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
+   "utc": "2026-12-26T13:56:32Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Buffett's children remain in control at Berkshire... for now",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+   "utc": "2026-12-26T13:52:10Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
+   "utc": "2026-12-26T13:51:26Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
+   "utc": "2026-12-26T13:49:43Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-   "utc": "2026-12-26T06:26:52Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Ecuador landslides triggered by heavy rains kill 17",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
-   "utc": "2026-12-26T06:19:49Z",
+   "utc": "2026-12-26T13:46:20Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "US warship spotted off Cuba as fears of military strike mount",
+   "title": "US fire truck maker struggles to clear backlog despite expansion",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-   "utc": "2026-12-26T06:07:43Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
-   "utc": "2026-12-26T06:00:01Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "CMTL.N",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44WkJFbE1abU50SDliYWhaY1BWeGdiRU9Pb3JYQjNVMU55dW14NndNN1dFaHd1RjY0eFdBQ0c5T0prY1lIS052anBJTzRUVEV1VzAwQ3BrNkRJTnN2c211WnFhaEF0MUZlQWMwejd6WQ?oc=5",
-   "utc": "2026-12-26T05:12:45Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5",
+   "utc": "2026-12-26T13:43:52Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
-   "utc": "2026-12-26T05:03:39Z",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5",
+   "utc": "2026-12-26T13:41:43Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
-   "utc": "2026-12-26T05:01:53Z",
-   "tag": "AI",
    "breaking": false
   },
   {
    "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-   "utc": "2026-12-26T04:59:33Z",
+   "utc": "2026-12-26T13:41:27Z",
    "tag": "WAR",
    "breaking": false
   },
@@ -88,88 +128,48 @@
    "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "utc": "2026-12-26T04:58:59Z",
+   "utc": "2026-12-26T13:31:27Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "0LWO.L - | Stock Price & Latest News",
+   "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rMnpKN3QyQk92dHpRZHlxMnNUdjFVRGZGOUhaWjVSTVVhY3lETGFJLUN4UkpiZV81Sy1QT29Ndk1ZNllpLWdKdDkwSW50d2N4b2dNQkJreDFDbXZSa0ZhNy1hNGRQenY5THlQOTVzaw?oc=5",
-   "utc": "2026-12-26T04:58:45Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-   "utc": "2026-12-26T04:45:22Z",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
+   "utc": "2026-12-26T13:23:28Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "SharonAI Holdings Inc (SHAZ.OQ) | Stock Price & Latest News",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UWpaSVFQbnVrRWVlYXJVd1JzbmJxeDhqc05DUGtRV3N5SmdHVmowT3AyT2tjYnIzTDNjNkJ2YmVXVng5YnFqdXhVZm43dmd5SHVOUTZPd1YxQkUyR0ZHWG9jXzBxQjk2?oc=5",
-   "utc": "2026-12-26T04:39:23Z",
-   "tag": "STOCKS",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+   "utc": "2026-12-26T13:18:25Z",
+   "tag": "FED",
    "breaking": false
   },
   {
-   "title": "L1Z1.F",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80WmdRM29JSWszbG9CbGphUWhtd3BPRjRZUkhIMTVHdzhKSGZnVkd2dzRLT1l1NGIzZ3JGQmRqbFEzNjhfUWtWODVUem9qNVJOYXJCbXU3ZC1pVlgyTFNjOUIyWHotYWk3R1I3cDNn?oc=5",
-   "utc": "2026-12-26T04:28:05Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
-   "utc": "2026-12-26T04:22:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
-   "utc": "2026-12-26T04:13:19Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-   "utc": "2026-12-26T03:52:46Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5",
-   "utc": "2026-12-26T03:51:56Z",
+   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
+   "utc": "2026-12-26T13:01:00Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+   "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
-   "utc": "2026-12-26T03:42:02Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
+   "utc": "2026-12-26T12:50:24Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "SEI Select Emerging Markets Equity ETF (SEEM.O) | Stock Price & Latest News",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oWTVMM3hDdmZCOFMydXFIVFpUOGg1YnlQVjNxcnBIdlVSdS1xRW1YZjl4eHk2d00zUGRENmliU3FxZ3RLalBldk93X25wb2Q0RmE2dEYxQy0?oc=5",
-   "utc": "2026-12-26T03:27:36Z",
-   "tag": "STOCKS",
+   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
+   "utc": "2026-12-26T12:35:00Z",
+   "tag": "MARKETS",
    "breaking": false
   }
  ]

@@ -1,18 +1,18 @@
 {
- "updated": "2026-12-26T14:57:09Z",
- "level": 62,
+ "updated": "2026-12-26T19:27:15Z",
+ "level": 50,
  "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   1,
-   12,
+   0,
+   0,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   36,
+   37,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -53,16 +53,6 @@
    "note": "FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential trave"
   },
   {
-   "src": "UK FCDO",
-   "country": "Ethiopia",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2026-12-23T16:58:30Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/ethiopia",
-   "note": "FCDO now advises against all but essential travel to West Arsi Zone and the A7 road in East Shewa Zone. FCDO continues to advise against all travel and all but "
-  },
-  {
    "src": "US State",
    "country": "Haiti",
    "level": 4,
@@ -83,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5",
+   "utc": "2026-12-26T16:53:01Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "What is a NOTAM? What the new airspace warnings north of Havana do and don't mean",
    "source": "Nacionale",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQVFlkQTJHLVdHYWZyVGgwZS1MMlJ3eXRERUlzTnNkWlJHX0t0Wndad0VpOGhWVnlKTmx6MTZWMzVlY1o4MVlWUUJFQkdHNERIMXBOYnVPNmJUa0dqMlMza0RFSUR1NTJoNFlVdl91VHZ6RFRuWDNQQ2JwekVsbVhiNjJlNjZ5ZXM1bzRlaGpqY3NyTWJTOUh0Z3R3Vk93QTVHclg0T2xuRlZONmY4Q1Y2dy1B?oc=5",
@@ -90,7 +91,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.0,
+   "score": 5.8,
    "airspace": true
   },
   {
@@ -101,7 +102,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.0,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -112,7 +113,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -123,62 +124,29 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": false
   },
   {
-   "title": "The U.S. issues new NOTAMs north of Havana due to potential military operations",
+   "title": "The U.S. issues new NOTAMs north of Havana due to possible military operations",
    "source": "CiberCuba",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXp4VERXS0JOb0xLc0tVUGRMTU81UXV2aDkyZ05nWUM0SEdVWDYtUlEwaFRYSVhHRVBJYldqX1pnUkNFZkZtb1hrZGlqMVE3LVRKQzFCWkh5UmFNZ1pvZk10bjI1QzNhbThhV1hkS1dPWTlsNnlYQlozc1dMMEtYMThQRXNZX2JSUjduNVU4T3ZsenNjUEcxVUdqeHBzMUJaTXRGcW9ORF9SRXFtYXZrbDk2QlJFSkUwV1dQeHV3?oc=5",
    "utc": "2026-12-26T11:37:41Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": true
   },
   {
-   "title": "CHARTED: Oil Trade Through the Strait of Hormuz by Country – Visual Capitalist",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeU1tdWFDbEwyc2R5ZEFYN3Y4Q3czZEZKX2ZMWUZWUjVDaHljOVZXY1dTX1h1LXFMSlNJcGtad1VURWhBaHFPWm5nNmY5YzJDX1B1RU1ISDFKWEs1US1TNkptS3lIYXVyWUZsdUM4OTFzRk8zOU1abWE5M3IwV0dtX2VqWlhBUW5mbERvOVVoU2EyR25PQk5qbk9PNXBfbmZ3NTFlR1hXVVZNUQ?oc=5",
-   "utc": "2026-12-26T11:14:20Z",
+   "title": "Why are Air Force tankers flying to Florida? Up to 19 tracked to MacDill, and no reason given",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmFEamVoOGxWS2dJcUgxcjdfelJKOHNDN3FyRFJXcHNYd25sUkRSQ0poYXpEWW1HcXdhaUphajY3RG1reEthaDVrRE5wNXMxZWd6aG9mODd2a3BIeWNFTHl6RVdxckRnQ1A5MVpsY1BOOFN4bndkVkZjLTNPTlV0OVhOUEp4Mld2ZmxmZGV3dFJhSjdXRV85T2FlUkg0SEJHMkFMdC1kOVZOYk0?oc=5",
+   "utc": "2026-12-26T07:29:40Z",
    "tags": [
-    "HORMUZ"
+    "AIRSPACE"
    ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Russia’s Sechin Says U.S. Companies Benefit From the Closure of the Strait of Hormuz",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQTE42Y0FZdEtIYTdNNDM2NlFtbjZmdUllZHUta1dOZ21HYTFnY2FTZzdKUlM4V214Ui1GTk9QX1R1ZC02MXBERW9BUFA3UUZzanZpaVFtUTN4YXpvcjB3dWxmUWZHX19ZUUswS3FaendKdjhBb3ZwNVRYT252VEp6ZldyUzNTQ1gycEp6ZGZQSHJqOXQwck9EZlA3OWZSZTV2TDFhUEducHZsRXhCcUdFR0tHTQ?oc=5",
-   "utc": "2026-12-26T10:30:52Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "Fuel Prices Could Keep Rising for Months After Hormuz Reopens, US EIA Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQeXMxOTdGVzVOLUhfa3hkbXliUU40aGNWanZ1RFRPMktrQVFZTW82UGhoOXpkR0k2cTZxQS1OYlR3NVM4MDZ2dTBOSHVPYXpOdnZpSXNCOWVHYXFKUWdxV2NPVzdfdUl0NXhlcnY3SWdxMjdkMGQ2ZlZOS3U3dkZtYVRQaDFvQXJQcGNBdVB6UFlhY3RDSzd1bW1Hd3V3b0FTaEVSeUNiUQ?oc=5",
-   "utc": "2026-12-26T10:12:31Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.8,
-   "airspace": false
-  },
-  {
-   "title": "IRGC claims two more oil tankers explode west of Strait of Hormuz",
-   "source": "Public TV English",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRk9BM0FSdXJXV0tDTXRMTnE1MDZldThQUVZIcE9mbGx6QXp5ay14VUJDcFgwSXdmeFNKaUtiZV9ETUVockpCRk90ZW0xanhpaEplSjRQMjhiXzU4X0c3WGVPYUVqeUlQN01QQXJTS1l4SDMyblNSWmd6cEcwVzJCNk1SVXQ0Rm1hTDZHNkpyb0dYbzVqUGxFaTVn?oc=5",
-   "utc": "2026-12-26T09:11:18Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -189,20 +157,38 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 8.6,
+   "score": 8.5,
    "airspace": true
+  },
+  {
+   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
+   "utc": "2026-12-25T13:48:31Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
+  },
+  {
+   "title": "Iran Lets Two Gas Tankers Sail to India Through Hormuz, Sources Say",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOZ2tKSXpRQ2RURVJRWkNUcVFBMU9sNGRYc3JqUWFLMWdOSnRBS0R6Nm1GYkFBaGpDVkg5RDg3NFI2NXRfZmlEaFBMODBDQkxwNmw3NG5iY0Q4NjFsR1pZMHJvLUlybnVodV85UmN1Nm1oV01qS1hkdXFxb3BZZGFWYTFLT25vYk9FeWZqUXVjQ2NjZFdQOVBTbXFFMzQ1QQ?oc=5",
+   "utc": "2026-12-25T13:35:50Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.8,
+   "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 70,
+  "count": 1,
+  "global": 66,
   "baseline": 2.3,
   "samples": 35,
   "hist": [
-   [
-    "2026-11-13T00:04:34Z",
-    0
-   ],
    [
     "2026-11-13T01:54:33Z",
     0
@@ -870,6 +856,10 @@
    [
     "2026-12-26T14:57:09Z",
     0
+   ],
+   [
+    "2026-12-26T19:27:15Z",
+    1
    ]
   ],
   "box": [

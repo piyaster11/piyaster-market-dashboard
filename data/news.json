@@ -1,174 +1,174 @@
 {
- "updated": "2026-12-26T14:56:49Z",
+ "updated": "2026-12-26T19:26:55Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (7)",
+  "Bloomberg": "ok (9)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (17)"
+  "Nikkei Asia": "ok (15)"
  },
  "items": [
-  {
-   "title": "Ousted Bangladeshi PM Hasina reaffirms return plan, government dismisses it",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFFOMUhhZEI3Y0paalRxOUVObUNMZjVONEppSnk5aUpqSmtGd1Vjd2NCNVlCY3RNcG5VTUFYRktwVW1lb1BfaHJUZTV2SnJ1czdFc0p4SXAydjVpVHMwVXNya0EybEx4VnZscFhmNEl4ZXNDV1h0VjBUZ0cwazlzNGhGR2kwUVZiWkJfS2UyemtOd0JrTHlGdzJMNERUdzBENnpfR1htajUxaHM?oc=5",
-   "utc": "2026-12-26T14:44:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "MLB Labor Dispute Threatens 2027 Baseball Season",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-26/mlb-labor-dispute-threatens-2027-baseball-season-video",
-   "utc": "2026-12-26T14:43:11Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Seven killed, 60 wounded in Houthi drone strike on school in Yemen's Taiz, government says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOOTlmcDVXV2YzVHdBQmptLWxnUUl1R3hGNEpBMW9wVG5aRTlXSXVvbHh1eTRYZjRvNXk3bG5tcE5xSUpjY0QyYm9kc04yN2ZXNWlUeDI4TVZXWDdaSEhCWVN0aldyeTdCeWp4SFRxZDhlNFppM2RkX3hvaURhM0Y0dFhDZUNaYkZ2QWVDWF90MVdoaXVyM2pfS3Fnal9id3gyUk5DelpvTU4ycVg0bERPN1B3?oc=5",
-   "utc": "2026-12-26T14:13:39Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Decide this for me! Should we ditch NYC with our 2 young kids for life in the countryside?",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/make-it/2026/12/26/should-we-leave-nyc-and-raise-our-kids-in-the-countryside.html",
-   "utc": "2026-12-26T14:06:01Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "I don’t want to exchange holiday gifts with my friends anymore. How can I get out of it?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-dont-want-to-exchange-holiday-gifts-with-my-friends-anymore-how-can-i-get-out-of-it-cf36030a?mod=mw_rss_topstories",
-   "utc": "2026-12-26T14:04:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-26T13:57:51Z",
+   "utc": "2026-12-26T19:16:32Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Goldman Sachs says these stocks are too attractive to ignore in 2027",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/26/goldmans-attractive-stocks-in-2027.html",
-   "utc": "2026-12-26T13:56:32Z",
-   "tag": "STOCKS",
-   "breaking": false
+   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
+   "utc": "2026-12-26T19:15:00Z",
+   "tag": "MARKETS",
+   "breaking": true
   },
   {
-   "title": "Buffett's children remain in control at Berkshire... for now",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
-   "utc": "2026-12-26T13:52:10Z",
+   "title": "Foreign buyers snap up Japan companies at record pace in 2026",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNMkViUS1lYnN2MFVOT2t3NGthUTZtSGlBcVBqbnBkTlJjYTBXNnFMTjR0ZjdYc0RNR2R4QVRnRDR6LW5mdVlNS1MzY1oyY19ycGQ1b0N2QkNZZjlTeEVqOWY4WjVlOWJyWUtXbVA1RGVDcTlGWjlyU3U0TVNWdTNOaWxXRTQ3ZkhyTW1nSktOaVkzWXM0UTZ0N1kxMHlqblEwd0kzdXI2WnZ0bHVZZHc?oc=5",
+   "utc": "2026-12-26T18:53:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Israeli strikes in Gaza kill nine, including child, Hamas media reports a commander killed",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
+   "utc": "2026-12-26T18:50:52Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "utc": "2026-12-26T18:45:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "It pays to book your spring-break flight now — yes, during the holidays — if you use this travel hack",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/it-pays-to-book-your-spring-break-flight-now-yes-during-the-holidays-if-you-use-this-travel-hack-b4ee5961?mod=mw_rss_topstories",
+   "utc": "2026-12-26T18:38:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s mortgages and homes. Should I end the friendship?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "utc": "2026-12-26T18:30:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "I’m the Secret Santa for an unpopular co-worker. Do I buy him a $25 copy of ‘How to Win Friends and Influence People’?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-the-secret-santa-for-an-unpopular-coworker-do-i-buy-him-a-25-copy-of-how-to-win-friends-and-influence-people-dfbb0625?mod=mw_rss_topstories",
+   "utc": "2026-12-26T18:15:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Iraq militia warns residents near US embassy to move away, security tightened in Baghdad",
+   "title": "‘I’m so stressed’: My wife wants to buy a $450,000 home, but we have three children and only $80,000 in cash. Who’s right?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-so-stressed-my-wife-wants-to-buy-a-450-000-home-but-we-have-three-children-and-only-80-000-in-cash-whos-right-1efa0ef6?mod=mw_rss_topstories",
+   "utc": "2026-12-26T18:12:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "utc": "2026-12-26T18:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Gifting $19,000 tax-free sounds simple — until family expectations and strings attached get in the way",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/gifting-19-000-tax-free-sounds-simple-until-family-expectations-and-strings-attached-get-in-the-way-fc0ad235?mod=mw_rss_topstories",
+   "utc": "2026-12-26T17:56:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Christmas Saturday Special",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-26/bloomberg-this-weekend-12-26-2026-video",
+   "utc": "2026-12-26T17:51:31Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
+   "utc": "2026-12-26T17:42:30Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Brazil's Lula to return to Davos after 20 years, push for multilateralism",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQMDRqSVZGN2dTRnNvMmo1S3F5U1BIUWtBSGVFcXFqalVmLVhSVENJdnJyaVg4Mnlyd1ktdFhYanlDeG5NSms5QU9hZDZSMWtNeHRGZWR4eDJSRXVMMi05d0tBaEtHOEhIU0lRR1l4U05QOXJXbTJWT2E3Z3N4VXIwMU05U0FZNExYc1gtZWR4UWJFY3JIdmtEaHgyU3FGN1lqekZEZlpnd3dKaUs5eFdlTnRB?oc=5",
+   "utc": "2026-12-26T17:29:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, disrupting travelers’ access",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
+   "utc": "2026-12-26T17:16:45Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
+   "utc": "2026-12-26T17:15:53Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Two women killed in Riyadh by shrapnel from intercepted Houthi missile",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNYXJwSWxxSFVQNFc0SjVCa3k4WFNaWlFidGtreXdDYzNyQTlOTS11a1lOUkNESy10T1YySG1PRVNPUXZQa2dPZFFLM0RKdXFIWnhFc0JoR2loMDg5c1RFbkJYeU0xUjZQYkd5bWtrN2NmRUZlSUdTUC1zbU41TDVrd1FQeHp3cHFSNGdSVWkwcHhxeXc4OFFmU2FoZks2RV81RlcxclJrNnJPV2VuVmNLRmpiaGp4bFJueGRxdjdXLURha21lUjJuZA?oc=5",
+   "utc": "2026-12-26T17:11:21Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Iraq puts security forces on highest alert after militia threat",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-   "utc": "2026-12-26T13:51:26Z",
+   "utc": "2026-12-26T17:11:03Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Russian LNG Rushes to Make It to EU Before Looming Import Ban",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/russian-lng-rushes-to-make-it-to-eu-before-looming-import-ban",
-   "utc": "2026-12-26T13:49:43Z",
-   "tag": "WAR",
+   "title": "3 reasons this is a great time to buy stocks — and 3 stocks that insiders love",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/3-reasons-why-this-is-a-great-time-to-buy-stocks-and-3-stocks-that-insiders-love-e597b053?mod=mw_rss_topstories",
+   "utc": "2026-12-26T17:10:00Z",
+   "tag": "STOCKS",
    "breaking": false
   },
   {
    "title": "Chad President Deby says Boko Haram militants who killed 56 fled to Niger",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
-   "utc": "2026-12-26T13:46:20Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US fire truck maker struggles to clear backlog despite expansion",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPN3VfZWhxWVZrT0htSkdYRDlEZnhkQVBkZWJYYlpSa0dhWUpVQkxKR2tCUkYxQWRxV2t2LWZlQzlidFE3ek51RnhzcjcxVzM1MjZVcHkzX2VqZGVQeUNoY2IxdGk3bzRxV20zSG5oOXU0Rmp6bFdsa2RMaHBVbUV6SDZvbFJyVmJ1TkVjYUlYaklhRGxHbnlnbkhzRE1PS29EVmFXV3lFQTh6ZGs1cXVKZkdwTEE4cENJYjdya3BpRTJoNXhIV0E?oc=5",
-   "utc": "2026-12-26T13:43:52Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Maldives reassures tourists over Christmas celebrations after ban drew criticism",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaDJpR2ltS1NTLWM0djk2WDFibTVIWlVzX1BLNFRrcnF4OWVxU0lOTUxXQ3pnWFNHX0J2RmlHdUdRX0NyRGRqczFTaFhhWDU0ZFJVdVdxdjBUYzQzNmdLS2x5MnVWLTZWMnVsdy1YSVcxVFB6RVdEVmE0N1BJTzZWZnVXZFpxYjRCeWQ5bkRJV0lJVF90aEJrTmJfajA1Y0JYZXBuVF9jZ1Y0R2QxTmNTRy1JcTEtQ1l4UGZmeFNKejhIQlh1SlE0SXZnZkNSamUy?oc=5",
-   "utc": "2026-12-26T13:41:43Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
-   "utc": "2026-12-26T13:41:27Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "utc": "2026-12-26T13:31:27Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-   "utc": "2026-12-26T13:23:28Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US warship spotted off Cuba as fears of military strike mount",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
-   "utc": "2026-12-26T13:18:25Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "The S&P 500’s earnings growth runs through Nvidia and Micron — for now",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-s-p-500s-earnings-growth-runs-through-nvidia-and-micron-for-now-4d483bc0?mod=mw_rss_topstories",
-   "utc": "2026-12-26T13:01:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Petroecuador Halts Output at Key Refinery After El Niño Floods",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/petroecuador-halts-output-at-key-refinery-after-el-nino-floods",
-   "utc": "2026-12-26T12:50:24Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "These two professors say the unlikely solutions to America’s affordability crisis may come from the world’s poorest countries",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/these-two-professors-say-the-unlikely-solutions-to-americas-affordability-crisis-may-come-from-the-worlds-poorest-countries-effb44cb?mod=mw_rss_topstories",
-   "utc": "2026-12-26T12:35:00Z",
+   "utc": "2026-12-26T16:47:30Z",
    "tag": "MARKETS",
    "breaking": false
   }

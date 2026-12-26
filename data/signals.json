@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T23:44:19Z",
+ "updated": "2026-12-26T23:51:26Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   31,
+   39,
    35,
    35,
    "1.5 pts per headline"
@@ -73,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "FPL Gameweek 17: Boxing Day’s goals, assists, bonus + DefCon points",
+   "source": "Fantasy Football Scout",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORG5MRjZpTmJsREtUYTJuQWRPYjBBYkdEQ3ZyWE1XXzRrLThaRDR5RXUxdGFqVkdTNUxmVHMySUh2SGpSb3N3ajdMWFJpc1M0b041UFY0WTRSR1NtTElFNk5iZERHQU12d2pyVmRhbk9iVEhWY21zUnN0SlZjZXZVQjVwS0VzcERqVUF5SEhZVzFzdFRaX0dqanUxREgxTEU0WVIyelBuOG9rRTg4ckFXZVJ3?oc=5",
+   "utc": "2026-12-26T22:46:21Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 5.0,
+   "airspace": false
+  },
+  {
    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
    "source": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5",
@@ -117,6 +128,17 @@
    "airspace": false
   },
   {
+   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
+   "utc": "2026-12-26T11:56:42Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.5,
+   "airspace": false
+  },
+  {
    "title": "The U.S. issues new NOTAMs north of Havana due to possible military operations",
    "source": "CiberCuba",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXp4VERXS0JOb0xLc0tVUGRMTU81UXV2aDkyZ05nWUM0SEdVWDYtUlEwaFRYSVhHRVBJYldqX1pnUkNFZkZtb1hrZGlqMVE3LVRKQzFCWkh5UmFNZ1pvZk10bjI1QzNhbThhV1hkS1dPWTlsNnlYQlozc1dMMEtYMThQRXNZX2JSUjduNVU4T3ZsenNjUEcxVUdqeHBzMUJaTXRGcW9ORF9SRXFtYXZrbDk2QlJFSkUwV1dQeHV3?oc=5",
@@ -126,28 +148,6 @@
    ],
    "score": 5.5,
    "airspace": true
-  },
-  {
-   "title": "Two more oil tankers suffer explosions after hitting naval mines in Strait of Hormuz: IRGC Navy",
-   "source": "PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeHhkNXRMWFFSSEpUY2Z5WXZlMEtMSmdNaEhTaW1GbnpxYUhaLVBjdWdOZWtheE04LXhpN0N3eEdXdkFmMld4VG1FcDFxZldzS0ZUdFJWSy05RkltMTZlWWJHazNOZmlscnpYVm1vZ2hsX0NWajFQeUFtcHVNUkd3eFdIeTFKbjBjd3VWRGFQNjBEakY3QWRneFNaaC1IQjh2LWgwd1RiWE96T244LW5sb3FhTHA0MnVmNTVDX2poMGp0UUQwYlJVNHFDS01tYURvRWZsNE5vbFpma1BBX0E?oc=5",
-   "utc": "2026-12-26T11:16:50Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran Navy warns of ‘irreparable consequences’ after third tanker catches fire in Strait of Hormuz",
-   "source": "PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOaWs3REZvYVQxdXBwdWpFYlFVZEJ2d3ltQU9ReWNzdzg1QnppWXp4NTJsaVRQZlM5MHloZXVBWU5pRS1PZ0NSYnJXei16UjQwdG9iZkMwYVZ3VnhWYjZCaXpnSEVSbFlJd0xyMDl3Vk55UjhtVzRacDZqRktuMjZvdWJhTlRGYUdHNkZUeEZyUWpIT0gwWVlKZjI3aFFva1lSamNHV3lXR1RDdF8wUTlTOXhEcUJuLTZram9DVXBtY0h0RXhtdFN5U1ZNN25IU2ZVclltU3RHOTQzdHZ4YUMwR2hOLWxDQQ?oc=5",
-   "utc": "2026-12-26T10:23:55Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
-   "airspace": false
   },
   {
    "title": "IRGC claims two more oil tankers explode west of Strait of Hormuz",
@@ -185,14 +185,10 @@
  ],
  "mil": {
   "count": 0,
-  "global": 57,
-  "baseline": 2.3,
-  "samples": 35,
+  "global": 53,
+  "baseline": 2.2,
+  "samples": 36,
   "hist": [
-   [
-    "2026-11-13T09:39:55Z",
-    1
-   ],
    [
     "2026-11-13T17:49:42Z",
     0
@@ -859,6 +855,10 @@
    ],
    [
     "2026-12-26T23:44:19Z",
+    0
+   ],
+   [
+    "2026-12-26T23:51:26Z",
     0
    ]
   ],

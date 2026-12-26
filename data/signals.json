@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T01:17:00Z",
- "level": 56,
+ "updated": "2026-12-26T07:25:26Z",
+ "level": 70,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   27,
+   32,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   3,
-   9,
+   6,
+   15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   4,
+   8,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -83,6 +83,61 @@
  ],
  "headlines": [
   {
+   "title": "All Flights Suspended at Srinagar Airport Today Amid Persistent Snowfall",
+   "source": "Kashmir Age",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFJSTXAySEoyR1BFUDZ2Zi1SdTZQbC1Jd09JZGVkTEZKZnpkVi1aajJjemdkNjVud1lXUDBqVzdraWNkYktVSDhhYTZEYjFfZklBR2dGNURyLW94VWhmQ3JONklUUnpCeXYxOXlGNkJDOV9Ub3FyUVViSVRjTFVfbFFxT2NGMi14OUFfTkZwQVZBcEJEb1M0ZTJNWlJpSmhkUGEyTDBUaWZQX1k?oc=5",
+   "utc": "2026-12-26T06:28:48Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 9.0,
+   "airspace": true
+  },
+  {
+   "title": "All Flights Suspended At Srinagar Airport Amid Heavy Snowfall",
+   "source": "Morning Kashmir",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPQWtPVXV6TGNhdjlJX3lXQ2dqWmNUeVdnVmVzMWx2UW80YWFPQmlsdTFMVHE4NHVEVldFTVZiOVhIaWxaTUJqQ3R4ZU1tcEh4QWJqR3ZJd2pUQWVGdHlDWk43aFpJcnVOaWZJNEJDeFNVX2hTRGpXVTkydTBDNzlxaU1ETmFYR0pvVWlkNWhXbjJjVlVsRmRodQ?oc=5",
+   "utc": "2026-12-26T05:49:07Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.9,
+   "airspace": true
+  },
+  {
+   "title": "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWhSVk0tUVluVEZ3cWdtTXlZYUVMc3ZEN1lXWGloTGRyRjVlWG9FQXQ5TVQzNEZkRk9rejRpdjZFRE5QUFZLRHptbDROSXFCSDhzTjNjc0oybkVRZ3hObjNheVAzM2VwT0RmWE5DWTZoOUZmUkZJZ2dDX3dmYm9acGVHYTNWcUd6TXRucXIzbno5amR0ZVpqbE1rUU5ybmIzV1ZUWFgzWW5ITDZtMEE2S0xpSWRjQUxoRFMxMUFmMEJLV3hIUkJmQ2FXQmE1UHJDZWtfY0NSQzVIM1RQRGc5UjVkNjlDMF84amfSAfABQVVfeXFMTXVoekRBOHVFYzVxQXpHSlJBcC1LTXVrMFN1YXZxbE12SkVVMEZaVEYxbzBjZGd1cWNrazdlYzcwTkMySWVJMFR2WmttcUdJOS1meHhTRy1mQWVobmNaZHlHT0o2Z3I5TVpOQVplZER5YU9nWlZtakZMYm1wdUNFNXpRRlN3eTFMV0tveU40YW0yMmxJTjJoTjdMRXJVZEp3LVN0bDl4WXdsZGtvNVFmWXRfYzg1RDBLVS1KTi1RcGZzdC1FdHk0THN4YWZGeXF0ckNPbGN5UXpjaTFQUW5iUkVXVkRxQXBlVV9pZklmMFRT?oc=5",
+   "utc": "2026-12-26T05:18:16Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.9,
+   "airspace": true
+  },
+  {
+   "title": "🇺🇸 Bank executives are privately calling the AI hacking wave \"DEFCON 1.\" Jeff Snider isn't buying the panic yet. If this were existential, he says Jamie Dimon would be on TV pledging billions to protect your money, and he hasn't seen it. Europe's supermarket f",
+   "source": "X",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE44Z1lRRDd6MTg2UWpGY1BCVl9kZEJiTExzbWVQcGNZb2o0WXlDN1BMbTlDa05rWk1mR3p1NUFYSkJTMW96TkNyRkw5U2U1a0d4N2FCUjNXeW0wdk1GYmxpVHctcDJNNkxseC1lQw?oc=5",
+   "utc": "2026-12-26T04:05:55Z",
+   "tags": [
+    "NUKE"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "20 flights cancelled at Srinagar Airport, 16 train services suspended amid snowfall",
+   "source": "The Kashmir Images Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNX054U3htM0ZCTTAwMTdQcm5TZGtJRkxXcVBBQnRJSHJNOXhBeG5BMVJRQ3NGcEwyV0pEdjRaaE8yVW44Y0xsa05tdlcyN21lRGtXbzVzWkpyMnRLSjcyVHhUdTIyRlBaREo0bHRIanQ3a1VoTl9jd3R1Y0Z1T2RVN0tWQnk0VDE5YklwbUliVzNycGNCNWJqM0VqZm5SOTloNHJUTnRmRlR5R3BETERxMHUwRFZDYnpQMjV3NkNpRks?oc=5",
+   "utc": "2026-12-26T02:48:03Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 4.8,
+   "airspace": true
+  },
+  {
    "title": "Beyond Hormuz: Energy beneath our seas and above our fields",
    "source": "The Economic Times",
    "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxQT2R6b2YzOTdXQUxDallvVXVkV1NZSW9lQzJmcGs5RVpOMWhKTkozWVdmQ01ycVFicmwwZUk3VVZTQzVXUW1xM2x5OG14dUNWZGhhRHBPWVNBcEh4bk9jUm5FWFlpMGFpcXozWDhCazY4c1JtaEtic3FoMGlZZnlPTE0tQ3h1Z1lUSHFQSW43S0ZxdHFyaGQyTjhLUGE4b2N6M1J4NG81dzRjd2p0NndqaTVBcHp4UWlNREpGUHVia281ajlESFBpSTk3UnBsN3VydFhfODJ3Y3ZBVGRGdDVwS2c3QkprNHBsNDZJS1RLbnZtcVZYNW54TmFENXJVOFnSAYQCQVVfeXFMUDFYaktJQmp0WDFJZmFTWnVQY0ZGYkFEOEJzWXI1cWQ1bDVnRThFY1h6MXVnd3JGT3RaVlhUOFBUQmpkUVFqa3NWUVlTYXVXbFpwSWRycEVWc3VVLW5tVm9FS2Z5QXlCTkluT3ZEaFNPSzg0SWNGVVF1cTRCcGs5X2dBLVJwTGZ4cWxJVUpaLUI1LUUxamctbmYzd3VKcktpdlh0WEJsM3RFczQ2YWFkYmJTTlk2dnF1MWdsd1JSSEpDeDE1ajRDV3hOUjQxeXQ4eENtblJuYTNWWnF0Zmd6bkJ6a1BnajhFQXljQXR5OUFWbFM5VTJNeUh2TEY2azRLVXJRSnE?oc=5",
@@ -90,7 +145,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.7,
+   "score": 4.5,
    "airspace": false
   },
   {
@@ -101,19 +156,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 4.6,
+   "score": 4.4,
    "airspace": true
-  },
-  {
-   "title": "Strait of Hormuz blockade hands oil traders record payday",
-   "source": "Le Monde.fr",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNa2FrZWtKb2tKbjRmaUxxV1k1dVF5a2VWazdPVktKMWNBX2R1MlQyZFF5VlV3VWtmWDZyLWZrOWFScFJGTVhXamJIMFU2ekNDdV9ad2JGMFBUNnVTejRFTmtQbzJnVUdZRjdtN1p3S3ZWNV95MDZQclNzbkJLdUJfNm1RSW1vYzI5QXlvclBqWXFfeHZYWFlMMGRlczdYbEQwaWptM2RyVmhyUXdwRWtRbXBkNXdQTlZjNlFQdTh0RjVWUVlBekI2eVM0OA?oc=5",
-   "utc": "2026-12-25T13:00:07Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.5,
-   "airspace": false
   },
   {
    "title": "Iran says facilitated Chinese ships’ passage through Hormuz",
@@ -123,51 +167,18 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
+   "score": 4.2,
    "airspace": false
   },
   {
-   "title": "Iran Says Reopening Strait of Hormuz Depends on US Ending Hostilities",
-   "source": "Aik News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE9fN21meEtLUnY0NEUzTmZ0WHh2N3drZ2FETzkzRHVfcmpwV1JtWl9pVFdQTjBfUzhLVUtwRUk0cVlwVklxNWlGNU01X1ZJM0x4?oc=5",
-   "utc": "2026-12-25T11:44:00Z",
+   "title": "Two More Violating Tankers Catch Fire in Strait of Hormuz",
+   "source": "اسلام تايمز",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcW8ycVdjX2hNdUJ2bUhtUFRMTVA1b1VmcXpPWlNqUnB5eG5YWXJoaDRNV1BGNmF1T3V3Y1l2UlczbllxWWNfMHV0NmtWV1lLY21IMmpNeVNORGVKS1BRRzhCSUsxcDRBMkNaTlhlTzNHYkRHYWVxZVM3WU5BRVZQeVkzU1lnRk5TMFN5R0tCd1RaeGszQjBpMzFrUGVMRUJiQ2c?oc=5",
+   "utc": "2026-12-25T07:43:36Z",
    "tags": [
     "HORMUZ"
    ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "From diplomatic gains to economic ruin: The winners and losers of the Hormuz crisis",
-   "source": "Middle East Eye",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPb1p2TllWZzBXS1o4ckhWR3NYRlg2cDZSdE10SHdaUHNDZ1VZQ0tDckJwUVlGSzFkV2hFS3RxYklFb241NkxRS0VvYXVFU0IzNzhVekpoUUFvUk5DMDhMWk5PdHlrbkVhSVNGeGFxZzlQLXFuV0c0aDZWZFNhZDZJaXJvRkRINFVwMTA1a0RKbkdxVmp5NmhOdkdB?oc=5",
-   "utc": "2026-12-25T11:20:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "US targets mine-laying vessels in the Strait of Hormuz amid blockade disrupting global oil markets",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOMzRPSjlIQTd4QndKdm9CUHk1ZWxIaktfOERjc1A3VHpYMHV0Z1Zkd3dGNURqMFJFR3l4LXo3OU5scG96QXhMd0F5TGthdlVzbmg0QVVHbnktU096TkFWUnc5QU9UV0xvTk1jbDY3eGFJaWZXN19UOEJvbTF6eFdFcW13cWxwdWRDVzU1OEl6c2ctT3ltYVJZN0d1a3hvQdIBowFBVV95cUxPUktnalZhVFFxNkhBTHFVS0tOSVBzVE5rZWFhcHhQUVk5dnlocFVZQWdNeHlNQ2pwY0ctTHp6dkQ1WFh1djJsUkQxZ3RZR3NkbVVJOWNCNTFqdFl5eUpMc044SVlwQVMyeldla2VYZ2FxVG5ud1RvTVlKNVc1d0FMNjZSemNubmdydW5BRE1peGVjdmJNSFF5QVZ2OGtNMTVHY09B?oc=5",
-   "utc": "2026-12-25T10:12:02Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 4.4,
-   "airspace": false
-  },
-  {
-   "title": "Two more violating tankers catch fire in Strait of Hormuz",
-   "source": "Mehr News Agency",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOUW9iZU1jS2pBcWE2NTVmY21lZjNtckczNmVMWXk3OUZqMUUwZUVoOUZzSl96ekNjWFAzdFphbjJlb0dYX0FId0pSeFZuREJTV3FFQW4zLXREYUo0Q1hFUVgxVWJfV0daU3RVVWZrUkZmUFhKaDhkcnJJdFZNNWt3OVZydVB4VnpxLXN0NTJNOGY5QlZwVmdKXw?oc=5",
-   "utc": "2026-12-25T05:54:00Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.2,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -178,31 +189,16 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.0,
-   "airspace": false
-  },
-  {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-24T04:44:32Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 7.1,
+   "score": 4.8,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 48,
-  "baseline": 2.3,
+  "count": 4,
+  "global": 55,
+  "baseline": 2.2,
   "samples": 35,
   "hist": [
-   [
-    "2026-11-12T12:51:53Z",
-    4
-   ],
    [
     "2026-11-12T20:53:28Z",
     2
@@ -870,6 +866,10 @@
    [
     "2026-12-26T01:17:00Z",
     1
+   ],
+   [
+    "2026-12-26T07:25:26Z",
+    4
    ]
   ],
   "box": [

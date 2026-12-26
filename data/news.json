@@ -1,175 +1,175 @@
 {
- "updated": "2026-12-26T01:16:32Z",
+ "updated": "2026-12-26T07:25:09Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (13)",
+  "Bloomberg": "ok (14)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (27)"
+  "Nikkei Asia": "ok (21)"
  },
  "items": [
   {
-   "title": "Iran-backed Iraq militia says it attacked US base in Kuwait",
+   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
+   "utc": "2026-12-26T07:16:52Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Boko Haram attack kills 56 Chadian soldiers, army statement says",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNdUdhU2ZWYVBfMmlIZ1NxTGgzMkxSZ0dMVnI3MFpSeVhEVUYtMDVXVlY4SUlKcmVLMVhqSmNOMUlMeVBSMVFtd3B5S0Vad2M5dUIzZXRrZEc1clQxUGdkblJUUTZOV0hNejdHb3RWOU5WX3pBN2Yzb0pzaGdxdVo2b3NWVG9sTVMwOVFKQ0VUV09LVkFzRVh6Q3VnZjFLQlYtZnRnNHp4YnBQOUZtaDFjQWhfODh1ckY4UDJYcE5yUGJIMk1XU1VicHhVNy1HUQ?oc=5",
-   "utc": "2026-12-26T00:34:22Z",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPckxPTkJlUkJHSGwydXhWODJuSlI4ZmtZYVlPU0NEYml6RGgzcFpGWkNMRTdiTXh2dHNIaExLNUQtZGVNRzVWNDV1S1dQc2xnWDl0M1VkLXBicmdvOEdZaGVFVXVxSWJZTXl4cXlBQ2xMUHJ2THNIWXJNTGRxQjdPRFVDalVqNk5SNjNXVlhWUWVHT2pZRzVwTml6M2N3d3lrQlo0eG1ZYlRPdTBTMEJDUFJn?oc=5",
+   "utc": "2026-12-26T06:26:52Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Cash-Strapped Britons Turn to Boxing Day Sales for Essentials",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-26/cash-strapped-britons-turn-to-boxing-day-sales-for-essentials",
-   "utc": "2026-12-26T00:01:00Z",
+   "title": "Ecuador landslides triggered by heavy rains kill 17",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/ecuador-landslides-triggered-by-heavy-rains-kill-17.html",
+   "utc": "2026-12-26T06:19:49Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Commission highlights insurance reform for 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378744/commission-highlights-insurance-reform-for-2027",
-   "utc": "2026-12-26T00:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Stronger cryptography is key to building US alliances in Asia and beyond",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPbDAxY0c5Y2ZEN3dFczBGajNNcUdWRVZhUlUxUmlqVzBJX2xfUGZmM2Z5UER6RWZ0dENMTU9zemc0Wmx1NVVaSjZQTzdZMXFWU0NreFdzdEhGVndiYUVGRU9NS3FQb1ZpalBHbG5hb09KbTIwbkN2Tm05NlY3ejlhZ1BRclJGb0FWMFJqUWNFVHlnZF9vN1VveDRpZlFkOXVEdjZ0LTZXVFNPX1Q1U2N4WU10ZTA?oc=5",
-   "utc": "2026-12-25T23:57:00Z",
-   "tag": "BTC",
-   "breaking": false
-  },
-  {
-   "title": "Kyoto maker of 'noren' curtains targets wealthy overseas customers",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVUdvNjRSZmxxU0pWLXhIdldTN242WllwdGVCQmJRRUpZZkw1QzBXcXdxNGpuX1BuTlBydDRVWEc3a0JRTGtYZi1aNi1uX2RCR0dnVUlVdG9UU3EySzRDNFBKRk8tV25hMEFyMTJBblJ1NjRlMXdRcG9hTnVRXzA1VU9uOW9kckR2WFV6SWVNd3RHb2lHZ0I0dGdjREdndnJBOFZySlMyaGtiUVk?oc=5",
-   "utc": "2026-12-25T23:56:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Beyond Ayurveda: Slowing down at an Indian wellness retreat",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPSS1SRFZvY2FOOTR2b0d1bzhfN2dNcXZaZ2RjSlJ6VndTdW54aGJRS2FhRnRnNWZXYllYN3VhYmN4dmRjTlhIb1BLZHQ3T1lUaWxNNWJ1clpvYmhrLVBSX3E4cXltRngwMlBBZEhnQ0VlcDd6d080NkZtMDdTRTAtU3FtY21MVk5TcWdVOFNLbzZWb25GSDNtQXo0eXJwQQ?oc=5",
-   "utc": "2026-12-25T23:48:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Highlighting Japan's role in the Thai economy",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378771/highlighting-japans-role-in-the-thai-economy",
-   "utc": "2026-12-25T23:25:00Z",
-   "tag": "THAI",
-   "breaking": false
-  },
-  {
-   "title": "Ex-middleweight champ Ryota Murata to lead Japan's storied Teiken Boxing Gym",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUlctNUloTVgtREVuQWtxVE1tZWxfLUc4M2hNV1JZNzVhWDRpaHcwTG9EaXBRYlpESFNiWnVoREw1VGZYZEdXNWhYd3NPRTloQ0JpbFdONl9TdkVRMnBXT1U5Vkh4ZnMtSWNQNEI2R1ZCTlhoWU11NmhOXzZnUmVFaHlHR3Vjc3VFUGlodFFDbWg1VFFwVllkNEVnZVZNTU80ZXBCU1BhaDlKSFVTQ3diRzJudEQ4Y3ZH?oc=5",
-   "utc": "2026-12-25T23:19:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Turkish coffee holds its own in the age of espresso",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOM0tkRGVtRzJZR3pzN25aSl9iNV9KTGViUFlWTGVnRlQxWWwxTWtDU05TVVVOOGEwZ0k1MnFyMHphSDNPQW00YUtsaHVwS3NlSmQ5eUpIUGtmT01kN0s4YjMyelVPYXRJMzQweHlsVUZBV0I5dHNjTTc2c0VNa0ZlRDROWUlXaFNCRm95LUltcURLbkZ6R2t1X1FvYWtwNmJfcGxz?oc=5",
-   "utc": "2026-12-25T23:17:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "7792.JNU - | Stock Price & Latest News",
+   "title": "US warship spotted off Cuba as fears of military strike mount",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNOUhRYkY4MXFjOXRScGhGNWJodFFjbzh2Q1RMNzhPVk5Ib05MRURKWm5GQUtQQS1FSjNsSUs4NEdTeHp2NWxtc0o0Q3R5S3hhcmhSZ0tvYzQ3NHhLX2duYlBKLXpsdXIxbkdnUldmMGFBb25DTl92ODl6Sy1XZUhad3VsZHVDczJHaUE?oc=5",
-   "utc": "2026-12-25T22:38:28Z",
-   "tag": "STOCKS",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5",
+   "utc": "2026-12-26T06:07:43Z",
+   "tag": "FED",
    "breaking": false
   },
   {
-   "title": "301622.SZh - | Stock Price & Latest News",
+   "title": "An AI attack on a central bank and UBS in Miami? One bank’s 10 wild predictions for 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/26/syz-group-2027-market-surprises.html",
+   "utc": "2026-12-26T06:00:01Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "CMTL.N",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNZURfd25TdHZrM3Q3UVN1enZxZDZsOFBWZ2JtV0pPU0JtYm55bEw1SGZSdzlOVzRQZmxMdW9Pc0paUVk5VnlzN2ZucDhFWV9mclVESlg2MDdBSmp5SlZqdkV6czh4NVIwdXM0bzVKbGhXM2ZUeFdYZVVHQ01QLTU2Wlg2Mi1DdzVRZlE?oc=5",
-   "utc": "2026-12-25T22:35:45Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Ekniti vows to address uneven recovery",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378675/ekniti-vows-to-address-uneven-recovery",
-   "utc": "2026-12-25T22:16:00Z",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE44WkJFbE1abU50SDliYWhaY1BWeGdiRU9Pb3JYQjNVMU55dW14NndNN1dFaHd1RjY0eFdBQ0c5T0prY1lIS052anBJTzRUVEV1VzAwQ3BrNkRJTnN2c211WnFhaEF0MUZlQWMwejd6WQ?oc=5",
+   "utc": "2026-12-26T05:12:45Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Compounding and the Long Game: Masters in Business with Charley Ellis",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/masters-in-business-with-charley-ellis-video",
-   "utc": "2026-12-25T22:13:06Z",
+   "title": "Why is Sheikh Hasina's planned return to Bangladesh contentious?",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNam9zTlNfWHExZy1HODQyR2Q4OGJVMThjRHVxeUp5Zk1xTGs4X21wbFdSSWoxVnhabU5ZNVdsTkxvLV9uT2FkMW9zaGRjbmktZ3VzNUV2enNQc1ZXeHRRYzFnR3pfblo2MXEzUFVhTVlMRjF4RnFqekY3cVlMOXJ0dUFHMXlfbWdUdVhaVEVPYmEtdXJBZlE3NzF2ZkJ4Nkh0eXdjQnFMMUpjMDZubnlIYUR0ako?oc=5",
+   "utc": "2026-12-26T05:03:39Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Tourism council candidates make their pitch to lead",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378726/tourism-council-candidates-make-their-pitch-to-lead",
-   "utc": "2026-12-25T22:04:00Z",
-   "tag": "MARKETS",
+   "title": "South Korea says suspected AI hack exposes data of 860,000 travellers",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5",
+   "utc": "2026-12-26T05:01:53Z",
+   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Charley Ellis on the Power of Compounding",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-25/charley-ellis-on-the-power-of-compounding-video",
-   "utc": "2026-12-25T22:01:32Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "World’s Largest Wind Farm Begins Operations in North Sea",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Alternative-Energy/Wind-Power/Worlds-Largest-Wind-Farm-Begins-Operations-in-North-Sea.html",
-   "utc": "2026-12-25T22:00:00Z",
-   "tag": "MARKETS",
+   "title": "EXCLUSIVE: Serbia's presidential frontrunner says blast cause unknown, too soon to blame Russia",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOQWliRVlKcWJ6eElleFZEaEVUeWFUYTkzQV82WXV3MzJhaS12Y1lpWmtXY3JXQl9lQlFRVzNWdlg3cFd3VmhJQkZRUUhYa05pSEI1Qk1fUTdMald0RG1DUjBUaUxGc0pxNFBjSDVwZWxiRWo4WmRuNVUzQUV2UFVHUnVkUXhGa25vZ1J0cDloOFhwbVZILWtKVk5hTUFLcUp0U2lFZjdSMVdJdVlEQzFGMmJmWnBkeE9mM09kOUNrMUlHLW9GaHp3?oc=5",
+   "utc": "2026-12-26T04:59:33Z",
+   "tag": "WAR",
    "breaking": false
   },
   {
    "title": "Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOM283UGR1NFVMcXgzOFY5MTJJNDlWbnV6RkFDWngweDB0OXZfOUl1TlZzeURvTm5BUzczc2pYanJJVU5nM2ZrblJfWHBjTDFOTjZ5Ynk1dXNyVEtpVjRDTDV1b0hxWk1QY3JHbGVVU1R0QzBoaGpQeHh6M2lYS3Jfck5IdFZDVGhZQnZjNVJqSjVzR1EzN0hpSlRaaFZyaG1yU0VaaVViU0pkMlhpVFJhNktXVE9HdHlmTlNHVlJHdy1FcnNzQnFhNllJN21aeWM1Y3V0WQ?oc=5",
-   "utc": "2026-12-25T21:40:21Z",
+   "utc": "2026-12-26T04:58:59Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Exports record robust November expansion",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3378669/exports-record-robust-november-expansion",
-   "utc": "2026-12-25T21:26:00Z",
+   "title": "0LWO.L - | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5rMnpKN3QyQk92dHpRZHlxMnNUdjFVRGZGOUhaWjVSTVVhY3lETGFJLUN4UkpiZV81Sy1QT29Ndk1ZNllpLWdKdDkwSW50d2N4b2dNQkJreDFDbXZSa0ZhNy1hNGRQenY5THlQOTVzaw?oc=5",
+   "utc": "2026-12-26T04:58:45Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "At least 13 killed, 7 injured in Brazil retirement home fire, AFP reports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
+   "utc": "2026-12-26T04:45:22Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Crowd crush kills 19 in Nigeria after false report of Christmas food handout",
+   "title": "SharonAI Holdings Inc (SHAZ.OQ) | Stock Price & Latest News",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPeDlma1BDaU9JN3I5MEdSZml0NFV0cDNNbzBpajdwZTRianN6bXdNcnJoX2NPSHBNQTVzNVA2U09sS0FfOGo1R09MMlFGcWM4WU5tR0pZOXAySkhSenhUM2hsM3J0NFNLYzNKcVV3YlM4WlFvNUVsU0tqVm9WY0JYazhpOUdJdVlJZ3NhbUZySWtjM2x5MmRsUE9wMmdrOXI5MmptbTZTT3pwWUZrNmR0ek1JMFE1Nm9FU2g0?oc=5",
-   "utc": "2026-12-25T21:23:14Z",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE94UWpaSVFQbnVrRWVlYXJVd1JzbmJxeDhqc05DUGtRV3N5SmdHVmowT3AyT2tjYnIzTDNjNkJ2YmVXVng5YnFqdXhVZm43dmd5SHVOUTZPd1YxQkUyR0ZHWG9jXzBxQjk2?oc=5",
+   "utc": "2026-12-26T04:39:23Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "L1Z1.F",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE80WmdRM29JSWszbG9CbGphUWhtd3BPRjRZUkhIMTVHdzhKSGZnVkd2dzRLT1l1NGIzZ3JGQmRqbFEzNjhfUWtWODVUem9qNVJOYXJCbXU3ZC1pVlgyTFNjOUIyWHotYWk3R1I3cDNn?oc=5",
+   "utc": "2026-12-26T04:28:05Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Sudan's military and rival RSF battle near Ethiopian border",
+   "title": "South Korea to begin work on nuclear-powered submarine, seeks US fuel",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNWkdqZXA5em1tX04wYzV5QlVsYk15Z1RIYlg1S2JlbTRQSkRCMjk5WTl3Zmc0aUlRX2ZhS1RFMGJIeEphYXpDVGtVNWRTVUMzXzBNUnJ1dlJyQ2Y2UXJ5aHZEX3hidU5ScEFPbWh0b1pZNkk4ZGhGTWt1MVBUdFdhMlZ4ZF8xRTBIWHNGUXpqanI4NG1FVmVGZWtvUlVXZWItMUx4OHcwYk9KZFliWHJGUEVrbEk0Umc?oc=5",
-   "utc": "2026-12-25T21:20:09Z",
-   "tag": "WAR",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHp0ektwNUlOOVVLSlNXYkd0NEVSR1E2VkRNMURHdEwwX0prNnFHbGxGWlh3Zk9IVXlQRU9wUGdJUzkzVEpnVndHQXRadkFHWHRDZlNuRnk5Z0pOR2k1S2d3Qzg3bHJtM3NOWDZsMnlPRE1pQjlydlhZUTlzTTNEZjAtQXFFdTFEbGk0bDNHQ1p6Qk82OE9ZZDdkSS1hY1pudUZ0REdFZGhmOXVaeENKaWZpaENaNjFBenlQVVFQVjl4Qm8?oc=5",
+   "utc": "2026-12-26T04:22:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China Plans Controls for Solar, Battery Output Capacity in 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/china-plans-controls-for-solar-battery-output-capacity-in-2027",
+   "utc": "2026-12-26T04:13:19Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
+   "utc": "2026-12-26T03:52:46Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Japan residents sue GLP to halt data centre project, first suit against developer",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOdVZqdWktV094ZkZXM1Bfa3lpOFF6a25LQy05X1VHMHl2VEJDRGdOZ1NJUXB4U1hlb0NKZ2U2NjBSX1BDNlFKWXlRdkZ1eDJybk9maWFZMm9DdlRBZUNDSUpBVkZ6bTg0VjA4WTVmWTEyU3pOcm1Gdm9YUkVZV1F1cENUaDF3NzM0Q3lDOGdrWndwY0FmWnp6Vm5GTGl5QUJQT3ZRdlhRdDN1eGlGdGIzR0Q4RG1pX045eXg2R0RKMVFPaFk0N3B2Ml9R?oc=5",
+   "utc": "2026-12-26T03:51:56Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Malaysia King’s Cabinet Pick Excludes Zahid, Anwar Says: Bernama",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-26/malaysia-king-s-cabinet-pick-excludes-zahid-anwar-says-bernama",
+   "utc": "2026-12-26T03:42:02Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "SEI Select Emerging Markets Equity ETF (SEEM.O) | Stock Price & Latest News",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5oWTVMM3hDdmZCOFMydXFIVFpUOGg1YnlQVjNxcnBIdlVSdS1xRW1YZjl4eHk2d00zUGRENmliU3FxZ3RLalBldk93X25wb2Q0RmE2dEYxQy0?oc=5",
+   "utc": "2026-12-26T03:27:36Z",
+   "tag": "STOCKS",
    "breaking": false
   }
  ]

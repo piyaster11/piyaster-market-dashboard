@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T05:55:56Z",
- "level": 60,
+ "updated": "2026-12-27T13:31:26Z",
+ "level": 50,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   43,
+   52,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   13,
+   19,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   5,
-   10,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -41,16 +41,6 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Mozambique",
-   "level": 3,
-   "ordered": false,
-   "authorized": false,
-   "date": "2026-12-24T12:59:53Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/mozambique",
-   "note": "FCDO now advises against all but essential travel to the district of Nipepe in Niassa Province. FCDO continues to advise against all and all but essential trave"
   },
   {
    "src": "US State",
@@ -73,6 +63,50 @@
  ],
  "headlines": [
   {
+   "title": "Iraq Adopts New Oil Marketing Policy to Maintain Exports Amid Strait of Hormuz Closure",
+   "source": "PUKmedia",
+   "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE14aGZUSHZJak1aaVVJckRBZHZ0eE5xaTQ5V0JJR3puSm92R3JFRVN4S1BXdkVwMlhWWVhQZ1JrdXhwLVJUd0RoX1NqMFcwQ1JoY213?oc=5",
+   "utc": "2026-12-27T12:04:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 4.9,
+   "airspace": false
+  },
+  {
+   "title": "Baghdad on High Alert as Kata'ib Hezbollah Orders Civilians to Evacuate Vicinity of US Embassy — TrendKia",
+   "source": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5qNU9ITGdSTmxINjJGR2JVeWQ1LUFkZTlhNzVHd09XTjJIaHhLZWxzMXpvaVI5SGJMS1J3?oc=5",
+   "utc": "2026-12-27T11:01:47Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Iranian Attacks Set Record as Tankers Burn Near Hormuz",
+   "source": "Limapagi",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYnJjREphSW5tR0FoUWI5UUpDNUlmNUlZTlV2azNTZUtWSTQ1S2pna1dhUjd5ZldNbTJGRHJ5dkVsUDljaWVCeDBCTlVFakVQQkp4LXhBSDAwUHBuLU9hZDBCWDZlSk83dTRYQg?oc=5",
+   "utc": "2026-12-27T10:30:06Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Two more oil tankers catch fire after hitting sea mines east of Hormuz: Iran Navy",
+   "source": "PressTV",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEhoWUZmNzJlWm9sb3lyVkZJTEVCR1B4UFdFRjJIOFlVMXdnSUtvWkdocnpFTDhOYUtQdVBYVGd6ZnJ5dnlVQkJCMTBaWHpLV0hhRWt4THpEcTNSMzdJR0t0eVpZQUhZX21HNzAyaEZLejhrM0EyM3NVZFFzVUJHV1JXMmpkWnNWWGVUWTlEQnN6ZXMwbWJCNTJsTmRhS2tmUjlVWHZ5dW5veGtjRUJhRjRZZ3JrbEtPVGs2cDVYMnNEejJNSHlySFh4Yw?oc=5",
+   "utc": "2026-12-27T07:01:16Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
    "source": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5",
@@ -80,7 +114,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.5,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -91,7 +125,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": true
   },
   {
@@ -102,7 +136,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.3,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -113,51 +147,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-26T11:56:42Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "The U.S. issues new NOTAMs north of Havana due to possible military operations",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQeXp4VERXS0JOb0xLc0tVUGRMTU81UXV2aDkyZ05nWUM0SEdVWDYtUlEwaFRYSVhHRVBJYldqX1pnUkNFZkZtb1hrZGlqMVE3LVRKQzFCWkh5UmFNZ1pvZk10bjI1QzNhbThhV1hkS1dPWTlsNnlYQlozc1dMMEtYMThQRXNZX2JSUjduNVU4T3ZsenNjUEcxVUdqeHBzMUJaTXRGcW9ORF9SRXFtYXZrbDk2QlJFSkUwV1dQeHV3?oc=5",
-   "utc": "2026-12-26T11:37:41Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.2,
-   "airspace": true
-  },
-  {
-   "title": "Two more oil tankers suffer explosions after hitting naval mines in Strait of Hormuz: IRGC Navy",
-   "source": "PressTV",
-   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeHhkNXRMWFFSSEpUY2Z5WXZlMEtMSmdNaEhTaW1GbnpxYUhaLVBjdWdOZWtheE04LXhpN0N3eEdXdkFmMld4VG1FcDFxZldzS0ZUdFJWSy05RkltMTZlWWJHazNOZmlscnpYVm1vZ2hsX0NWajFQeUFtcHVNUkd3eFdIeTFKbjBjd3VWRGFQNjBEakY3QWRneFNaaC1IQjh2LWgwd1RiWE96T244LW5sb3FhTHA0MnVmNTVDX2poMGp0UUQwYlJVNHFDS01tYURvRWZsNE5vbFpma1BBX0E?oc=5",
-   "utc": "2026-12-26T11:16:50Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.2,
-   "airspace": false
-  },
-  {
-   "title": "IRGC claims two more oil tankers explode west of Strait of Hormuz",
-   "source": "Public TV English",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNRk9BM0FSdXJXV0tDTXRMTnE1MDZldThQUVZIcE9mbGx6QXp5ay14VUJDcFgwSXdmeFNKaUtiZV9ETUVockpCRk90ZW0xanhpaEplSjRQMjhiXzU4X0c3WGVPYUVqeUlQN01QQXJTS1l4SDMyblNSWmd6cEcwVzJCNk1SVXQ0Rm1hTDZHNkpyb0dYbzVqUGxFaTVn?oc=5",
-   "utc": "2026-12-26T09:11:18Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.1,
+   "score": 5.0,
    "airspace": false
   },
   {
@@ -168,31 +158,27 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 8.0,
+   "score": 7.7,
    "airspace": true
   },
   {
-   "title": "Two More Violating Tankers Catch Fire in Strait of Hormuz",
-   "source": "اسلام تايمز",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcW8ycVdjX2hNdUJ2bUhtUFRMTVA1b1VmcXpPWlNqUnB5eG5YWXJoaDRNV1BGNmF1T3V3Y1l2UlczbllxWWNfMHV0NmtWV1lLY21IMmpNeVNORGVKS1BRRzhCSUsxcDRBMkNaTlhlTzNHYkRHYWVxZVM3WU5BRVZQeVkzU1lnRk5TMFN5R0tCd1RaeGszQjBpMzFrUGVMRUJiQ2c?oc=5",
-   "utc": "2026-12-25T07:43:36Z",
+   "title": "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWhSVk0tUVluVEZ3cWdtTXlZYUVMc3ZEN1lXWGloTGRyRjVlWG9FQXQ5TVQzNEZkRk9rejRpdjZFRE5QUFZLRHptbDROSXFCSDhzTjNjc0oybkVRZ3hObjNheVAzM2VwT0RmWE5DWTZoOUZmUkZJZ2dDX3dmYm9acGVHYTNWcUd6TXRucXIzbno5amR0ZVpqbE1rUU5ybmIzV1ZUWFgzWW5ITDZtMEE2S0xpSWRjQUxoRFMxMUFmMEJLV3hIUkJmQ2FXQmE1UHJDZWtfY0NSQzVIM1RQRGc5UjVkNjlDMF84amfSAfABQVVfeXFMTXVoekRBOHVFYzVxQXpHSlJBcC1LTXVrMFN1YXZxbE12SkVVMEZaVEYxbzBjZGd1cWNrazdlYzcwTkMySWVJMFR2WmttcUdJOS1meHhTRy1mQWVobmNaZHlHT0o2Z3I5TVpOQVplZER5YU9nWlZtakZMYm1wdUNFNXpRRlN3eTFMV0tveU40YW0yMmxJTjJoTjdMRXJVZEp3LVN0bDl4WXdsZGtvNVFmWXRfYzg1RDBLVS1KTi1RcGZzdC1FdHk0THN4YWZGeXF0ckNPbGN5UXpjaTFQUW5iUkVXVkRxQXBlVV9pZklmMFRT?oc=5",
+   "utc": "2026-12-26T05:18:16Z",
    "tags": [
-    "HORMUZ"
+    "AIRSPACE"
    ],
-   "score": 6.1,
-   "airspace": false
+   "score": 5.7,
+   "airspace": true
   }
  ],
  "mil": {
-  "count": 5,
-  "global": 52,
+  "count": 1,
+  "global": 63,
   "baseline": 2.2,
-  "samples": 34,
+  "samples": 33,
   "hist": [
-   [
-    "2026-11-13T23:39:17Z",
-    0
-   ],
    [
     "2026-11-13T23:59:53Z",
     1
@@ -860,6 +846,10 @@
    [
     "2026-12-27T05:55:56Z",
     5
+   ],
+   [
+    "2026-12-27T13:31:26Z",
+    1
    ]
   ],
   "box": [

@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-27T05:55:36Z",
+ "updated": "2026-12-27T13:31:00Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
-  "Reuters": "ok (100)",
-  "Bloomberg": "ok (9)",
+  "Reuters": "fail: HTTP Error 429: Too Many Requests",
+  "Bloomberg": "ok (6)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
@@ -13,20 +13,84 @@
  },
  "items": [
   {
-   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
-   "utc": "2026-12-27T05:35:44Z",
-   "tag": "AI",
+   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
+   "utc": "2026-12-27T13:15:00Z",
+   "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-   "utc": "2026-12-27T05:33:32Z",
-   "tag": "WAR",
+   "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
+   "utc": "2026-12-27T13:15:00Z",
+   "tag": "STOCKS",
    "breaking": true
+  },
+  {
+   "title": "Japan's SMFG set to acquire India's Yes Bank",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2JuUjVRbHRWZ0xhSE9yNUV2Z2FITUFYUUVCMFMwVGJFTXM5X0xIYk9FamhjN0pmSTZDb2VTcDlWenpWQTZUeFBZOXVFX0Q1WUlTTkpiVUhOM1p4SUd6dHpMb21DSVlxWndZZ0pxa3UwdTZ2YUZQandQZXNiZEVMWGhZb2R4Ui1QZ2Ntc0RGWklIclpYSHlN?oc=5",
+   "utc": "2026-12-27T11:14:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Young Chinese turn back to handwritten notebooks in age of AI",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0d6MU5WbWJZUEtDZ2ZlTHhnclRtYWlvLUFxQ2dwQlN1YTNYSUs4YUdnVnJGazNtamVtXy1JMUs2ODZjcFpxY1M1aWVXQmVES05wNVVWbjdITzg1c2VYMVZZVUx5V2VPdS0yWlY4UUlxdWg4eHNqeXJ5M0ZwNzVaQ2pyTUEzNEw5ZUMtLXlMTGJ6WWxwdEp6WEpWSHduaHRVa0k3QlFB?oc=5",
+   "utc": "2026-12-27T08:51:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
+   "utc": "2026-12-27T08:19:36Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Israeli military kills Hezbollah commander, group says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
+   "utc": "2026-12-27T07:53:10Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
+   "utc": "2026-12-27T07:11:01Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Japan automakers double lineup of foreign-built cars sold at home",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUTBDX20wSURmNTktRTNjM3RONWZoZVpjMjFLdnVWbDRzOW5Sb20tSzJFY2ZOU3ptZTQ4LWtaeVRxVEV6ZmdZOVFQRXJPdUM4bFBIR0hkWk5MZ1RTNkE5Z1VYX0FQX0U4R1dmYnhCRmFyVjZBc2hvc2o0LTYxV1JYMFBLZXZ0U3pJMjQxdkwzdDdGeE1ReVlwc0VLR0t2dDRYSUE0aVdSRnlyVWhGQWpB?oc=5",
+   "utc": "2026-12-27T06:40:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "utc": "2026-12-27T06:27:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
+   "utc": "2026-12-27T06:00:01Z",
+   "tag": "CHINA",
+   "breaking": false
   },
   {
    "title": "Botswana Minister on De Beers and Diamond Outlook",
@@ -34,7 +98,7 @@
    "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
    "utc": "2026-12-27T05:00:32Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
@@ -42,14 +106,6 @@
    "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUU9kbnVoUkpWdnVVc0dra2dRVnBpb1JjQ0JiSVhYOWZTeGdkLXZaQnRiX0ZWOFB1UnBQSXY2NkxhZHRUbndzbjExNUJkSVBselNDWlVfRnZkUEtFM0ZXNG5CSWpJSThMbEhPLXhJazk0NU9VelMtaXhqa3NDblVsd1A0ZHFBMzEzUVdreTNfYThWSzlNeWV2aWtqYm1iaF83Qll1ZWRLTjZlbmx2MExaX0VMZzBQLTctdXhz?oc=5",
    "utc": "2026-12-27T04:55:00Z",
    "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Israeli military kills Hezbollah commander, group says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "utc": "2026-12-27T04:51:43Z",
-   "tag": "WAR",
    "breaking": false
   },
   {
@@ -61,38 +117,6 @@
    "breaking": false
   },
   {
-   "title": "Pistons F John Collins (ankle) exits early vs. Bulls",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1FaYmhaRW5EUDdRd0ZubVRKazV6VFk3VWZpUFdVZk5BOHZMWW1CNDJaSUM0SGhMc2d0SmJWWlJ4REdHTTdVZE5XMG1uT1hlWDJuanhxeWdFbWVxNUVJM2FMRExJTjU4dTU3cnNzOUJ0RmJoYlBXQWU4RHA3UVJLajg0UEI0NHlSWjM0RDlFOUk5RDQ3U2ZJVXktVGZDQQ?oc=5",
-   "utc": "2026-12-27T03:48:52Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Jazz rookie G Darryn Peterson (adductor) out at least 1 more week",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNGx3WGpkeVhNT0ZXNVBMVG41SHA4bXhTTUVhbE9md0Y0UXNWVWx0Z0g1T0syVllnR0pyZ2ZOVks2X1NnQ0hSdG9mZkdzWDdxSFNnQTFfWk9WWlBhdVRqT1hvNDFINGMwbXlHOWl6U2dvUVNYcHlhREY3RExzcVYtQnFWbHF5Y2NnTGZIQTRqX3VZSGtGWGlYUnloVENfblpQTUxqdFlNc1otZS1X?oc=5",
-   "utc": "2026-12-27T03:47:24Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Hurricanes score game's last 6 goals, rout Penguins",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUhrSV93a0MtSUVNQm91eDdJQkFhWTZiaFBBeEhvX1VscktiQXEzeC1lbUFreTI4U2p6U1l4UTBoNVlDcXlaWXhwWk55TmJNbmR1UkY3LVhncjRsVlI3c1hhZTFhRXVVNW92ZzBUUnVQSmpCM2p2Ri1hcWhmdXlpSUtOZWVYTVFEMkxLYnJKZWdVOFQxTi00WGUyekhEZTJNRFRR?oc=5",
-   "utc": "2026-12-27T03:47:20Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Spurs-Hawks battle may happen without Victor Wembanyama",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXlzVUNWT3FVNlZ4b0ZHT1lCemNtckYzV3dydHFCWEFPczItc0ZTZWhsUlJ1Y1lXVi0zYVZCSWxhempSUjdPeHR4TnVmM1RLN0R1dEJFdi1RMUdzdzJ1VDVRU0lJRF9BeFNuSWdqUm5POWNnUjRlZURoZlpIQXVUbmFneV9KWjJEQ1dNQVJuRkltNTFHQ3JTTjBETWpsc2g0OXRkbGtQZE5uX1c5djlZbEdBdUc?oc=5",
-   "utc": "2026-12-27T03:38:05Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
    "title": "China's industrial profit growth slows to 3-month low in November",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5",
@@ -101,75 +125,51 @@
    "breaking": false
   },
   {
-   "title": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUZBVTR5UnhfRE9EbTl0aVpNdjBVSElLcjJpQ2lxd2gwWUE3b0pCZS1RVGV0XzlSaFNIeTkzMVF3Ny1IQnVBRjNVYmdlMzlNOFM5ZVhTaWIzUjd3dTI2LWVHVzdiQV9ZaHhjRi1BSmFUdEVTWDFwQ0lzQXVvWWpOd0JUR1dxaGFKLS0ycmVhZkVrR2U4T0ItNEpuVmt0MlFfaU95YXBORFRuYmhMZG00X1FDRmc?oc=5",
-   "utc": "2026-12-27T03:29:46Z",
+   "title": "Japan must have immigration debate, not close its doors",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0xIdVpNYWhtek84dGt1b1FBOV90WkNhZVFfaThqdG1ZTlcwcHF2UWxWWjFwQkE4dTdUV2NGeUM2WG5sb0hielBlUC1DbkxUSlJnUldFeDZ0dFRBWGdtUkQ1ZFltMWkyQU9UTDRlVU1Ob0doTTJmV0oyUmtLdklqNldCdVV6LTA2Y2NmaEdxR0p0Mk9uMXRQUW91TjY?oc=5",
+   "utc": "2026-12-27T02:07:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
-   "utc": "2026-12-27T02:43:15Z",
-   "tag": "CHINA",
+   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5",
+   "utc": "2026-12-27T01:09:00Z",
+   "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Falcons elevate QB Daniel Jones to active roster",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUd4UlpOQ2hQMzJsLVpMOWF5clFCOVhDLTFyekNzbGtJY0lLRFgzV0NjWFE0OWNZMG5CWVZ3MFpXckx5cXZ3V3lseVk5Wno5aV9GVFByTzA3WE1TOG5jdVZXaDRQN0Z2ZkRxTWJKOXVPcjBORGdIOVNiaGw4dklvb01nZ0s2eGU4Q3Rsb1VwZUw0YTlHMHZqbg?oc=5",
-   "utc": "2026-12-27T02:35:43Z",
+   "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
+   "utc": "2026-12-27T00:00:00Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWhyUlFUY3BSOFZDc21ERXd1UzdUS0ZkdFhFM29HRW5FOE11WmhXSWRTV0NMdXlwNnJZR2loSDZuRnhBemZwaTdPb2NiNDRZYVR2TkRQalRjUHVLVkRpUXlkTlN3aXZib3BLX3hEQkE2amJEaF9PNjVxVE43dUVxdjd3?oc=5",
+   "utc": "2026-12-26T23:38:45Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Lions star WR Amon-Ra St. Brown (rib) questionable vs. Giants",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlhZSXhWU2cxQVBaSDJ1bldhT0tKNVBDeFNWNTE2UzFleTdjaTRpd1RxeGVCMTdIeTJuRW1jTWxrWmxYN1Zlcl95bmRHQmZVTnA3X1c2NHExRExQV1l4dnZlYmoweDMxc1lmeGpRNmxJNVNPRUZjNHkycDBuVjFIWkZZckF3VTJpUW0yUWU5dkxKOGJrUG9sRy1HUFNpN3ZTZk53RWNHXzI?oc=5",
-   "utc": "2026-12-27T02:33:43Z",
+   "title": "Footloose in north Bali: Taking the less-traveled path",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXhkdVNyb0hfQVRHR0ZHdU9vcFZERUFkbXExdDlneXZtbS15d3dURk1qaVdKdGtSQ2QzckxQeFZuNFBkM1hKWUpPeWZtdE5FSFRHZEtsSHFGWmQyZFRFckhldExZNEpRYkFYTmpGLWxxbTZUTF80OTBXdFpWQmtVYURyRHFjNU5yV0hySl9QMzZJcFBtTkpfTThESE45VktBUHNvUEFGMkw?oc=5",
+   "utc": "2026-12-26T23:00:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Blackhawks F Patrick Kane expected to return Sunday vs. Flyers",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3ZSM2xPcHNiSjEzWlhWZVFYUXFTYms5cjZhLUlJbjlqR2kyU2pYOFFQa09pWms1WjZ2RmMtWElHQ3pNWkVKbU9aaHhrOXEzWElNeVctVFJVal9mNFFqeEVYZXhKcEtTaFJRMTZ2Z2F0RUYwQ2ZUSnhCZTRiYXFfZVFjY0s1eTZGbVpPdllveUJ3X19YaHI1MWd6UmNDSTNjWlhOZEFaTm1PZw?oc=5",
-   "utc": "2026-12-27T02:33:33Z",
+   "title": "Middle East LNG shipping recovers to 50% of precrisis level",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
+   "utc": "2026-12-26T21:26:00Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Pistons G Cade Cunningham (knee) out at least 2 more weeks",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1QxSWxublRYNlE5MzVXdXlRWTcza3owLTNpdmJoSTVkZnA5NXN3cGlSTW15VlF2Y1RaenhyakJxc0hFb2R4NGpBZDZfSUhaM0d5ZEdNVFZkdXAySkdqckRnb0JyUXBSeHhTZjk2YUNjNW5VNVlfN1pMY1FNU3QwUjAzTUJXbl9kTmtSRlA0bE5wU1FSQlQzRFZoRVkzYUQwQkU4?oc=5",
-   "utc": "2026-12-27T02:31:01Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Colts QB Anthony Richardson returns to game after elbow injury",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2c4cEhyRTZCaVJuNVZ5Z3BpSHZqaVoyeXVDMGc5SVNacHNZRVJEb3VhX2xNQ09ya2gzcWtkWk9Xa0paenRheUgtUUMwc3JqOV9TMm15bzlqWGRldWdBdUJmSHJXQUpnczBRMTNNU1NnOFNoRTRia09IQW9tcnBObkxFUDZ5SXpudVlTUWkzaEJneDhmaHNnZ195VjBXci1MUGQ1emZJU1pJM0E?oc=5",
-   "utc": "2026-12-27T02:29:45Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Indiana’s Nick Marsh declares for NFL Draft",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSXprS2dmRUxoQklTTFh2WUotYlUwX0F6d2NsSVNNVkpGcEx3ZGdxNjV0Q1dLeXFXczE5bWRHVGVLbFMxaE5rdFNpVmtxVXBwM0FQM0h2N1A2dEd1akx5bURqVGNjNnZiQnFWOWFnc3EtZ1FkelhWb1Q1emtBNGhtVUc4UHV5WEtJdzN4Nm5MOA?oc=5",
-   "utc": "2026-12-27T02:29:43Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
-   "utc": "2026-12-27T02:29:10Z",
-   "tag": "STOCKS",
    "breaking": false
   }
  ]

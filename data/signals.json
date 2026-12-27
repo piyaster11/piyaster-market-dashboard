@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-26T23:51:26Z",
- "level": 50,
+ "updated": "2026-12-27T05:55:56Z",
+ "level": 60,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   39,
+   43,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   11,
+   13,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
-   0,
+   5,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,17 +73,6 @@
  ],
  "headlines": [
   {
-   "title": "FPL Gameweek 17: Boxing Day’s goals, assists, bonus + DefCon points",
-   "source": "Fantasy Football Scout",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORG5MRjZpTmJsREtUYTJuQWRPYjBBYkdEQ3ZyWE1XXzRrLThaRDR5RXUxdGFqVkdTNUxmVHMySUh2SGpSb3N3ajdMWFJpc1M0b041UFY0WTRSR1NtTElFNk5iZERHQU12d2pyVmRhbk9iVEhWY21zUnN0SlZjZXZVQjVwS0VzcERqVUF5SEhZVzFzdFRaX0dqanUxREgxTEU0WVIyelBuOG9rRTg4ckFXZVJ3?oc=5",
-   "utc": "2026-12-26T22:46:21Z",
-   "tags": [
-    "NUKE"
-   ],
-   "score": 5.0,
-   "airspace": false
-  },
-  {
    "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
    "source": "The New York Times",
    "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5",
@@ -91,7 +80,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -102,7 +91,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": true
   },
   {
@@ -113,7 +102,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -124,7 +113,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -135,7 +124,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -146,8 +135,19 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.5,
+   "score": 5.2,
    "airspace": true
+  },
+  {
+   "title": "Two more oil tankers suffer explosions after hitting naval mines in Strait of Hormuz: IRGC Navy",
+   "source": "PressTV",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQeHhkNXRMWFFSSEpUY2Z5WXZlMEtMSmdNaEhTaW1GbnpxYUhaLVBjdWdOZWtheE04LXhpN0N3eEdXdkFmMld4VG1FcDFxZldzS0ZUdFJWSy05RkltMTZlWWJHazNOZmlscnpYVm1vZ2hsX0NWajFQeUFtcHVNUkd3eFdIeTFKbjBjd3VWRGFQNjBEakY3QWRneFNaaC1IQjh2LWgwd1RiWE96T244LW5sb3FhTHA0MnVmNTVDX2poMGp0UUQwYlJVNHFDS01tYURvRWZsNE5vbFpma1BBX0E?oc=5",
+   "utc": "2026-12-26T11:16:50Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.2,
+   "airspace": false
   },
   {
    "title": "IRGC claims two more oil tankers explode west of Strait of Hormuz",
@@ -157,18 +157,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Why are Air Force tankers flying to Florida? Up to 19 tracked to MacDill, and no reason given",
-   "source": "Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWmFEamVoOGxWS2dJcUgxcjdfelJKOHNDN3FyRFJXcHNYd25sUkRSQ0poYXpEWW1HcXdhaUphajY3RG1reEthaDVrRE5wNXMxZWd6aG9mODd2a3BIeWNFTHl6RVdxckRnQ1A5MVpsY1BOOFN4bndkVkZjLTNPTlV0OVhOUEp4Mld2ZmxmZGV3dFJhSjdXRV85T2FlUkg0SEJHMkFMdC1kOVZOYk0?oc=5",
-   "utc": "2026-12-26T07:29:40Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.3,
+   "score": 5.1,
    "airspace": false
   },
   {
@@ -179,20 +168,27 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 8.3,
+   "score": 8.0,
    "airspace": true
+  },
+  {
+   "title": "Two More Violating Tankers Catch Fire in Strait of Hormuz",
+   "source": "اسلام تايمز",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNcW8ycVdjX2hNdUJ2bUhtUFRMTVA1b1VmcXpPWlNqUnB5eG5YWXJoaDRNV1BGNmF1T3V3Y1l2UlczbllxWWNfMHV0NmtWV1lLY21IMmpNeVNORGVKS1BRRzhCSUsxcDRBMkNaTlhlTzNHYkRHYWVxZVM3WU5BRVZQeVkzU1lnRk5TMFN5R0tCd1RaeGszQjBpMzFrUGVMRUJiQ2c?oc=5",
+   "utc": "2026-12-25T07:43:36Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.1,
+   "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 53,
+  "count": 5,
+  "global": 52,
   "baseline": 2.2,
-  "samples": 36,
+  "samples": 34,
   "hist": [
-   [
-    "2026-11-13T17:49:42Z",
-    0
-   ],
    [
     "2026-11-13T23:39:17Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-26T23:51:26Z",
     0
+   ],
+   [
+    "2026-12-27T05:55:56Z",
+    5
    ]
   ],
   "box": [

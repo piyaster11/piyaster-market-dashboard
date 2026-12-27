@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-26T23:51:16Z",
+ "updated": "2026-12-27T05:55:36Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (7)",
+  "Bloomberg": "ok (9)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
@@ -13,163 +13,163 @@
  },
  "items": [
   {
-   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2026-12-26T23:02:49Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Footloose in north Bali: Taking the less-traveled path",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXhkdVNyb0hfQVRHR0ZHdU9vcFZERUFkbXExdDlneXZtbS15d3dURk1qaVdKdGtSQ2QzckxQeFZuNFBkM1hKWUpPeWZtdE5FSFRHZEtsSHFGWmQyZFRFckhldExZNEpRYkFYTmpGLWxxbTZUTF80OTBXdFpWQmtVYURyRHFjNU5yV0hySl9QMzZJcFBtTkpfTThESE45VktBUHNvUEFGMkw?oc=5",
-   "utc": "2026-12-26T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Three children, one woman killed in Florida mass stabbing",
+   "title": "AI-powered hack hits over 50 Chinese payment firms, Caixin reports",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZlRha0VaOFg2SkplMmNZeWJjRDBVTE4wMTduRmFjQ0ZLT1htckR4WkxwS3IwdDVCRzQ3WUZ4NS15bFh6ZWNkUHBTbGRBOEZjMS1RdXU0MDdNSzFvSHlCejVSRHNRZjdJSXFuSXJtS0ZZZmZ4UHFpank5cVZzZFg4ZWUwRHVrYTliUDc2bU00MmFfeDJwdjV2bnJYZW1nZm8?oc=5",
-   "utc": "2026-12-26T22:30:22Z",
-   "tag": "MARKETS",
-   "breaking": false
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQMHpHQzA2YW5HblB1Ui10N3o1OWZXMlNpc3FzMjVMcFg3eTJ2ajBQWXh0bkx6cS1uVGk0S00wdHVydF9iaDhqODdZend3QW1SUmYxcGlPNy00TWRBRFdjX1dPRkg5WnNvQlYwRlE5cXVoandzdjB3Y1NaaUtFM3laYXdOYnRpeFl4R0FLU1VHc1BObDhrR3VkdVhLSHM1QjlFeVNsWDhUZHN2WjYyeWNpaDZ4bkk1RWt2Smc?oc=5",
+   "utc": "2026-12-27T05:35:44Z",
+   "tag": "AI",
+   "breaking": true
   },
   {
    "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdHdOZEZwMmJBODVsQk9XalpSd2dWa0pfOVRQM1ZueS1hT3NpU25mQzhQdGEzUDlwbTE2TXlEMDdBRVFkNThmdm55ZkF1MkhOTFZsUk9CNVpjemxsdWFRUGJhSVlCZGZobTRsXzBkX3NsYVZvcmU5MUtYQUlzSXAzYktXcVZkOUczMEtNcDN2dHEzZC1YelFYZnE0dDByejY3dXFxTzJfcHducTNILUt6emtxbWY?oc=5",
-   "utc": "2026-12-26T22:04:44Z",
+   "utc": "2026-12-27T05:33:32Z",
    "tag": "WAR",
-   "breaking": false
+   "breaking": true
   },
   {
-   "title": "Hezbollah stages longest sit-in yet outside Beirut airport, cancelling flights",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPQnFvMmpRWjNLUmZYMlVJWmZ4YmVuSXgwSV9fdkZ4VWI1UmJ5aTVYRkpSN0NNS0hQQnV0T2QwNEN1WmFnMHRtVjFFb29ydmpNRldxWWFHWEF4SFlTOXBPUklEX2RobjdsOGRNMUx4UjREeVNwQXdGbDVlejZRdzd2dXA5Mm5TRDRtV1ZUR254LUFtSURyc1M0RUhYREV6SGRmaVNHV1VDb2VRbVZoWTlmOUdpX3VPRTBuaTJZYnFSMktVMEFndWJCdzNvekhPZw?oc=5",
-   "utc": "2026-12-26T21:47:31Z",
+   "title": "Botswana Minister on De Beers and Diamond Outlook",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
+   "utc": "2026-12-27T05:00:32Z",
    "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUU9kbnVoUkpWdnVVc0dra2dRVnBpb1JjQ0JiSVhYOWZTeGdkLXZaQnRiX0ZWOFB1UnBQSXY2NkxhZHRUbndzbjExNUJkSVBselNDWlVfRnZkUEtFM0ZXNG5CSWpJSThMbEhPLXhJazk0NU9VelMtaXhqa3NDblVsd1A0ZHFBMzEzUVdreTNfYThWSzlNeWV2aWtqYm1iaF83Qll1ZWRLTjZlbmx2MExaX0VMZzBQLTctdXhz?oc=5",
+   "utc": "2026-12-27T04:55:00Z",
+   "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "Poland says Russian drone crashed on its territory",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQQXJ1TEZQcmlIQzdIOGc4R1FPN3hJWDRBZ29pYnBNOGFwdUo3ZXl2VThLTG9rZXlyUV90c2lCUGZTckI2eVF2bXZ6V2tyVTA0M3NuMDEwSFU3TmNvcUlhTlR3cnNvX0xvOFlpN3E5NW5aRnFYbWZ0cXR5MEtkVzdBNTNyX3NrSHpCbVd6VkllVVZ1ZXFWWU9CR1BtSGtpd2I4V0xGNkZuOWJHMEhJU0F3?oc=5",
-   "utc": "2026-12-26T21:40:08Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Christmas crowd crush kills at least 20 in northern Nigeria, governor says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSm5ScldKSHRnRzVaLUZRV2MyQ2xXcHlMa2k5Y3p5YjE0TTg3UHVCcktzZm05SGNDX3lfVmZSYTExV2FKMkN3clJTcFBwZ0xJUTRBck40cGlqWHF6NVpQcDQ1M1RkOGRhaGlSQTNST3NxelRiSkJGX25SNXNzMjZHOW5zdVcxRGY4cUdVSUNyNG16MG5semQxVUUyMldnNzdGSl9peElVdVZ3WGZkV05iX01UbEQzd1E?oc=5",
-   "utc": "2026-12-26T21:27:11Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Israeli military says it struck Hezbollah's chief of staff",
+   "title": "Israeli military kills Hezbollah commander, group says",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTVZPdlpqOEhIWTVOcWEtaGw1SmxFSlBjeEtHZFctNUdETGdiVkJMaF9HTWlnMnBPeGNyNWhkWXhBeTVjNFJkdmZXY1hOQ0kxZEdidEJlaGZmWTV2NHlyRjBqWEY5RTAxT3ViNkdyWXA3TEw1M1kyZWprM0pGRnBhTlU3S09RbWpDalVBZW8zR0FKY0sxUC1waU5pOUlPNHg2OV95RUoxNHpUSEFWbHc?oc=5",
-   "utc": "2026-12-26T21:26:15Z",
+   "utc": "2026-12-27T04:51:43Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
-   "utc": "2026-12-26T21:26:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "U.S. Navy warship spotted off Cuba as fears of a strike grow",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/26/us-cuba-navy-warship.html",
-   "utc": "2026-12-26T21:04:40Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "China's lab-grown diamond boom, fading demand squeeze global industry",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPcC1WVnNjZjV0eEpJTUJfdkNqX3RaZnlWbF92ZjVzc1BCVFZra2drZkNKNklPaEt0LTZLb0RfdkxiZzRpVmZLS3pXc1d0Q2FSbXdIek5LQVlpRVBnVzE5dnNwX2Z1SjAzUksyd0wyc2IxbVAycVVLREFkeW9wbExiWFhPbUlyNFV1RjN5TlFDV1ZiYnZXbHNQQXppZHFDZ2J6dXJDRElOT0x0T2Nmd1ZabDZBdHN2VUo5ZHdHaEhDQnY5SzZGdjhj?oc=5",
-   "utc": "2026-12-26T20:49:57Z",
+   "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
+   "utc": "2026-12-27T04:15:02Z",
    "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "Russia pounds Kyiv with missiles shortly after first Christmas ceasefire ends",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/26/russia-kyiv-ukraine-christmas-ceasefire-ends.html",
-   "utc": "2026-12-26T20:05:20Z",
-   "tag": "WAR",
+   "title": "Pistons F John Collins (ankle) exits early vs. Bulls",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOQ1FaYmhaRW5EUDdRd0ZubVRKazV6VFk3VWZpUFdVZk5BOHZMWW1CNDJaSUM0SGhMc2d0SmJWWlJ4REdHTTdVZE5XMG1uT1hlWDJuanhxeWdFbWVxNUVJM2FMRExJTjU4dTU3cnNzOUJ0RmJoYlBXQWU4RHA3UVJLajg0UEI0NHlSWjM0RDlFOUk5RDQ3U2ZJVXktVGZDQQ?oc=5",
+   "utc": "2026-12-27T03:48:52Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "The UN's next leader must hold the line on climate",
+   "title": "Jazz rookie G Darryn Peterson (adductor) out at least 1 more week",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQNGx3WGpkeVhNT0ZXNVBMVG41SHA4bXhTTUVhbE9md0Y0UXNWVWx0Z0g1T0syVllnR0pyZ2ZOVks2X1NnQ0hSdG9mZkdzWDdxSFNnQTFfWk9WWlBhdVRqT1hvNDFINGMwbXlHOWl6U2dvUVNYcHlhREY3RExzcVYtQnFWbHF5Y2NnTGZIQTRqX3VZSGtGWGlYUnloVENfblpQTUxqdFlNc1otZS1X?oc=5",
+   "utc": "2026-12-27T03:47:24Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Hurricanes score game's last 6 goals, rout Penguins",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSUhrSV93a0MtSUVNQm91eDdJQkFhWTZiaFBBeEhvX1VscktiQXEzeC1lbUFreTI4U2p6U1l4UTBoNVlDcXlaWXhwWk55TmJNbmR1UkY3LVhncjRsVlI3c1hhZTFhRXVVNW92ZzBUUnVQSmpCM2p2Ri1hcWhmdXlpSUtOZWVYTVFEMkxLYnJKZWdVOFQxTi00WGUyekhEZTJNRFRR?oc=5",
+   "utc": "2026-12-27T03:47:20Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Spurs-Hawks battle may happen without Victor Wembanyama",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPOXlzVUNWT3FVNlZ4b0ZHT1lCemNtckYzV3dydHFCWEFPczItc0ZTZWhsUlJ1Y1lXVi0zYVZCSWxhempSUjdPeHR4TnVmM1RLN0R1dEJFdi1RMUdzdzJ1VDVRU0lJRF9BeFNuSWdqUm5POWNnUjRlZURoZlpIQXVUbmFneV9KWjJEQ1dNQVJuRkltNTFHQ3JTTjBETWpsc2g0OXRkbGtQZE5uX1c5djlZbEdBdUc?oc=5",
+   "utc": "2026-12-27T03:38:05Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China's industrial profit growth slows to 3-month low in November",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQWUlWRnZBVTl4d3pPN0lSNE1ubUFxREg2d3ZBWEltZ2REOXp4eFlOQlNKcDdQa1BLeWVZaU14QkFId3lHMV9QVGFoZDJ1SGhTYmZjSEpYZXFfYzVNaFdYcWFfZDdKSkE0RGE1WlpjQmo5dFpMQXRvZHNTUEZReTVIZmtZNnI4SVRkV0E?oc=5",
-   "utc": "2026-12-26T20:05:00Z",
-   "tag": "MARKETS",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5",
+   "utc": "2026-12-27T03:30:00Z",
+   "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "The Hidden Cost of the World’s Nuclear Revival",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Alternative-Energy/Nuclear-Power/The-Hidden-Cost-of-the-Worlds-Nuclear-Revival.html",
-   "utc": "2026-12-26T20:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
-   "utc": "2026-12-26T19:58:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Iraq puts security forces on highest alert after militia threat",
+   "title": "Ruthless Brighton show they belong at the top after 4-0 win over Fulham",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNLXV0V3huN1N0cWVfNklNNnVPd0hjTWNGdldyd1I5TDQ4aEpqbEJhVGtfRXBRbG5IbHdsaWttQVo0VUpzU0dENUxqSFBMcU1UVTkyOXVJbGptVkdET2RGSXlHMkwySnZSbzNHa2x2MnZ4Q0xDSDZISVE4bzh3QkQwRmpoakMzdUlRcm5kLWl1SGxGSDNYeFNRVUluRHJBVnowajdqLXdHZEZkSUI1X1JVZzhILXBmVy1pb1E?oc=5",
-   "utc": "2026-12-26T19:41:40Z",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOYUZBVTR5UnhfRE9EbTl0aVpNdjBVSElLcjJpQ2lxd2gwWUE3b0pCZS1RVGV0XzlSaFNIeTkzMVF3Ny1IQnVBRjNVYmdlMzlNOFM5ZVhTaWIzUjd3dTI2LWVHVzdiQV9ZaHhjRi1BSmFUdEVTWDFwQ0lzQXVvWWpOd0JUR1dxaGFKLS0ycmVhZkVrR2U4T0ItNEpuVmt0MlFfaU95YXBORFRuYmhMZG00X1FDRmc?oc=5",
+   "utc": "2026-12-27T03:29:46Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Brazil retirement home fire kills at least 14 on Christmas Day",
+   "title": "China's industrial profit growth slows to 3-month low in November as demand stays weak",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOaHpSUGhxeXVpRWNvVzNPT0VXSl85am8tcFl6SlRwdmh1anNZU3Via2U0LTAxMFRuODM1akJGY1dKN2huQVUxV0tfcGRzMm4zRUNFUXJkNllHT0VIUVZCd3cxNjB5aDlWQVNEWXBTX0pteHFGV1pBRDUtazRkc0pUMlI5YnpnUzljMTdkQmtMUEJaTUQ2TzRBekN2UUhFRWNiZG1xMGdYMUFsNXJCNTB1T29zWEFUbnM?oc=5",
-   "utc": "2026-12-26T19:35:43Z",
-   "tag": "MARKETS",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQVTlMbGpKQWJxLTFxNkE4Tm93aWgwM0JVdTZ0bzBieHo1WUNvVlBTU25HWC1WWWhyNHFMTlQ1TjZRWEtGQjVOSVQxSVNEOTRlMjRPWnRZTmxRYzU3Q2pYblppTzFYa3RJU2E4N2w2TklvaWtNbl9PVUVCS2UyTm1taGhaSTVHdmNMSGVSZERJaF9EME5JQi1SUWFScUtrSlAwc2c?oc=5",
+   "utc": "2026-12-27T02:43:15Z",
+   "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "utc": "2026-12-26T19:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Israeli strikes in Gaza kill nine, including child, Hamas says official killed",
+   "title": "Falcons elevate QB Daniel Jones to active roster",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOU0JSb3VRSUp2cnRTSmhYWHZHOVFRLWV3MmgzdkFtdmcxNXJtRkY1N0JnVzYzVWt6RmZCUkd5Ukt2dzllQXNkZHk3WlI5bmtPN09PSUo0UGJIS1BJUGFtM2YydjBwNlFETWJ6UlV6THp0Ylp3UlVSYmpPZE1WY2NiV0dqTE5LSmxPSm12cVA5X1hrWjlFMEs4NWVxYlBIQ1RXcVlpYThMc2I0RUhkQ3BBdTlydkFIQmh6eEE?oc=5",
-   "utc": "2026-12-26T19:23:37Z",
-   "tag": "WAR",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNbUd4UlpOQ2hQMzJsLVpMOWF5clFCOVhDLTFyekNzbGtJY0lLRFgzV0NjWFE0OWNZMG5CWVZ3MFpXckx5cXZ3V3lseVk5Wno5aV9GVFByTzA3WE1TOG5jdVZXaDRQN0Z2ZkRxTWJKOXVPcjBORGdIOVNiaGw4dklvb01nZ0s2eGU4Q3Rsb1VwZUw0YTlHMHZqbg?oc=5",
+   "utc": "2026-12-27T02:35:43Z",
+   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "I retired at 45 with $5 million and no debt. Why can I only justify splurging on business-class travel?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/i-cannot-get-my-head-around-spending-i-retired-at-45-with-5-million-and-no-kids-yet-i-only-splurge-on-business-class-flights-06fc8d3b?mod=mw_rss_topstories",
-   "utc": "2026-12-26T19:15:00Z",
+   "title": "Lions star WR Amon-Ra St. Brown (rib) questionable vs. Giants",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNUlhZSXhWU2cxQVBaSDJ1bldhT0tKNVBDeFNWNTE2UzFleTdjaTRpd1RxeGVCMTdIeTJuRW1jTWxrWmxYN1Zlcl95bmRHQmZVTnA3X1c2NHExRExQV1l4dnZlYmoweDMxc1lmeGpRNmxJNVNPRUZjNHkycDBuVjFIWkZZckF3VTJpUW0yUWU5dkxKOGJrUG9sRy1HUFNpN3ZTZk53RWNHXzI?oc=5",
+   "utc": "2026-12-27T02:33:43Z",
    "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Blackhawks F Patrick Kane expected to return Sunday vs. Flyers",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNV3ZSM2xPcHNiSjEzWlhWZVFYUXFTYms5cjZhLUlJbjlqR2kyU2pYOFFQa09pWms1WjZ2RmMtWElHQ3pNWkVKbU9aaHhrOXEzWElNeVctVFJVal9mNFFqeEVYZXhKcEtTaFJRMTZ2Z2F0RUYwQ2ZUSnhCZTRiYXFfZVFjY0s1eTZGbVpPdllveUJ3X19YaHI1MWd6UmNDSTNjWlhOZEFaTm1PZw?oc=5",
+   "utc": "2026-12-27T02:33:33Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Pistons G Cade Cunningham (knee) out at least 2 more weeks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOV1QxSWxublRYNlE5MzVXdXlRWTcza3owLTNpdmJoSTVkZnA5NXN3cGlSTW15VlF2Y1RaenhyakJxc0hFb2R4NGpBZDZfSUhaM0d5ZEdNVFZkdXAySkdqckRnb0JyUXBSeHhTZjk2YUNjNW5VNVlfN1pMY1FNU3QwUjAzTUJXbl9kTmtSRlA0bE5wU1FSQlQzRFZoRVkzYUQwQkU4?oc=5",
+   "utc": "2026-12-27T02:31:01Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Colts QB Anthony Richardson returns to game after elbow injury",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPd2c4cEhyRTZCaVJuNVZ5Z3BpSHZqaVoyeXVDMGc5SVNacHNZRVJEb3VhX2xNQ09ya2gzcWtkWk9Xa0paenRheUgtUUMwc3JqOV9TMm15bzlqWGRldWdBdUJmSHJXQUpnczBRMTNNU1NnOFNoRTRia09IQW9tcnBObkxFUDZ5SXpudVlTUWkzaEJneDhmaHNnZ195VjBXci1MUGQ1emZJU1pJM0E?oc=5",
+   "utc": "2026-12-27T02:29:45Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Indiana’s Nick Marsh declares for NFL Draft",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQSXprS2dmRUxoQklTTFh2WUotYlUwX0F6d2NsSVNNVkpGcEx3ZGdxNjV0Q1dLeXFXczE5bWRHVGVLbFMxaE5rdFNpVmtxVXBwM0FQM0h2N1A2dEd1akx5bURqVGNjNnZiQnFWOWFnc3EtZ1FkelhWb1Q1emtBNGhtVUc4UHV5WEtJdzN4Nm5MOA?oc=5",
+   "utc": "2026-12-27T02:29:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Musk says SpaceX will transfer two shares to claimed US child accounts",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOVGZjZzRNbkh2QlVtQTVEX0NlNHBRUGk0VENmRlFnNGxkX3ZHMndVSnNudnFPME9hRzBrNF9vUnBKOXFleGVtMm1jSEJZUWJydHFTX3lfdDRKa2VaM0paY2Nhc01EQUNQTDVIUEl0cWlxUDJlM0wzRjhiR0lXeFYydDQ2bmFHUE5uZHNlRGNBMHJQb1FtR0xYT0ZLY3lIQ2w5STVSbDFZTkd3SUtKd3VQTlRSQklkTjlhb1FqTWNQLXV3cUxz?oc=5",
+   "utc": "2026-12-27T02:29:10Z",
+   "tag": "STOCKS",
    "breaking": false
   }
  ]

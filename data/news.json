@@ -1,175 +1,175 @@
 {
- "updated": "2026-12-27T13:31:00Z",
+ "updated": "2026-12-27T18:55:01Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
-  "Reuters": "fail: HTTP Error 429: Too Many Requests",
+  "Reuters": "ok (100)",
   "Bloomberg": "ok (6)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (14)"
+  "Nikkei Asia": "ok (12)"
  },
  "items": [
   {
-   "title": "My daughter, 39, earns $115,000, lives rent-free — and has $30,000 for retirement. Is it too late to catch up?",
+   "title": "The stock market hasn’t bottomed yet. Here’s why I’m buying anyway.",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/she-has-no-plans-for-marriage-my-daughter-39-earns-115-000-lives-rent-free-but-only-has-30-000-for-retirement-what-should-she-do-923c358a?mod=mw_rss_topstories",
-   "utc": "2026-12-27T13:15:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Don’t worry too much about a broad stock-market crash. But these two hot sectors are another story.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/dont-worry-too-much-about-a-broad-stock-market-crash-but-these-two-hot-sectors-are-another-story-8d6a9507?mod=mw_rss_topstories",
-   "utc": "2026-12-27T13:15:00Z",
+   "link": "https://www.marketwatch.com/story/the-stock-market-hasnt-bottomed-yet-heres-why-im-buying-anyway-aa98ac39?mod=mw_rss_topstories",
+   "utc": "2026-12-27T18:29:00Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Japan's SMFG set to acquire India's Yes Bank",
+   "title": "US popularity among Japanese falls to record low amid Iran war",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQc2JuUjVRbHRWZ0xhSE9yNUV2Z2FITUFYUUVCMFMwVGJFTXM5X0xIYk9FamhjN0pmSTZDb2VTcDlWenpWQTZUeFBZOXVFX0Q1WUlTTkpiVUhOM1p4SUd6dHpMb21DSVlxWndZZ0pxa3UwdTZ2YUZQandQZXNiZEVMWGhZb2R4Ui1QZ2Ntc0RGWklIclpYSHlN?oc=5",
-   "utc": "2026-12-27T11:14:00Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOb0doMGVQWkVPSTNxTTBWVTdjQUJqbW5rUkZNc0pvUExTeUtYZEpxYnd0UGZKMTFVZlhzVEFmMTNfWVdRZG9VQWUzcC1rbl9Zc3NzbXVCTVZOTVdybEFMelNEd05YZGlDTHEzc3ZFTmQ0UUJ5M1N4T2NCRjlWYl9ZQzVDVVFfQjktNXZVME42M0RvY2hUZlBITWYtOTRhUkVyQ1V1RHJKOWlWS0FtMXVYWmRnWlpNMVZRMHhN?oc=5",
+   "utc": "2026-12-27T18:12:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Trump seeks to ban remittances from US to Somalia",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
+   "utc": "2026-12-27T17:55:02Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "At least 21 killed in Cameroon stadium crush ahead of concert",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPWHpuVnAtZ2lxcDFvZjI1amFyMHhpUWc2ejQ0TEJiQmRXRWZqVURaS0hJMnlmNk1udDJ4ZUx2LUd6cDItZF81OGF4MmpyNy0tT3gtcEhOYllNTGFXaWVOU3l5OTBWQWpNWXVndDgtOXBFLTM5cl8xVW5yck5CbGl2TXpUZDgwdnM1ek5vaXBjdmdHVmE2Y1ZfOC00ZXdVeG9GZGk4?oc=5",
+   "utc": "2026-12-27T17:35:45Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Young Chinese turn back to handwritten notebooks in age of AI",
+   "title": "Indian state promises security for Sheikh Hasina's planned Bangladesh return",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
+   "utc": "2026-12-27T17:17:21Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "The most popular Moneyist column of 2026 came from a man in his 70s working at Walmart",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "utc": "2026-12-27T17:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Israel's central bank governor to step down early in March after eight years",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTThmc2ZfRFFUeHhhR01pbnRjRTVDOGxyUkp0bmROUEJZWlBWaVczbTZhb3hUZ0txVnRIa2lQZHNfWVE5T2laNXFsNnhiU2x3WXNrdU1wbEZPcHZjLU1OS05Nem1MVHU1ZGNDRU5tdmdjZks0X2tGSGlOZkhCRG1VaDJhZWlJdHVhdVJEZ3JxX1ZNMVp5OWdpeVQ4cTBSMGt4MDlCT0Vuaw?oc=5",
+   "utc": "2026-12-27T16:45:43Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "‘I work full time’: I have a $4,000-a-month income and $146,000 in debt. At 69, how do I dig myself out of this hole?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-work-full-time-im-69-have-a-4-000-a-month-income-and-146-000-in-debt-how-do-i-recover-5d2af4ac?mod=mw_rss_topstories",
+   "utc": "2026-12-27T16:45:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Christmas Sunday Special",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-27/bloomberg-this-weekend-12-27-2026-video",
+   "utc": "2026-12-27T16:44:22Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Eleven killed in Saudi strike in Yemen, Houthi-run TV reports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
+   "utc": "2026-12-27T16:33:08Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Israel launches wave of strikes on eastern Lebanon, after killing Hezbollah military commander",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbVVkOEJIM1lSakhoWjBfUzhJVnh4UHVnVEZSRjlRc01DVlBCTTdPOTNIXzZuckJiQUxwMVk4WnpMUjhkYXJzbThsbGZQOXEwVTIxazktVnB3TFdNY29NVUtkX2haeUdtSjV5SmZEY18zZmRKVzJha2xUd1BtRVFyU2M2ZVZpeXUtVzFRZm1mQmdSMjZld2RFbHNDNWIyR3dNRWIxTm4tNE05ak5kN2VBcW0zTm5TcGh5TUZ2Y3phbUt4TXRfQ3c?oc=5",
+   "utc": "2026-12-27T16:27:08Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "‘We’ll never run out of money’: My husband and I are retired with $3 million. Why do I feel guilty about our good fortune?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/well-never-run-out-of-money-my-husband-and-i-are-retired-with-3-million-why-do-i-feel-guilty-about-our-success-80faf790?mod=mw_rss_topstories",
+   "utc": "2026-12-27T16:25:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China's DeepSeek, Moonshoot AI adopt Huawei chips to cut Nvidia reliance",
    "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZ0d6MU5WbWJZUEtDZ2ZlTHhnclRtYWlvLUFxQ2dwQlN1YTNYSUs4YUdnVnJGazNtamVtXy1JMUs2ODZjcFpxY1M1aWVXQmVES05wNVVWbjdITzg1c2VYMVZZVUx5V2VPdS0yWlY4UUlxdWg4eHNqeXJ5M0ZwNzVaQ2pyTUEzNEw5ZUMtLXlMTGJ6WWxwdEp6WEpWSHduaHRVa0k3QlFB?oc=5",
-   "utc": "2026-12-27T08:51:00Z",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOOC1oUlhCUmI5TVlMbTFNZWNqSTF0aHVsc3JYbmpqVm4zUUJSanBKbTczakNlMkNmckFGRTAzVldXUWNzNTlPTDQ5a0pwVU8wR0JhNDlIa0JZOV9HbXhSNkpaRTY3ZXJydUREc0NhZVdzVnZtUTl4bnozZ09YZjctU09kUEdHeG5PMVJYWl96aUdLTGgwekpkUkJiMjlRbEdOQzhoaGpmc0ZiRGMxTElzTnprMDFsbWt5S0FhbHhRZDZJWGJYcGt4Q2lJVXk2UDRuVUhuLXd3?oc=5",
+   "utc": "2026-12-27T16:17:00Z",
    "tag": "AI",
    "breaking": false
   },
   {
-   "title": "Russia Struggles to Restore Heating and Water in Key Arctic Port",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/russia-struggles-to-restore-heating-and-water-in-key-arctic-port",
-   "utc": "2026-12-27T08:19:36Z",
+   "title": "Vodafone says it was hit by cyberattack before Christmas",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNGJUTlAxVUtGaUJ2aEw3b0VrdU1hTGpHd0E2NmRaMkRNc1JndkVWSHljdFAteExZNmIxcTJzc3ZXa2tuZGFFUlhMMFlZOGN4dmhabGtHTlliY1gzNjNOY1VBZVQtRVU3NE54THRweFpiZXkwa0NJcXMwYU5wVHRjQkk3VDdLcm5teVdweGotSlNRWEVza3dUQ1BEU1FBcG0yaUxpMDFFa1U3ZVRrenloVlFmejJXS2NO?oc=5",
+   "utc": "2026-12-27T16:15:21Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Israeli military kills Hezbollah commander, group says",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/israeli-military-kills-hezbollah-commander-group-says.html",
-   "utc": "2026-12-27T07:53:10Z",
+   "title": "Iraq appoints new military commanders amid rising tensions with Iran-backed militia",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNZmI5a3N5N0tnNWFRUFBBNDc2YTJ0M0pwQ2R5emZZZ196ZkZhVHM1QUwzME5qWUthWjJvMzA5c3Q0ekpERzdUY3psRzAzTzdIck9fdllOcnpEQk9fRFJ4VzhHY0hXRGhxRGRKaC12UXlnekxyNUFKSUswY19CRUxETzlqTEd4UURDSG8yOWpJN3hDOXJhRVpGdUdRckdSejF5akxMa3h4MWw0RGE1cGwxdW9XYnpOSkZPU0JpTUJpVmtrdUhBa3M2bTN3?oc=5",
+   "utc": "2026-12-27T15:41:07Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "Pro-Netanyahu protesters clash with Israeli police, set fires",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/pro-netanyahu-protesters-clash-with-israeli-police-set-fires.html",
-   "utc": "2026-12-27T07:11:01Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Japan automakers double lineup of foreign-built cars sold at home",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPUTBDX20wSURmNTktRTNjM3RONWZoZVpjMjFLdnVWbDRzOW5Sb20tSzJFY2ZOU3ptZTQ4LWtaeVRxVEV6ZmdZOVFQRXJPdUM4bFBIR0hkWk5MZ1RTNkE5Z1VYX0FQX0U4R1dmYnhCRmFyVjZBc2hvc2o0LTYxV1JYMFBLZXZ0U3pJMjQxdkwzdDdGeE1ReVlwc0VLR0t2dDRYSUE0aVdSRnlyVWhGQWpB?oc=5",
-   "utc": "2026-12-27T06:40:00Z",
+   "title": "Slovak PM Fico heads to Moscow for talks with Putin, opposition leader says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWmxyLUZUOVV6MGxsYjFYUHhuR0Z0OUtLSGRCT0g3QUI1QXotaDF0cUJ0RmJiTXFLSFNrSmlSa0psaU1VdWJOZDhNQ3ZyZzBWUzUzaDZ3b1ZBZUdGOC1Bc0VJZTFxZ1Bvb2JiZmZfVjBjOXdaVjBIcm5LSFoxR3FKSTdOUWpPTldqS1dzWDF4QzBjVm1jcFcwZFl4WjZlQjZpV0hHLVJTRFZrS2Nfb1E?oc=5",
+   "utc": "2026-12-27T15:35:44Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
-   "utc": "2026-12-27T06:27:00Z",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "utc": "2026-12-27T15:30:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "At least 21 dead in crowd crush at rapper's concert in Cameroon",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPVnFBMDNteUs3MVhfSkxjTlVsY1RHeXhzRUhFcHdCSm1lMGtQbDJmeUNmR0pQRHJzRGdkVElJeGg1NzljQTNjMHFVeGtsMjdveVJFRXYweVMyUFY5N2dvOFgzT2UySzdjbE83c0RKaERkcUpwRnhBYTc2QTAzb0Y4cjZINEYwWWlRcDVpWUNEanpyeW1UY0pRV2dHMWNlTDFWajJld21LV3hoU1pNLWx1b2gzY1lZdkVS?oc=5",
+   "utc": "2026-12-27T15:27:39Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "China's lookalike cars are forcing Western automakers into a fight on two fronts",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/autos-china-copycat-cars-byd-jlr-evs.html",
-   "utc": "2026-12-27T06:00:01Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Botswana Minister on De Beers and Diamond Outlook",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-27/botswana-minister-on-de-beers-and-diamond-outlook",
-   "utc": "2026-12-27T05:00:32Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Turkey's K-pop-style sensation Manifest faces government crackdown",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOUU9kbnVoUkpWdnVVc0dra2dRVnBpb1JjQ0JiSVhYOWZTeGdkLXZaQnRiX0ZWOFB1UnBQSXY2NkxhZHRUbndzbjExNUJkSVBselNDWlVfRnZkUEtFM0ZXNG5CSWpJSThMbEhPLXhJazk0NU9VelMtaXhqa3NDblVsd1A0ZHFBMzEzUVdreTNfYThWSzlNeWV2aWtqYm1iaF83Qll1ZWRLTjZlbmx2MExaX0VMZzBQLTctdXhz?oc=5",
-   "utc": "2026-12-27T04:55:00Z",
+   "title": "Why history gives the stock market a 74.1% chance of rising again in 2027",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/why-history-gives-the-stock-market-a-74-1-chance-of-rising-again-in-2027-85f05ac2?mod=mw_rss_topstories",
+   "utc": "2026-12-27T15:25:00Z",
    "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "China’s Stock Market Group Calls for Coordinated Support: Report",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/china-s-stock-market-group-calls-for-coordinated-support-report",
-   "utc": "2026-12-27T04:15:02Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "China's industrial profit growth slows to 3-month low in November",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNelBldFNjT3lqM25FSjgtV0RXNi1yMmVKeTMxWEdyLTZpbDNXN28xYnJMWDZrY2RrNlQ2dlpjcUpKekZnd0U5TDFYM1RqcF9TRXJLdF82NFpfMFdheWdHV3dmbnNhRFBnM1pOODBWUnNGS2lZWmlKN095b090SFk1M1h6RlU5QWJ3cTBrUzN2bVVFWG1yMURZcFpkNVZ0QQ?oc=5",
-   "utc": "2026-12-27T03:30:00Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Japan must have immigration debate, not close its doors",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNT0xIdVpNYWhtek84dGt1b1FBOV90WkNhZVFfaThqdG1ZTlcwcHF2UWxWWjFwQkE4dTdUV2NGeUM2WG5sb0hielBlUC1DbkxUSlJnUldFeDZ0dFRBWGdtUkQ1ZFltMWkyQU9UTDRlVU1Ob0doTTJmV0oyUmtLdklqNldCdVV6LTA2Y2NmaEdxR0p0Mk9uMXRQUW91TjY?oc=5",
-   "utc": "2026-12-27T02:07:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "SK Hynix starts HBM4E chip production as Samsung rivalry intensifies",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNRHNzaEhVX1dMWmlqRDdscTJTNkNjZHQwMndOUVJtb0gwQ2Q3MGJDTVV2amUyMHpmS01QVkQ5UVpRUENvWGxuN2hIaDRidDJ0TExFYXpFZmVlcHNoWWlhTkRFcE5mRHlCSFBycEgwMUVXazdWRmdkREZ0ejVRdzhkMUZIeW1aTVlsNFVqMTdQc0hNMmVwMUdWZXl1dC1CcWlfVTAzSjkzZmhhY1M3ckd1V1FlQWhSU1NETjZiV0h3?oc=5",
-   "utc": "2026-12-27T01:09:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Inside The U.S. Oil Play Unlocking Iraq’s 12 Million Bpd Megafield Reset",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Inside-The-US-Oil-Play-Unlocking-Iraqs-12-Million-Bpd-Megafield-Reset.html",
-   "utc": "2026-12-27T00:00:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQcWhyUlFUY3BSOFZDc21ERXd1UzdUS0ZkdFhFM29HRW5FOE11WmhXSWRTV0NMdXlwNnJZR2loSDZuRnhBemZwaTdPb2NiNDRZYVR2TkRQalRjUHVLVkRpUXlkTlN3aXZib3BLX3hEQkE2amJEaF9PNjVxVE43dUVxdjd3?oc=5",
-   "utc": "2026-12-26T23:38:45Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Footloose in north Bali: Taking the less-traveled path",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOYXhkdVNyb0hfQVRHR0ZHdU9vcFZERUFkbXExdDlneXZtbS15d3dURk1qaVdKdGtSQ2QzckxQeFZuNFBkM1hKWUpPeWZtdE5FSFRHZEtsSHFGWmQyZFRFckhldExZNEpRYkFYTmpGLWxxbTZUTF80OTBXdFpWQmtVYURyRHFjNU5yV0hySl9QMzZJcFBtTkpfTThESE45VktBUHNvUEFGMkw?oc=5",
-   "utc": "2026-12-26T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Middle East LNG shipping recovers to 50% of precrisis level",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeEJnZDJ5cW5uWHA5LU5mSktydzJVMzFXQ0VLWVpRRGpMeEZHSmdWZ3hjQzhJaXJUbDJBOWtuRGc2Z2pqbmhnZnBocXpiaGZCc3RyU2hWbm16RTJXMGVuUUxKa3pwZjlXemR6b0pMR1hwZTM4R19HeUpmUURlVDgzSHhuX3BMVlJ0Y0VESllEZmN4Q2tzUHNwSldWekZ0VEE?oc=5",
-   "utc": "2026-12-26T21:26:00Z",
-   "tag": "MARKETS",
+   "title": "Ukraine strikes Russia using only domestic missiles for first time, Zelenskiy says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNMVVYX0FNTTlGM3JBTGxqYk04c0xVVHFISG13N3NOa0MyVXNCOXBQV2FmMXpRNU8tOTBZRExVRTRFM21wUW9sRGFsVzBHd2ZibEgyXzVXSGJfRVNVUmViZDV1QlozMWZXNEpHNGlCYmVuNHpBZ3lXRDNsMVdwcEJoSU1GTC1iVzhsTkk0dGpLVFFvMUFtNUEzOGtRYWZMZzAwcnJFTEh1cmRmRUNDZTUybDk5N2tHc05ZVmVzSjRBSEd1UzhFR3dZZlk1b2hnbmFEQVFtZXV5VQ?oc=5",
+   "utc": "2026-12-27T15:05:16Z",
+   "tag": "WAR",
    "breaking": false
   }
  ]

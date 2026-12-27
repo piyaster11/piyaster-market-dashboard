@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T18:55:16Z",
+ "updated": "2026-12-27T22:56:27Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   51,
+   57,
    35,
    35,
    "1.5 pts per headline"
@@ -63,10 +63,21 @@
  ],
  "headlines": [
   {
-   "title": "CARICOM arranging evacuation flight from Cuba",
-   "source": "Antigua News Room",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44TFdxRHlEakxjd2VhY19GMUE1ZnBJWnBFYzBLeHhFUk1iTC0xUnM3SmtUVjZXZngtdjVDWmdXR0lXc1JEVkVNYlI1WFE4VG5ONzJVd2xFNV9FaTRjRWw1TFBsSzFSMFNFMHc3LXh3UkZiSlRpQm9wbWxlV3dYY1E?oc=5",
-   "utc": "2026-12-27T17:50:17Z",
+   "title": "Gov’t to facilitate voluntary evacuation of Jamaican students in Cuba",
+   "source": "IRIE FM",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTViU0hvRnNYVWhGcU0ySmF3LVFxcElMWDVweXRIUFpzbkloTTlDOWp6bkJpRlhZcmYwcVFVNjh1M2NHNEdOenNObzdvWmFVTldTTk9ZbVZBbVUxWTRzb1EyNUYwM1ItNXF1TnN0WWRlU1dhQlJPLTl0TGJzV1M1ZGExTlBCUV9hSmdMeVVDR1FFdw?oc=5",
+   "utc": "2026-12-27T22:51:57Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 9.0,
+   "airspace": false
+  },
+  {
+   "title": "CARICOM arranging evacuation flight for nationals amid escalating tensions in Cuba",
+   "source": "The St Kitts Nevis Observer",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd29EVkFSNUlWN0FQM2lrekMzVVR0UHFYY0lxX2hsNkNyUFQ3VXp4Wk9pM0JtVWFRTklfbUZhZ3JNOHk2RnZxblhUVEtoTGRpSzNhOVNhdUt4RGFOSkRSbGJpR20wRnZnV3NEcnZKZXk5c2RjMXphZVduTXFLRGdiZmFWbXE0Z0NyNVVVczlLUVZkOTdQc0I2b3oydTZjRUhzTkwxdTFGa1ZvSlBNc2hhZVhpU2lLZldBb3ZSUDNSeDI?oc=5",
+   "utc": "2026-12-27T22:09:02Z",
    "tags": [
     "EVAC"
    ],
@@ -74,10 +85,10 @@
    "airspace": false
   },
   {
-   "title": "Jamaica prepares the evacuation of its students in Cuba due to the increase in military tensions",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXEyNklpdnRfWkoyemJkUWd4ajVpbmQzV2xLTnc5NThjZWxaOW1sZWdDNC1uT3hVQTNYY3dRaVdxb09Ockd6aDRJTUtxMTRqN2FySHFBSjE2T0cxUHM3ZTlHQ0oyNWc3d3ZWZnlmSTBQMEQwRWtnSEJGejhFSzdqc2hCbnBOUlQ2UUllX0ZvcjNwamJwNGM0V2xwSE43cUJWbVJWNm44allzNUhnVEdfellXR3N3ZHFPUkVtUQ?oc=5",
-   "utc": "2026-12-27T17:27:25Z",
+   "title": "Jamaica Announces Voluntary Evacuation Plan For Students In Cuba Amid Rising Tensions",
+   "source": "The Times of India",
+   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdW5ZbXVSenByMUpYcmtkVDFmUWljLWZXMEVTNWFKdHVXLXNPRWZqeTZ6RWVyazRLOGRFQzhrb0tib180Y1dQdGtrSFVLM1FNeUtzanUtVFE1Yk45M0w1V3ZKMXEwVXJvdWVYUmE0NkFBdjl0US1FM3FzTktKSzZFVTJXR2JYVXdvV210cU0xQ1ZWU2FKSHJTTjZ0NE5JNGdMVmlYX2JuS2d3SEhoWXpGR2ZKaGF4VnpMbTdjWS1fSmFreUpqRHoya1FFdFptNXBZaGJFNUljOEdPNkpmak9Vc1NnblJ1alVneVpCYWl0YkV6VEhTMWRQMUNB0gH_AUFVX3lxTE5WNkgyUXNoSVF2SlhjZGYydS1qVVBmdzkxZ05LUVhUcGNUZnRFTUNpT1NmNkhNQ042QVZ6bVNnSlM4eTJseVFjM2xaREJTYi1XYlRLYWFpQ3hCalY2OWxjcDFVZzlkTUZ2WkcybFFnbzRZWENncTNpYzg0Rm14Y0p0S2U5aGl4eHZQZjlNdXBta09XMUR5WHJEQlVkMVZielUyWHBCams5Q3FZN1NkZE51Zl9nUEl6RG9fWVdTb2w5aFExMDc3Z2JzOWw4dTBGQXQ0WXZYYlBkMFMtbHVCUUtZUXlXVzJDMDhKVU1IUGptZHB6UndpWFdqTk13YjFObw?oc=5",
+   "utc": "2026-12-27T21:33:01Z",
    "tags": [
     "EVAC"
    ],
@@ -85,10 +96,32 @@
    "airspace": false
   },
   {
-   "title": "Gov’t to facilitate voluntary evacuation of Jamaican students in Cuba",
-   "source": "Jamaica Observer",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUlNOVIzQ2xNYnVGNDdpaGRBMTVDYTdTTGk2QnNjdkhPS250UnI5T2RicUxKakdBNkJIMzJBaTY0ZklrQTh1VWJMSUNTdlNTSllmX1c1MDBBOTJfdk55UHp3NVJwajhaSXZteHJJMUZDdkdzYTUxYTVnemMtMFhzUEwzSU45RW5WZ0syVnU2NFN3bC1JRnZRa05pUjBTUnJTcnlpTXlR?oc=5",
-   "utc": "2026-12-27T15:13:15Z",
+   "title": "Jamaica Plans Evacuation of Students from Cuba Amid Rising Military Tensions",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jNDFSd1ZCVGZ0MlRoaTduN2NjWEtabEE4cmxNVkNOQ2llaGFtdG9WazVFRW9ELUNfWEphNUZiLTczU0R0ODdkUGNJcUxhaWh3TExxUTFFc0s?oc=5",
+   "utc": "2026-12-27T21:03:10Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "CARICOM arranging evacuation flight from Cuba",
+   "source": "Antigua News Room",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44TFdxRHlEakxjd2VhY19GMUE1ZnBJWnBFYzBLeHhFUk1iTC0xUnM3SmtUVjZXZngtdjVDWmdXR0lXc1JEVkVNYlI1WFE4VG5ONzJVd2xFNV9FaTRjRWw1TFBsSzFSMFNFMHc3LXh3UkZiSlRpQm9wbWxlV3dYY1E?oc=5",
+   "utc": "2026-12-27T17:50:17Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "Jamaica prepares the evacuation of its students in Cuba due to the increase in military tensions",
+   "source": "CiberCuba",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXEyNklpdnRfWkoyemJkUWd4ajVpbmQzV2xLTnc5NThjZWxaOW1sZWdDNC1uT3hVQTNYY3dRaVdxb09Ockd6aDRJTUtxMTRqN2FySHFBSjE2T0cxUHM3ZTlHQ0oyNWc3d3ZWZnlmSTBQMEQwRWtnSEJGejhFSzdqc2hCbnBOUlQ2UUllX0ZvcjNwamJwNGM0V2xwSE43cUJWbVJWNm44allzNUhnVEdfellXR3N3ZHFPUkVtUQ?oc=5",
+   "utc": "2026-12-27T17:27:25Z",
    "tags": [
     "EVAC"
    ],
@@ -103,7 +136,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -114,7 +147,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -125,29 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
-   "airspace": false
-  },
-  {
-   "title": "Two more oil tankers catch fire after hitting sea mines east of Hormuz: Iran Navy",
-   "source": "PressTV",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPMEhoWUZmNzJlWm9sb3lyVkZJTEVCR1B4UFdFRjJIOFlVMXdnSUtvWkdocnpFTDhOYUtQdVBYVGd6ZnJ5dnlVQkJCMTBaWHpLV0hhRWt4THpEcTNSMzdJR0t0eVpZQUhZX21HNzAyaEZLejhrM0EyM3NVZFFzVUJHV1JXMmpkWnNWWGVUWTlEQnN6ZXMwbWJCNTJsTmRhS2tmUjlVWHZ5dW5veGtjRUJhRjRZZ3JrbEtPVGs2cDVYMnNEejJNSHlySFh4Yw?oc=5",
-   "utc": "2026-12-27T07:01:16Z",
-   "tags": [
-    "HORMUZ"
-   ],
    "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Iran-allied Militia Warns Residents Near U.S. Embassy in Iraq to Evacuate",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNeGFkNUxqa3pjQUY4SUxnZUZIc21pWEMzanNmVXltRVFwSW1mYUt2akcxUVFrc2M0Q08xbXotOXhtN2RZNThGSVFOdUxPTVFUWHhuZlJFMHV1V3N4WjRXVUhrcFFKWGI5bnpBMjdvcWVSc2wtRTlYcFNTNEhIN09lVDBFdW1CNWxwdHlwM2NQYldoNVI1N2lWa3B6SUVPcThhUGN4QTVUV1dSOTZGOFhrUklvaFBtZmNjdmc1ZG95VmdFYnVmTlJF?oc=5",
-   "utc": "2026-12-26T18:51:15Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.0,
    "airspace": false
   },
   {
@@ -158,31 +169,16 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 7.5,
-   "airspace": true
-  },
-  {
-   "title": "All flights suspended at Srinagar airport for 2nd consecutive day amid snowfall",
-   "source": "BusinessLine",
-   "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxObWhSVk0tUVluVEZ3cWdtTXlZYUVMc3ZEN1lXWGloTGRyRjVlWG9FQXQ5TVQzNEZkRk9rejRpdjZFRE5QUFZLRHptbDROSXFCSDhzTjNjc0oybkVRZ3hObjNheVAzM2VwT0RmWE5DWTZoOUZmUkZJZ2dDX3dmYm9acGVHYTNWcUd6TXRucXIzbno5amR0ZVpqbE1rUU5ybmIzV1ZUWFgzWW5ITDZtMEE2S0xpSWRjQUxoRFMxMUFmMEJLV3hIUkJmQ2FXQmE1UHJDZWtfY0NSQzVIM1RQRGc5UjVkNjlDMF84amfSAfABQVVfeXFMTXVoekRBOHVFYzVxQXpHSlJBcC1LTXVrMFN1YXZxbE12SkVVMEZaVEYxbzBjZGd1cWNrazdlYzcwTkMySWVJMFR2WmttcUdJOS1meHhTRy1mQWVobmNaZHlHT0o2Z3I5TVpOQVplZER5YU9nWlZtakZMYm1wdUNFNXpRRlN3eTFMV0tveU40YW0yMmxJTjJoTjdMRXJVZEp3LVN0bDl4WXdsZGtvNVFmWXRfYzg1RDBLVS1KTi1RcGZzdC1FdHk0THN4YWZGeXF0ckNPbGN5UXpjaTFQUW5iUkVXVkRxQXBlVV9pZklmMFRT?oc=5",
-   "utc": "2026-12-26T05:18:16Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.4,
+   "score": 7.3,
    "airspace": true
   }
  ],
  "mil": {
   "count": 0,
-  "global": 65,
+  "global": 52,
   "baseline": 2.1,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-14T06:37:03Z",
-    1
-   ],
    [
     "2026-11-14T14:14:35Z",
     1
@@ -849,6 +845,10 @@
    ],
    [
     "2026-12-27T18:55:16Z",
+    0
+   ],
+   [
+    "2026-12-27T22:56:27Z",
     0
    ]
   ],

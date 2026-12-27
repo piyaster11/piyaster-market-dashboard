@@ -1,24 +1,120 @@
 {
- "updated": "2026-12-27T22:56:13Z",
+ "updated": "2026-12-27T23:56:56Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (11)",
+  "Bloomberg": "ok (13)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (13)"
+  "Nikkei Asia": "ok (12)"
  },
  "items": [
+  {
+   "title": "Asia’s year in review: Who had it best — and who had it worst — in 2026",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/asias-year-in-review-who-had-it-best-and-who-had-it-worst-in-2026.html",
+   "utc": "2026-12-27T23:54:57Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Stock futures were little changed ahead of final trading week of 2026: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
+   "utc": "2026-12-27T23:47:09Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
+   "utc": "2026-12-27T23:17:59Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Tech veteran turns art patron",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379253/tech-veteran-turns-art-patron",
+   "utc": "2026-12-27T23:06:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Academic calls for novel state economic model",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379241/academic-calls-for-novel-state-economic-model",
+   "utc": "2026-12-27T23:02:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Trump won't sign China AI chip bill but will let it become law",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
+   "utc": "2026-12-27T23:01:55Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Malaysia PM Anwar Faces Coalition Turmoil as Zahid Pushes for Early Elections",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/malaysia-pm-anwar-faces-coalition-turmoil-as-zahid-pushes-for-early-elections",
+   "utc": "2026-12-27T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Central bank trims 2027 foreign arrivals forecast",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379229/central-bank-trims-2027-foreign-arrivals-forecast",
+   "utc": "2026-12-27T23:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Bangladesh Calls in Army as Violence Flares, Hasina Vows Return",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-27/bangladesh-calls-in-army-as-violence-flares-hasina-vows-return",
+   "utc": "2026-12-27T22:59:02Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
   {
    "title": "Trump says he will let export-control bill become law without his signature",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/27/trump-chip-export-control-bill.html",
-   "utc": "2026-12-27T22:53:44Z",
+   "utc": "2026-12-27T22:58:31Z",
    "tag": "MARKETS",
    "breaking": true
+  },
+  {
+   "title": "Ready to retire? Answer these 5 questions to make sure your life after work is a happy one.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/ready-to-retire-answer-these-5-questions-to-make-sure-your-life-after-work-is-a-happy-one-ad372f87?mod=mw_rss_topstories",
+   "utc": "2026-12-27T22:56:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Nuclear agency describes small modular reactors as crucial",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379223/nuclear-agency-describes-small-modular-reactors-as-crucial",
+   "utc": "2026-12-27T22:54:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Minister touts One 'Digital Economy' strategy",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379220/minister-touts-one-digital-economy-strategy",
+   "utc": "2026-12-27T22:52:00Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Lawmakers recoil from potential war with Cuba, as Trump intensifies threats",
@@ -26,7 +122,15 @@
    "link": "https://www.cnbc.com/2026/12/27/lawmakers-recoil-from-potential-war-with-cuba-as-trump-intensifies-threats.html",
    "utc": "2026-12-27T22:45:36Z",
    "tag": "WAR",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "CPNH debuts CP Nippon Japanese brand at Makro",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379214/cpnh-debuts-cp-nippon-japanese-brand-at-makro",
+   "utc": "2026-12-27T22:45:00Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "2 big things we're watching in the stock market in the week ahead",
@@ -34,7 +138,7 @@
    "link": "https://www.cnbc.com/investingclub/2026/12/27/2-big-things-were-watching-in-the-stock-market-in-the-week-ahead.html",
    "utc": "2026-12-27T22:30:10Z",
    "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Houthis, Yemeni government forces exchange blame over deadly Taiz market strike",
@@ -42,15 +146,7 @@
    "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxObGxjcDlMYnJsLTZya2ZhSjlfMTdiT3hpdUZudmdmR1JYclFDVmhual9sQklSN3lFQ2lLRW0ybm5QU3BTZ1ZMMUZoV2VCSWltWDBmNTBmcG9EUWtrNzRYQ0VLYTR1dDA5ZDJCekZWTVI4Tl9pQThHcTItZXlOUHVDRFlaRFl6Uld1WlJza24yNzA5Q0ZzLVoyalpBMnlpWUs1ckQ0QjhxdzlTanRB?oc=5",
    "utc": "2026-12-27T22:13:28Z",
    "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "US Democrats, some Republicans warn against Trump attack on Cuba",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPaEcxNjRUNGtmeW1Hc3pBMFZNV29hQlU3Vk1XSW92SmFaS2R3QVZCN0ZFRDJNbGlZQTZzZ3ZfSDdSWGxKMlhNS2s4UEpXVEZXOFFwOVlTelJWRERybDEzRXVoWWZFX0pINVBiNVQ3cHJEY3hIMXI0dzhyZTMxWGpfZWctd3NVQ0Jva0Jpb191dkp2UE0zSkI4SVZxVXpWX25MMllBRnNzTVY?oc=5",
-   "utc": "2026-12-27T22:09:43Z",
-   "tag": "WAR",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Trump says he'll let export control bill become law without his signature",
@@ -58,15 +154,15 @@
    "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNHpRT3ZBVUsxQ3A4cmRpNXduY1QyUE9BclBuQ0JycXk1T2NTeW44eGZzaHVGR2ZJUGR5cUNxQnJyaXVkWEhKMk1hYUxRUHY2TFFfNFh3eFcxWVdDVFJWZFNvWjROSjdIY1o2NUJGZDBwMTlIN0VaekFxdXpHQ2MwczlycXY4M0pmRHJIMFhiSlZHbDUtUmdfZ3BQM2N1cDBXemdOa1dPWEd2UXFkMmRNUExMLUZzb0M0aDdqa28ydDBUOE9IdXl0N25yVUF3WUVnMzBPOHh1WnlBVlltUElaOWRR?oc=5",
    "utc": "2026-12-27T22:09:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Asian Stocks Set for Cautious Start, Bitcoin Gains: Markets Wrap",
+   "title": "US Stock Futures Dip on Chip Concerns, Oil Slips: Markets Wrap",
    "source": "Bloomberg",
    "link": "https://www.bloomberg.com/news/articles/2026-12-27/asian-stocks-set-for-cautious-start-bitcoin-gains-markets-wrap",
    "utc": "2026-12-27T22:04:48Z",
-   "tag": "BTC",
-   "breaking": true
+   "tag": "OIL",
+   "breaking": false
   },
   {
    "title": "‘The house feels hostile as we age’: We spent $35,000 making our ‘forever’ home safe for our retirement",
@@ -74,102 +170,6 @@
    "link": "https://www.marketwatch.com/story/the-house-feels-hostile-as-we-age-we-spent-35-000-making-our-forever-home-safe-for-our-retirement-dc9fb13f?mod=mw_rss_topstories",
    "utc": "2026-12-27T21:54:00Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Encon Fund to be used for engine upgrades",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379199/encon-fund-to-be-used-for-engine-upgrades",
-   "utc": "2026-12-27T21:53:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Efta trade deal takes effect on Jan 1",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379196/efta-trade-deal-takes-effect-on-jan-1",
-   "utc": "2026-12-27T21:44:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Arsenal held at Palace, Rashford helps fire Man United out of drop zone",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPaTg4ZHl1ci1QY0xLakhDUFA0YzVBNVVvM2pDempPOXEtOV9CN3E2bWI5Rk9iSW9ienJvVHhIQUprRDhwc0laajNEN3JzclFwRl91a2E0TWdscWd0MkZxTi1SQV9iblZTMzhQS1dZdUJZNkNyN3RZamRYWjZndUZPLWNmVl8zNHR5S0xCcGhaN3d0UFNLUmVWVzgtY0RNWngwQlpCYjR5NmFSZ1dSX0RROWVTdW51X0lURTlIb240X00?oc=5",
-   "utc": "2026-12-27T21:42:13Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "India's West Bengal promises security for Sheikh Hasina, Bangladesh vows to arrest her",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNXBOU2Q1NnZGZHJXTlVJMWxVMnF0YWlvaDU5VFhLaWI5elhlN0ZlYm51TUVlcjFLMkxiR0F4ZGZvNXgydmdYY1ZIRnRvbnpxMXdaUkZBa2xYWXUtVWZ4WUFtdDJfT0NTeTROVVo0NE1CbXAyQmIwRW1ZQ1c0X3U4YS15MzZoall5OVo4cjVzRWdIRUxpN2d5WVhkYWRybS1EaGMzSlFYN3gwWEpjR2FqSTdwU05Zd3IxQlIwR0l4djZ2dGFT?oc=5",
-   "utc": "2026-12-27T21:28:59Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "12 Defining Market Trades of 2026: Iran War Bets, AI Riches, Polymarket Profit",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/features/2026-12-27/12-defining-market-trades-of-2026-iran-war-bets-ai-riches-polymarket-profit",
-   "utc": "2026-12-27T21:00:27Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Japan Life Insurers Revamp Products in Battle for Savings",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/japan-life-insurers-revamp-products-in-battle-for-savings",
-   "utc": "2026-12-27T21:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Strong dollar, rising rates, AI concerns set to shape Asian markets in 2027",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWDdGTWFoaDd2elZmSFliSGtNVXFxRmJ0cXhqU1hjWXZuaXJfbDhtT3dacmdDdnM4Y01kWFU4bnF0MTQ3MWNGR1pzRzVLbHJGNkkwak1LLVk2WGlxYWNwSFVZLTVuMjgtc1FDU0c0Z1d3WVNHMVlqZVhLSW5nT3hVQlVlS1UyaGtIYU1wNWMwMXNQekdZNFU5YmJnOXhGRVJIR3FNZnhUTGxNSmFCWGh1eGxnc05SSG0wNGR3d3hIdVJMVkpqV1E?oc=5",
-   "utc": "2026-12-27T21:00:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "US asked Iran for direct talks, says senior Iranian official",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOWThzMHpGdDNFNk5uaENJbVgwem5GNGNqRlJXa3JmaGdpOUd1S0ZDM2daN2tLMmRaVEI2a0JMeHVzai16azBfLTRTQUo0Rmh6d0Q0YkxpU212dlJ4RmhMbnA5LWZzTXFjTU8xUEZ0TDFTTmZuU2FfcUZzYUxlTGJLaGItYTAyS3IyRzZkNW9WbVJuVkZHdVlsRWUxdW9GWlhEekNPMHpXUFp3TmNjakE?oc=5",
-   "utc": "2026-12-27T20:57:43Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Serbia's Saicic set to win presidential vote",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNLXF0V0JjYld4V012UU9WWVpILWk4NS05R0FOaWhCaFd5ZmswMGh3amFHWFp5RTBIYWNZWkhVZWtmd3dpeFhvd25qN1VsVWcxa2NBVDBhZ0JJeXFJYjJCNndibE1jVXdwNW02cTNraW4tMUY2ZnZuRTZxN0FwZkgtOENzcFMycUczekRLTjBNcDBIdWUxNDNBNUFkT0oybXlIWEptU1ppMFYzbFh2eUxCSGN5SU94ejFXVVRR?oc=5",
-   "utc": "2026-12-27T20:52:40Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump seeks to ban remittances from US to Somalia",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORy04X1FzeGQ2cGNlNllDM195ejBrbHZPV09rd0FyckFFOHI3WG44Nl9wVldaeGt5UWpIaGVlY25DNkM1VnBPcHJmNGZOLVlEaXZTS0U5RjlZT3Z6VHpNRXViSi01bGhPSVZsOUpRempjcTJOaXVlMlo0NGhuYWhQdWxCejQ3TUt3dy1CWENtS2pmZXI2QzR1MThsd084ejh6YTkw?oc=5",
-   "utc": "2026-12-27T20:49:32Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Serbia's Saicic set to win presidential vote-pollster",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNTGdlV1p6SEpYNzQ1ZzkyaVpNczVnNGJBamNMR2dpRHhiYTcxNnlLcDdNUFBEc1JMdThjTF9lYjVvVUZ4bXJRXzRSWUR2ZXNjbElmVjgyVFJ4N19HQVh3UFAybk92Y2RBN1hyTGJNQ3NTa1ZJS3VyZE1tZDk2NXFVRGlxUUowVE1YeEpNRjBhb0hDUno4Y3c?oc=5",
-   "utc": "2026-12-27T20:18:44Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "US Bond Market Focus Turns to Fed Minutes in Last Week of Year",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-27/us-bond-market-focus-turns-to-fed-minutes-in-last-week-of-year",
-   "utc": "2026-12-27T20:00:00Z",
-   "tag": "FED",
    "breaking": false
   }
  ]

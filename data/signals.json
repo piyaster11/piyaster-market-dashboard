@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-27T23:57:17Z",
- "level": 50,
+ "updated": "2026-12-28T02:54:26Z",
+ "level": 54,
  "band": "Alert",
  "components": [
   [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   57,
+   58,
    35,
    35,
    "1.5 pts per headline"
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   0,
+   3,
+   4,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -63,6 +63,28 @@
  ],
  "headlines": [
   {
+   "title": "The regime issues NOTAM for airspace near the Guantánamo Naval Base amid escalating tensions with the U.S.",
+   "source": "CiberCuba",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQk8xcTNJai1Idk1nWHQ0d05oc09OeE1uYzFlSFdQaHdaMEZ0V013cWtIYk9icDVHUU1sUExzQklRUGdEd0RBd0pTb1BtNnl0aHdCSVVHTzdpWmxuU1RVRVdDUWdKZG9EMXlRWEtBZS1qWXIzTXpvLTBJTER0Y255X2MwZTBqT19CUjNaU3BoTUx5em5wQm9KeUVGdWpWZ2pnOEdkMXNMNVpPOHp3cWFCSE5RRlliZHFrR1Qzc1FYUGp1a2M?oc=5",
+   "utc": "2026-12-28T01:59:59Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 6.0,
+   "airspace": true
+  },
+  {
+   "title": "IDF Issues Evacuation Warning in Eastern Lebanon; Israel, Hezbollah Confirm Bilal Abu Issa’s Death",
+   "source": "The Media Line",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1pqMnQ0Um05YmloOUk5c0lTcHhJVW85VHVVV1NIYUFrS240R2hGZW5HbXRVRmVob21lN3JUNDJUMThiSWN4Qk9GbGJmcktMUUNxM1pfbzNwbE1sRGR5dFduc3dST0duXzlvLWJlU3g3RkJOQ0lObEltYmphOUlXOUhQMWZvWUR3Nllpak9LVzhsWVRjRWpvdm5jR0ppNTlOME1ZMUllaXpHeFpUTTExX0ZQTVNBaFpnVFJNNE1rc3hYX2tiNzI3b2FLVQ?oc=5",
+   "utc": "2026-12-27T23:29:50Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "Gov’t to facilitate voluntary evacuation of Jamaican students in Cuba",
    "source": "IRIE FM",
    "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTViU0hvRnNYVWhGcU0ySmF3LVFxcElMWDVweXRIUFpzbkloTTlDOWp6bkJpRlhZcmYwcVFVNjh1M2NHNEdOenNObzdvWmFVTldTTk9ZbVZBbVUxWTRzb1EyNUYwM1ItNXF1TnN0WWRlU1dhQlJPLTl0TGJzV1M1ZGExTlBCUV9hSmdMeVVDR1FFdw?oc=5",
@@ -70,7 +92,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 9.0,
+   "score": 8.8,
    "airspace": false
   },
   {
@@ -81,7 +103,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -92,7 +114,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -103,7 +125,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -114,25 +136,14 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": false
   },
   {
-   "title": "Jamaica prepares the evacuation of its students in Cuba due to the increase in military tensions",
+   "title": "Jamaica prepares to evacuate its students in Cuba due to the rising military tensions",
    "source": "CiberCuba",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXEyNklpdnRfWkoyemJkUWd4ajVpbmQzV2xLTnc5NThjZWxaOW1sZWdDNC1uT3hVQTNYY3dRaVdxb09Ockd6aDRJTUtxMTRqN2FySHFBSjE2T0cxUHM3ZTlHQ0oyNWc3d3ZWZnlmSTBQMEQwRWtnSEJGejhFSzdqc2hCbnBOUlQ2UUllX0ZvcjNwamJwNGM0V2xwSE43cUJWbVJWNm44allzNUhnVEdfellXR3N3ZHFPUkVtUQ?oc=5",
    "utc": "2026-12-27T17:27:25Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "IDF Issues Evacuation Warning in Eastern Lebanon; Israel, Hezbollah Confirm Bilal Abu Issa’s Death",
-   "source": "The Media Line",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1pqMnQ0Um05YmloOUk5c0lTcHhJVW85VHVVV1NIYUFrS240R2hGZW5HbXRVRmVob21lN3JUNDJUMThiSWN4Qk9GbGJmcktMUUNxM1pfbzNwbE1sRGR5dFduc3dST0duXzlvLWJlU3g3RkJOQ0lObEltYmphOUlXOUhQMWZvWUR3Nllpak9LVzhsWVRjRWpvdm5jR0ppNTlOME1ZMUllaXpHeFpUTTExX0ZQTVNBaFpnVFJNNE1rc3hYX2tiNzI3b2FLVQ?oc=5",
-   "utc": "2026-12-27T14:45:10Z",
    "tags": [
     "EVAC"
    ],
@@ -147,42 +158,27 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.5,
+   "score": 5.3,
    "airspace": false
   },
   {
-   "title": "Iranian Attacks Set Record as Tankers Burn Near Hormuz",
-   "source": "Limapagi",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYnJjREphSW5tR0FoUWI5UUpDNUlmNUlZTlV2azNTZUtWSTQ1S2pna1dhUjd5ZldNbTJGRHJ5dkVsUDljaWVCeDBCTlVFakVQQkp4LXhBSDAwUHBuLU9hZDBCWDZlSk83dTRYQg?oc=5",
-   "utc": "2026-12-27T10:30:06Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "All Flights Suspended at Srinagar Airport Today Amid Persistent Snowfall",
-   "source": "Kashmir Age",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVFJSTXAySEoyR1BFUDZ2Zi1SdTZQbC1Jd09JZGVkTEZKZnpkVi1aajJjemdkNjVud1lXUDBqVzdraWNkYktVSDhhYTZEYjFfZklBR2dGNURyLW94VWhmQ3JONklUUnpCeXYxOXlGNkJDOV9Ub3FyUVViSVRjTFVfbFFxT2NGMi14OUFfTkZwQVZBcEJEb1M0ZTJNWlJpSmhkUGEyTDBUaWZQX1k?oc=5",
-   "utc": "2026-12-26T06:28:48Z",
+   "title": "All Flights Suspended At Srinagar Airport Today Amid Persistent Snowfall",
+   "source": "The Kashmir Images Newspaper",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb01BYnNFX05NSmtZUEl6VXRlejJCcm15bnNDRWQ1MzgyQTdMRVdPVDBjLVZQOTUyLWg5dGZUODBSTjZEd21SbkFVQllka3cyRnZ2WkV5Q2dsSVE4NV9udFJtS2JNenZjNEtWeC14bjFXVHRzeTI2SHpjRlNHUFVOR1BWNGxmamhnYjBkV3hNUHl1X3NOMDZaRW1Sdzg4NEc2MkNZWmJ4V3JDS3o1VjFEc1dPYw?oc=5",
+   "utc": "2026-12-26T03:59:56Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 7.3,
+   "score": 7.0,
    "airspace": true
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 58,
-  "baseline": 2.0,
+  "count": 3,
+  "global": 63,
+  "baseline": 2.1,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-14T19:15:07Z",
-    2
-   ],
    [
     "2026-11-14T23:06:13Z",
     1
@@ -850,6 +846,10 @@
    [
     "2026-12-27T23:57:17Z",
     2
+   ],
+   [
+    "2026-12-28T02:54:26Z",
+    3
    ]
   ],
   "box": [

@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-28T11:45:38Z",
- "level": 60,
+ "updated": "2026-12-28T22:37:18Z",
+ "level": 62,
  "band": "Alert",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   0,
-   0,
+   1,
+   12,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   56,
+   58,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   17,
+   19,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   5,
-   10,
+   1,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -41,6 +41,16 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
+  },
+  {
+   "src": "UK FCDO",
+   "country": "Cuba",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-12-28T22:15:09Z",
+   "link": "https://www.gov.uk/foreign-travel-advice/cuba",
+   "note": "FCDO advises against all travel to Cuba"
   },
   {
    "src": "US State",
@@ -63,32 +73,54 @@
  ],
  "headlines": [
   {
-   "title": "Caribbean nations plan Cuba student evacuations as Jamaica tracks 118, Antigua 24 | World News",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmg1ZTRHclN4NFltQ2hjWnBXYVYzR203V3dNa3VyOEpjWjM0NllpNU9nWWhyU25JT3hLQXZ5Ml9FVklMMDNacU9YZEx4VGRrcWwweHBTUjNxWS1ZX241ZkZFdGFXX0VYZjNWVkt6cU5MSUR1cTdpdlpDaGdtcHAtbzlMNWlzcVMzenR4cmFNVzRUVnVNSUNGOU9WeUdDX05BSFJXUnZjZEJXQm5leng0anhnY0lEbDFJamc1R0Z4N2tHS1pWSS1nLWxCeUswSEhHczdCaVJLcWVOazjSAeABQVVfeXFMTXIyTXFTTnQxeWRwYlpRaVJnLVlLY09LWGlaRUliRWNSM3RpOXBFRE9IZ2ZKd0h2c1k4UVFfaTFjM3JSMk9vMEJmbFNTN09RV2lCc3FpaWF3bWFZb2wwZ18xN0FKTnRDejNHbTh2T2NkVkZlNlhNbDZCcVE5TFQtS3hUckpsZ0pQQmR5N3FkLVdmd2hjZlJqLWdiTWpicVFSeksxRkJ0bzFUZzVkWVJtdWpuMGZTZW1YY1htbmZzRUI0R0g5WG4zREVScXVtTzhVd3R6MHVkWTh2a283Unh4Ym8?oc=5",
-   "utc": "2026-12-28T10:21:15Z",
+   "title": "CARICOM Arranging Evacuation Flight For Nationals Amid Escalating Tensions in Cuba",
+   "source": "Caribbean Today",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcENTX3R0bnZGTUNxVENzc3k0QzJWWmxiYW1kbGpJQjVZYTRvRWdpckZGTmFqd2RCZVBJNnA0MHhMeGFJZ0p4Ry1leTNmSXRXMkpQWTZaRW1Vb1Y0VHJMUzh4ckVQSFo3NGVjckFTemhTR2RvQ3FyUmZWZW9scVZGZTlsQ1N3UWlncjFSdG5DekE5VXZxcHI0QVdLamVjSjhZYmh3YUNCSzhVY01tUExCOWxOSnRWVEEzSmUzcnpSWFFWdVFfNGtRWDFWNA?oc=5",
+   "utc": "2026-12-28T21:52:22Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 6.0,
    "airspace": false
   },
   {
-   "title": "Caribbean families await word on Cuba evacuation flight after US strikes",
-   "source": "Antigua News",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDAzTk9jSFl1dk1LczY5WmowdDJCRmFtczd4eHo2ZmxzUDNxTzBYdmxqY3k2SkVOa2JqS2VSc3pJQmZvM0FfQjFYcEhHUTIwcmQxdzR1VDJwZ0lrY1NsOVZRN1ljS3ROcVRubk1QbExaVkJfR2ZadmZhZWQzTUlYNWJCUEFnX01vdEEyVk84NU8?oc=5",
-   "utc": "2026-12-28T10:16:05Z",
+   "title": "U.S. Cuban airspace closure: What to know about impact on Caribbean travel",
+   "source": "Newsday",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFhEb1BUenBXeTVYY0FPWDlURERGUHRaelV6dFVzZ214YVFEN1dfNTJRUFhaNWZCNzE3V1F5VW9YMEhEMDBTMnhWa0gwZHoxb0lRMzBCZDRLZVg3S3Z1dmdSV0F3Umw2Tk1qNjBncmRtOTgtSkpSaTNCNWx4LTFXaDh2eVJyM3RHR1RPNkRn?oc=5",
+   "utc": "2026-12-28T21:22:06Z",
    "tags": [
-    "EVAC"
+    "AIRSPACE"
    ],
    "score": 5.9,
-   "airspace": false
+   "airspace": true
   },
   {
-   "title": "The regime issues NOTAM for airspace near the Guantánamo Naval Base amid escalating tensions with the U.S",
+   "title": "The Pentagon prepared to evacuate personnel from its embassy in Havana, reveals General Caine",
    "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQk8xcTNJai1Idk1nWHQ0d05oc09OeE1uYzFlSFdQaHdaMEZ0V013cWtIYk9icDVHUU1sUExzQklRUGdEd0RBd0pTb1BtNnl0aHdCSVVHTzdpWmxuU1RVRVdDUWdKZG9EMXlRWEtBZS1qWXIzTXpvLTBJTER0Y255X2MwZTBqT19CUjNaU3BoTUx5em5wQm9KeUVGdWpWZ2pnOEdkMXNMNVpPOHp3cWFCSE5RRlliZHFrR1Qzc1FYUGp1a2M?oc=5",
-   "utc": "2026-12-28T10:01:02Z",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTAtV2dPalNPVzNON1FCMmxkbXlOUC05NG5ZZkZ4bnh1X2UtUVZJam15SFJZUnV3Qk9kN3hvN3c1RTkzV2xKdkVhMUhTcW9udm5SMHRBSmNyY3R5dVVJbXptYThSdWttUkIwN1VlRUhSSWdHSGhzSWhhYzA5d0VDTTBBOVNESVBfQjRZcWhpMHN6X1AxckpLVFVWNFdyZzhCeEpITHZHbG5zTEZtb2ctdTV5dlJ4SGRmaXl3?oc=5",
+   "utc": "2026-12-28T20:42:10Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Regional Governments Preparing to Evacuate Students From Cuba Amid US Tensions",
+   "source": "Caribbean Today",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQalJ3MDJBUkhid2JqU3VrZ1JNdEFLdGhLTDd3T0M1YlhLZDdRYkVxTzRyOXYyY0JIMWNQQW9VNDBESWdfRDBVZjltTnU1d2QwOVNQcGZyVk83cmp4emNwX3dYRllqYmVnYTlCNDBieE5DRDVEaWVMS2tHSzEwUFB5dnVhd0pVdHM4ZE4weVRxRDh2bDllVmNCemUxUmptV3JjMXlISnVja1BITUFDOTF5aGU0SWRuNU00X3RyNklTMzF2d2E1M2JN?oc=5",
+   "utc": "2026-12-28T19:18:44Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "NOTAM: FAA restricts flights over Cuba as airlines cancel and reroute Caribbean services",
+   "source": "AgroLatam",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTk0zOXV5UzBNd3BTVWRvWC12Zm5QbEdaU1VndGhNdV9BeUt0S2ZKS0tpOGZleTRLaFNUcG55Um1TLWZhZlFENEpna0FXV0dfcjVJTFloMTVfbVpQTjhJcG0tLXozZVlOYmdVbndtZFBrTnRBQWNiN2JiLTBnZ21ienQwWFVUblBkQWgyeXhsNWNtSjBoNUhreU9mU0lOT2tUdy1ONmlubHl2WkVHTVJDRGhTZkN0M2FTSnBjVlFlWWpDUi1SR0VCRlFjNA?oc=5",
+   "utc": "2026-12-28T19:02:16Z",
    "tags": [
     "AIRSPACE"
    ],
@@ -96,93 +128,67 @@
    "airspace": true
   },
   {
-   "title": "Caribbean nations prepare evacuations from Cuba as fears of U.S. military action grow",
-   "source": "BNO News",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0tGOVozZWRIdURfOTRySVZmMTlKYmN4cE1Mam5qMmFYMXhaQVJxUC1STEcyMTJIcG8tLW5lcnFxRXVZQTFzMDRNMmxtZnktLVB0OFpWR1l4bkJPZjNUblZEdlowQWNYWlJMbkRvYm9QSGI1S3plY2xZMHRiVVpScUlqTElKTHZDcFBLMlQ4NG40cl9CV1Jjd28xNHI1R29ESHVETVRKNnp2RDUtUDFZUEtaSmZLU2p3dnR4X05FZGQ?oc=5",
-   "utc": "2026-12-28T05:19:07Z",
+   "title": "Jamaica to cover evacuation costs for students in Cuba amid escalating military tensions",
+   "source": "TheGrio",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dDA4ZWVmOHBLdjZ4TW8yaFVSeWpXSXJ5T3hzSVRjUUc0bWZRMWZPUFJzc3R1Q1ZyUHBpQjN5WERtck9iZ0c1LW5veXg3eWVLc0gwdXN3OVNhSzI5ZzF1QVIwZHp4S2lSQ3I3TjA0TjJkbDA?oc=5",
+   "utc": "2026-12-28T18:04:09Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.8,
    "airspace": false
   },
   {
-   "title": "NOTAM Guantánamo: todo apunta a un encuentro Cuba-EE.UU.",
-   "source": "Cubanos por el Mundo",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS050NDdqeVRva3JSM1BFOFVQTU9TcHdpS0FuOUJlbC1CVzZ1eWhNR0NGYzRQQkFtVXMyWXpuOV9JbXlQdnNRWTBxdm5zaHVaTXRRR3l0MUdwa3dQWVYyUUoyejRZX1gxWElfRENWNTI0am8ybE1tM3k3aklmUVU0b2ozWDJCRzBtNXFhYWdDcw?oc=5",
-   "utc": "2026-12-28T03:51:48Z",
+   "title": "Travel Chaos: Cuban Airspace Closure Triggers Flight Cancellations and Reroutes Across Florida, the U.S., and Europe",
+   "source": "News Talk Florida",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPNjBxSmdOZ05hVkgyUXNybXQxbWZ2aEE1Y2lVR3lCSWhDMjR3Rnp1MDNXajNuWGRNU3hYU2VxVTZJNDVyYXRxQ20xa3ptZ05GT3J6UmRXOHBnQTZNdmNSdDROR3hEODJ5eFd0VTZuWGlaNDlDYmxSeFRLWHRjZ0VHc2tMVzU5UXJjSHJZeTdPSF8?oc=5",
+   "utc": "2026-12-28T16:39:40Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.7,
+   "score": 6.8,
    "airspace": true
   },
   {
-   "title": "IDF Issues Evacuation Warning in Eastern Lebanon; Israel, Hezbollah Confirm Bilal Abu Issa’s Death",
-   "source": "The Media Line",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOc1pqMnQ0Um05YmloOUk5c0lTcHhJVW85VHVVV1NIYUFrS240R2hGZW5HbXRVRmVob21lN3JUNDJUMThiSWN4Qk9GbGJmcktMUUNxM1pfbzNwbE1sRGR5dFduc3dST0duXzlvLWJlU3g3RkJOQ0lObEltYmphOUlXOUhQMWZvWUR3Nllpak9LVzhsWVRjRWpvdm5jR0ppNTlOME1ZMUllaXpHeFpUTTExX0ZQTVNBaFpnVFJNNE1rc3hYX2tiNzI3b2FLVQ?oc=5",
-   "utc": "2026-12-27T23:29:50Z",
+   "title": "Golding demands urgent update on safety, evacuation of Jamaicans in Cuba following US strikes",
+   "source": "IRIE FM",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHVrR3Jfcm1nM1A2NXVBQzU1NHlNQkZNUTA4dHFpeW5tamNwYTFoY1hOSUprZERUd3ZtdkdCNDBhdWtESGhkU3pMN1FYWXMxVkM2QnBCSktoZTBWSVRVcXFvZFQ1aHZNbVZ5YjZycWxUeW5OZDNrVHZQNEY3dG9Na3V5WmdHcS1hdWtPUHZ3RjdXV3ZabnhSM0s4LUhNT2trSVlLcnIwMWlDUmpaaGZtQkpB?oc=5",
+   "utc": "2026-12-28T13:37:03Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.5,
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Gov’t to cover cost of evacuation for Jamaican students in Cuba",
+   "source": "nationwideradiojm.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNam5RZjk4NUxEWWVNLTIxcjN1bmZRLUlmY1h4U0Y0TG5hR1QxdHhVNUVYLUZGMUFoVzVfTmlRN3VDbVJDdkJKNEp0MjhNYWZ4XzZfYjJndE55M3BvdEZ3Y21kWU1kaFdoS0YtTXhibjJsNXZXVF9YS3loS0R3eENTaFpsU29QSE9DX3IxZEtJaThPdXpSZzNXQQ?oc=5",
+   "utc": "2026-12-28T13:33:20Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.6,
    "airspace": false
   },
   {
    "title": "Gov’t to facilitate voluntary evacuation of Jamaican students in Cuba",
-   "source": "IRIE FM",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPVTViU0hvRnNYVWhGcU0ySmF3LVFxcElMWDVweXRIUFpzbkloTTlDOWp6bkJpRlhZcmYwcVFVNjh1M2NHNEdOenNObzdvWmFVTldTTk9ZbVZBbVUxWTRzb1EyNUYwM1ItNXF1TnN0WWRlU1dhQlJPLTl0TGJzV1M1ZGExTlBCUV9hSmdMeVVDR1FFdw?oc=5",
-   "utc": "2026-12-27T23:01:30Z",
+   "source": "Jamaica Observer",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxONUlNOVIzQ2xNYnVGNDdpaGRBMTVDYTdTTGk2QnNjdkhPS250UnI5T2RicUxKakdBNkJIMzJBaTY0ZklrQTh1VWJMSUNTdlNTSllmX1c1MDBBOTJfdk55UHp3NVJwajhaSXZteHJJMUZDdkdzYTUxYTVnemMtMFhzUEwzSU45RW5WZ0syVnU2NFN3bC1JRnZRa05pUjBTUnJTcnlpTXlR?oc=5",
+   "utc": "2026-12-27T15:13:15Z",
    "tags": [
     "EVAC"
    ],
-   "score": 8.5,
-   "airspace": false
-  },
-  {
-   "title": "CARICOM arranging evacuation flight for nationals amid escalating tensions in Cuba",
-   "source": "The St Kitts Nevis Observer",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNd29EVkFSNUlWN0FQM2lrekMzVVR0UHFYY0lxX2hsNkNyUFQ3VXp4Wk9pM0JtVWFRTklfbUZhZ3JNOHk2RnZxblhUVEtoTGRpSzNhOVNhdUt4RGFOSkRSbGJpR20wRnZnV3NEcnZKZXk5c2RjMXphZVduTXFLRGdiZmFWbXE0Z0NyNVVVczlLUVZkOTdQc0I2b3oydTZjRUhzTkwxdTFGa1ZvSlBNc2hhZVhpU2lLZldBb3ZSUDNSeDI?oc=5",
-   "utc": "2026-12-27T22:09:02Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Jamaica Announces Voluntary Evacuation Plan For Students In Cuba Amid Rising Tensions",
-   "source": "The Times of India",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxOdW5ZbXVSenByMUpYcmtkVDFmUWljLWZXMEVTNWFKdHVXLXNPRWZqeTZ6RWVyazRLOGRFQzhrb0tib180Y1dQdGtrSFVLM1FNeUtzanUtVFE1Yk45M0w1V3ZKMXEwVXJvdWVYUmE0NkFBdjl0US1FM3FzTktKSzZFVTJXR2JYVXdvV210cU0xQ1ZWU2FKSHJTTjZ0NE5JNGdMVmlYX2JuS2d3SEhoWXpGR2ZKaGF4VnpMbTdjWS1fSmFreUpqRHoya1FFdFptNXBZaGJFNUljOEdPNkpmak9Vc1NnblJ1alVneVpCYWl0YkV6VEhTMWRQMUNB0gH_AUFVX3lxTE5WNkgyUXNoSVF2SlhjZGYydS1qVVBmdzkxZ05LUVhUcGNUZnRFTUNpT1NmNkhNQ042QVZ6bVNnSlM4eTJseVFjM2xaREJTYi1XYlRLYWFpQ3hCalY2OWxjcDFVZzlkTUZ2WkcybFFnbzRZWENncTNpYzg0Rm14Y0p0S2U5aGl4eHZQZjlNdXBta09XMUR5WHJEQlVkMVZielUyWHBCams5Q3FZN1NkZE51Zl9nUEl6RG9fWVdTb2w5aFExMDc3Z2JzOWw4dTBGQXQ0WXZYYlBkMFMtbHVCUUtZUXlXVzJDMDhKVU1IUGptZHB6UndpWFdqTk13YjFObw?oc=5",
-   "utc": "2026-12-27T21:33:01Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Jamaica Plans Evacuation of Students from Cuba Amid Rising Military Tensions",
-   "source": "CubaHeadlines",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jNDFSd1ZCVGZ0MlRoaTduN2NjWEtabEE4cmxNVkNOQ2llaGFtdG9WazVFRW9ELUNfWEphNUZiLTczU0R0ODdkUGNJcUxhaWh3TExxUTFFc0s?oc=5",
-   "utc": "2026-12-27T21:02:55Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.4,
+   "score": 7.7,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 5,
-  "global": 94,
-  "baseline": 2.0,
+  "count": 1,
+  "global": 122,
+  "baseline": 2.1,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-14T23:52:13Z",
-    2
-   ],
    [
     "2026-11-15T02:45:52Z",
     1
@@ -850,6 +856,10 @@
    [
     "2026-12-28T11:45:38Z",
     5
+   ],
+   [
+    "2026-12-28T22:37:18Z",
+    1
    ]
   ],
   "box": [
@@ -862,7 +872,11 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "\"private jets\" leaving OR departures surge: HTTP Error 429: Too Many Requests",
+   "\"nuclear alert\": HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (8/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

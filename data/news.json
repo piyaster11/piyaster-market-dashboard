@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T11:45:16Z",
+ "updated": "2026-12-28T22:36:57Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -8,167 +8,167 @@
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
-  "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (25)"
+  "Bangkok Post": "fail: HTTP Error 451: ",
+  "Nikkei Asia": "ok (36)"
  },
  "items": [
   {
-   "title": "Dow futures fall 190 points as traders weigh U.S. strike on Cuba; chip stocks decline: Live updates",
+   "title": "U.S. investors double down on domestic prediction markets after regulatory losses in India",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/27/stock-market-today-live-updates.html",
-   "utc": "2026-12-28T11:36:52Z",
+   "link": "https://www.cnbc.com/2026/12/28/india-online-gaming-ban-us-prediction-markets-investors.html",
+   "utc": "2026-12-28T22:02:35Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Europe’s Russian LNG Ban Arrives With Gas Storage at Five-Year Low",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Europes-Russian-LNG-Ban-Arrives-With-Gas-Storage-at-Five-Year-Low.html",
+   "utc": "2026-12-28T22:00:00Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "US Strike on Cuba Sends Dollar Higher, Equity Futures Lower",
+   "title": "US strike on Cuba tests China's support, raises Taiwan questions",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQeTlicUd1STVqVk9pc2ZzQWJRU25UaWV1QmJRR2FxVXBQWldDR1NrTWczc2hQM1Mybl80ZnpBeFNBeXgzWTJUbkJGZUZ2azcyRjFuNlhERC1xOW5hYVU2ZmRVM0lVb2FaYmhBa2RRMFlycnVKUGI4VnVtcmx2QXREZ01kR283VXJaZGhzUjVzVFF5aTVBZHpELTlEM0dKcEZHWTQ3eUxPdFRBUkxubzBBckV2Y2xpbXl4REo4NEFSSmFOZGhhX09TVEx4dVl0NFRWaDVLRA?oc=5",
+   "utc": "2026-12-28T21:56:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "US removes CXMT from Pentagon list of Chinese military firms, notice shows",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQVy1jdHVLc0tXNzI3NkNLVnU2cXJMeTBOMmlpYXprWF9HT25JSkdrM3hnTlZWN25ZeWZsLUtMYUsxMXpEZzM2emNhNW1Pc3lmVm5tNWs1UnZ0V0NFS0ZYd2sybkV1YVRmaHVCZkt0b0UxRkNodEZWNlI5V3RWbFgwNEdGZ1R2eG9QNkkydG13WXpNNHFYeEJwWThPSmx0NGYxaWIxcy1Yc0lOcTNXVTlfS2FidjdEVEsza1I4T3pSNnR0NEVoRThsNmhSNHZsbXh3a083Z2ZYeE1hcWxST3kxVWxB?oc=5",
+   "utc": "2026-12-28T21:50:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Trump Says “We’re Not Finished” After US Strikes",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/newsletters/2026-12-28/us-strike-on-cuba-sends-dollar-higher-equity-futures-lower",
-   "utc": "2026-12-28T11:26:57Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-28/trump-says-we-re-not-finished-after-us-strikes-video",
+   "utc": "2026-12-28T21:40:11Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Oil futures stabilise after spike from US strike on Cuba",
+   "title": "Wall Street ends lower as Cuba attack dampens risk appetite",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNSnB6SzNjajdYZS1iR2hxaEt6bktJenVidkRrQ3BKVU5xeTJROWJNTlVkMnhPdnFlYjNrSlBFaFpORE1sMEU4ZTdtMzRIY2pxZ3RuU2FVSTktQ0pYa1FrREZ6XzNGclFUS01nd3RXbkhEbS1QZ2c0SFlTN1VxQnhUYXdNRF82WV9ZMndwR01rYnN4RzJSQ2pzVXZMMnQzdUZIcDhxazluTUhkUzJKcEQ2Qzg1clp6Y00?oc=5",
+   "utc": "2026-12-28T21:26:38Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Oil prices edge lower, shaking off U.S. strike on Cuba",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/28/oil-futures-stabilize-after-spike-following-us-strike-on-cuba.html",
+   "utc": "2026-12-28T21:22:53Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Over 300 Japan companies to report operating profit under new rules",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOVk1yblYzZnVpMkwyWG9jenVheEZlQkhKSXF6VUw2RHFUV3A3VjhiSzBnWl9uTzdoNTdfV2FSaEZSVGJSUkYzRjM5WmpRRGdTQmZkNE51OGhBOGdLRlM1VFg0aGlDZVM4UTNab0x4S0pJUE5FNElETGtFMzRnV0pZZGIxYWxhTlVmUDkzaXAtVGhhdTNXZm9ERWZtRVdILUlUWFBvOW5JVmpEejRxX1Zz?oc=5",
+   "utc": "2026-12-28T21:21:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Can Vietnam's motorbike nation go electric?",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPckxwQXpyWkFEWFdwQjllcTBGQW11clhOcmxwLTVEVjFBcFNtVDRiazFFUk9sSVNZeFMxWVdMdHNBWEZtSEFuVVdBMVliVXdNbzJneEtXY0tEVWhPWXZlRGdDVnRuVk94NWtSRGJDVDhPWEUySXBCdjdRVnJrMWRsNHZxcWlSLTF2bUVzaUJZaVJadw?oc=5",
+   "utc": "2026-12-28T21:01:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Cuban president Diaz-Canel says US government seeking to \"exterminate\" Cuba",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNSEVDYWpnQm16bEcwOUxvMGpZYjFYam44UkMtUC1qa05XNkdKeTRaOTRzelRUTDlIMW9kTlYwX2dVZURKdzZ1N2Y4M0w0SzZNZHhJUnhvcVhlR0thaC1qalp2ZVNland6S0xpNEtsNzZwV2JoRzNpS1Rxakg5N05Na1pteFFYSTBVUk9Ibjl0aWoweHhkVlVSV2k4b3ZPaFpvN3JBMWdCTHg3NmFJVEItYXNSUk1PLWR3WjJUcU1B?oc=5",
+   "utc": "2026-12-28T21:00:10Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Trump calls the Fed America’s biggest enemy. Here’s why — and why he can’t stop rate hikes.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/trump-calls-the-fed-americas-biggest-enemy-heres-why-and-why-he-cant-stop-rate-hikes-4ae8f598?mod=mw_rss_topstories",
+   "utc": "2026-12-28T20:59:00Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Natural-gas prices tumble on mild weather outlook, as Cuba shipping risks raise supply-glut fears",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-map-shows-why-the-strike-on-cuba-is-rattling-the-natural-gas-market-700f55bd?mod=mw_rss_topstories",
+   "utc": "2026-12-28T20:55:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China's tighter in-flight power bank rules seen buoying charger maker Anker",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOeWUwTW9uTE5Ja3g4cTlwZ0pteDhzSUVwaFVzQ0hRaDQ0SmFyOExVUjJDVm9xNUlmNnFjSk8tYUhPc05RSGhZWXRHLVBkY3lVNy1mQjNHeHFVZ2p4dm04ems1YVhMbVVqQk1TMGlSX3FuT1Boc0gyVXQ2OTBmTHI2SEZjNzBQdG9qMXhPVnZJX0czbWl0RldGVUV6bVl5dDloVlFmT0ZGVUVtaTBySWd6WVpadjFvNTRCT2lvOA?oc=5",
+   "utc": "2026-12-28T20:55:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Oil prices settle lower, shaking off US strike on Cuba",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNWmFwNFh2THdWeVR2em1ZZjhqbklYa3E0bmpEZDI1TWtVV05YVmdZbDdkai1NdU1aRENSQ19CLVN3cDh2Qy1WVFlJUGhvZDljSmlSWlpac0hjNmNqZEtwcjhhVWRieVRIVERVaGN5WlRka0Q0bHNuWEpYVExfcGh0dTJnVno5MHdHZWYxd3FfZnBLaXJ6Sjc5Y1RGdFhwNlZVaFJENERlV2gyYW1pMTJTRHVaTExDeVBzeUVVVEtR?oc=5",
-   "utc": "2026-12-28T11:21:04Z",
+   "utc": "2026-12-28T20:40:17Z",
    "tag": "OIL",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Hasina says Bangladesh barred her entry as clashes kill seven",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNY0UwLWNzZXVEb3FnVXc5QVdNNnFtVU9uZlduTHh4ZndUZmJ4NG44bnZKQU1SUUZlOWh2TVo3R24xbTFMWjlJSENKRWo4Tzkwd1pJWFdOZ01OWjZ5M1k2RnUtYnR6cVM1Sll4MnJLVGJhV3YxT0I1ZXJwb1lLaTdDWkVXS2hMbzZiOVJRUTVQcFFObTgtZ2RPZy03NVltQVJhbFF2dUVoNFdfMUNDU2FDUzc5bnhydl9ndlVqckxn?oc=5",
-   "utc": "2026-12-28T11:11:43Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-   "utc": "2026-12-28T11:02:47Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Op-ed: The hidden economic cost of the U.S. measles resurgence",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/the-hidden-economic-cost-of-the-us-measles-resurgence-op-ed.html",
-   "utc": "2026-12-28T11:00:01Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Singapore prosecutors charge Megaspeed in case linked to Nvidia chips",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUVczQmctcE44Z2d4OE1qdEJJX015Z1VnTGpWNklKV0R5MHJickpYRzU4YkdncERmc2dLcjNZWDFXZk04X0ttVEdvcEVMT0pKanN5QktuWlVaX0lxTEtRb2ppcmdVTGVnU0ktMXpwS296SUNldGNtVTl3d00ybkU0WEtFa0thalJzWnNqVVJDUno4OXU2MnpuSlN4RzVfRVc1Tkdwdndqdm9SQTQyQnNlUkIyMkl3MWw5VjlBWkRsdjBPTFN0MnREcnZB?oc=5",
-   "utc": "2026-12-28T10:56:26Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Cuba Strike and AI Chip Curbs Send Emerging-Market Stocks Lower",
+   "title": "World is in a transitional moment: NASDAQ’s Friedman",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-28/cuba-strike-and-ai-chip-curbs-send-emerging-market-stocks-lower",
-   "utc": "2026-12-28T10:54:15Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Trump says U.S. launched a ‘precision strike’ against Cuba",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/cuba-precision-strike-trump-missile.html",
-   "utc": "2026-12-28T10:52:09Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "US court temporarily blocks border wall opposed by Native Americans",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOSDhQaWU1TkJOSTVIc2NrYTJkbHMxRnhFeF9rbmFxUk14ajA2dVV1Uzc0ZGZhdjBENllxMWxMNnN0a1VfQzhvNVotUFI0R0IwNUxJbWRleFBSUGhiakxrY19IRzlOSmk5MmVnTjlSUldDTkRWYmNkUGJCQkRXejZBYVJMeWwyZzZYSk9SeUc0cWhjclhManVCTlpOSGpycWI4TndlS0huZUtrMHZBUHFVOUVRQWVpVGMyQTdIUA?oc=5",
-   "utc": "2026-12-28T10:42:48Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Trump Attacks Cuba After Nearly a Year of Oil Blockade",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Trump-Attacks-Cuba-After-Nearly-a-Year-of-Oil-Blockade.html",
-   "utc": "2026-12-28T10:31:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "My brother took in our father — now he’s evicting my sisters from our family home. What can I do?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
-   "utc": "2026-12-28T10:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Global equity funds draw largest weekly inflow in five weeks",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQM2pqVDVsY2VxMXFXN2stOG0yTWlPcF9hT3pDQWQ5aGdDM2QtLXBBU0R1T0xmRlFrSjFoODRJX3hSdGhIT1htQUZpWXhRZS1Qd0d3a2IwX3lBWE96UGYyaUZWdGFBS3h6SEJzc1pKVFZuZGxPN3I4Z0pQUlYxRmhleW9R?oc=5",
-   "utc": "2026-12-28T10:29:48Z",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-28/world-is-in-a-transitional-moment-nasdaq-s-friedman-video",
+   "utc": "2026-12-28T20:39:35Z",
    "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "Cuban state media confirms US strikes on Havana port",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNN1N2LWVzRTdBejBwSVFWOFlZZHZXMTlsb2o0bjZ2TmRSLUZmUTdVbG10TzRQQS02WTdnekNHMjNqM1laUGdORDhjNmViaGhBaTduTnhINXBDU0xVN21RbjE4bXd2cDN4Rl9ZSExuaTFSNlpHZlhseGpFTDNBdVhfOVlqVERMZHhVa0ZvdGJiRHV3VHJ4YnFzWkhhOUd1dXFTWkE?oc=5",
-   "utc": "2026-12-28T10:25:43Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Iran Steps Up Attacks on Ships in the Middle East",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Iran-Steps-Up-Attacks-on-Ships-in-the-Middle-East.html",
-   "utc": "2026-12-28T10:25:00Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Indian shares edge higher in choppy year-end trade; AI-chip curbs weigh on Asia",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQdW90N1pPeWVHdHZWaTE2dWVmdE51UjdKamI0T1pHcUEzaUdQdnF3bm92Mm1KeTZiUmZSRWs5MFJjWEY3NjRrQlBtU3JVOWUxZ2hPSEJhQUVUb1VlQ2dYTlpBU3U1QUp3VnNwbHhFZ0JTVU9NR05FRHZNM3l5N2hoTVRlbk02eUVhd2tueURJLWx1UzBON0E?oc=5",
-   "utc": "2026-12-28T10:23:13Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "South Africa condemns US military strikes against Cuba, foreign ministry says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQcWpZSzhabmcxd3ZVVTJqMlo5TjNuZVhjZVZWb3gwdXlIdHhOTVR0b0VYVmgxWlVhZmx4VFRLWjZVNGdkdlhNVTZ1bmVwQzlHTERZMENNU0FaRWNEdVFoM1pyWUpoR2hHM1JpVkk3T3JmbDZyVk8yVU1mUGwzb2JrSVBJN3JzVFVTWTV5T09UWGRkME1zdy10WGZfaXcxWDd6bDhiamIxZlM3VEpxVDU2NV9lSE1RSVZQT25VT3N5d3R6Y2c0Qnc?oc=5",
-   "utc": "2026-12-28T10:18:24Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "EXCLUSIVE: Sheikh Hasina unlikely to attempt another return to Bangladesh until government changes, son says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONTNpbWpWZVdOQkUxTEtrRjNvR3d5VkN5bHBXempLUGozYkZMYUJhM1FScHJFeDEyNGxHaWxhZTVLVHI0Z1FtWWRyWWlsb1dpSGl0TURsZ20xSXhNS0V3V2NJbXdZeWQ1TEpycTNvM1J6Vnp0Q3pOZ1AzVTlhNFlfWTl6TjE4d1hDa0JpeFJ0RWVsbnhOU05Bd2syUnh6T2V2RlpCNk01djlRckNodm82WjdNX2l5WnIxZTNOeWVwbkFrRG82TFJB?oc=5",
-   "utc": "2026-12-28T10:18:03Z",
+   "title": "Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SUmhDNVlpb2JEM0UxSUxaY185clNiYTU2aDdVbkFKM3k1dTgyTm1FQWZiaTBPSUNaQjhxOFJ2UDZtaHYxV3kw?oc=5",
+   "utc": "2026-12-28T20:31:39Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Slovak PM Fico, Putin discuss Ukraine and energy supplies at informal Kremlin talks",
+   "title": "Brazil Treasury Projects Rising Gross Debt in Lula’s Fourth Term",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-28/brazil-treasury-projects-rising-gross-debt-in-lula-s-fourth-term",
+   "utc": "2026-12-28T20:21:17Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Dollar climbs on chip curbs, Cuba strikes",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHl5djVkeGpkSG44ZjA5aE5pTDNEczBYd3ZORk1LZm1wZlppZy1OS090VUh1YmtPMmhNaXpvSEwyV0RzOU5VUXR0b2J3bldzejEzeENmUXc4ajJzclpYV200d01ocXdFYTdsa3BSWHFQQVJJa3ozTXFaLTFjWXlxTGpuM1J5a0pQOUJab2tXS2lxY1gzdGVlSGk2Rk9rRnJfcG5qNnNtVmFfdU9nalNYdmhfVnFrQXRK?oc=5",
-   "utc": "2026-12-28T10:17:40Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPa3FoMk1ZNWRtR3lsVUs4eXZ5YzhrTmFfc3poR3NvaEViWlh2R3RGdE9LTjk1cVI3aGhtYzFyd1pWTmZpeTF6QlUwN2d3dW5LU1poZ1VoT0QzMmpRVWR4Mnk0T3F0OTdWMEZWVk5WRlJuQ0hzdUlxWG5tWHhKdUo5SW01Wklzd1pYTlNLcU1VVVhBZkVqd2kwVEduSmRib1JFMTVMVDd2bw?oc=5",
+   "utc": "2026-12-28T20:18:02Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "One dead, four injured after apartment building collapses in western Germany",
+   "title": "US removes CXMT from Pentagon's list of Chinese military companies, notice shows",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPYlpmNGw2eEZfZUZpblVHeEMzeHdoSXNTLXQxcHdxcmplbkpyeU42MVVMSG9VczRpY1dJNzQ0cm5kYnVwZF9ITzVWOEZsMm55bGFpQUpGdnBWY3lhS2hoanNsVDJJRzgzRWJscmZlSXk1NmRvbHJWelFIaVlOOG42eHl4ZmktZmYtZWc?oc=5",
-   "utc": "2026-12-28T10:12:57Z",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXFnSzlNNDFHM3p1WWEzd28tNlFRQndXX1ItT0YyRHlvTWk2dzhFWTRLN0RnaGRESk9QX0NQbUxwUU0xem83VE52R2JXQkNieWpiQk1CdEVjY0VibVhtbl9pMURVS1NaYXYzT2tESlNnQm92dDJuSGEyUFI2aWFpSmx4b1NqRkVDMHhTMUk0S3lDTkZYRnMyV1F2ajZpUkVfT2hQazVnMFZrd2E3aHZxVjBlSnJmbUF2?oc=5",
+   "utc": "2026-12-28T20:17:35Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "International relations",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rLWdBdXhReUh0S21qTWhjYmVoNHgxRVZTSWZIaTRqRWZXLVZoN0o0RWxVblk0V0xmWGppeDZmOWhoWWVSNHBqRnRPb3JsX0JHRVVCak5TLTBUU05RSVFyb3phY2N3c3c?oc=5",
+   "utc": "2026-12-28T20:15:31Z",
    "tag": "MARKETS",
    "breaking": false
   }

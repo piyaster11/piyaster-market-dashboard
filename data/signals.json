@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-28T02:54:26Z",
- "level": 54,
+ "updated": "2026-12-28T11:45:38Z",
+ "level": 60,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   58,
+   56,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   20,
+   17,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   3,
-   4,
+   5,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -63,14 +63,58 @@
  ],
  "headlines": [
   {
-   "title": "The regime issues NOTAM for airspace near the Guantánamo Naval Base amid escalating tensions with the U.S.",
+   "title": "Caribbean nations plan Cuba student evacuations as Jamaica tracks 118, Antigua 24 | World News",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOUmg1ZTRHclN4NFltQ2hjWnBXYVYzR203V3dNa3VyOEpjWjM0NllpNU9nWWhyU25JT3hLQXZ5Ml9FVklMMDNacU9YZEx4VGRrcWwweHBTUjNxWS1ZX241ZkZFdGFXX0VYZjNWVkt6cU5MSUR1cTdpdlpDaGdtcHAtbzlMNWlzcVMzenR4cmFNVzRUVnVNSUNGOU9WeUdDX05BSFJXUnZjZEJXQm5leng0anhnY0lEbDFJamc1R0Z4N2tHS1pWSS1nLWxCeUswSEhHczdCaVJLcWVOazjSAeABQVVfeXFMTXIyTXFTTnQxeWRwYlpRaVJnLVlLY09LWGlaRUliRWNSM3RpOXBFRE9IZ2ZKd0h2c1k4UVFfaTFjM3JSMk9vMEJmbFNTN09RV2lCc3FpaWF3bWFZb2wwZ18xN0FKTnRDejNHbTh2T2NkVkZlNlhNbDZCcVE5TFQtS3hUckpsZ0pQQmR5N3FkLVdmd2hjZlJqLWdiTWpicVFSeksxRkJ0bzFUZzVkWVJtdWpuMGZTZW1YY1htbmZzRUI0R0g5WG4zREVScXVtTzhVd3R6MHVkWTh2a283Unh4Ym8?oc=5",
+   "utc": "2026-12-28T10:21:15Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Caribbean families await word on Cuba evacuation flight after US strikes",
+   "source": "Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQTDAzTk9jSFl1dk1LczY5WmowdDJCRmFtczd4eHo2ZmxzUDNxTzBYdmxqY3k2SkVOa2JqS2VSc3pJQmZvM0FfQjFYcEhHUTIwcmQxdzR1VDJwZ0lrY1NsOVZRN1ljS3ROcVRubk1QbExaVkJfR2ZadmZhZWQzTUlYNWJCUEFnX01vdEEyVk84NU8?oc=5",
+   "utc": "2026-12-28T10:16:05Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "The regime issues NOTAM for airspace near the Guantánamo Naval Base amid escalating tensions with the U.S",
    "source": "CiberCuba",
    "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQQk8xcTNJai1Idk1nWHQ0d05oc09OeE1uYzFlSFdQaHdaMEZ0V013cWtIYk9icDVHUU1sUExzQklRUGdEd0RBd0pTb1BtNnl0aHdCSVVHTzdpWmxuU1RVRVdDUWdKZG9EMXlRWEtBZS1qWXIzTXpvLTBJTER0Y255X2MwZTBqT19CUjNaU3BoTUx5em5wQm9KeUVGdWpWZ2pnOEdkMXNMNVpPOHp3cWFCSE5RRlliZHFrR1Qzc1FYUGp1a2M?oc=5",
-   "utc": "2026-12-28T01:59:59Z",
+   "utc": "2026-12-28T10:01:02Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.0,
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "Caribbean nations prepare evacuations from Cuba as fears of U.S. military action grow",
+   "source": "BNO News",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOb0tGOVozZWRIdURfOTRySVZmMTlKYmN4cE1Mam5qMmFYMXhaQVJxUC1STEcyMTJIcG8tLW5lcnFxRXVZQTFzMDRNMmxtZnktLVB0OFpWR1l4bkJPZjNUblZEdlowQWNYWlJMbkRvYm9QSGI1S3plY2xZMHRiVVpScUlqTElKTHZDcFBLMlQ4NG40cl9CV1Jjd28xNHI1R29ESHVETVRKNnp2RDUtUDFZUEtaSmZLU2p3dnR4X05FZGQ?oc=5",
+   "utc": "2026-12-28T05:19:07Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "NOTAM Guantánamo: todo apunta a un encuentro Cuba-EE.UU.",
+   "source": "Cubanos por el Mundo",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQS050NDdqeVRva3JSM1BFOFVQTU9TcHdpS0FuOUJlbC1CVzZ1eWhNR0NGYzRQQkFtVXMyWXpuOV9JbXlQdnNRWTBxdm5zaHVaTXRRR3l0MUdwa3dQWVYyUUoyejRZX1gxWElfRENWNTI0am8ybE1tM3k3aklmUVU0b2ozWDJCRzBtNXFhYWdDcw?oc=5",
+   "utc": "2026-12-28T03:51:48Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -81,7 +125,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -92,7 +136,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.8,
+   "score": 8.5,
    "airspace": false
   },
   {
@@ -103,7 +147,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -114,75 +158,27 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.4,
    "airspace": false
   },
   {
    "title": "Jamaica Plans Evacuation of Students from Cuba Amid Rising Military Tensions",
    "source": "CubaHeadlines",
    "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5jNDFSd1ZCVGZ0MlRoaTduN2NjWEtabEE4cmxNVkNOQ2llaGFtdG9WazVFRW9ELUNfWEphNUZiLTczU0R0ODdkUGNJcUxhaWh3TExxUTFFc0s?oc=5",
-   "utc": "2026-12-27T21:03:10Z",
+   "utc": "2026-12-27T21:02:55Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.4,
    "airspace": false
-  },
-  {
-   "title": "CARICOM arranging evacuation flight from Cuba",
-   "source": "Antigua News Room",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE44TFdxRHlEakxjd2VhY19GMUE1ZnBJWnBFYzBLeHhFUk1iTC0xUnM3SmtUVjZXZngtdjVDWmdXR0lXc1JEVkVNYlI1WFE4VG5ONzJVd2xFNV9FaTRjRWw1TFBsSzFSMFNFMHc3LXh3UkZiSlRpQm9wbWxlV3dYY1E?oc=5",
-   "utc": "2026-12-27T17:50:17Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.6,
-   "airspace": false
-  },
-  {
-   "title": "Jamaica prepares to evacuate its students in Cuba due to the rising military tensions",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPYXEyNklpdnRfWkoyemJkUWd4ajVpbmQzV2xLTnc5NThjZWxaOW1sZWdDNC1uT3hVQTNYY3dRaVdxb09Ockd6aDRJTUtxMTRqN2FySHFBSjE2T0cxUHM3ZTlHQ0oyNWc3d3ZWZnlmSTBQMEQwRWtnSEJGejhFSzdqc2hCbnBOUlQ2UUllX0ZvcjNwamJwNGM0V2xwSE43cUJWbVJWNm44allzNUhnVEdfellXR3N3ZHFPUkVtUQ?oc=5",
-   "utc": "2026-12-27T17:27:25Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.6,
-   "airspace": false
-  },
-  {
-   "title": "Baghdad on High Alert as Kata'ib Hezbollah Orders Civilians to Evacuate Vicinity of US Embassy — TrendKia",
-   "source": "Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5qNU9ITGdSTmxINjJGR2JVeWQ1LUFkZTlhNzVHd09XTjJIaHhLZWxzMXpvaVI5SGJMS1J3?oc=5",
-   "utc": "2026-12-27T11:01:47Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "All Flights Suspended At Srinagar Airport Today Amid Persistent Snowfall",
-   "source": "The Kashmir Images Newspaper",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPb01BYnNFX05NSmtZUEl6VXRlejJCcm15bnNDRWQ1MzgyQTdMRVdPVDBjLVZQOTUyLWg5dGZUODBSTjZEd21SbkFVQllka3cyRnZ2WkV5Q2dsSVE4NV9udFJtS2JNenZjNEtWeC14bjFXVHRzeTI2SHpjRlNHUFVOR1BWNGxmamhnYjBkV3hNUHl1X3NOMDZaRW1Sdzg4NEc2MkNZWmJ4V3JDS3o1VjFEc1dPYw?oc=5",
-   "utc": "2026-12-26T03:59:56Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 7.0,
-   "airspace": true
   }
  ],
  "mil": {
-  "count": 3,
-  "global": 63,
-  "baseline": 2.1,
+  "count": 5,
+  "global": 94,
+  "baseline": 2.0,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-14T23:06:13Z",
-    1
-   ],
    [
     "2026-11-14T23:52:13Z",
     2
@@ -850,6 +846,10 @@
    [
     "2026-12-28T02:54:26Z",
     3
+   ],
+   [
+    "2026-12-28T11:45:38Z",
+    5
    ]
   ],
   "box": [

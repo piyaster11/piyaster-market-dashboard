@@ -7,8 +7,8 @@
   "shares_outstanding": 24000000000,
   "shares_outstanding_date": "2026-12-07",
   "shares_outstanding_source": "SEC EDGAR companyfacts dei:EntityCommonStockSharesOutstanding",
-  "asof": "2026-12-28T21:30:16Z",
-  "asof_bangkok": "2026-12-29T04:30:16+07:00",
+  "asof": "2026-12-29T18:50:42Z",
+  "asof_bangkok": "2026-12-30T01:50:42+07:00",
   "available": true,
   "source_note": "Current holders combine 5%+ beneficial owners from SC 13D/13G with insider positions from the latest Form 4 for each reported person. This is not a complete 13F institutional cap table; funds below the 5% Schedule 13 threshold are not included.",
   "holders": [
@@ -24,14 +24,14 @@
     },
     {
       "name": "HUANG JEN HSUN",
-      "position": 811521160.0,
-      "latest_chg": -483728.0,
-      "file_dt": "2026-09-18",
-      "tx_dt": "2026-09-16",
+      "position": 810242412.0,
+      "latest_chg": -933000.0,
+      "file_dt": "2026-12-28",
+      "tx_dt": "2026-12-22",
       "source": "Form 4",
       "type": "insider",
       "role": "Director, Officer, President and CEO",
-      "pct": 3.381338166666667
+      "pct": 3.37601005
     },
     {
       "name": "COXE TENCH",
@@ -111,17 +111,6 @@
       "pct": 0.008192979166666666
     },
     {
-      "name": "HUDSON DAWN E",
-      "position": 370098.0,
-      "latest_chg": 1211.0,
-      "file_dt": "2026-06-29",
-      "tx_dt": "2026-06-25",
-      "source": "Form 4",
-      "type": "insider",
-      "role": "Director",
-      "pct": 0.001542075
-    },
-    {
       "name": "Robertson Donald F Jr",
       "position": 337120.0,
       "latest_chg": -9971.0,
@@ -131,6 +120,17 @@
       "type": "insider",
       "role": "Officer, Principal Accounting Officer",
       "pct": 0.0014046666666666667
+    },
+    {
+      "name": "HUDSON DAWN E",
+      "position": 335098.0,
+      "latest_chg": -35000.0,
+      "file_dt": "2026-12-28",
+      "tx_dt": "2026-12-23",
+      "source": "Form 4",
+      "type": "insider",
+      "role": "Director",
+      "pct": 0.0013962416666666666
     },
     {
       "name": "Parker Nicholas P.",
@@ -211,6 +211,34 @@
     }
   ],
   "insider_transactions": [
+    {
+      "date": "2026-12-23",
+      "filed": "2026-12-28",
+      "insider": "HUDSON DAWN E",
+      "role": "Director",
+      "code": "G",
+      "side": "Gift",
+      "shares": 35000.0,
+      "price": 0.0,
+      "value": 0.0,
+      "held_after": 335098.0,
+      "security": "Common Stock",
+      "accession": "0001219888-26-000004"
+    },
+    {
+      "date": "2026-12-22",
+      "filed": "2026-12-28",
+      "insider": "HUANG JEN HSUN",
+      "role": "Director, Officer, President and CEO",
+      "code": "G",
+      "side": "Gift",
+      "shares": 933000.0,
+      "price": 0.0,
+      "value": 0.0,
+      "held_after": 500655849.0,
+      "security": "Common Stock",
+      "accession": "0001197649-26-000017"
+    },
     {
       "date": "2026-12-14",
       "filed": "2026-12-16",
@@ -2310,68 +2338,12 @@
       "held_after": 659729.0,
       "security": "Common Stock",
       "accession": "0001347842-26-000007"
-    },
-    {
-      "date": "2026-03-02",
-      "filed": "2026-03-04",
-      "insider": "Shoquist Debora",
-      "role": "Officer, EVP, Operations",
-      "code": "A",
-      "side": "Award",
-      "shares": 57488.0,
-      "price": 0.0,
-      "value": 0.0,
-      "held_after": 534019.0,
-      "security": "Common Stock",
-      "accession": "0001283854-26-000002"
-    },
-    {
-      "date": "2026-03-02",
-      "filed": "2026-03-04",
-      "insider": "Shoquist Debora",
-      "role": "Officer, EVP, Operations",
-      "code": "A",
-      "side": "Award",
-      "shares": 40840.0,
-      "price": 0.0,
-      "value": 0.0,
-      "held_after": 574859.0,
-      "security": "Common Stock",
-      "accession": "0001283854-26-000002"
-    },
-    {
-      "date": "2026-03-02",
-      "filed": "2026-03-04",
-      "insider": "Kress Colette",
-      "role": "Officer, EVP & Chief Financial Officer",
-      "code": "A",
-      "side": "Award",
-      "shares": 57100.0,
-      "price": 0.0,
-      "value": 0.0,
-      "held_after": 903964.0,
-      "security": "Common",
-      "accession": "0001588670-26-000006"
-    },
-    {
-      "date": "2026-03-02",
-      "filed": "2026-03-04",
-      "insider": "Kress Colette",
-      "role": "Officer, EVP & Chief Financial Officer",
-      "code": "A",
-      "side": "Award",
-      "shares": 49560.0,
-      "price": 0.0,
-      "value": 0.0,
-      "held_after": 953524.0,
-      "security": "Common",
-      "accession": "0001588670-26-000006"
     }
   ],
   "summary": {
     "insider_count": 17,
-    "insider_shares": 887323642.0,
-    "insider_pct": 3.697181841666667,
+    "insider_shares": 886009894.0,
+    "insider_pct": 3.6917078916666664,
     "institutional_13g_count": 1,
     "institutional_13g_shares": 1777408252.0,
     "institutional_13g_pct": 7.405867716666667,

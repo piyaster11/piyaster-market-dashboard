@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28T22:37:18Z",
+ "updated": "2026-12-29T00:00:33Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   58,
+   56,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   2,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -80,14 +80,14 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.0,
+   "score": 5.9,
    "airspace": false
   },
   {
    "title": "U.S. Cuban airspace closure: What to know about impact on Caribbean travel",
    "source": "Newsday",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFhEb1BUenBXeTVYY0FPWDlURERGUHRaelV6dFVzZ214YVFEN1dfNTJRUFhaNWZCNzE3V1F5VW9YMEhEMDBTMnhWa0gwZHoxb0lRMzBCZDRLZVg3S3Z1dmdSV0F3Umw2Tk1qNjBncmRtOTgtSkpSaTNCNWx4LTFXaDh2eVJyM3RHR1RPNkRn?oc=5",
-   "utc": "2026-12-28T21:22:06Z",
+   "utc": "2026-12-28T21:38:03Z",
    "tags": [
     "AIRSPACE"
    ],
@@ -113,7 +113,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -124,7 +124,18 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 5.8,
+   "airspace": true
+  },
+  {
+   "title": "U.S. Extends Cuba Airspace Ban: Over 120 Miami Flights Canceled, Nearly 80% of Havana Flights Suspended",
+   "source": "VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10UmJESk11d09uNG5fX1otakhodFVQdEgzejRyRlpmQklzVmV3d09BYVVRUTJYZDRzV2ptOEwzcjRGRDZma2NuV1lNQ3U5RkJRSnhKMHBCOTVVV1NLTzJIYjZrc2hma2VIMVFOeW9VQTR2T0VMc0J1YUVLYw?oc=5",
+   "utc": "2026-12-28T18:37:38Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.8,
    "airspace": true
   },
   {
@@ -146,19 +157,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.8,
+   "score": 6.7,
    "airspace": true
-  },
-  {
-   "title": "Golding demands urgent update on safety, evacuation of Jamaicans in Cuba following US strikes",
-   "source": "IRIE FM",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxORHVrR3Jfcm1nM1A2NXVBQzU1NHlNQkZNUTA4dHFpeW5tamNwYTFoY1hOSUprZERUd3ZtdkdCNDBhdWtESGhkU3pMN1FYWXMxVkM2QnBCSktoZTBWSVRVcXFvZFQ1aHZNbVZ5YjZycWxUeW5OZDNrVHZQNEY3dG9Na3V5WmdHcS1hdWtPUHZ3RjdXV3ZabnhSM0s4LUhNT2trSVlLcnIwMWlDUmpaaGZtQkpB?oc=5",
-   "utc": "2026-12-28T13:37:03Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.6,
-   "airspace": false
   },
   {
    "title": "Gov’t to cover cost of evacuation for Jamaican students in Cuba",
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.7,
+   "score": 7.6,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 122,
+  "count": 2,
+  "global": 104,
   "baseline": 2.1,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-15T02:45:52Z",
-    1
-   ],
    [
     "2026-11-15T11:07:29Z",
     5
@@ -860,6 +856,10 @@
    [
     "2026-12-28T22:37:18Z",
     1
+   ],
+   [
+    "2026-12-29T00:00:33Z",
+    2
    ]
   ],
   "box": [
@@ -872,11 +872,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "\"private jets\" leaving OR departures surge: HTTP Error 429: Too Many Requests",
-   "\"nuclear alert\": HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (8/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

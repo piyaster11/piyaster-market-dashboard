@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T04:40:55Z",
- "level": 72,
+ "updated": "2026-12-29T13:39:12Z",
+ "level": 66,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   34,
+   65,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   15,
+   14,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   5,
-   10,
+   3,
+   4,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,21 +73,10 @@
  ],
  "headlines": [
   {
-   "title": "Belizean Diplomatic Staff Safe in Havana; No Evacuation Planned",
-   "source": "Love FM Belize",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnZJWjR6N3JYdUxDOXFHSmJHZG5abktOLUlia0U4NHhrX3lpZFZDUlJ2dHBQcm1JeTllN3ljM0Zsemp3VXBHYzZBZjF4dUFjTFJDYk9jVGJ4bElnZGsyQWgxOVF0MERhd1B5aTgtdm13dVc0a1BPaU9ZdFlDTDFLQ3JIb21uVFdWX2c?oc=5",
-   "utc": "2026-12-29T03:40:58Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 6.0,
-   "airspace": false
-  },
-  {
-   "title": "US forces on standby to evacuate diplomats from Havana as Cuba cuts diplomatic ties: Report | Hindustan Times",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVWlvNGliazFIRWxlc1ZUZ1ZnMEFpSVpUOU1JNDBGQlBGQnVlR3FrRXJjSERJYVl3S2VMMWZ0TlBJLVlRZVpsYXFDd0ptRnY4NlZiXzYtQWJLME1QRHoxNkdhX2pNZXkyVnE2X2QySFZDOXpoT2FLVlIwbDU3OWxmZDVoejMwOGdGOU52SDBJVWR0SlQtcnZxYnU1aWF2am5QTmFBUVMzQXNiY0NVMFkzVC1QbmpFb1ZUakVCTWx4Ui11N3FWVjFFOTVZX0hNcWVnVXJueVVrM1lWR0E2eGZkN1Jmb3ZpbWZUZUZBWlpOMWxEZGfSAfgBQVVfeXFMTnpZVlpQcF9qSGdvTk93UXpzRWMzN1V4bVBOaEoxT1l4cnV1MUprWk5nQkdHR2NfdDA5NVI0aWJfbDJzT3Yta1VERzBlRUtYc3pUWjdieWREZzl4Znd4eHdwMVA1UHZoMm94aE5EdFhfTTJXU1RjbG1SMXBOQzExdW9NSTV4RlhSNUFDMFJLTGd5REVvQ3ZXUzRvZUFfV2RGN25yWXlOdjBXMXZHeU9GZi1CTkRTQktxOUpmbjVIUkdVa3lsYTR2QlJCcEdlQzB5N083dGpTV0FZWTlLTlp6UmhpcFVmOENiX1FmNEFlN1NsQnZ0ZnJITHU?oc=5",
-   "utc": "2026-12-29T02:11:25Z",
+   "title": "Cuba severs diplomatic ties with US American forces on standby to evacuate diplomats from Havana",
+   "source": "MyIndMakers",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0gtcEdQcGhGaVJwNm1tbUE2X2MwRFVUY25DVGpCWl85WldhbHRIbjlhUjdEVktyWUlkdGx6YUhjSE1mQ3BPT0xTNUpJenBkeHFOQ2JhR0EyMVd0ZzFOWGxfMnZ4UkN2TGlyLXozSFlMalJtLThEMWo4SS1uVGZob1NjZEdVMW9sRjVkeGt1NkRjWERZUXl3YWlTODZvczZ6eHNlZzU0dWMzb2ZfQlB1WmlHYzdSVzkyNGZ5eDZQdXBEM2hNV0ZVdEY4Yw?oc=5",
+   "utc": "2026-12-29T11:46:45Z",
    "tags": [
     "EVAC"
    ],
@@ -95,21 +84,43 @@
    "airspace": false
   },
   {
-   "title": "U.S. Cuban airspace closure: What to know about impact on Caribbean travel",
-   "source": "Newsday",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFhEb1BUenBXeTVYY0FPWDlURERGUHRaelV6dFVzZ214YVFEN1dfNTJRUFhaNWZCNzE3V1F5VW9YMEhEMDBTMnhWa0gwZHoxb0lRMzBCZDRLZVg3S3Z1dmdSV0F3Umw2Tk1qNjBncmRtOTgtSkpSaTNCNWx4LTFXaDh2eVJyM3RHR1RPNkRn?oc=5",
-   "utc": "2026-12-29T02:04:45Z",
+   "title": "Ghana Prepares Cuba Evacuation Plan for Nationals",
+   "source": "www.suaralandak.co.id",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBONDdQWEI4enFpVWtVTkw2TERkZW5Dd1B6ZGx3RXpObU5tQ1ZTcFlrVE9uNVJKLXFia19ja0NFQzdEUUtjY05nX1VvOFlZQ0pRa0Q3MkJLalY2bUdSYmtOekZQa0NKV1B6RmU4?oc=5",
+   "utc": "2026-12-29T11:02:37Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "The U.S. confirms contacts with the Cuban regime for a possible evacuation of its diplomats",
+   "source": "CiberCuba",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNS1BNUhaQ2h0ZnV6ZVpIZzdzaThVMjJXRUlmcFZ3bmVOTXpiZEFSelBFdnNZdkxaaldqY0JWaE9jQm5hdGZqSkdERmYwd1VQRTRoZUMzenRFemdnTjFlamtFWHAwcVRIel9GQmdMMTlsOUFfcThmRFQ1clZHckF3cE04NWNFU29ReVBVV1FFRlViUHNEYkNfeElPMHN0UmtxY1hiS09BTzQ2NWJPNm1EQVlNYUF1UQ?oc=5",
+   "utc": "2026-12-29T10:58:43Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Cuba on alert, flights canceled and airspace closed to U.S. airlines",
+   "source": "Periskopi",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1hpTjItTnNWVFRGZVBJbzJZdGR6UUJfcWMzSmQ3OTFFUUpBVDlOa2RaZGVldG5RZG1TelpuaHlsLVQtWjA0aVpzR2pFRWNUYVpKWjV4R0VxQnVFUTAyN3lrRTljcUVhb0xOYzM4a19aT1pTbFJrcWJJdXhtOEoxOFNWaE5iMDJkS0lvMVdn?oc=5",
+   "utc": "2026-12-29T09:14:27Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 6.8,
    "airspace": true
   },
   {
-   "title": "Saint Lucia prepares to evacuate 42 students from Cuba",
-   "source": "Antigua News",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVdHTnVPZU9PRGRudmlIUlJBejF0eEpEekV3Z0dYcGRxWFNqcE81SDZ4QnZyX3lqdnhiVUE2dkp1VU85M0tLY3lfV24wNC1uRktKTUZicDVFVTNFeExBVmRxQjFGUk1ERE9taldibDY0aDNHeUhldWdlYzRfa1lyZGE1SDE?oc=5",
-   "utc": "2026-12-29T00:22:30Z",
+   "title": "US weighs embassy evacuation post Cuba airstrike, issues Level 3 travel warning",
+   "source": "Soap Central",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQZjRST3dFVTZ2SWRvQld0c3JHbE5iVDZvY2NFYnZmNTFvTEN4TklZbkRCTFIyUnltcS1HcFM2MEFCaXZFRDdoMGdVaGpvNXJ2eEdOSnJYdktNdy1VR2tTa3JiU29OVHZSOUhXdWdGaHlsLW50T2t0ZkVQSk5UNnJCUTdlRFJIeUJ6Vl90MkhBdlI1Z3hiRF9sUmZoamdESGF5NXVRa0luVFFiYWpzMnRhZzY0dXRXQVVwb2hLeQ?oc=5",
+   "utc": "2026-12-29T08:39:40Z",
    "tags": [
     "EVAC"
    ],
@@ -117,10 +128,21 @@
    "airspace": false
   },
   {
-   "title": "The Pentagon prepared to evacuate personnel from its embassy in Havana, reveals General Caine",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNSTAtV2dPalNPVzNON1FCMmxkbXlOUC05NG5ZZkZ4bnh1X2UtUVZJam15SFJZUnV3Qk9kN3hvN3c1RTkzV2xKdkVhMUhTcW9udm5SMHRBSmNyY3R5dVVJbXptYThSdWttUkIwN1VlRUhSSWdHSGhzSWhhYzA5d0VDTTBBOVNESVBfQjRZcWhpMHN6X1AxckpLVFVWNFdyZzhCeEpITHZHbG5zTEZtb2ctdTV5dlJ4SGRmaXl3?oc=5",
-   "utc": "2026-12-28T20:42:10Z",
+   "title": "Bahamas to Evacuate Nationals from Cuba; Jamaican Students to Fly to Nassau",
+   "source": "VOCO News",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE0td00xalN0c3lhckR2R0M2WFI3MGoxcVByNC1YQkt0WVhNaGxHNUw1MHpNc0dfMjI5OWtpdW14U3NOWW9McVlBRk45Ujh0dkdHM2FJRjZtX0FGYm5teFFlWWlQUEJpN2JVUHc1RWdHd25VcnZkLVFpWjhFRQ?oc=5",
+   "utc": "2026-12-29T07:40:07Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "US official: Havana team safe, evacuation possible",
+   "source": "AzerNews",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBSa0RMX2FRX3lvY1dWYkxuMnU0R2xfd0YxQTN6NDNpcmk2aGpMMFhET0E5cW5BdjJ5WGh3TFhNVUxkTktWNHRHTGpyWXE4TjREMWRXTA?oc=5",
+   "utc": "2026-12-29T07:00:00Z",
    "tags": [
     "EVAC"
    ],
@@ -128,37 +150,15 @@
    "airspace": false
   },
   {
-   "title": "Regional Governments Preparing to Evacuate Students From Cuba Amid US Tensions",
-   "source": "Caribbean Today",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQalJ3MDJBUkhid2JqU3VrZ1JNdEFLdGhLTDd3T0M1YlhLZDdRYkVxTzRyOXYyY0JIMWNQQW9VNDBESWdfRDBVZjltTnU1d2QwOVNQcGZyVk83cmp4emNwX3dYRllqYmVnYTlCNDBieE5DRDVEaWVMS2tHSzEwUFB5dnVhd0pVdHM4ZE4weVRxRDh2bDllVmNCemUxUmptV3JjMXlISnVja1BITUFDOTF5aGU0SWRuNU00X3RyNklTMzF2d2E1M2JN?oc=5",
-   "utc": "2026-12-28T19:18:44Z",
+   "title": "US plans possible evacuation of Havana embassy as Trump warns 'not finished'",
+   "source": "Türkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQWVRGd2FYMzhrNWl5SkxuUWxlWFV0RFNZVHV1UDJfQmhwaUxnc1lzQTlyOHk1alN4N0FVWE92NEZPdWpGNkhwaEZXRmtYNjBTbkZhaUFTZmtiaUpoaVNRUVNwTzJwR0hDNDdKclNGNmdCMlRXb0k3WXdCTHZFa05nR3VIV0ZMeFktRFBKQVdLbnVxSGVCbG55bVM4UDZ2aWc1YmJndDE2V2xLakdlUWxEaVJmc0plVDhf?oc=5",
+   "utc": "2026-12-29T06:28:27Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.7,
    "airspace": false
-  },
-  {
-   "title": "NOTAM: FAA restricts flights over Cuba as airlines cancel and reroute Caribbean services",
-   "source": "AgroLatam",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOTk0zOXV5UzBNd3BTVWRvWC12Zm5QbEdaU1VndGhNdV9BeUt0S2ZKS0tpOGZleTRLaFNUcG55Um1TLWZhZlFENEpna0FXV0dfcjVJTFloMTVfbVpQTjhJcG0tLXozZVlOYmdVbndtZFBrTnRBQWNiN2JiLTBnZ21ienQwWFVUblBkQWgyeXhsNWNtSjBoNUhreU9mU0lOT2tUdy1ONmlubHl2WkVHTVJDRGhTZkN0M2FTSnBjVlFlWWpDUi1SR0VCRlFjNA?oc=5",
-   "utc": "2026-12-28T19:02:16Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.6,
-   "airspace": true
-  },
-  {
-   "title": "U.S. Extends Cuba Airspace Ban: Over 120 Miami Flights Canceled, Nearly 80% of Havana Flights Suspended",
-   "source": "VOCO News",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE10UmJESk11d09uNG5fX1otakhodFVQdEgzejRyRlpmQklzVmV3d09BYVVRUTJYZDRzV2ptOEwzcjRGRDZma2NuV1lNQ3U5RkJRSnhKMHBCOTVVV1NLTzJIYjZrc2hma2VIMVFOeW9VQTR2T0VMc0J1YUVLYw?oc=5",
-   "utc": "2026-12-28T18:37:38Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.6,
-   "airspace": true
   },
   {
    "title": "Travel Chaos: Cuban Airspace Closure Triggers Flight Cancellations and Reroutes Across Florida, the U.S., and Europe",
@@ -168,7 +168,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.5,
+   "score": 6.1,
    "airspace": true
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.4,
+   "score": 7.1,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 5,
-  "global": 83,
-  "baseline": 2.1,
+  "count": 3,
+  "global": 102,
+  "baseline": 2.2,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-15T17:47:48Z",
-    0
-   ],
    [
     "2026-11-15T22:55:16Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-29T04:40:55Z",
     5
+   ],
+   [
+    "2026-12-29T13:39:12Z",
+    3
    ]
   ],
   "box": [
@@ -872,11 +872,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "\"carrier strike group\": HTTP Error 429: Too Many Requests",
-   "Hormuz closure OR \"close the Strait of Hormuz\": HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (8/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

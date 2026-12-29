@@ -32,9 +32,14 @@ def main():
         lo = re.search(r"New lows\t([\d,]+)\t([\d,]+)\t([\d,]+)", nyse).groups()
         b.close()
     last = dt.date.fromisoformat(spx[-1][0])  # latest close date
-    for d, h, l in zip([last, prev_bday(last), last - dt.timedelta(days=7)], hi, lo):
+    previous = dt.date.fromisoformat(spx[-2][0]) if len(spx) > 1 else prev_bday(last)  # previous trading session, skipping holidays
+    week_ago = last - dt.timedelta(days=7)
+    trading_days = [dt.date.fromisoformat(r[0]) for r in spx]
+    earlier = [x for x in trading_days if x <= week_ago]
+    if earlier: week_ago = earlier[-1]
+    for d, h, l in zip([last, previous, week_ago], hi, lo):
         hl[d.isoformat()] = {"d": d.isoformat(), "h": int(h.replace(",", "")), "l": -int(l.replace(",", "")), "src": "WSJ"}
-    out = {"updated": dt.datetime.now().strftime("%Y-%m-%d %H:%M ICT"), "spx": spx,
+    out = {"updated": dt.datetime.now(dt.timezone(dt.timedelta(hours=7))).strftime("%Y-%m-%d %H:%M ICT"), "spx": spx,
            "hl": sorted(hl.values(), key=lambda r: r["d"]),
            "src": [["Yahoo Finance ^GSPC", "https://finance.yahoo.com/quote/%5EGSPC/history/"],
                    ["WSJ Markets Diary", "https://www.wsj.com/market-data/stocks/marketsdiary"]]}

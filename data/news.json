@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:16:42Z",
+ "updated": "2026-12-29T23:50:34Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -13,162 +13,162 @@
  },
  "items": [
   {
-   "title": "S&P 500 books back-to-back losses as long-dated Treasury yields climb",
+   "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/28/stock-market-today-live-updates.html",
-   "utc": "2026-12-29T21:16:24Z",
+   "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
+   "utc": "2026-12-29T23:48:19Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
    "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
-   "utc": "2026-12-29T21:12:00Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Google says attacker stole code of Gemini AI models in cyber breach",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/google-says-attacker-stole-code-of-gemini-ai-models-in-cyber-breach.html",
-   "utc": "2026-12-29T21:08:46Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Japan set to shelve plans for tougher smartphone location data protection",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPRmhsVXRqSklrcTNtNjc0VVdQcHE1bUZkejVNZHVHZEQ5bG91bE9pVmk2bXpTLWVybW1ydnZ1M1hjUHN1eTRmZ1BWOTM5ZkZlSTJQS0ZFMHlvUzlYaC1Pc3N0b1psRl9sRUowUlpkS0J5T2ptejd4S1pnekRCUm1MSjFjUkZvU3RXeWZuOFRJWFJQSTlXRVpwNTU0Njc2TzZtZDkxN08zd3Q4YmltNVA1Rjd3VkNDaUpyS0t0LUR4ZnZrUQ?oc=5",
-   "utc": "2026-12-29T21:03:00Z",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "utc": "2026-12-29T23:45:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "S&P 500, Nasdaq end lower as AI worries, rising yields stir caution",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
-   "utc": "2026-12-29T21:01:39Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Wars Cost Energy Importers $680 Billion in Extra Fuel Costs",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Wars-Cost-Energy-Importers-680-Billion-in-Extra-Fuel-Costs.html",
-   "utc": "2026-12-29T21:00:00Z",
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "utc": "2026-12-29T23:40:00Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Fed May Have to Push Rates Above Neutral, Fidelity's Timmer Says",
+   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-29/fed-may-have-to-push-rates-above-neutral-timmer-says-video",
-   "utc": "2026-12-29T20:47:51Z",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
+   "utc": "2026-12-29T23:32:32Z",
    "tag": "FED",
    "breaking": true
   },
   {
-   "title": "Houthis: Saudi Airstrike Kills at Least 35 in Red Sea Port City",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Houthis-Saudi-Airstrike-Kills-at-Least-35-in-Red-Sea-Port-City.html",
-   "utc": "2026-12-29T20:39:00Z",
-   "tag": "WAR",
+   "title": "Latest Oil Market News and Analysis for Dec. 30",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
+   "utc": "2026-12-29T23:13:09Z",
+   "tag": "OIL",
    "breaking": true
   },
   {
-   "title": "Russia and China condemn US strikes on Cuba",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPclg2UUw3dWUxb3J0WkpDdWpua28zZ3FHa1ZabFJRbTFFUkdONHhybUgwMGZabWY2dE5VM2hKWTBTQzQwSHFCbktEaFpOazRKeG5UVGlNLWItMUdXWjdUenFfVTIzT01QaDFrVjNycndBbXBqT3dncml1RVV1ZGRid3pPUDJXd3JraVhxU1V4bWZmY3JVZFJsY0RpUE4wRkQzN1E?oc=5",
-   "utc": "2026-12-29T20:31:00Z",
-   "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Colombia Turns to More Imported LNG as Domestic Production Falls",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/Colombia-Turns-to-More-Imported-LNG-as-Domestic-Production-Falls.html",
-   "utc": "2026-12-29T20:30:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Japan's paper industry fears repeat of steel crisis as China imports surge",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPT3JFWGYtZW8tczEwcWJsczVMSlQtbjRXTFhKbGhHcTRGd25neFp3Ym1KcGhSNDBhR0lCQ2hUMEMzZjd1QWwyWERkbE9sWERNWFhId20wcl9yLVZtc0VQTU5IZUNTZFFYYl9CeUdva1RtYTlxM1FxbFdGcU5FUDZGeU14bFhWd3FhVDRXNGlsZXNBMk16c0pBaG1UMWJWT1ZPU3hFcERNQURBc3lLN2JvY2cyUnZCbk9T?oc=5",
-   "utc": "2026-12-29T20:30:00Z",
-   "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Prospects for 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379870/prospects-for-2027",
-   "utc": "2026-12-29T20:29:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Quiet luxury trend gains traction",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379876/quiet-luxury-trend-gains-traction",
-   "utc": "2026-12-29T20:28:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Rise of biofuels",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379894/rise-of-biofuels",
-   "utc": "2026-12-29T20:27:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "EV lending",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379879/ev-lending",
-   "utc": "2026-12-29T20:25:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Silver economy",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379888/silver-economy",
-   "utc": "2026-12-29T20:23:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Promising auto outlook",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/motoring/3379885/promising-auto-outlook",
-   "utc": "2026-12-29T20:21:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Japan's AI ambitions run up against an old outsourcing habit",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNRFZLdlg2TUkwVWs1dTllczctYlNWUjQzNEZRRkdzcGZFTHVRNTZsS0FtV0l1RmpvYVUzd2RXbm9PWmw2S1QxQ1lwZ1plN1RMVW9ZOElqZElyY1c3dXFtMWVVNGFmY29QZWlBOXZWY3FjRUV1Y1o2NW5IY1MxWmRWR3pkWEZUNWNDQWhOTHV2ZzZKbXVnQWR3?oc=5",
-   "utc": "2026-12-29T20:05:00Z",
+   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
+   "utc": "2026-12-29T23:11:00Z",
    "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
+   "utc": "2026-12-29T23:07:56Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
+   "utc": "2026-12-29T23:00:00Z",
+   "tag": "OIL",
+   "breaking": true
+  },
+  {
+   "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
+   "utc": "2026-12-29T22:58:16Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Japan automakers set to sell more cars in India than China for 1st time",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVJRUHhiS0VWZW5EdzJWdWtoZkZIZVotdDVPd0s4UkFXcWU0T1Zqektlc19BMTJaenlZX2QyWWt3RS1ZVUZGMTBnY25ib0F1eW0yWi1CaHFoUWZQUENpNzZCTVA3NU02MmszUmN6NG9admdrc0tPZ2VvMnN6U0k5YUp6X3hiWUNtbThsMHNlRjZJd2lfbFg4bnRqdU9iR2FRWHByQjJzYXI4dDNlcVJEcnNIQlZJS2M?oc=5",
+   "utc": "2026-12-29T22:34:00Z",
+   "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "Canada's New Stratus Energy secures majority stakes in two Venezuela oil contracts",
+   "title": "Oil prices dip despite Gulf tanker attacks",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQOVNjNUg2M0REUmJhdm9VR0FTczVUNW5EelNIZ0V6VHZlcjNBbDFUTXJJdVNuVWFlMk9JdDJuZWFUSTNqUVFLTHc0UVc4TFR2dGwzcFU1SEp1N2NvdjJnZUtuRVFnOGFPN25JRXBPSC10SVF2cEFIQ3dJTV9iTld0NS1kOElXQ2s3cnJEVVl3V2tVaWZjX0JqRTVTQ1hVUWtDWnM5VkxuV0NCd29IcmhrOUR4NVk3WnhlTFVZUmFCVzVJeVRKU2hJWWN3?oc=5",
-   "utc": "2026-12-29T20:01:44Z",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
+   "utc": "2026-12-29T22:33:19Z",
    "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "Renewables Are Cutting Power Prices, but Europe Still Has a Gas Problem",
+   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+   "utc": "2026-12-29T22:27:12Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "ASICS launches one-finger-lacing sneaker for easy on, off",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDBFWUpnQVZqWm11LWIzblJib2VUNjdQeEgyRmNIT3NYekV1YTNsYWlUUE9HUWIyRXdOaDdHSF9XZXJnU3NvLVlBcG9RdjF5VllzSjkxTlpoaU9sTm1meENpeW92XzFVNVl4eTlSNXBkSU56TUtqVV9OdHhPcm5JRUJNOFo4QzBjSTY0TFI1MGtxSmM2Q3llZ2hZaTJhdEU?oc=5",
+   "utc": "2026-12-29T22:25:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
+   "utc": "2026-12-29T22:20:55Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "API Sees US Crude Inventories Surging",
    "source": "OilPrice",
-   "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Renewables-Are-Cutting-Power-Prices-but-Europe-Still-Has-a-Gas-Problem.html",
-   "utc": "2026-12-29T20:00:00Z",
+   "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
+   "utc": "2026-12-29T22:19:00Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "Insight: Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place.",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckhWMlVxeV83LXUzSUhMZ0ZtUWlYNFBFUmF0VnpxWklOVGhOaXpoYU5jRDBXRnlJWHZOOXdCYkZVS0U1MVpydFFhVVkxNng5SDRDWFA3LW5qdzJEVXQzT2NYYWNkZjE5alJrT3ZtblNwSTRRMkw5R1cwZW5kQjItMkZZcnhUdE5xZ1dIbTQ5c0E4RHZ4VnBsYzNBRGpIN0w1WXRqNXZKUkJEOXRneVlFak1UZkVNLWhlZURUMlhCd3otVDI5cV96R1JB?oc=5",
+   "utc": "2026-12-29T22:18:31Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Google says hacker stole code of two Gemini AI models in data breach",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+   "utc": "2026-12-29T22:13:28Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Overcoming Thailand's 2% trap (Part 2)",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379891/overcoming-thailands-2-trap-part-2",
+   "utc": "2026-12-29T22:12:00Z",
+   "tag": "THAI",
+   "breaking": false
+  },
+  {
+   "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
+   "utc": "2026-12-29T22:00:00Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
+   "utc": "2026-12-29T21:53:43Z",
    "tag": "MARKETS",
    "breaking": false
   }

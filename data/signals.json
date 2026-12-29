@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T21:17:05Z",
+ "updated": "2026-12-29T23:50:55Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -19,14 +19,14 @@
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   18,
+   19,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   2,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,39 @@
  ],
  "headlines": [
   {
+   "title": "US Military Prepares for Possible Evacuation of Diplomats From Cuba",
+   "source": "Antiwar.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTZxYzNzMHdEZXBvcFhPemxKU1k2aGxVMEhjMHNmcVZaX1VZb0tkN2lKeHVPVkowTHFwSktFYnlnczN4NlA2dzI1al9YQnl6aURTdmFHYVlfMnY1ZFN5R0lCUDhqa2tra29tV1VSRENoNDFILW5VaXFBMzF5czBITjZRX0RGYl9XcFRrUFpoNVlrSEVSTjVMa09CQVpVbkxLc21CQXE2OA?oc=5",
+   "utc": "2026-12-29T23:25:00Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Travel Advisory Issued for Cuba As 'No Deadline' Provided for Diplomatic Evacuation",
+   "source": "Townhall",
+   "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOcFJBODRnYVFfT1R1QmVwSVhGYjE0SWYtY28tcmNwdW9aR1RPRVJlX1ozT2pTTmsxQmgxS0RUVW5KRml3WC1Ma3V3Z3pYQjFRSC1WNlpISkd5bFRQT3puNnl5M3B5a09ETmg2WGpoY3JmUlZ2T0tuVmV1ZjZGNkZxQ1F1aHNtY0s1bmpkN083cHk1SUNydVAteWdxUnhSaGpWeGozOWNZckstTEtwOTd2bmN6aldkbkhReWtqRnFOZ283ZXBkN0ZoY0o1M3FTT0ZpclRHWmZrWUdaUQ?oc=5",
+   "utc": "2026-12-29T22:43:44Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Jamaican Students Awaiting Evacuation Flight From Cuba As Airspace Remains Closed",
+   "source": "Radio Jamaica News Online",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0tmWDQ5bVIwcS1XU3dTN0t5S1p0R2tZUkVxMTBTTWNtOGdGaF9fN1NweEhKdHo0RXhrdTU0U3BqNUx1SlB2YmtTaGwwTzFsYW50ak5wQzVlYlhoaFJjMzZrMWlTM3Baeng2QllHU1lqRnlsalpnY1pFTC00RlZmT05KcXZvMlF2Z2Z4S3ctZHFldS1PemNXaVA5c0dHUEdHcjVFa19ZMEY4MHd5OGN1ckZzOWtmei1zR2JJSHU2SQ?oc=5",
+   "utc": "2026-12-29T21:53:53Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.9,
+   "airspace": true
+  },
+  {
    "title": "Jamaica To Pay For Students’ Evacuation From Cuba Amid Airstrikes In Havana, Students Urged To Shelter In Place",
    "source": "The Black Wall Street Times",
    "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWxkNjBBdzdsV3hsV2Y0QXBWOV9JdHJseU5NYU1MdkVGTVU3bjRGQk9uTlNkUUNEcFgxOGt4WU1McnFObEI4VGI3cTdGVWpxWmhndTl5X1BWM0hlNVJjbEVxSHcxV2pFRVI0LWMtYmR0c1N2bXBMSUFYTnpVczlZQXVHSTZVTzJDVWF2OFR1a0hDakEyQWJuMUtGTHZNdFdPOC1oUGFnQ3dwT3FoMXlaNTd4cHFRUEE0RzNDNi0yaDJJSS1XalVYMVZzeDRFcUUwRTNoYU1LeS1CMU5RR0pNSFVXNmdhMlNY?oc=5",
@@ -80,7 +113,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -91,7 +124,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": true
   },
   {
@@ -102,7 +135,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -113,7 +146,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": true
   },
   {
@@ -121,39 +154,6 @@
    "source": "Українські Національні Новини (УНН)",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0U1QjNyd0xjZzVxU21ZN1g5cHAwX1ZRdGV5SVlZS1prbjVtS2luZmdrQ0tiTEJDRjNXay11aEJvdUd4cmFJcTVodXRERmhSUF94SXR2SHdCY1V6ODAxYXJHRFNMUlMxc3dib0RJV0drdUJ1Q1k0SUVEWHRZa3lmb1FEc042aFNFaTZ4Y9IBiwFBVV95cUxQZE1abHQ0N21VRU9BcjBaWjR5eE1yT3FwelRoMjNWMGZNS1dOS0tVRGtpTkVOSHFEbHloR1BNc2xwZVdqM09EMjBmak1YTWJfYzhlRFZGbVFYakhhRFB1N0JOQ2hkNnIwbzI1cDcyOHRfMWJiSWxsR1Y0enkta21DYXhhUzdVQzkzMHZF?oc=5",
    "utc": "2026-12-29T14:04:52Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Only a few dozen hours to leave Cuba? US military is ready to evacuate diplomats",
-   "source": "Defence24.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNb2JBT0JNVm5JTE55SG94U1B5REpEckR6c2FZSWlCN2VrTkNuNkgxV1FGQ0hnMWpYdWhNN2VvdjRQT3ZYbzVqdnN3N3JsWlpEcXVmUUFiSlZHS2tfanpzMDR5WUgxZGdQSC0yUTZXY25sQU11SnlNbDdCRzJuaTdkZDlFbHlYMEZ1eEx3T05uVlZJXzJBWFNhT09XUDNBYjZ5UHFkRVFvWDc0amFqZ0Z4N3dHOA?oc=5",
-   "utc": "2026-12-29T13:40:03Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2026-12-29T13:03:43Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Cuba severs diplomatic ties with US American forces on standby to evacuate diplomats from Havana",
-   "source": "MyIndMakers",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQR0gtcEdQcGhGaVJwNm1tbUE2X2MwRFVUY25DVGpCWl85WldhbHRIbjlhUjdEVktyWUlkdGx6YUhjSE1mQ3BPT0xTNUpJenBkeHFOQ2JhR0EyMVd0ZzFOWGxfMnZ4UkN2TGlyLXozSFlMalJtLThEMWo4SS1uVGZob1NjZEdVMW9sRjVkeGt1NkRjWERZUXl3YWlTODZvczZ6eHNlZzU0dWMzb2ZfQlB1WmlHYzdSVzkyNGZ5eDZQdXBEM2hNV0ZVdEY4Yw?oc=5",
-   "utc": "2026-12-29T11:46:45Z",
    "tags": [
     "EVAC"
    ],
@@ -168,7 +168,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.5,
+   "score": 6.4,
    "airspace": true
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.5,
+   "score": 8.4,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 170,
+  "count": 2,
+  "global": 137,
   "baseline": 2.2,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-15T23:52:09Z",
-    1
-   ],
    [
     "2026-11-16T02:48:46Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-29T21:17:05Z",
     0
+   ],
+   [
+    "2026-12-29T23:50:55Z",
+    2
    ]
   ],
   "box": [

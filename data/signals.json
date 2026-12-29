@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-29T00:00:33Z",
- "level": 62,
+ "updated": "2026-12-29T04:40:55Z",
+ "level": 72,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   56,
+   34,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   19,
+   15,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
-   0,
+   5,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -73,10 +73,21 @@
  ],
  "headlines": [
   {
-   "title": "CARICOM Arranging Evacuation Flight For Nationals Amid Escalating Tensions in Cuba",
-   "source": "Caribbean Today",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQcENTX3R0bnZGTUNxVENzc3k0QzJWWmxiYW1kbGpJQjVZYTRvRWdpckZGTmFqd2RCZVBJNnA0MHhMeGFJZ0p4Ry1leTNmSXRXMkpQWTZaRW1Vb1Y0VHJMUzh4ckVQSFo3NGVjckFTemhTR2RvQ3FyUmZWZW9scVZGZTlsQ1N3UWlncjFSdG5DekE5VXZxcHI0QVdLamVjSjhZYmh3YUNCSzhVY01tUExCOWxOSnRWVEEzSmUzcnpSWFFWdVFfNGtRWDFWNA?oc=5",
-   "utc": "2026-12-28T21:52:22Z",
+   "title": "Belizean Diplomatic Staff Safe in Havana; No Evacuation Planned",
+   "source": "Love FM Belize",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNNnZJWjR6N3JYdUxDOXFHSmJHZG5abktOLUlia0U4NHhrX3lpZFZDUlJ2dHBQcm1JeTllN3ljM0Zsemp3VXBHYzZBZjF4dUFjTFJDYk9jVGJ4bElnZGsyQWgxOVF0MERhd1B5aTgtdm13dVc0a1BPaU9ZdFlDTDFLQ3JIb21uVFdWX2c?oc=5",
+   "utc": "2026-12-29T03:40:58Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "US forces on standby to evacuate diplomats from Havana as Cuba cuts diplomatic ties: Report | Hindustan Times",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNVWlvNGliazFIRWxlc1ZUZ1ZnMEFpSVpUOU1JNDBGQlBGQnVlR3FrRXJjSERJYVl3S2VMMWZ0TlBJLVlRZVpsYXFDd0ptRnY4NlZiXzYtQWJLME1QRHoxNkdhX2pNZXkyVnE2X2QySFZDOXpoT2FLVlIwbDU3OWxmZDVoejMwOGdGOU52SDBJVWR0SlQtcnZxYnU1aWF2am5QTmFBUVMzQXNiY0NVMFkzVC1QbmpFb1ZUakVCTWx4Ui11N3FWVjFFOTVZX0hNcWVnVXJueVVrM1lWR0E2eGZkN1Jmb3ZpbWZUZUZBWlpOMWxEZGfSAfgBQVVfeXFMTnpZVlpQcF9qSGdvTk93UXpzRWMzN1V4bVBOaEoxT1l4cnV1MUprWk5nQkdHR2NfdDA5NVI0aWJfbDJzT3Yta1VERzBlRUtYc3pUWjdieWREZzl4Znd4eHdwMVA1UHZoMm94aE5EdFhfTTJXU1RjbG1SMXBOQzExdW9NSTV4RlhSNUFDMFJLTGd5REVvQ3ZXUzRvZUFfV2RGN25yWXlOdjBXMXZHeU9GZi1CTkRTQktxOUpmbjVIUkdVa3lsYTR2QlJCcEdlQzB5N083dGpTV0FZWTlLTlp6UmhpcFVmOENiX1FmNEFlN1NsQnZ0ZnJITHU?oc=5",
+   "utc": "2026-12-29T02:11:25Z",
    "tags": [
     "EVAC"
    ],
@@ -87,12 +98,23 @@
    "title": "U.S. Cuban airspace closure: What to know about impact on Caribbean travel",
    "source": "Newsday",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPWFhEb1BUenBXeTVYY0FPWDlURERGUHRaelV6dFVzZ214YVFEN1dfNTJRUFhaNWZCNzE3V1F5VW9YMEhEMDBTMnhWa0gwZHoxb0lRMzBCZDRLZVg3S3Z1dmdSV0F3Umw2Tk1qNjBncmRtOTgtSkpSaTNCNWx4LTFXaDh2eVJyM3RHR1RPNkRn?oc=5",
-   "utc": "2026-12-28T21:38:03Z",
+   "utc": "2026-12-29T02:04:45Z",
    "tags": [
     "AIRSPACE"
    ],
    "score": 5.9,
    "airspace": true
+  },
+  {
+   "title": "Saint Lucia prepares to evacuate 42 students from Cuba",
+   "source": "Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNbVdHTnVPZU9PRGRudmlIUlJBejF0eEpEekV3Z0dYcGRxWFNqcE81SDZ4QnZyX3lqdnhiVUE2dkp1VU85M0tLY3lfV24wNC1uRktKTUZicDVFVTNFeExBVmRxQjFGUk1ERE9taldibDY0aDNHeUhldWdlYzRfa1lyZGE1SDE?oc=5",
+   "utc": "2026-12-29T00:22:30Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.8,
+   "airspace": false
   },
   {
    "title": "The Pentagon prepared to evacuate personnel from its embassy in Havana, reveals General Caine",
@@ -102,7 +124,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -113,7 +135,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -124,7 +146,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": true
   },
   {
@@ -135,19 +157,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.6,
    "airspace": true
-  },
-  {
-   "title": "Jamaica to cover evacuation costs for students in Cuba amid escalating military tensions",
-   "source": "TheGrio",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE02dDA4ZWVmOHBLdjZ4TW8yaFVSeWpXSXJ5T3hzSVRjUUc0bWZRMWZPUFJzc3R1Q1ZyUHBpQjN5WERtck9iZ0c1LW5veXg3eWVLc0gwdXN3OVNhSzI5ZzF1QVIwZHp4S2lSQ3I3TjA0TjJkbDA?oc=5",
-   "utc": "2026-12-28T18:04:09Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.8,
-   "airspace": false
   },
   {
    "title": "Travel Chaos: Cuban Airspace Closure Triggers Flight Cancellations and Reroutes Across Florida, the U.S., and Europe",
@@ -157,19 +168,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.7,
+   "score": 6.5,
    "airspace": true
-  },
-  {
-   "title": "Gov’t to cover cost of evacuation for Jamaican students in Cuba",
-   "source": "nationwideradiojm.com",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNam5RZjk4NUxEWWVNLTIxcjN1bmZRLUlmY1h4U0Y0TG5hR1QxdHhVNUVYLUZGMUFoVzVfTmlRN3VDbVJDdkJKNEp0MjhNYWZ4XzZfYjJndE55M3BvdEZ3Y21kWU1kaFdoS0YtTXhibjJsNXZXVF9YS3loS0R3eENTaFpsU29QSE9DX3IxZEtJaThPdXpSZzNXQQ?oc=5",
-   "utc": "2026-12-28T13:33:20Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.6,
-   "airspace": false
   },
   {
    "title": "Gov’t to facilitate voluntary evacuation of Jamaican students in Cuba",
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.6,
+   "score": 7.4,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 104,
+  "count": 5,
+  "global": 83,
   "baseline": 2.1,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-15T11:07:29Z",
-    5
-   ],
    [
     "2026-11-15T17:47:48Z",
     0
@@ -860,6 +856,10 @@
    [
     "2026-12-29T00:00:33Z",
     2
+   ],
+   [
+    "2026-12-29T04:40:55Z",
+    5
    ]
   ],
   "box": [
@@ -872,7 +872,11 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "\"carrier strike group\": HTTP Error 429: Too Many Requests",
+   "Hormuz closure OR \"close the Strait of Hormuz\": HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (8/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

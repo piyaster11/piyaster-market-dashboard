@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:50:34Z",
+ "updated": "2026-12-30T01:57:57Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,16 +9,144 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (27)"
+  "Nikkei Asia": "ok (28)"
  },
  "items": [
   {
    "title": "Stock futures flat as Santa rally wavers, traders brace for Fed minutes: Live updates",
    "source": "CNBC",
    "link": "https://www.cnbc.com/2026/12/29/stock-market-today-live-updates.html",
-   "utc": "2026-12-29T23:48:19Z",
+   "utc": "2026-12-30T01:48:14Z",
    "tag": "FED",
    "breaking": true
+  },
+  {
+   "title": "Asian bank cyberattacks led to $20 million in unauthorized transfers. What could change in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/asia-bank-cyberattacks-transfer-delays.html",
+   "utc": "2026-12-30T01:46:12Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
+   "utc": "2026-12-30T01:45:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Kim Jong Un slams US strike on Cuba but has 'good feelings' toward Trump",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOeW5SdEZEb0tmOTdfRERUWlZRdUhYVmR0TE1nWXdVd3dtbGliSEMtWkdZdk9haVFmdDB4QTBoOEpWS1U5ekNYTmU3d0tXV2FOSUNIcE5aMzBCVXIwaVhENHdkRHpmb0NVQ3cwZW9WS1ZyY2loRjlLMHhRN2k2eUtURVJHWk1nMVoweDdtVHVWM1ZGc25mLUtOTHpPdTFiYVZFX0hJRzlxTlZtNVdRR1I3RWtnQ09fZlJMMGpsUm40UmZUUkNBN3c?oc=5",
+   "utc": "2026-12-30T01:43:00Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Dow and S&P 500 see their first ‘death crosses’ since April 2025",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/dow-and-s-p-500-are-on-track-for-their-first-death-crosses-since-april-2025-6021fc3f?mod=mw_rss_topstories",
+   "utc": "2026-12-30T01:33:00Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Private credit manager Benefit Street sees no AI bubble contagion risk",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPck5qN0FMczhCM3JTMktrOW9aRlQyckVmNUhMdV9SSzEyRXpEZ01tbnFxM1BfckZTY3pMel9KRk1kVHo5cXNNSTdqdEpudFdQaEU1ZUVBSW0wNm81QU84a1JlbmQ4U3huVTJHMThzSEp1NURBeXRnZGZpalVXaXNEejJNT3Y4YVJMWHQ2c1oxeUI3dGtNQTAxMUtfNjdZOTVZeGJIUmtWQkJ5RzhTTll0QkgxcVdzeDUzQ240?oc=5",
+   "utc": "2026-12-30T01:24:00Z",
+   "tag": "AI",
+   "breaking": true
+  },
+  {
+   "title": "Tea producers urged to expand production of matcha",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379834/tea-producers-urged-to-expand-production-of-matcha",
+   "utc": "2026-12-30T01:20:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Modi’s Political Comeback Faces a Crucial Electoral Test in 2027",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-30/modi-s-political-comeback-faces-a-crucial-electoral-test-in-2027",
+   "utc": "2026-12-30T01:00:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "2026 saw short AI dramas capture China's attention, BTS make a comeback",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQQ2oxNmY3SDFWaVhlSEdscWd3TlIzMDU1ek0tWkx2bGZZZmI1ZTJzNkpYamRYVUxnQ0cwcDBWd3ZGUHoxN0dxWEozZDllajlKMlhmR3FOaXN5dG9meDFKeExJdGVCQ3B0ZkpST3ctVERYTGhNQjkyTWFtdXZSbnBPR3cxSXd3SGdJd1F3VGVQOW5XMElqRWg2eG5PQWhtMk5yckE1VnhXcVBqRFRGOF9ta3A5a2paYjZjVVg0T2pIZzg?oc=5",
+   "utc": "2026-12-30T00:41:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Equities end lower as AI worries, rising yields stir caution",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVzVIY2VFOGlvR29YLS1CTVRMMjhWNEFZS0dmQmU2OWZidGZEcTB3TDVLdUdJZUZnYnpRSE5sX01QRlVZWmM2SGoxMXBEZDd4VGhyeVJZYTF1bER0TmpBNnpLSzhHUUxCbFhqU05HWFdBWkdQV2pBa0lfTzN6aUR2RFkxbnFycGpORFh2RkNZZEc0elZJeWd5X3VkQkhfTzBMQndmUl9lLWlmOWF2?oc=5",
+   "utc": "2026-12-30T00:36:15Z",
+   "tag": "FED",
+   "breaking": false
+  },
+  {
+   "title": "Red Cross delivers medical supplies to Yemen's besieged Taiz",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRWNvbnF1b0dTR240T0RkMURyTHg0M2V5Y21NSGZ2eFBlQkFhVjJ0VzBaTk9jc2laMmR0dVpkWThXZWkzb3VVYXZIRDFnQURmSDk5Q2x4Ujc4V0Z4MXFCU0tXM1RNNVB0VGs3TTBadk53WXZTaU14ek9wY2hNODg1V3Nvc1IxbjV2c1BKdTVWNXA4eHVtUUZyZDFrSkp3TFJZdERkVnJXa3B3RUVJcTRB?oc=5",
+   "utc": "2026-12-30T00:22:04Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Russian tour agency says Vietnam poses challenge to Thailand",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3379873/russian-tour-agency-says-vietnam-poses-challenge-to-thailand",
+   "utc": "2026-12-30T00:17:00Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Russian air attack strikes buildings in Kyiv, mayor says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOczFNUTVINC01S2hhb0xOQ0pCNmJtRV95RFkwWFBMZklnaW4wLVFrY1lrc0s3dEVUVGQtX0VxOTdfWmVhUmZWeTlUcXpTS0ZMbzBoQWQxbWxZSHhXMGZad3dVbmRFQjdJY0JkT0NMWnVVTDhzeUtQemJuVUpaUVNvNlFOS09HNE5VT0FKVktrcWh5N0VXOWY3cVdB?oc=5",
+   "utc": "2026-12-30T00:16:16Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "My brother kindly took in our father — but now he’s evicting my sisters from our family home. What can I do?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-brother-took-in-our-father-now-hes-evicting-my-sisters-from-our-family-home-what-can-i-do-6a3a19cf?mod=mw_rss_topstories",
+   "utc": "2026-12-30T00:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Can Saudi Arabia Secure a Houthi Truce in 2027?",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Geopolitics/Middle-East/Can-Saudi-Arabia-Secure-a-Houthi-Truce-in-2027.html",
+   "utc": "2026-12-30T00:00:00Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "China's stock market is headed for its worst year since 2022. Here’s what to expect in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/china-stock-slump-ai-2027.html",
+   "utc": "2026-12-29T23:59:49Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Dollar Caps Best Year Since 2024 as Investors Bet on More Gains",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-29/dollar-caps-best-year-since-2024-as-investors-bet-on-more-gains",
+   "utc": "2026-12-29T23:57:14Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
@@ -26,149 +154,21 @@
    "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
    "utc": "2026-12-29T23:45:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "My late brother left 70% of his estate to his favorite charities. How can I undo this?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/my-brother-left-70-of-his-estate-to-charities-can-i-challenge-these-beneficiary-designations-3130aff3?mod=mw_rss_topstories",
-   "utc": "2026-12-29T23:40:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Gold Holds Decline as Treasury Yields Climb on Inflation Risk",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/gold-holds-decline-as-treasury-yields-climb-on-inflation-risk",
-   "utc": "2026-12-29T23:32:32Z",
-   "tag": "FED",
-   "breaking": true
-  },
-  {
-   "title": "Latest Oil Market News and Analysis for Dec. 30",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/latest-oil-market-news-and-analysis-for-dec-30",
-   "utc": "2026-12-29T23:13:09Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "AI’s top CEOs to face off with new Democratic-led Congress. Why more safety rules could benefit Big Tech.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/ais-top-ceos-to-face-off-with-new-democratic-led-congress-why-more-safety-rules-could-benefit-big-tech-4a8c995d?mod=mw_rss_topstories",
-   "utc": "2026-12-29T23:11:00Z",
-   "tag": "AI",
-   "breaking": true
-  },
-  {
-   "title": "Judge says paid access to Trump's social media posts likely unconstitutional",
+   "title": "Yemen's Houthis say they attacked energy facilities across Saudi Arabia",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQa09WQ0VIbUFmRk5JZUE0VzRGaHNlNDVoU3RvS3NUM1NvY0R5QXRSZXBKcF9wS084NUlWOVNWUzJHeG9mMkdMbXZxTlZ1cVpQMTRERWdNQXR5VUxKT2t4enVEQmUtMC1hRG1PTmQ5TU9zY2w1V1VodzhrYV9nU0dEUkVfdEhQbEIwTmg0eDEyQ1Y3a1ZxdUZWNHdGM0tIbk43cWVmVTJRdGV6SzRmZnhmN2JodThnZVdiUHBlMHBZZHVJOFU?oc=5",
-   "utc": "2026-12-29T23:07:56Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Why India Just Joined Trump’s Secretive 100-Year Venezuela Oil Power Play",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Why-India-Just-Joined-Trumps-Secretive-100-Year-Venezuela-Oil-Power-Play.html",
-   "utc": "2026-12-29T23:00:00Z",
-   "tag": "OIL",
-   "breaking": true
-  },
-  {
-   "title": "Trump was briefed on Israeli intelligence asserting a Cuba drone threat: Reuters",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/trump-briefed-israeli-intelligence-cuba-drone-threat.html",
-   "utc": "2026-12-29T22:58:16Z",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQVUdSSkk2elVkYTRmY29uYjdSQ3ZON0FWdWJ0RFhWRmNpZ0RhODRyVmpla1U0TWNNLWt0R1FpNVBEdml5aWwwcmczTzVySm9oT0V4bXNOQi1qOFR2bXJrR21udnBEY3hMNTJ2YlpIbGY4SGV4LWNwcUZOUmkwVTNiUXVxME5JbTRydjhQQ1prWDNaRmNhNFc3RHMybUlwaVV3Skk5dngwM1RCcHIzZU40dnUzSVhQUlhyNkZ0bWw5N2Y5UQ?oc=5",
+   "utc": "2026-12-29T23:40:15Z",
    "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "Japan automakers set to sell more cars in India than China for 1st time",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOQVJRUHhiS0VWZW5EdzJWdWtoZkZIZVotdDVPd0s4UkFXcWU0T1Zqektlc19BMTJaenlZX2QyWWt3RS1ZVUZGMTBnY25ib0F1eW0yWi1CaHFoUWZQUENpNzZCTVA3NU02MmszUmN6NG9admdrc0tPZ2VvMnN6U0k5YUp6X3hiWUNtbThsMHNlRjZJd2lfbFg4bnRqdU9iR2FRWHByQjJzYXI4dDNlcVJEcnNIQlZJS2M?oc=5",
-   "utc": "2026-12-29T22:34:00Z",
-   "tag": "CHINA",
    "breaking": false
   },
   {
-   "title": "Oil prices dip despite Gulf tanker attacks",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE?oc=5",
-   "utc": "2026-12-29T22:33:19Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
-   "utc": "2026-12-29T22:27:12Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "ASICS launches one-finger-lacing sneaker for easy on, off",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOWDBFWUpnQVZqWm11LWIzblJib2VUNjdQeEgyRmNIT3NYekV1YTNsYWlUUE9HUWIyRXdOaDdHSF9XZXJnU3NvLVlBcG9RdjF5VllzSjkxTlpoaU9sTm1meENpeW92XzFVNVl4eTlSNXBkSU56TUtqVV9OdHhPcm5JRUJNOFo4QzBjSTY0TFI1MGtxSmM2Q3llZ2hZaTJhdEU?oc=5",
-   "utc": "2026-12-29T22:25:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Asian Equities Poised to Drop, Treasuries Decline: Markets Wrap",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-29/stock-market-today-dow-s-p-live-updates",
-   "utc": "2026-12-29T22:20:55Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "API Sees US Crude Inventories Surging",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Latest-Energy-News/World-News/API-See-US-Crude-Inventories-Surging.html",
-   "utc": "2026-12-29T22:19:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Insight: Maduro’s security forces terrorized Venezuela. The US is keeping them ‘muzzled’ but in place.",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQckhWMlVxeV83LXUzSUhMZ0ZtUWlYNFBFUmF0VnpxWklOVGhOaXpoYU5jRDBXRnlJWHZOOXdCYkZVS0U1MVpydFFhVVkxNng5SDRDWFA3LW5qdzJEVXQzT2NYYWNkZjE5alJrT3ZtblNwSTRRMkw5R1cwZW5kQjItMkZZcnhUdE5xZ1dIbTQ5c0E4RHZ4VnBsYzNBRGpIN0w1WXRqNXZKUkJEOXRneVlFak1UZkVNLWhlZURUMlhCd3otVDI5cV96R1JB?oc=5",
-   "utc": "2026-12-29T22:18:31Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Google says hacker stole code of two Gemini AI models in data breach",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-   "utc": "2026-12-29T22:13:28Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Overcoming Thailand's 2% trap (Part 2)",
+   "title": "Cabinet backs patent law changes to spur innovation",
    "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3379891/overcoming-thailands-2-trap-part-2",
-   "utc": "2026-12-29T22:12:00Z",
-   "tag": "THAI",
-   "breaking": false
-  },
-  {
-   "title": "Analysts Question Cuba's Threat to U.S. Oil and LNG Exports",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Analysts-Question-Cubas-Threat-to-US-Oil-and-LNG-Exports.html",
-   "utc": "2026-12-29T22:00:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "House Democrats call Musk, Amodei, Altman, Zuckerberg to testify in February",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/29/house-democrats-ai-hearing-musk-altman-zuckerberg.html",
-   "utc": "2026-12-29T21:53:43Z",
+   "link": "https://www.bangkokpost.com/business/general/3379726/cabinet-backs-patent-law-changes-to-spur-innovation",
+   "utc": "2026-12-29T23:37:00Z",
    "tag": "MARKETS",
    "breaking": false
   }

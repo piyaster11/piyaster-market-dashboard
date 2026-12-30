@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29T23:50:55Z",
+ "updated": "2026-12-30T01:58:13Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   71,
+   77,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   2,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,17 @@
  ],
  "headlines": [
   {
+   "title": "US Ensures Embassy Staff's Safety in Havana, Plans Evacuation If Needed: Officials",
+   "source": "NTD News",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWYxMTZGRGh4bTlzOTh6dm9vb2d0NmJnaDgxeGoyUlVoVnktdUNaSklqcnpKdlZnbThWWnpMT3RvNzY3OHVPX09ySWhGY3BxT3ozeUc2a1JMTW5DUEtvVzBLSGYwa0Fmc2htdTdvdWh0Um9hb3FYWVo3UDZDSmVHaFdMVVdzb1o0SzItR1RMQUhWd2N2NUVXc1FHd0pZaWlmdlA1VmJ1dzhhVjcxbkt2c0h3?oc=5",
+   "utc": "2026-12-30T00:46:39Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
    "title": "US Military Prepares for Possible Evacuation of Diplomats From Cuba",
    "source": "Antiwar.com",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPNTZxYzNzMHdEZXBvcFhPemxKU1k2aGxVMEhjMHNmcVZaX1VZb0tkN2lKeHVPVkowTHFwSktFYnlnczN4NlA2dzI1al9YQnl6aURTdmFHYVlfMnY1ZFN5R0lCUDhqa2tra29tV1VSRENoNDFILW5VaXFBMzF5czBITjZRX0RGYl9XcFRrUFpoNVlrSEVSTjVMa09CQVpVbkxLc21CQXE2OA?oc=5",
@@ -80,7 +91,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.0,
+   "score": 5.9,
    "airspace": false
   },
   {
@@ -91,7 +102,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.0,
+   "score": 5.9,
    "airspace": false
   },
   {
@@ -102,7 +113,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": true
   },
   {
@@ -113,7 +124,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -124,7 +135,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -135,7 +146,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": true
   },
   {
@@ -150,17 +161,6 @@
    "airspace": true
   },
   {
-   "title": "The US is working on a plan to evacuate diplomats from Havana",
-   "source": "Українські Національні Новини (УНН)",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQ0U1QjNyd0xjZzVxU21ZN1g5cHAwX1ZRdGV5SVlZS1prbjVtS2luZmdrQ0tiTEJDRjNXay11aEJvdUd4cmFJcTVodXRERmhSUF94SXR2SHdCY1V6ODAxYXJHRFNMUlMxc3dib0RJV0drdUJ1Q1k0SUVEWHRZa3lmb1FEc042aFNFaTZ4Y9IBiwFBVV95cUxQZE1abHQ0N21VRU9BcjBaWjR5eE1yT3FwelRoMjNWMGZNS1dOS0tVRGtpTkVOSHFEbHloR1BNc2xwZVdqM09EMjBmak1YTWJfYzhlRFZGbVFYakhhRFB1N0JOQ2hkNnIwbzI1cDcyOHRfMWJiSWxsR1Y0enkta21DYXhhUzdVQzkzMHZF?oc=5",
-   "utc": "2026-12-29T14:04:52Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.6,
-   "airspace": false
-  },
-  {
    "title": "Cuba on alert, flights canceled and airspace closed to U.S. airlines",
    "source": "Periskopi",
    "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1hpTjItTnNWVFRGZVBJbzJZdGR6UUJfcWMzSmQ3OTFFUUpBVDlOa2RaZGVldG5RZG1TelpuaHlsLVQtWjA0aVpzR2pFRWNUYVpKWjV4R0VxQnVFUTAyN3lrRTljcUVhb0xOYzM4a19aT1pTbFJrcWJJdXhtOEoxOFNWaE5iMDJkS0lvMVdn?oc=5",
@@ -168,7 +168,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.4,
+   "score": 6.3,
    "airspace": true
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.4,
+   "score": 8.3,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 2,
-  "global": 137,
+  "count": 1,
+  "global": 127,
   "baseline": 2.2,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-16T02:48:46Z",
-    1
-   ],
    [
     "2026-11-16T11:35:42Z",
     9
@@ -860,6 +856,10 @@
    [
     "2026-12-29T23:50:55Z",
     2
+   ],
+   [
+    "2026-12-30T01:58:13Z",
+    1
    ]
   ],
   "box": [

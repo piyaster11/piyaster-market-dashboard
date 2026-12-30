@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:42:46Z",
+ "updated": "2026-12-30T23:53:50Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   75,
+   74,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -81,7 +81,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -174,15 +174,11 @@
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 115,
-  "baseline": 2.2,
-  "samples": 32,
+  "count": 1,
+  "global": 111,
+  "baseline": 2.1,
+  "samples": 33,
   "hist": [
-   [
-    "2026-11-17T14:34:16Z",
-    4
-   ],
    [
     "2026-11-17T22:57:11Z",
     2
@@ -850,6 +846,10 @@
    [
     "2026-12-30T23:42:46Z",
     0
+   ],
+   [
+    "2026-12-30T23:53:50Z",
+    1
    ]
   ],
   "box": [

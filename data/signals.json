@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T01:58:13Z",
+ "updated": "2026-12-30T09:27:53Z",
  "level": 62,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   77,
+   79,
    35,
    35,
    "1.5 pts per headline"
@@ -26,7 +26,7 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -73,6 +73,39 @@
  ],
  "headlines": [
   {
+   "title": "192 SA medical students in Cuba may be brought home ‘should evacuation be necessary’",
+   "source": "Sowetan",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSURhd2RTTE9udW00WXJpQTFLM1JySjBENTN3MFlHUWpnRk1sdGFLUExUWDIxcklBRzZMMTRmbkdJc2taUHB1N2JTUnlGNHNPS0llTUpTZ0w0VjVlemZlTzk5NGRBMWVSeGJNUldtaWlVaE11QWd3aF82OTF6NXdadldGTmxWQ0FYVUZRcHpfNWNndWhBd2x1NjVMRjZmVXJKXzI3SUR6WlZzdkQ3cnM5a09ySi1IUFEzeUtlMWZCMzBpQ1E?oc=5",
+   "utc": "2026-12-30T07:28:42Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "SA medical students in Cuba: Government rules out immediate evacuation amid US strikes",
+   "source": "IOL",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQQlBHcjNwN0lFMUxieHFLY1BMWEZoVWtKb0NqV0hJMlVyeHJTcGlvYjFuTmdveG5HWVRZZk94QUw4OWJzVFRJWS1oTHQ3a2pYZGdIV19helFxTUlRWk1RVWZYUmkxdGhmQlF1WmpCQjZkZUZVenRNelNlSzhBdk5udjJfNWRMeWdSM3k2cEFqQW5UOVgxZk1XTDBxaUF3WTFBZDdydGRDSlJmbGNEYzF4Ui1odG5uZHRjM2luNFZGUW53YlFteFN1dw?oc=5",
+   "utc": "2026-12-30T07:18:47Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Government Urged to Prepare Evacuation Options for Indonesians from Cuba",
+   "source": "Kompas.com",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPaE13ZjBrUzRBTm5EeHdzQnlia2x3VHRtdHhQYUthSGd4a0pZNWVhSjB2X3JtdDZLWnRWQ0Y0dmJ4LVhVWWtZbHRVVG1EY2ZPSTRESVNmQUttY2NVZjZITzlVZ1J4bnpoMEcwSnliVmpfVTVadGRhVUZ2TFdpOG1aTkd4OGFubDVtT0o4XzM2cURRU2k3WldadzhMNzkwNVV4TkNUd0dBYkZMREprMEkxdl9EbTVkMWIzXy11eg?oc=5",
+   "utc": "2026-12-30T06:53:39Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "US Ensures Embassy Staff's Safety in Havana, Plans Evacuation If Needed: Officials",
    "source": "NTD News",
    "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPVWYxMTZGRGh4bTlzOTh6dm9vb2d0NmJnaDgxeGoyUlVoVnktdUNaSklqcnpKdlZnbThWWnpMT3RvNzY3OHVPX09ySWhGY3BxT3ozeUc2a1JMTW5DUEtvVzBLSGYwa0Fmc2htdTdvdWh0Um9hb3FYWVo3UDZDSmVHaFdMVVdzb1o0SzItR1RMQUhWd2N2NUVXc1FHd0pZaWlmdlA1VmJ1dzhhVjcxbkt2c0h3?oc=5",
@@ -80,7 +113,29 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.0,
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Travellers Stranded At Cuba Airport As Airspace Closed After US Strikes",
+   "source": "NDTV",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcUdKWHZzZWtuN213SWhleEQ3MW5vNm1rOGMwaWprc3hIQlYwOWdXVmxBRzl0Qm9HQjBZanNheF9aOXAzTGNHd1FybmtmZnJVc2VFejJVQzZYWWVPYzhXTzM2NUoxUDFLeHh2MjlrdGluZkc3X0NuclpHWnVsMUNVRzFrUUpEMDU4cmJHSTZDbFBvQjhOMnBpT0x2ZFFjbEUtZGtQWkZETWxXNzJnWDF1QVRR0gG6AUFVX3lxTE5wZm5qYW1abDZONU1GUnNMWTVFNUxSWDU0TVBfUGhwMkk2c1VOU0l2ODFTSWVEZU5uMzZlM2V6SDl6WDhZT2xaOF9nYnpidFRfakNuM1puTUh3eU40Uk11OHJaUGNpMXZVSThJYkdJZEdEeTVUdkg1R3dyeXV1WDc3NXZ1VndGYVFaMmpxQWNBaHVYUlpndEgyeDVMMUE2V000QzhDbnhEMGk0OWkxNWsxbS1EczB6bGZ5Zw?oc=5",
+   "utc": "2026-12-30T00:42:35Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.6,
+   "airspace": true
+  },
+  {
+   "title": "‘No need to evacuate Ghanaians from Cuba yet’ — Antwi-Danso",
+   "source": "MyJoyOnline",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQZEhWWTlfVUlxa180RVhQbFRvZzQxYV8wOEMyaFRyR2JBdkZTY2tGUWoxOGJ2NzhCZktqRDZHZDJaYVJJTkdJYmVXS3k1SUhha0NVeDJaaTNTblFteGpWb3V4UC1aMWhTX0NZVldtOThmNlJNNnlpMFV4U3hfemhSQUFfeTVTS1BONzFRSg?oc=5",
+   "utc": "2026-12-29T23:55:00Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -91,7 +146,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -102,63 +157,8 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
-   "airspace": false
-  },
-  {
-   "title": "Jamaican Students Awaiting Evacuation Flight From Cuba As Airspace Remains Closed",
-   "source": "Radio Jamaica News Online",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOa0tmWDQ5bVIwcS1XU3dTN0t5S1p0R2tZUkVxMTBTTWNtOGdGaF9fN1NweEhKdHo0RXhrdTU0U3BqNUx1SlB2YmtTaGwwTzFsYW50ak5wQzVlYlhoaFJjMzZrMWlTM3Baeng2QllHU1lqRnlsalpnY1pFTC00RlZmT05KcXZvMlF2Z2Z4S3ctZHFldS1PemNXaVA5c0dHUEdHcjVFa19ZMEY4MHd5OGN1ckZzOWtmei1zR2JJSHU2SQ?oc=5",
-   "utc": "2026-12-29T21:53:53Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.8,
-   "airspace": true
-  },
-  {
-   "title": "Jamaica To Pay For Students’ Evacuation From Cuba Amid Airstrikes In Havana, Students Urged To Shelter In Place",
-   "source": "The Black Wall Street Times",
-   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQYWxkNjBBdzdsV3hsV2Y0QXBWOV9JdHJseU5NYU1MdkVGTVU3bjRGQk9uTlNkUUNEcFgxOGt4WU1McnFObEI4VGI3cTdGVWpxWmhndTl5X1BWM0hlNVJjbEVxSHcxV2pFRVI0LWMtYmR0c1N2bXBMSUFYTnpVczlZQXVHSTZVTzJDVWF2OFR1a0hDakEyQWJuMUtGTHZNdFdPOC1oUGFnQ3dwT3FoMXlaNTd4cHFRUEE0RzNDNi0yaDJJSS1XalVYMVZzeDRFcUUwRTNoYU1LeS1CMU5RR0pNSFVXNmdhMlNY?oc=5",
-   "utc": "2026-12-29T19:32:54Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "American Airlines, Delta Suspend Cuba Flights After FAA Airspace Closure",
-   "source": "Aviation A2Z",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPQlpoLVczWlE5UTRaUDNjLXA4dzNoajdpeW5GMUVfVHVTOVdEajBfQWZDbFdBWHg4dUE0RVd4cmJfM0hmbXdPNFU3aENGZnJIRkRHODg0WTBxSkpWS0VNaVh1MnhBVGJtaFAtWVZsaHNfakVfTEJnRktuZmEzV2RNRVlEQzhhZkdJUGhFRHJpUjJvUDNlV1UwbWx4aE8tYTlIbFhuaDQwNkpPUDlvb0NWTXhIUFZRME9E?oc=5",
-   "utc": "2026-12-29T18:35:00Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.7,
-   "airspace": true
-  },
-  {
-   "title": "U.S. diplomats remained in Havana with flights canceled after Washington severed ties with Cuba following strikes on the island",
-   "source": "Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxONFlicE0xOWVoWkZQN014VVIxN0twVnktcFNFazJoNFRvR25PVlhpOVpNQkROb3R2ekhGTUs3WTQ3djl1YS1RYVBwMko1TzJlMkl0TU5EWUJ4dV8yNFJ4ZDgzVGxzMzlfcGxQbHRXT0xOcWNGNnNVcGJKSmNrLVBWVU8yOWFNQQ?oc=5",
-   "utc": "2026-12-29T16:34:44Z",
-   "tags": [
-    "EVAC"
-   ],
    "score": 5.6,
-   "airspace": true
-  },
-  {
-   "title": "UXMachines presents NOTAM research at SESAR Innovation Days",
-   "source": "DroneXL",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQQWRZNlpENzVEMHd4M2UwMTJ1enVTc3Zvdy1uYjcwa1lUUDhxZVdzY19teGIzZDlCN2MtRFZ1U29jT3BaeFR5amotbm5TSkhSTHNtR0t0emhfXy02YVJ4WGkxU2V3RE52clJIQjJSSlpxamVYdXdwODJHdHgtUENxMm9WSklnc0ZWc1dhY0JPMDJrQ3Uy?oc=5",
-   "utc": "2026-12-29T15:22:00Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.6,
-   "airspace": true
+   "airspace": false
   },
   {
    "title": "Cuba on alert, flights canceled and airspace closed to U.S. airlines",
@@ -168,7 +168,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 6.3,
+   "score": 6.0,
    "airspace": true
   },
   {
@@ -179,20 +179,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 8.3,
+   "score": 8.0,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 127,
+  "count": 0,
+  "global": 92,
   "baseline": 2.2,
   "samples": 33,
   "hist": [
-   [
-    "2026-11-16T11:35:42Z",
-    9
-   ],
    [
     "2026-11-16T22:14:42Z",
     1
@@ -860,6 +856,10 @@
    [
     "2026-12-30T01:58:13Z",
     1
+   ],
+   [
+    "2026-12-30T09:27:53Z",
+    0
    ]
   ],
   "box": [

@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-30T23:53:50Z",
- "level": 50,
+ "updated": "2026-12-31T06:40:41Z",
+ "level": 60,
  "band": "Alert",
  "components": [
   [
@@ -26,8 +26,8 @@
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
-   0,
+   6,
+   10,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -63,14 +63,69 @@
  ],
  "headlines": [
   {
-   "title": "Is Cuba's airspace closed? Map of alerts and flight restrictions",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFlyQlZpalJjaGZVUkZMV2F4TUloOVZyU2dTdDdoU2pXakJDSHRTOEd6RW5UWGh4WWdKZFFFZFdJdFgzWUJFczNtNEg4eVktcHdjM1RabmlUeHcySHBpUDBUTHFOSTZQLXV6c1pmVUg4ME56M05KUXlGdmN6eHQ2WFQzb2ljVUN0VjFCLUdJdDZHTnAtVEFCTUlnMG5QMERwMHFnR1FwWlpPVXFKc0o3TUJ1Zw?oc=5",
-   "utc": "2026-12-30T20:01:01Z",
+   "title": "Hormuz Tanker Attacks: Jizan Strike and Timeline Q&A – The Pakistan Daily",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1MNUZQNDUtTE5SMjM5cmdEY3FLczJVU3ZRalQ4SW01anppOTI3bjZobU1MSVdkQS14LW9N?oc=5",
+   "utc": "2026-12-31T05:32:23Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Is Cuba's Airspace Closed? Flight Alerts and Restrictions Explained",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMXBiRmlSa2VEbGxsTzY0NUNBRm5VWDJmcDNXaXJEMVhhakNqaDhmeXhFbnQ2UVFqdE1Tem1SYlh6azFuYmVLWHlGTUZmUnpwZFdDckROekc?oc=5",
+   "utc": "2026-12-31T03:04:56Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.8,
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "Russia Restricts Airspace Around Khrabrovo Airport in Kaliningrad Oblast via NOTAM",
+   "source": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpR2c1emU0TkJxLXJkaW5xUXRNTTQ3T1ZOcC02T2hacEh4Wm5xb3BFQUFfeUpGdmp5RjNVRWdqcWsyWnZfMEkxWnR4Vld3UzloaG8xWWg2RE1rSEtrb09mMHIzS3lOaWcxZGRZb0pHUU5jQkk?oc=5",
+   "utc": "2026-12-31T00:08:23Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.7,
+   "airspace": true
+  },
+  {
+   "title": "Iran’s navy says sixth tanker hits mine east of Hormuz in 24 hours",
+   "source": "Iran International",
+   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zei1PQ3RodnhtaVhQcGdUazN4Rk1FYWh3dHlKZk9lcS04VG5NRWRjU0JhZ3JLc1BMRXBDVlNUanBHQ0JFMHdSZ20wNVQwdzIwNUE?oc=5",
+   "utc": "2026-12-30T20:44:19Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Another tanker hits a naval mine in Hormuz: Iran Navy",
+   "source": "Mehr News Agency",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbndxbFBsVHRWM2psc0tKaHNMbGVSSkZaQlRsbkl0SnUteG1LMVhPU1lkc1hOWkJoY0NTb2dXeUlpUFhGdmZGdVNROXVuSXR5MTJ4ZUlUNnVYNjc0WWVOalFSSnFmZTZjUnZvWlA0Y2x4V2x1MjB0Ny16SEN6eVo0LTU2dTVXT0RCeWFZRWdPOXg?oc=5",
+   "utc": "2026-12-30T20:24:00Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Is Cuba's airspace closed? Map of alerts and flight restrictions",
+   "source": "CiberCuba",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFlyQlZpalJjaGZVUkZMV2F4TUloOVZyU2dTdDdoU2pXakJDSHRTOEd6RW5UWGh4WWdKZFFFZFdJdFgzWUJFczNtNEg4eVktcHdjM1RabmlUeHcySHBpUDBUTHFOSTZQLXV6c1pmVUg4ME56M05KUXlGdmN6eHQ2WFQzb2ljVUN0VjFCLUdJdDZHTnAtVEFCTUlnMG5QMERwMHFnR1FwWlpPVXFKc0o3TUJ1Zw?oc=5",
+   "utc": "2026-12-30T18:57:24Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.5,
    "airspace": true
   },
   {
@@ -81,7 +136,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -92,18 +147,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Iran Claims Five More Oil Tankers Caught Fire After Striking Naval Mines in Strait of Hormuz",
-   "source": "Aik News",
-   "link": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5rUi1XaWhXdldxc2Q1LWZtRjFIYjBVMlpIUFYzMVZuU1RsaDA1X3R4WmV0MUJTOHgzdDRuWUdQMmY5dTF5NGtTamRsdy1fZFhT?oc=5",
-   "utc": "2026-12-30T13:24:58Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.6,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -114,52 +158,8 @@
    "tags": [
     "NUKE"
    ],
-   "score": 6.5,
+   "score": 6.2,
    "airspace": false
-  },
-  {
-   "title": "“It is too early to talk about evacuation in Cuba; we shouldn’t cause panic” – Prof. Antwi-Danso",
-   "source": "Adomonline.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNZ0F1QVQ1WE1va2FJYzBIOXNCYWJqaVd2Vm1kSUVQMTY4bDJjeW9vT2tCU1YzdUxuTmdwM1lwa3M0Y0xjRnlXeXFGcS1VSGlyZ2c0aHFXelZJM2dIdTYxTXc1WDZkc3NyYnJEc211bVdrT1ZaME1mU09xZDBRVFBZRGQ2Nkw1X1BXeVpialVqeFVLSGZTREh3dDNHOU9XdnJCUGFiZ3VxeFlQYWxNWGVybUNkQmtYN3dW?oc=5",
-   "utc": "2026-12-30T11:34:08Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Health Department says no immediate evacuation of 192 students from Cuba",
-   "source": "IOL",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeUhOUFRETmVwQ1VBYWFjVm83TTczRGdWV2YwNmU0MkxGN3BNNEdnZlJlTFZtV205NGItRWpJWVh4Zlk5ZTdDazFoMWpLV3JmajRFd1FxaHprejVUdUQ3M1l4bXZySk1UWXlnT1gyZDVYOWU4SGl1Q0tqZlExOW1qWHI2US1zMWtubDZab290ZUY3eEVMeVRQbjNrSE95cElBbkcyaFQ1RTNPN2dxUFpDRkR0aWJoUQ?oc=5",
-   "utc": "2026-12-30T10:00:00Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "192 SA medical students in Cuba may be brought home ‘should evacuation be necessary’",
-   "source": "Sowetan",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOSURhd2RTTE9udW00WXJpQTFLM1JySjBENTN3MFlHUWpnRk1sdGFLUExUWDIxcklBRzZMMTRmbkdJc2taUHB1N2JTUnlGNHNPS0llTUpTZ0w0VjVlemZlTzk5NGRBMWVSeGJNUldtaWlVaE11QWd3aF82OTF6NXdadldGTmxWQ0FYVUZRcHpfNWNndWhBd2x1NjVMRjZmVXJKXzI3SUR6WlZzdkQ3cnM5a09ySi1IUFEzeUtlMWZCMzBpQ1E?oc=5",
-   "utc": "2026-12-30T07:28:42Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "Cuba on alert, flights canceled and airspace closed to U.S. airlines",
-   "source": "Periskopi",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPQ1hpTjItTnNWVFRGZVBJbzJZdGR6UUJfcWMzSmQ3OTFFUUpBVDlOa2RaZGVldG5RZG1TelpuaHlsLVQtWjA0aVpzR2pFRWNUYVpKWjV4R0VxQnVFUTAyN3lrRTljcUVhb0xOYzM4a19aT1pTbFJrcWJJdXhtOEoxOFNWaE5iMDJkS0lvMVdn?oc=5",
-   "utc": "2026-12-29T09:14:27Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.4,
-   "airspace": true
   },
   {
    "title": "US weighs embassy evacuation post Cuba airstrike, issues Level 3 travel warning",
@@ -169,20 +169,16 @@
    "tags": [
     "EVAC"
    ],
-   "score": 7.4,
+   "score": 7.1,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 111,
+  "count": 6,
+  "global": 72,
   "baseline": 2.1,
-  "samples": 33,
+  "samples": 32,
   "hist": [
-   [
-    "2026-11-17T22:57:11Z",
-    2
-   ],
    [
     "2026-11-17T23:53:07Z",
     3
@@ -850,6 +846,10 @@
    [
     "2026-12-30T23:53:50Z",
     1
+   ],
+   [
+    "2026-12-31T06:40:41Z",
+    6
    ]
   ],
   "box": [

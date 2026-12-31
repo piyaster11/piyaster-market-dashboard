@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T23:53:28Z",
+ "updated": "2026-12-31T06:40:16Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,167 +9,167 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (27)"
+  "Nikkei Asia": "ok (24)"
  },
  "items": [
   {
-   "title": "Stock futures are flat as traders limp into final trading day of 2026: Live updates",
+   "title": "Trump imposes 15% tariff on refined copper imports from January 1",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
+   "utc": "2026-12-31T06:00:53Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Booming pharma stocks face a testing year of cheaper GLP-1s, cancer trials, and patent cliffs",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "utc": "2026-12-30T23:34:30Z",
+   "link": "https://www.cnbc.com/2026/12/31/pharma-2027-obesity-drugs-cancer.html",
+   "utc": "2026-12-31T06:00:01Z",
    "tag": "STOCKS",
    "breaking": true
   },
   {
-   "title": "Subdued tourism spending",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380104/subdued-tourism-spending",
-   "utc": "2026-12-30T23:24:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Fiscal stability",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380113/fiscal-stability",
-   "utc": "2026-12-30T23:18:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "This tiny Asian country is set to be the first to fly tourists in air taxis",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/sri-lanka-tourism-air-taxis-ehang-china.html",
-   "utc": "2026-12-30T23:13:14Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Oil Market Braces for 2027 Surplus After a Year Beset by Crises",
+   "title": "Turbulent Year for European Stocks Hinged on Iran War and AI",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-30/oil-market-braces-for-2027-surplus-after-a-year-beset-by-crises",
-   "utc": "2026-12-30T23:01:59Z",
-   "tag": "OIL",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/turbulent-year-for-european-stocks-hinged-on-iran-war-and-ai",
+   "utc": "2026-12-31T06:00:00Z",
+   "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "After weeks of speculation, NSA identifies vulnerable cryptographic algorithms",
+   "title": "Japan job experience game app developer seeks growth in Southeast Asia",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQ2g2VHZ3LThPRVBYQTJScENlUUgwU205SjNoYWlSdWQ3Vzh2c09CalF6YXJKQVRLbUpKMjVVM0pIXzZXNk9VR0JmZk1TVTlPeWJIbjFiUDYtVVpmaXQwQVFRLS1nZE1ZM1BOa0FqR28xR25QWnVyY1JfTXlxNkFTSDZaMnJqQ0hzRm0tQ2VNdk01UjFYbU9aVHpSelpZY1kzMTJCTzY4Rm5LZ3RxVmNVaXBTSQ?oc=5",
+   "utc": "2026-12-31T05:52:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "US to Impose 15% Tariff on Refined Copper Imports",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/us-to-impose-15-tariff-on-refined-copper-imports-video",
+   "utc": "2026-12-31T05:40:29Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "China rehearsed keeping U.S. forces out of a Taiwan conflict, Pentagon says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/china-taiwan-military-us-pentagon-report.html",
+   "utc": "2026-12-31T05:39:43Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "India Stocks Head for First Annual Loss Since 2015 After Decade of Gains",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/india-stocks-head-for-first-annual-loss-since-2015-after-decade-of-gains",
+   "utc": "2026-12-31T05:30:56Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Stock futures inch lower as traders limp into final trading day of 2026: Live updates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
+   "utc": "2026-12-31T05:21:55Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Trump signs legislation to ban Chinese cars through at least 2042",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSTBJX2ZXMGRDYXhKYzdJbGZqUHYxdDlpb083cVZNVWlSRzlObWltOVRjam5wVW1NYmZiWTRlZFRUUnRkQ1E0S3dCalJOa3c2M0R0VnhsSlJ5YWloeTFBSnNFd2JsSnFrUUNGczJuNjhkN01fSDNfN0JMU1hpZGQwbmZPYWoxOEVfWWF4dGlKYWFZQjlSekRrT3J0LWdaaTBqSklEWHBKdDB4WEJ0WW9pNWZ6VlVKU3IzQ3pFQUJSMUxIelQ2R1E?oc=5",
-   "utc": "2026-12-30T22:47:15Z",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOcGhweTVpTDFOaDlWeDkzLUdjODRUWmhEN0I2M2p0Z0NQMTVHa3M3ellEc05fUGtZR25ULTgtR1ZJX2szT2VkU0tNZktpdG5DWnRMOE1JSjlKVGRTOVpOWEtCWHZPSzAzUGlTVTBqbXIwSUFjTmtOQTNSS3lxdHc5TkRpZTU5YlA2Mzk5UHVtTWFGREQzM0FHQUc0Y2haX1N4ZVg5YW4xQQ?oc=5",
+   "utc": "2026-12-31T05:19:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Stocks drift, dollar stands tall as AI worries loom over 2027",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "utc": "2026-12-31T05:11:01Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Wheat Set for First Annual Gain Since 2022 on War Disruptions",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/wheat-set-for-first-annual-gain-since-2022-on-war-disruptions",
+   "utc": "2026-12-31T05:06:41Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Yes Bank Shares Fall After SMFG’s $5.7 Billion Control Deal",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/japan-s-smfg-to-get-control-of-yes-bank-in-5-7-billion-deal",
+   "utc": "2026-12-31T05:03:29Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Is the stock market open on New Year’s Eve and New Year’s Day?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/is-the-stock-market-open-on-new-years-eve-and-new-years-day-8e83285c?mod=mw_rss_topstories",
+   "utc": "2026-12-31T05:01:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "China Extends Tariff Relief on Canada Under Deal With Carney",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2026-12-31/china-extends-tariff-relief-on-canada-under-deal-with-carney",
+   "utc": "2026-12-31T04:52:25Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+   "utc": "2026-12-31T04:51:21Z",
    "tag": "BTC",
    "breaking": false
   },
   {
-   "title": "Cybersecurity stocks look poised to soar again in 2027 as recent AI-linked breaches could be the ‘tip of the iceberg’",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/cybersecurity-stocks-look-poised-to-soar-again-in-2027-as-recent-ai-linked-breaches-could-be-the-tip-of-the-iceberg-77e1454c?mod=mw_rss_topstories",
-   "utc": "2026-12-30T22:42:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Trump aides meet on Iran next steps, possibly Cuba, sources say",
+   "title": "Trump ends Rwanda and South Africa's beneficiary trade status from January 1",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQODVLRnVrelk0YmV5SlM3b2ZVLUEyWUI4VDc2NGpDekduazdnbC1xV1J3UHdYLTRSdk5zd192TjlqVEgzN3ZPSTVjc25WRDFpQnZhTExyOFhCTGQ0ZjhvOFZaSWE3T19hV1RwR3RScmNVUXRSVTZfZTZfSHU3VHAzM3J0SXlYLUpJXzN4d3h2VW9iYktrWDBKa0pLYW5vVXpUOGszTWV3?oc=5",
-   "utc": "2026-12-30T22:23:13Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Snap agrees to pay up to $500 million in settlement with state AGs over child social media use",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/snap-to-pay-up-to-500-million-in-settlement-child-social-media-use.html",
-   "utc": "2026-12-30T22:21:39Z",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVWtEcWx4Q0k5XzJDNWM1UWdoZW9FTHh2VDNBd2hzblVIb2lXRWpzQ0M5X3RNWi1nS2RqRzcwUGRMSExqVU1oYjhKLWhzQjBMemF0Qmd3d1VEajhUckJBTGNyYkZGMVhiZzJlVG1Bbm9JVWRGVHplanFKaG0zUWNseVdCUTM0dEphUHhpaklLRHZWeXlOdFZOWXFmTmM0aS1vZjNrMV9icHZUYVFyMTNjLTZ1bzN5QQ?oc=5",
+   "utc": "2026-12-31T04:47:55Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Asian Stocks Set to Drop After Hawkish Fed Minutes: Markets Wrap",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2026-12-30/stock-market-today-dow-s-p-live-updates",
-   "utc": "2026-12-30T22:16:28Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Ukrainian drone attack kills 18 in Russia's border Kursk region, governor says",
+   "title": "Oil top gainer among commodities in 2026, precious metals take a beating",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNalJaRGM2bTVBSTJDdTZxYWd6TTVBMWkwaDJnVkp3RXhZQ3dZR1FGbU5BRmw1Y19IdGM3c0NKOXhjZFFVNS0wV1JDX1I0NEhqaXVER29CR0JheWt3UVVWUm1KUUduZ1ZZZzRiTElMNEhpZE9Xeld1RDNlNXdxOE94WENpaXk1akhHRjhRX1d0ZUlieThSaThYV09LcF9IRXFRcXcyaGVhUzAwWjNsVkVBXw?oc=5",
-   "utc": "2026-12-30T22:09:48Z",
-   "tag": "WAR",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPaDNYbTN4T2VVNXAwOGlXdFZGVDY3Vnd3NlRjTGIydzN2QWN4Mkh5Yjc3OTVMT2QzOFN5SHc4OU1nUXdCLWNHSEY1WWY3Zm9teC1hSktqeURkekcyNENuUkxCVFhoMEVIZk5POVRGNHFwQjNqQ3RNdnQzbE5KM203TVltVHFjWTRMWEZmMzNFRWRwRTdzZmhxZHVEanNRODc4V1JPZXNNQmFkdDRrMjRCUVpUQ1piQ2duZUE?oc=5",
+   "utc": "2026-12-31T04:46:04Z",
+   "tag": "OIL",
    "breaking": false
   },
   {
-   "title": "EXCLUSIVE: Cyberattack on IT provider affects dozens of Italian financial firms, sources say",
+   "title": "Indian shares pause in last session of 2026, set for first annual loss in 11 years",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPbWRHd0hjWlFKMHJtMVVlVl9QSUZtd29iX3BDSFZDYk9DWWt3TXNFZ1JKODA2NmdhQ0hxb21ITWhWYlktcW1LdjM5T19PQ2V5SmI5aGJ0Y2FOUlV5c2pOOW8yYVRxV0lEc2hDakJ2QnA0VVpuV1FyMjMzTU1welAtdXJGTWNwTWNuWGZwc2RSbEY1MmY0MkY1cnBJcDhfd3UtWHlZUUhYRkU0Znd0S3NjcVhmMjF6Vm8?oc=5",
-   "utc": "2026-12-30T22:08:45Z",
-   "tag": "WAR",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQeF9pdHRsVEVKLTJxdFEtWU1KVlFqWk8yOThNV1hXQVNZbXRvYzJiMGZsMnA0UllUTGtUV2JZNmkwa1FjamVWNXVMejRXRzhBRnhLbzQxOGhxUmM4UWNfOWFpN0U3dXFoMDRjc0FWVUZVR19lZHFTUHBld2JFaTJDZkwxcThjOEZtaGc4VklpUk9OSW9BS2Faal9hOW9hR0lPalM3a2JQdnFKZw?oc=5",
+   "utc": "2026-12-31T04:40:25Z",
+   "tag": "STOCKS",
    "breaking": false
   },
   {
-   "title": "Stocks drop as AI uncertainty mounts",
+   "title": "Trump extends US ban on Chinese cars through 2042",
+   "source": "Bangkok Post",
+   "link": "https://www.bangkokpost.com/business/general/3380162/trump-extends-us-ban-on-chinese-cars-through-2042",
+   "utc": "2026-12-31T04:37:00Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Oil prices up nearly 4% following report that US is weighing new Iran strikes",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOTWZ0LUpLNE11bGl0Qm1kLUktMUhORGNkUERseUJkdTJHc0ZmZERaOHQzMThScE9ZeFZRbXdEWnQtU0l0a2N1NnlkU0w4aENmX0ZVN0FsZjNIaDJNNFlYTzAwUDlZUTYtY1puSHdZWWVUOE9Ic19Qb0VGZnByVTl1WEhmNHEzUTNWRF9QWklkU3VwRVVLenVuaVJ2M0hlS09fVjI5SGZGQXIzLVNrYTlURQ?oc=5",
-   "utc": "2026-12-30T22:05:24Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "World shares stay down after hawkish Fed minutes, oil drops",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOX2ZFRTRnSWEybC1qbFg4bnlIa25fTmFJQTNLa2dobUlSRjBZay1JOTNJYVpCM2dMNE1QME9QLUxtNnNITzhoV2JScVZOV0RuMURhTk5UUVZoZjJ2NWJ3Z3d4TWJ5QjRFQkZzcHdUMWtwQzdhaTFzUm1Xby1ENVJUcG52OA?oc=5",
-   "utc": "2026-12-30T22:04:56Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "Optimizing Women's Portfolios for \"Wealth Care\": Masters in Business with Sylvia Kwan",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-30/masters-in-business-with-sylvia-kwan-video",
-   "utc": "2026-12-30T22:01:05Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Houthis say they attacked four Saudi sites after tanker struck at Aramco refinery",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOVF1VjB6Skp6NGtCUVhWZ0NkQ3NqZmxVYkNpYUVXb1dGNGUxM1MwcnllcXc1cHRFSkpIbkcyWGtpMkRjc2x2NDh0bEE3NVFYQ1BhYmZ1cVl1LU00cjFjQ1hqS1FRbUxZZTc5NTdvQTlxalRYOEpBdlVLZHdMXzVTUmtCQ2hoaXQtMVlQVGo4Y1lpdEpMR08yeWNfYkNZVnBsa1pWTXpkVHNhWHFzYVQwYmhWZ2JoTFBNcFUyZjln?oc=5",
-   "utc": "2026-12-30T21:55:35Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "US Stocks Fall For Third Day as Tech Drops on Mounting AI Worry",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-30/us-stocks-fall-for-third-day-as-tech-drops-video",
-   "utc": "2026-12-30T21:20:50Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Short-term Treasury yields inch lower as investors assess Fed minutes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/us-treasurys-bonds-yields.html",
-   "utc": "2026-12-30T21:17:47Z",
-   "tag": "FED",
-   "breaking": false
-  },
-  {
-   "title": "China advances military capabilities, Pentagon says, as Taiwan concerns grow",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQWENCMFZPaklYMEdvUUhpZk1Wc1NmN1d0Q2tKcXZMUlFBc2k1V3lVc0NlZEo1bXhLUFhCOU5UOVhWOGl0clUyUWJCc0dUcUlkbzFPQWVsSmJkdmdNY2ZMTFBtV2ctWHp1VllOQTB4czNNdG9yUnpaYUJLUm9pN1FwVXpvMEVuTWppYlZfTC03c21fck9kZnVRTzlkV2h2dU9PTUNVRzFFd0ZmVDJLY0pFM3ozTTY0WERCWnNLUUVpRDVONXdCTHJGOEpWbm9ub3B4RWxHZTJzbnJXSzRya1NBUXJnWQ?oc=5",
-   "utc": "2026-12-30T21:11:00Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Fed December meeting minutes show strong lean to more rate hikes, heightened inflation concern",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOEVIUWxKaG53UXROWGlEUllCOU5lZWZiX1JVbGFTZHVxN21rNGRUR0gxd0g3c3hHWEUtcmU3SWFEQi16VUNJNmJQSWFCSllxRFdrTmRRekhsd0xwRWM0THo2RUgwaTJzSVJwa2FyTWc0WC1kSTB5LTJpZEZQS19iR0I0TFE2Q1E1TTNUNTVCMlg0OE5VbV9iSkplY3dlczVqdVdOaGMwbUtYVjdhNHB4NHZGMlk?oc=5",
-   "utc": "2026-12-30T20:50:41Z",
-   "tag": "FED",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ?oc=5",
+   "utc": "2026-12-31T04:35:12Z",
+   "tag": "OIL",
    "breaking": false
   }
  ]

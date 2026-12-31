@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:54:50Z",
+ "updated": "2026-12-31T23:46:52Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,24 +9,112 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (22)"
+  "Nikkei Asia": "ok (23)"
  },
  "items": [
+  {
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "utc": "2026-12-31T23:45:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "utc": "2026-12-31T23:31:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "World welcomes 2027 with fireworks and hopes for peace",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+   "utc": "2026-12-31T23:30:44Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "Trump hikes Canada auto tariffs to 35%",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2026/12/31/trump-canada-auto-tariffs.html",
+   "utc": "2026-12-31T23:22:08Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "My financial adviser is targeting a double-digit return in my 60s. Should I be suspicious?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-financial-planner-is-targeting-a-12-return-in-my-60s-is-that-realistic-5b88fb27?mod=mw_rss_topstories",
+   "utc": "2026-12-31T23:15:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "How do you stack up financially against your peers? Our most-read money stories answer that question and nine more worth asking in 2027.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/how-do-you-stack-up-financially-against-your-peers-our-most-read-money-stories-answer-that-question-and-nine-more-worth-asking-in-2027-f98418ca?mod=mw_rss_topstories",
+   "utc": "2026-12-31T23:07:00Z",
+   "tag": "MARKETS",
+   "breaking": true
+  },
+  {
+   "title": "How the Stock Market Crash in ’87 Led to a Marriage Proposal",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2026-12-31/how-the-stock-market-crash-in-87-led-to-a-marriage-proposal",
+   "utc": "2026-12-31T23:00:05Z",
+   "tag": "STOCKS",
+   "breaking": true
+  },
+  {
+   "title": "Trump urges use of Cold War-era law to probe those accused of ties to Cuban government",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
+   "utc": "2026-12-31T22:23:43Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Trump says he was briefed on Israeli intelligence that Cuban drones could target Florida estate, NBC reports",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNU245UlRROTFkcXZIeHJJWEFCSGx3Mi1tY0pCcHB1UFkySTB0TWhMVGtmUkVOZkhWcFRfenVKME5HNExuWXMwWjljUjQ4YjMzRDh2R1daUVB1eS05SVlGWlVyald4V29JT29rV3Y2WDJSNVZwN3FVRzNWRzJ5TWlsMjMyUVpfcUJOYkdRS1BISmhKX2ljQlNOQ2FCZENTRE1TelpfMXJCeGVFcG1iTDFxeWNTTEZKc2lQWHhxbmJCd0V0dnJVa0E?oc=5",
+   "utc": "2026-12-31T22:05:40Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Trump’s Proposed 50% Tariffs Threaten North America’s Auto Industry",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Energy/Energy-General/Trumps-Proposed-50-Tariffs-Threaten-North-Americas-Auto-Industry.html",
+   "utc": "2026-12-31T22:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Wall St Week Ahead Jobs data could provide early 2027 jolt for US stocks",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPMmpyeWYySHl6UF9hNk5WZ2NZRktPLUtuQTZ0R0wycmxMSFY1c25KNmctUkFwMnE3eFBVd1pLQ1czZURyaDFsQWNWendEY19ndHRGVmh0THBSaDBYMmhQTjEzalVRaDZCUUI3YU8xcmZ0QVV3dkdWQ2V1RUZiNEZ3RFhBZ05ZejJrTVY4U3VDMmpaT1Jnd0dWNnNGX3lMdGFneWZmdUdpcVRLSkdrMndXeGJkTQ?oc=5",
+   "utc": "2026-12-31T21:55:20Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Cuba releases dissident detained shortly after US attack, activist group says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQZWdwVmNnLWRPMlF6Z1g4bGJUY3B1V2hISHpfWk5Xdk5lWlhEdHZWX2hmQW41QmswVHA0U2NYcUQwckllMko5aWpPNkF2VVRhTUlfQjh5b3hGZVQ0TzdsTlhKS2tXbUdHd0Flc3o0LVRpZVk0N0ZtbUpBMEQ4bmxTWUcySHRydmRrWDlScGtjc1N6eTAwM2RlcWhEMnVRcDBPUDNiNDFldFBsS1BrWE1qREdPeHJROTBOWk1vbTF4UDBMVXJsSkE?oc=5",
+   "utc": "2026-12-31T21:46:58Z",
+   "tag": "WAR",
+   "breaking": false
+  },
   {
    "title": "Spread-Your-Bets Investing Again Trails Stocks in Volatile Year",
    "source": "Bloomberg",
    "link": "https://www.bloomberg.com/news/articles/2026-12-31/spread-your-bets-investing-again-trails-stocks-in-volatile-year",
    "utc": "2026-12-31T21:44:04Z",
    "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6%",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/30/stock-market-today-live-updates.html",
-   "utc": "2026-12-31T21:43:00Z",
-   "tag": "STOCKS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Stocks Slide as Oil Surges on Fresh War Worries",
@@ -34,15 +122,39 @@
    "link": "https://www.bloomberg.com/news/videos/2026-12-31/stocks-slide-as-oil-surges-on-fresh-war-worries-video",
    "utc": "2026-12-31T21:42:53Z",
    "tag": "OIL",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "Trump taps EPA boss Lee Zeldin for acting UN ambassador",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/trump-lee-zeldin-un-ambassador.html",
-   "utc": "2026-12-31T21:18:51Z",
+   "title": "New Trump consumer watchdog chief rescinds plan to cut agency staff, email says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOVTBlUW9UUEh5a0RqYkxXejloTnFGQTIxSmc4dHJFUkZ3enBiX282RTVHU3o0dHhZUVp0TC1qTjNocm5qb1N0RkRPdUllX25VRWpjS0RDRmRCcmIwd1JjeVNhNkJGQ0tpb0c4WVVETEdTaHA2aFJLTDZjdUtuclM3anY5TUZ3UnNDVjI3a0pzM2dXRTl5SHRQRWJCN0dQV0lUSmprMXJxdFpac3hmLWJ5RkVPenI5THp5bVpBag?oc=5",
+   "utc": "2026-12-31T21:41:46Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "International relations",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rLWdBdXhReUh0S21qTWhjYmVoNHgxRVZTSWZIaTRqRWZXLVZoN0o0RWxVblk0V0xmWGppeDZmOWhoWWVSNHBqRnRPb3JsX0JHRVVCak5TLTBUU05RSVFyb3phY2N3c3c?oc=5",
+   "utc": "2026-12-31T21:40:21Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US stocks stumble to end 2026, down for fourth straight day",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
+   "utc": "2026-12-31T21:32:04Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "Business, Politics, Economy and Tech News & Analysis",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiR0FVX3lxTE5SUmhDNVlpb2JEM0UxSUxaY185clNiYTU2aDdVbkFKM3k1dTgyTm1FQWZiaTBPSUNaQjhxOFJ2UDZtaHYxV3kw?oc=5",
+   "utc": "2026-12-31T21:28:06Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "FAA strikes deal for potential stake in AI firm Air Space Intelligence",
@@ -50,126 +162,14 @@
    "link": "https://www.cnbc.com/2026/12/31/faa-air-space-intelligence-deal-equity-stake.html",
    "utc": "2026-12-31T21:18:13Z",
    "tag": "WAR",
-   "breaking": true
-  },
-  {
-   "title": "World welcomes 2027 with fireworks and hopes for peace",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-   "utc": "2026-12-31T21:13:36Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "utc": "2026-12-31T21:01:53Z",
-   "tag": "STOCKS",
-   "breaking": true
-  },
-  {
-   "title": "Sara Duterte ouster revives Philippines' 'revenge politics'",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPN2wtU0V4U1lXaXo1dUdpcy1zQ0RPM3NGTjZUQ0tIekhZY2R0SGNDdnRfR0podjdKdnFwU29XRVNWcW9WNVhISzhtWjZUYWs5TnNtZU5sTmxSS1BzMUVqV241VlZJWTFRTmM5aGFFOTZScGw0MXZqNHVweEdoRDk3NjJhS2N3c0ExRmp6cGFKaU5kREdIdHlxVjdham04SnU5TjNmQw?oc=5",
-   "utc": "2026-12-31T21:00:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Social Security’s future, Dolly Parton’s estate and college kids moving into retirement communities: Here are the most popular retirement stories of 2026",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/social-securitys-future-dolly-partons-estate-and-college-kids-moving-into-retirement-communities-here-are-the-most-popular-retirement-stories-of-2026-f25492fd?mod=mw_rss_topstories",
-   "utc": "2026-12-31T20:59:00Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Datadog says partner network issue resolved after leak of employee's credentials",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGl4SGxwNllSZWk1TENmSU1EVGNGbkR5WF9tQVlRalJzdi1ZUUI4SDctV1hKcS1KdnhwaEtuZVJNaGI5SndUYmZkTGdDZlZiRDhoT2dkSml6YVNEMDFJMGM5VmZ2X1gzR2h6eGtyZy0wVHFMYXBoU0VacGZVRElZOWVOSnNuSXBfRV93eHlXdFY5aUxoaDJ3S29CRUJ6SG04UzVlSzJmZ1Vpc2QwcFl3VzY1WTNyZGU4NFNKbA?oc=5",
-   "utc": "2026-12-31T20:44:59Z",
-   "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "'Concerned' Over Trump's Pressure on AI Trade, says Gary Gensler",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/videos/2026-12-31/gary-gensler-concerned-about-trump-s-pressure-on-ai-video",
-   "utc": "2026-12-31T20:43:19Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "International relations",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5rLWdBdXhReUh0S21qTWhjYmVoNHgxRVZTSWZIaTRqRWZXLVZoN0o0RWxVblk0V0xmWGppeDZmOWhoWWVSNHBqRnRPb3JsX0JHRVVCak5TLTBUU05RSVFyb3phY2N3c3c?oc=5",
-   "utc": "2026-12-31T20:42:44Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Kalshi held in contempt for violating Washington state gambling law injunction",
+   "title": "No Santa and a death cross: 2027 trading kicks off next week on tough footing",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/kalshi-held-in-contempt-for-violating-washington-state-gambling-law.html",
-   "utc": "2026-12-31T20:36:46Z",
+   "link": "https://www.cnbc.com/2026/12/31/stock-market-next-week-outlook-for-jan-4-8-2027.html",
+   "utc": "2026-12-31T21:03:49Z",
    "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Nvidia’s stock just had its worst year since 2022. Why analysts are betting on a big 2027 comeback.",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/nvidias-stock-is-having-its-worst-year-since-2022-why-analysts-are-betting-on-a-big-2027-comeback-74e95c28?mod=mw_rss_topstories",
-   "utc": "2026-12-31T20:35:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "'Dune: Part Three' opens in China with contentious robe inspired by Dalai Lama intact",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZ2pZTWlKUWFzeWQwVkp0aGlCUFV5OXRicDVTd3ZIQmdBR0RtbXBDWkpORFRISDJZSXYwQl9BbHBsWmpWQ2dnNEp1MHVYOEx1SEl3RHJKS3dUdnU2ZmJiUGdJaW1TSFpYOGNwdm53V3BTQnZOWXR5N3czNUFpMTF4QzNMRzFaeUdLc3dRcjBLWE1iaWJqaTROMV9fRGhnNHV4enNYZkV2X3VjcFVFYjlkNVhQcHd0VDNlOHVBMXRvNkZNNEk?oc=5",
-   "utc": "2026-12-31T20:16:45Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Russia, Ukraine trade accusations of breaking New Year truce as 700 POWs are exchanged",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-   "utc": "2026-12-31T20:15:36Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "EXCLUSIVE: China reliant on foreign chipmaking gear as US curbs loom, records show",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPYlAyczI1YzRJWUxseV9xdkt0VnlJX2I2cDhHNDlqc0hIZ0lzeTNEQU85ZjlNdGVpRWZZWTdaZWZfRFNtZ25iVkRuNThSZzlacFpheGJ2YkY5Wm1wNFFOLVlLZFlCWHlISmZMV05rdXA2Ni03SnV1X1QwcWJWbkhaT2psNUZvX3pPTHAyS1ptZk9xWDI4S2dvVEVBcVlibGNyakk0THpQUm1wcHdkWlh3NnZB?oc=5",
-   "utc": "2026-12-31T20:10:27Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Oil prices post biggest annual gain in 5 years as Trump weighs renewed Iran strikes",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/oil-price-trump-iran-war-2026.html",
-   "utc": "2026-12-31T20:07:56Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Japan's top banks rethink customer data retention as AI threats grow",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQMEZKWU5BTWRtTzNVaUFDbURtRF94RG1BZHBnbVRTM05KaDJNUGdyckJpc3dVaVZUdjk3N1BzM0pNQlJNd21odmJHTnVVZ1dZaWY3cTJHbXNjLVYtZmdLWWRVS3J2Y3hVbXB5Nm9KNWJacFVLa3pOV0Q4R0p4eXVWM3oyQnlzdk9URVE3QndsTzVRR0pST1FPUlR1WWZfdjZzdk41WEstZkpIZDBNdWc?oc=5",
-   "utc": "2026-12-31T20:07:00Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Fed injects $20.5 billion in repo facility ahead of year-end",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPVjBjLVhrX25acHhxdU0wRlNNNzIzNXh0elhtemFzZjVLQUIwaUw2NDVBZGo2YmVpQ1NINW13OWE0SnVfc1BKNzJWUWJkSmlSc1o2cnc2UVp5bk82Yk1nOTlMRlNIY3R3Y1NMNG1MQ0QyT01lN2RVTnNCZEFMYlVFdGpzVXAya1BFbWdtTTI4dTY5REVRRExJcnRQTWR2WnpZYTRN?oc=5",
-   "utc": "2026-12-31T20:06:49Z",
-   "tag": "FED",
    "breaking": false
   }
  ]

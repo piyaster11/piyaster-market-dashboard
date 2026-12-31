@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T21:55:16Z",
+ "updated": "2026-12-31T23:47:06Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,7 +12,7 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   58,
+   57,
    35,
    35,
    "1.5 pts per headline"
@@ -70,7 +70,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -81,7 +81,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.8,
    "airspace": false
   },
   {
@@ -92,7 +92,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.6,
    "airspace": false
   },
   {
@@ -103,7 +103,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -114,7 +114,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -125,7 +125,7 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": true
   },
   {
@@ -136,7 +136,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -147,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -158,7 +158,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.3,
+   "score": 5.2,
    "airspace": false
   },
   {
@@ -169,20 +169,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 67,
-  "baseline": 2.2,
+  "global": 54,
+  "baseline": 2.1,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-18T14:10:15Z",
-    1
-   ],
    [
     "2026-11-18T22:03:52Z",
     0
@@ -849,6 +845,10 @@
    ],
    [
     "2026-12-31T21:55:16Z",
+    0
+   ],
+   [
+    "2026-12-31T23:47:06Z",
     0
    ]
   ],

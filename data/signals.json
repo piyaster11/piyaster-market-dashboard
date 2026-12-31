@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-31T06:40:41Z",
- "level": 60,
+ "updated": "2026-12-31T15:23:48Z",
+ "level": 50,
  "band": "Alert",
  "components": [
   [
@@ -12,22 +12,22 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   74,
+   63,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   16,
+   15,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   6,
-   10,
+   0,
+   0,
    10,
    "10 pts per +100% above baseline"
   ]
@@ -63,32 +63,43 @@
  ],
  "headlines": [
   {
-   "title": "Hormuz Tanker Attacks: Jizan Strike and Timeline Q&A – The Pakistan Daily",
-   "source": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1MNUZQNDUtTE5SMjM5cmdEY3FLczJVU3ZRalQ4SW01anppOTI3bjZobU1MSVdkQS14LW9N?oc=5",
-   "utc": "2026-12-31T05:32:23Z",
+   "title": "Timor-Leste begins evacuating students from Cuba after US strike",
+   "source": "Antigua News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLUFENzF1NVprN1M4emlpUkZ3N3ZsQXpfS083a2FqYnpjdTFrS0gxSWpFQ2IwNV9mNVFoSDduRDdZeXJwX2Q3NGdpZVFhZW9YQUdKSkxFN1RkZHJTR19teWNGejFhY3RIX3Nld1FpSE9yZlg4N0diRlRvRmF5U1JHMjdJbEN5R09wM1QwXw?oc=5",
+   "utc": "2026-12-31T14:33:19Z",
    "tags": [
-    "HORMUZ"
+    "EVAC"
    ],
    "score": 6.0,
    "airspace": false
   },
   {
-   "title": "Is Cuba's Airspace Closed? Flight Alerts and Restrictions Explained",
-   "source": "CubaHeadlines",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMXBiRmlSa2VEbGxsTzY0NUNBRm5VWDJmcDNXaXJEMVhhakNqaDhmeXhFbnQ2UVFqdE1Tem1SYlh6azFuYmVLWHlGTUZmUnpwZFdDckROekc?oc=5",
-   "utc": "2026-12-31T03:04:56Z",
+   "title": "US issues Cuba evacuation warning with 12,000 Americans feared trapped on island",
+   "source": "The Sun",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWF8zMmpKMFpna1ZfTl9BWVZkY3lXa3BGc0t1QlIzNWo4cW15MnhFUEk5RWg5UVpUQTdxbEt3VXl1QzBVN25JZmZWTk1sQjVUMVFjMVBpV2stZjBmdWwwTUVjV2RGTExzMFEyeFlSSkhfSHZEbVlPbnBJQmNxamtmTjI4Y2NfWEhFM0NF?oc=5",
+   "utc": "2026-12-31T09:52:29Z",
    "tags": [
-    "AIRSPACE"
+    "EVAC"
    ],
-   "score": 5.9,
-   "airspace": true
+   "score": 5.8,
+   "airspace": false
   },
   {
-   "title": "Russia Restricts Airspace Around Khrabrovo Airport in Kaliningrad Oblast via NOTAM",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpR2c1emU0TkJxLXJkaW5xUXRNTTQ3T1ZOcC02T2hacEh4Wm5xb3BFQUFfeUpGdmp5RjNVRWdqcWsyWnZfMEkxWnR4Vld3UzloaG8xWWg2RE1rSEtrb09mMHIzS3lOaWcxZGRZb0pHUU5jQkk?oc=5",
-   "utc": "2026-12-31T00:08:23Z",
+   "title": "Shafaq News..Iranian Army: Hormuz tanker fires reach 13 over two nights",
+   "source": "شفق نيوز",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHRHem50NlNhV2luVEQ0Unhkd2g1TmdHc0hHdGJHVUU4UmxQRWdDZkR2aUNzZ1ZKU1U0MVNEX1dJQXhiZklDWEk3eHZPbHlHdDhUQlRfRVR1Q2YxaGg3a0lCVk9Lb2tXTWRlcUhrU21HaF9qZzFfM1I1TGt1TnhyS2NvU25pSExxb3pTN2NB?oc=5",
+   "utc": "2026-12-31T09:23:56Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.8,
+   "airspace": false
+  },
+  {
+   "title": "U.S. Tanker and Fighter Jet Activity Reported Near Cuba as FAA Extends Airspace Restrictions",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vQUJSN0FjTU5ZRVlTNlEybVJqeFlzenFPMjludkltS1hLSU5BNEJrMUNzWHJiNEFWUXo0T3FWOFh0MTRvZ3doeFNtdjh3OTVpQ2E1aXVNQmo?oc=5",
+   "utc": "2026-12-31T09:04:38Z",
    "tags": [
     "AIRSPACE"
    ],
@@ -96,10 +107,21 @@
    "airspace": true
   },
   {
-   "title": "Iran’s navy says sixth tanker hits mine east of Hormuz in 24 hours",
-   "source": "Iran International",
-   "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE8zei1PQ3RodnhtaVhQcGdUazN4Rk1FYWh3dHlKZk9lcS04VG5NRWRjU0JhZ3JLc1BMRXBDVlNUanBHQ0JFMHdSZ20wNVQwdzIwNUE?oc=5",
-   "utc": "2026-12-30T20:44:19Z",
+   "title": "Seven tankers hit sea mines in Hormuz Strait overnight; Iran’s Navy warns of further explosions",
+   "source": "خبرگزاری بین المللی قدس",
+   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rTk9Mb1ZEcGd5NmVCQm1NZ19UdlNMVFFtck05bmpzQnJKY1lUaG05cXZVLV9Cam9JejdXNFZVOFotUQ?oc=5",
+   "utc": "2026-12-31T08:34:02Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Iran Navy Reports Fifth Tanker Fire Near Strategic Strait of Hormuz",
+   "source": "Times of Islamabad",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQnBiSHRPbjRhWlVUX2hWNVprX3pwRFVyNUI5UTlLMmxMdndQa3ZzQ0dSQnlYS0lJN0xFamJQR2V0eHZ3Q05Ta2t2d3hTR3hYLWNHU3M0bDRxeHFVYlNpeVpIeldGQ0x4ZjV3Z3dJVUNzck5kRjBhaU94SXpIUkswUWpzQXlJWWxDQzRlODhicnYzNllHOWFUQ2RQamZlckV4WDN6Q0gydTFZX1dY?oc=5",
+   "utc": "2026-12-31T06:51:58Z",
    "tags": [
     "HORMUZ"
    ],
@@ -107,10 +129,10 @@
    "airspace": false
   },
   {
-   "title": "Another tanker hits a naval mine in Hormuz: Iran Navy",
-   "source": "Mehr News Agency",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPbndxbFBsVHRWM2psc0tKaHNMbGVSSkZaQlRsbkl0SnUteG1LMVhPU1lkc1hOWkJoY0NTb2dXeUlpUFhGdmZGdVNROXVuSXR5MTJ4ZUlUNnVYNjc0WWVOalFSSnFmZTZjUnZvWlA0Y2x4V2x1MjB0Ny16SEN6eVo0LTU2dTVXT0RCeWFZRWdPOXg?oc=5",
-   "utc": "2026-12-30T20:24:00Z",
+   "title": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
+   "source": "investingLive",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGJ5dExWZnhrVHdHeFl5cVdMX1ZHZzdDNEo1dHVFVXFHWFV3Z2o3alVZRm95cE9jYzJSV1lkRllFNy1MTnZ0dnFCRDYyaHBBZUQwMWNtLTlQcWFyU1JLLWxNbnJEM2lVaU1PT3RJcVVFRmxJbWxZZ3drOHdzc0hGa2xaTzhyWWkxWE5ha04tdDBuMFZ3R19PNjZ0Z2t4cjF4cDVRaHBaSFhybXdhcm5PcEZUMA?oc=5",
+   "utc": "2026-12-31T06:46:18Z",
    "tags": [
     "HORMUZ"
    ],
@@ -118,37 +140,26 @@
    "airspace": false
   },
   {
-   "title": "Is Cuba's airspace closed? Map of alerts and flight restrictions",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUFlyQlZpalJjaGZVUkZMV2F4TUloOVZyU2dTdDdoU2pXakJDSHRTOEd6RW5UWGh4WWdKZFFFZFdJdFgzWUJFczNtNEg4eVktcHdjM1RabmlUeHcySHBpUDBUTHFOSTZQLXV6c1pmVUg4ME56M05KUXlGdmN6eHQ2WFQzb2ljVUN0VjFCLUdJdDZHTnAtVEFCTUlnMG5QMERwMHFnR1FwWlpPVXFKc0o3TUJ1Zw?oc=5",
-   "utc": "2026-12-30T18:57:24Z",
+   "title": "Hormuz Tanker Attacks: Jizan Strike and Timeline Q&A – The Pakistan Daily",
+   "source": "Howl.Link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1MNUZQNDUtTE5SMjM5cmdEY3FLczJVU3ZRalQ4SW01anppOTI3bjZobU1MSVdkQS14LW9N?oc=5",
+   "utc": "2026-12-31T05:32:23Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.6,
+   "airspace": false
+  },
+  {
+   "title": "Is Cuba's Airspace Closed? Flight Alerts and Restrictions Explained",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMXBiRmlSa2VEbGxsTzY0NUNBRm5VWDJmcDNXaXJEMVhhakNqaDhmeXhFbnQ2UVFqdE1Tem1SYlh6azFuYmVLWHlGTUZmUnpwZFdDckROekc?oc=5",
+   "utc": "2026-12-31T04:04:32Z",
    "tags": [
     "AIRSPACE"
    ],
    "score": 5.5,
    "airspace": true
-  },
-  {
-   "title": "Grey Bull Rescue accepting evacuation requests from Americans stranded in Cuba",
-   "source": "Florida’s Voice",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQa1IyZ0ZodjJYQXJVX1luY2xYc3ZfM01kZDdKc0dPRkltUXB4aWhBM1VNck04MHJrN0NzUWZCekV2eW9hMktGb19xNmdfRDA4eWZnU0Vaa0RFeHR6UUx1Z1hoQlpNbWxDVjZrRHNSNlFZVHhROXlWRjdvRmZkQ0tIRDBoUFhTaU5idExwdzluYWZDYmdjeUlHSDhMQXI2RUR2NHo0WDNn?oc=5",
-   "utc": "2026-12-30T17:45:00Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Americans Stranded in Cuba: Flights and Evacuation",
-   "source": "KarloBag.eu",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPb1NBNFFQQy1ub0stWTRRc1k2VHFYc2RVVFpUU2FfbWlMNG9LcExuZHNJZFBKQkRsQS1zMkFPTk5CLWphVzl2WHFPWFJPVkV5SlpUQThnNlgyUFp3bnFPMGpBZ3ktMjdjZkZ2MUlQRlRTejFJaEV1Tzh6eVBFaWNIWTBfSjdYT01sX1EzbUgwbW5wa2Rtc3B2TkpLNXlRVTRaVDZrOHJoU0EwNS1rRlB0ZWtOT3p5UXRm?oc=5",
-   "utc": "2026-12-30T17:19:33Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.4,
-   "airspace": false
   },
   {
    "title": "This Is Not Going to End Well’: Bill Ackman Calls for ‘DEFCON 1’ Response to ‘Massive’ AI Cybersecurity Threat, Urges Security Execs to Unite Against Hackers",
@@ -158,31 +169,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 6.2,
-   "airspace": false
-  },
-  {
-   "title": "US weighs embassy evacuation post Cuba airstrike, issues Level 3 travel warning",
-   "source": "AOL.co.uk",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOQlBTNEMtLWtPV0t3bzcyWVpva1dkVGNXNGFnb3Z5OXlBMkZoY0pvazRDM1ZHUXJocXNNTE50UVkwWUhPN1BPcnYxdFNwd2dXdTRBNjA1UFBhZGIwX0pTNWlkZlZDRzU4ZWFYUW8yY052Qk9JNWJPZ0kxZkNFeTBRTndFLUJoZw?oc=5",
-   "utc": "2026-12-29T08:56:15Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 7.1,
+   "score": 5.9,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 6,
-  "global": 72,
-  "baseline": 2.1,
+  "count": 0,
+  "global": 89,
+  "baseline": 2.3,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-17T23:53:07Z",
-    3
-   ],
    [
     "2026-11-18T04:29:26Z",
     13
@@ -850,6 +846,10 @@
    [
     "2026-12-31T06:40:41Z",
     6
+   ],
+   [
+    "2026-12-31T15:23:48Z",
+    0
    ]
   ],
   "box": [

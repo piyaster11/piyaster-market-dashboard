@@ -7,8 +7,8 @@
   "shares_outstanding": 14532182000,
   "shares_outstanding_date": "2026-10-23",
   "shares_outstanding_source": "SEC EDGAR companyfacts dei:EntityCommonStockSharesOutstanding",
-  "asof": "2026-12-30T18:29:59Z",
-  "asof_bangkok": "2026-12-31T01:29:59+07:00",
+  "asof": "2026-12-31T18:47:10Z",
+  "asof_bangkok": "2027-01-01T01:47:10+07:00",
   "available": true,
   "source_note": "Current holders combine 5%+ beneficial owners from SC 13D/13G with insider positions from the latest Form 4 for each reported person. This is not a complete 13F institutional cap table; funds below the 5% Schedule 13 threshold are not included.",
   "holders": [
@@ -121,14 +121,14 @@
     },
     {
       "name": "Newstead Jennifer",
-      "position": 27016.0,
+      "position": 24536.0,
       "latest_chg": -2480.0,
-      "file_dt": "2026-12-23",
-      "tx_dt": "2026-12-22",
+      "file_dt": "2026-12-30",
+      "tx_dt": "2026-12-29",
       "source": "Form 4",
       "type": "insider",
       "role": "Officer, SVP, GC and Government Affairs",
-      "pct": 0.00018590463565622837
+      "pct": 0.00016883906353498738
     },
     {
       "name": "Parekh Kevan",
@@ -154,6 +154,20 @@
     }
   ],
   "insider_transactions": [
+    {
+      "date": "2026-12-29",
+      "filed": "2026-12-30",
+      "insider": "Newstead Jennifer",
+      "role": "Officer, SVP, GC and Government Affairs",
+      "code": "S",
+      "side": "Sell",
+      "shares": 2480.0,
+      "price": 344.24,
+      "value": 853715.2000000001,
+      "held_after": 24536.0,
+      "security": "Common Stock",
+      "accession": "0001140361-26-049908"
+    },
     {
       "date": "2026-12-22",
       "filed": "2026-12-23",
@@ -1849,62 +1863,6 @@
       "accession": "0001767094-25-000009"
     },
     {
-      "date": "2025-10-02",
-      "filed": "2025-10-03",
-      "insider": "Adams Katherine L.",
-      "role": "Officer, SVP, GC and Secretary",
-      "code": "S",
-      "side": "Sell",
-      "shares": 3500.0,
-      "price": 254.83,
-      "value": 891905.0,
-      "held_after": 222783.0,
-      "security": "Common Stock",
-      "accession": "0001462356-25-000010"
-    },
-    {
-      "date": "2025-10-02",
-      "filed": "2025-10-03",
-      "insider": "Adams Katherine L.",
-      "role": "Officer, SVP, GC and Secretary",
-      "code": "S",
-      "side": "Sell",
-      "shares": 8100.0,
-      "price": 255.96,
-      "value": 2073276.0,
-      "held_after": 214683.0,
-      "security": "Common Stock",
-      "accession": "0001462356-25-000010"
-    },
-    {
-      "date": "2025-10-02",
-      "filed": "2025-10-03",
-      "insider": "Adams Katherine L.",
-      "role": "Officer, SVP, GC and Secretary",
-      "code": "S",
-      "side": "Sell",
-      "shares": 13974.0,
-      "price": 256.6,
-      "value": 3585728.4000000004,
-      "held_after": 200709.0,
-      "security": "Common Stock",
-      "accession": "0001462356-25-000010"
-    },
-    {
-      "date": "2025-10-02",
-      "filed": "2025-10-03",
-      "insider": "Adams Katherine L.",
-      "role": "Officer, SVP, GC and Secretary",
-      "code": "S",
-      "side": "Sell",
-      "shares": 21551.0,
-      "price": 257.54,
-      "value": 5550244.54,
-      "held_after": 179158.0,
-      "security": "Common Stock",
-      "accession": "0001462356-25-000010"
-    },
-    {
       "date": "2025-10-01",
       "filed": "2025-10-03",
       "insider": "COOK TIMOTHY D",
@@ -1987,40 +1945,12 @@
       "held_after": 1042772.0,
       "security": "Common Stock",
       "accession": "0002078476-25-000005"
-    },
-    {
-      "date": "2025-10-01",
-      "filed": "2025-10-03",
-      "insider": "Adams Katherine L.",
-      "role": "Officer, SVP, GC and Secretary",
-      "code": "M",
-      "side": "Exercise",
-      "shares": 92403.0,
-      "price": null,
-      "value": null,
-      "held_after": 271561.0,
-      "security": "Common Stock",
-      "accession": "0001462356-25-000010"
-    },
-    {
-      "date": "2025-10-01",
-      "filed": "2025-10-03",
-      "insider": "Adams Katherine L.",
-      "role": "Officer, SVP, GC and Secretary",
-      "code": "F",
-      "side": "Tax",
-      "shares": 45278.0,
-      "price": 255.45,
-      "value": 11566265.1,
-      "held_after": 226283.0,
-      "security": "Common Stock",
-      "accession": "0001462356-25-000010"
     }
   ],
   "summary": {
     "insider_count": 10,
-    "insider_shares": 8365696.0,
-    "insider_pct": 0.05756668888402307,
+    "insider_shares": 8363216.0,
+    "insider_pct": 0.057549623311901825,
     "institutional_13g_count": 3,
     "institutional_13g_shares": 3048441972.0,
     "institutional_13g_pct": 20.97717997200971,

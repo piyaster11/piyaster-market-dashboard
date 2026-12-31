@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T15:23:48Z",
+ "updated": "2026-12-31T21:55:16Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,14 +12,14 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   63,
+   58,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   15,
+   11,
    15,
    15,
    "3 pts each"
@@ -63,6 +63,28 @@
  ],
  "headlines": [
   {
+   "title": "Strasbourg Cathedral Evacuated After 'Allahu Akbar' Chants; Two Suspects Detained",
+   "source": "Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmdyNUw5YlAxVGVNclNCVGs4bktPQ3ktQnFiZTdFdHhraUduNFdOeTduZkpmTE5hbjN0QncxS0FuR2hrZ2hqVGlEd0IxZ1BFNE9CWmZEU2VHV0pId2VacTl3SzAtRmtKQ2dWVHNiQVd1TW1yM0tubGlkZWN5ZGM2dlltVmFjMXpyZjJSYk5VQ3lSZEhRQy1mSjgzUXg1c0g3cXpDV3pFNFY5QQ?oc=5",
+   "utc": "2026-12-31T19:59:36Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
+   "title": "Trump Promises to Evacuate Americans Stranded in Cuba After US Bombing",
+   "source": "Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JdTBkN3RTaXhMUndXS2ZLRW1Bc0ZRck13VkRDY1dJSDdsRGRNMEdsZTlMTlZCcG0yc1lpTmdHZEZvb2psejRiY01hZy1WcmlVc1h0eEFsLXJVdzFuM2JEdm5B?oc=5",
+   "utc": "2026-12-31T19:03:39Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.9,
+   "airspace": false
+  },
+  {
    "title": "Timor-Leste begins evacuating students from Cuba after US strike",
    "source": "Antigua News",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNLUFENzF1NVprN1M4emlpUkZ3N3ZsQXpfS083a2FqYnpjdTFrS0gxSWpFQ2IwNV9mNVFoSDduRDdZeXJwX2Q3NGdpZVFhZW9YQUdKSkxFN1RkZHJTR19teWNGejFhY3RIX3Nld1FpSE9yZlg4N0diRlRvRmF5U1JHMjdJbEN5R09wM1QwXw?oc=5",
@@ -70,7 +92,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 6.0,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -81,7 +103,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -92,7 +114,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.8,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -103,19 +125,8 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.7,
+   "score": 5.5,
    "airspace": true
-  },
-  {
-   "title": "Seven tankers hit sea mines in Hormuz Strait overnight; Iran’s Navy warns of further explosions",
-   "source": "خبرگزاری بین المللی قدس",
-   "link": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE5rTk9Mb1ZEcGd5NmVCQm1NZ19UdlNMVFFtck05bmpzQnJKY1lUaG05cXZVLV9Cam9JejdXNFZVOFotUQ?oc=5",
-   "utc": "2026-12-31T08:34:02Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.7,
-   "airspace": false
   },
   {
    "title": "Iran Navy Reports Fifth Tanker Fire Near Strategic Strait of Hormuz",
@@ -125,7 +136,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -136,7 +147,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -147,19 +158,8 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.3,
    "airspace": false
-  },
-  {
-   "title": "Is Cuba's Airspace Closed? Flight Alerts and Restrictions Explained",
-   "source": "CubaHeadlines",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMXBiRmlSa2VEbGxsTzY0NUNBRm5VWDJmcDNXaXJEMVhhakNqaDhmeXhFbnQ2UVFqdE1Tem1SYlh6azFuYmVLWHlGTUZmUnpwZFdDckROekc?oc=5",
-   "utc": "2026-12-31T04:04:32Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.5,
-   "airspace": true
   },
   {
    "title": "This Is Not Going to End Well’: Bill Ackman Calls for ‘DEFCON 1’ Response to ‘Massive’ AI Cybersecurity Threat, Urges Security Execs to Unite Against Hackers",
@@ -169,20 +169,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 5.9,
+   "score": 5.6,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 89,
-  "baseline": 2.3,
+  "global": 67,
+  "baseline": 2.2,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-18T04:29:26Z",
-    13
-   ],
    [
     "2026-11-18T14:10:15Z",
     1
@@ -849,6 +845,10 @@
    ],
    [
     "2026-12-31T15:23:48Z",
+    0
+   ],
+   [
+    "2026-12-31T21:55:16Z",
     0
    ]
   ],

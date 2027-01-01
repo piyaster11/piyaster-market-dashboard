@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31T23:47:06Z",
+ "updated": "2027-01-01T02:49:00Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,21 +12,21 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   57,
+   29,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   11,
+   10,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   0,
+   1,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -63,10 +63,10 @@
  ],
  "headlines": [
   {
-   "title": "Strasbourg Cathedral Evacuated After 'Allahu Akbar' Chants; Two Suspects Detained",
-   "source": "Daily Beirut",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmdyNUw5YlAxVGVNclNCVGs4bktPQ3ktQnFiZTdFdHhraUduNFdOeTduZkpmTE5hbjN0QncxS0FuR2hrZ2hqVGlEd0IxZ1BFNE9CWmZEU2VHV0pId2VacTl3SzAtRmtKQ2dWVHNiQVd1TW1yM0tubGlkZWN5ZGM2dlltVmFjMXpyZjJSYk5VQ3lSZEhRQy1mSjgzUXg1c0g3cXpDV3pFNFY5QQ?oc=5",
-   "utc": "2026-12-31T19:59:36Z",
+   "title": "US-Cuba on the verge of a new escalation? Trump confirms plan to evacuate thousands of Americans from the island",
+   "source": "Gazeta Express",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV2hMcUh1N3Mtek44Vi1mMWpiOFFXa0FXb3VFb080RUxLc1BMakpzY2kyYnE4UmR3ZjYxRWJxMFJHNXY3LWVPSXlibk42YVlxamgxQ18wNlVvaHdOcGxiNHIzUTdTektGUE5mM3Npc3A2Mkw0d0xvaHo3UUhpSzNqcDNGeGNvUGhGeEZNTmJQSXB6cEhIcUtLdS1xTDRJMHllS2pPaDJfU1ZIOXFQQWRGTEFscnRGelc4dGNEX2tQS3pWTzhFMV8zYlJRbkc0blRpd1ZyLUZyVlkyQ0JKTEZZTkt1dw?oc=5",
+   "utc": "2026-12-31T22:04:00Z",
    "tags": [
     "EVAC"
    ],
@@ -74,14 +74,25 @@
    "airspace": false
   },
   {
-   "title": "Trump Promises to Evacuate Americans Stranded in Cuba After US Bombing",
-   "source": "Forth.News",
-   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JdTBkN3RTaXhMUndXS2ZLRW1Bc0ZRck13VkRDY1dJSDdsRGRNMEdsZTlMTlZCcG0yc1lpTmdHZEZvb2psejRiY01hZy1WcmlVc1h0eEFsLXJVdzFuM2JEdm5B?oc=5",
-   "utc": "2026-12-31T19:03:39Z",
+   "title": "Strasbourg Cathedral Evacuated After 'Allahu Akbar' Chants; Two Suspects Detained",
+   "source": "Daily Beirut",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOUmdyNUw5YlAxVGVNclNCVGs4bktPQ3ktQnFiZTdFdHhraUduNFdOeTduZkpmTE5hbjN0QncxS0FuR2hrZ2hqVGlEd0IxZ1BFNE9CWmZEU2VHV0pId2VacTl3SzAtRmtKQ2dWVHNiQVd1TW1yM0tubGlkZWN5ZGM2dlltVmFjMXpyZjJSYk5VQ3lSZEhRQy1mSjgzUXg1c0g3cXpDV3pFNFY5QQ?oc=5",
+   "utc": "2026-12-31T19:59:36Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Trump Promises to Evacuate Americans Stranded in Cuba After US Bombing",
+   "source": "Forth.News",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE5JdTBkN3RTaXhMUndXS2ZLRW1Bc0ZRck13VkRDY1dJSDdsRGRNMEdsZTlMTlZCcG0yc1lpTmdHZEZvb2psejRiY01hZy1WcmlVc1h0eEFsLXJVdzFuM2JEdm5B?oc=5",
+   "utc": "2026-12-31T19:04:05Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -92,7 +103,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -103,18 +114,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.4,
-   "airspace": false
-  },
-  {
-   "title": "Shafaq News..Iranian Army: Hormuz tanker fires reach 13 over two nights",
-   "source": "شفق نيوز",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMHRHem50NlNhV2luVEQ0Unhkd2g1TmdHc0hHdGJHVUU4UmxQRWdDZkR2aUNzZ1ZKU1U0MVNEX1dJQXhiZklDWEk3eHZPbHlHdDhUQlRfRVR1Q2YxaGg3a0lCVk9Lb2tXTWRlcUhrU21HaF9qZzFfM1I1TGt1TnhyS2NvU25pSExxb3pTN2NB?oc=5",
-   "utc": "2026-12-31T09:23:56Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -125,40 +125,40 @@
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.4,
+   "score": 5.3,
    "airspace": true
   },
   {
-   "title": "Iran Navy Reports Fifth Tanker Fire Near Strategic Strait of Hormuz",
-   "source": "Times of Islamabad",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPQnBiSHRPbjRhWlVUX2hWNVprX3pwRFVyNUI5UTlLMmxMdndQa3ZzQ0dSQnlYS0lJN0xFamJQR2V0eHZ3Q05Ta2t2d3hTR3hYLWNHU3M0bDRxeHFVYlNpeVpIeldGQ0x4ZjV3Z3dJVUNzck5kRjBhaU94SXpIUkswUWpzQXlJWWxDQzRlODhicnYzNllHOWFUQ2RQamZlckV4WDN6Q0gydTFZX1dY?oc=5",
-   "utc": "2026-12-31T06:51:58Z",
+   "title": "Is Cuba's Airspace Closed? Flight Alerts and Restrictions Explained",
+   "source": "CubaHeadlines",
+   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMXBiRmlSa2VEbGxsTzY0NUNBRm5VWDJmcDNXaXJEMVhhakNqaDhmeXhFbnQ2UVFqdE1Tem1SYlh6azFuYmVLWHlGTUZmUnpwZFdDckROekc?oc=5",
+   "utc": "2026-12-31T04:04:32Z",
    "tags": [
-    "HORMUZ"
+    "AIRSPACE"
    ],
-   "score": 5.3,
-   "airspace": false
+   "score": 5.1,
+   "airspace": true
   },
   {
-   "title": "Iran claims that seven oil tankers hit naval mines in the Strait of Hormuz",
-   "source": "investingLive",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSGJ5dExWZnhrVHdHeFl5cVdMX1ZHZzdDNEo1dHVFVXFHWFV3Z2o3alVZRm95cE9jYzJSV1lkRllFNy1MTnZ0dnFCRDYyaHBBZUQwMWNtLTlQcWFyU1JLLWxNbnJEM2lVaU1PT3RJcVVFRmxJbWxZZ3drOHdzc0hGa2xaTzhyWWkxWE5ha04tdDBuMFZ3R19PNjZ0Z2t4cjF4cDVRaHBaSFhybXdhcm5PcEZUMA?oc=5",
-   "utc": "2026-12-31T06:46:18Z",
+   "title": "Russia Restricts Airspace Around Khrabrovo Airport in Kaliningrad Oblast via NOTAM",
+   "source": "Avi-Go",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpR2c1emU0TkJxLXJkaW5xUXRNTTQ3T1ZOcC02T2hacEh4Wm5xb3BFQUFfeUpGdmp5RjNVRWdqcWsyWnZfMEkxWnR4Vld3UzloaG8xWWg2RE1rSEtrb09mMHIzS3lOaWcxZGRZb0pHUU5jQkk?oc=5",
+   "utc": "2026-12-31T00:08:23Z",
    "tags": [
-    "HORMUZ"
+    "AIRSPACE"
    ],
-   "score": 5.3,
-   "airspace": false
+   "score": 4.9,
+   "airspace": true
   },
   {
-   "title": "Hormuz Tanker Attacks: Jizan Strike and Timeline Q&A – The Pakistan Daily",
-   "source": "Howl.Link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE1MNUZQNDUtTE5SMjM5cmdEY3FLczJVU3ZRalQ4SW01anppOTI3bjZobU1MSVdkQS14LW9N?oc=5",
-   "utc": "2026-12-31T05:32:23Z",
+   "title": "Twenty Jamaican students refuse to be evacuated from Cuba after being warned that they would fail an exam",
+   "source": "CiberCuba",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnk1NUI1QXV4TkJHX3B4Z3NCOWtWQ01IYUNGdDVSV0FkeUpzd1NBWUpEVEZWM3d2N1lsSnJFZFpnSVNmOGF5THNwQWhaUzROXzB0TERPcUJhTmxzaUZuMENiazk5NE1JLUVnb0xoNU00QUNqQVJDUFU1SUd4UUJWUmVzNUNlbURsbE9XZUdJVFpmRE5iY1JJaDhRak9lWkpnWXRMN2haTndlMzZLS1dnVXVLZHo5OVhkMnhLcDhvcXNfUTQ?oc=5",
+   "utc": "2026-12-30T22:33:37Z",
    "tags": [
-    "HORMUZ"
+    "EVAC"
    ],
-   "score": 5.2,
+   "score": 4.8,
    "airspace": false
   },
   {
@@ -169,20 +169,16 @@
    "tags": [
     "NUKE"
    ],
-   "score": 5.5,
+   "score": 5.4,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 0,
-  "global": 54,
-  "baseline": 2.1,
+  "count": 1,
+  "global": 41,
+  "baseline": 1.9,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-18T22:03:52Z",
-    0
-   ],
    [
     "2026-11-18T23:48:14Z",
     0
@@ -850,6 +846,10 @@
    [
     "2026-12-31T23:47:06Z",
     0
+   ],
+   [
+    "2027-01-01T02:49:00Z",
+    1
    ]
   ],
   "box": [
@@ -862,7 +862,10 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News RSS": "ok (10/10 searches)",
+  "Google News errors": [
+   "Hormuz closure OR \"close the Strait of Hormuz\": HTTP Error 429: Too Many Requests"
+  ],
+  "Google News RSS": "ok (9/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

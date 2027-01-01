@@ -1,24 +1,168 @@
 {
- "updated": "2027-01-01T11:18:15Z",
+ "updated": "2027-01-01T19:57:53Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
-  "Reuters": "ok (100)",
-  "Bloomberg": "ok (20)",
+  "Reuters": "fail: HTTP Error 503: Service Unavailable",
+  "Bloomberg": "ok (18)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (18)"
+  "Nikkei Asia": "fail: HTTP Error 503: Service Unavailable"
  },
  "items": [
   {
-   "title": "Victims of devastating Swiss bar fire gather to remember dead, one year on",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA?oc=5",
-   "utc": "2027-01-01T11:01:02Z",
+   "title": "6 stocks that look attractive because they are beaten down by tax-loss selling",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/6-stocks-that-look-attractive-because-they-are-beaten-down-by-tax-loss-selling-4012b457?mod=mw_rss_topstories",
+   "utc": "2027-01-01T18:04:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "My husband has two kids. Should they get a share of his $650,000 401(k)?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-husband-has-two-kids-should-they-get-a-share-of-his-650-000-401-k-faaa31fd?mod=mw_rss_topstories",
+   "utc": "2027-01-01T18:04:00Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
+  },
+  {
+   "title": "‘It was 8 years of torture’: My sister emptied my parents’ $1.8 million estate. She did it so easily.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-lawyered-up-my-sister-emptied-my-parents-1-8-million-estate-heres-how-she-did-it-de404ef5?mod=mw_rss_topstories",
+   "utc": "2027-01-01T18:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Mexico Bets Billions on Renewables After Years of Oil and Gas Dominance",
+   "source": "OilPrice",
+   "link": "https://oilprice.com/Alternative-Energy/Renewable-Energy/Mexico-Bets-Billions-on-Renewables-After-Years-of-Oil-and-Gas-Dominance.html",
+   "utc": "2027-01-01T18:00:00Z",
+   "tag": "OIL",
+   "breaking": false
+  },
+  {
+   "title": "‘This keeps me awake at night’: Could rogue AI agents empty my bank account and life savings?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/this-keeps-me-awake-at-night-could-rogue-ai-agents-empty-my-bank-account-and-life-savings-814bf053?mod=mw_rss_topstories",
+   "utc": "2027-01-01T17:45:00Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "Cuba, Nicaragua depending on China for drone systems, US intelligence says",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/cuba-nicaragua-depending-on-china-for-drone-systems-us-intelligence-says.html",
+   "utc": "2027-01-01T17:29:19Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "OpenAI, Anthropic, Google, Meta and other AI companies will be regulated under New York's RAISE Act, which goes into effect Jan. 1",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/new-york-raise-act-ai-safety-incident-reporting.html",
+   "utc": "2027-01-01T17:22:10Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "‘I don’t want to blow this opportunity’: I inherited an $850,000 IRA. I have a $300,000 mortgage at 5%. Do I pay it off?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-55-inherited-an-850-000-ira-and-owe-300-000-on-my-house-at-5-5-should-i-pay-off-my-mortgage-d7673123?mod=mw_rss_topstories",
+   "utc": "2027-01-01T17:22:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Warren Buffett found 3 ‘magic beans’ to grow your wealth. I find them invaluable.",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/i-found-three-magic-beans-to-grow-my-finances-warren-buffett-would-approve-1b53e22f?mod=mw_rss_topstories",
+   "utc": "2027-01-01T17:15:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
+   "utc": "2027-01-01T17:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "My friend of 35 years is obsessed with other people’s money. Should I end our friendship in the New Year?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/my-friend-of-35-years-is-obsessed-with-other-peoples-mortgages-and-house-values-is-it-time-to-end-the-friendship-403157cf?mod=mw_rss_topstories",
+   "utc": "2027-01-01T16:01:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "‘I’m no Warren Buffett’: I just sold a property for $2.5 million. How do I replace the $150,000-a-year rental income?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/im-no-warren-buffett-i-just-sold-a-property-for-2-5-million-how-do-i-replace-the-150-000-a-year-rental-income-490148c3?mod=mw_rss_topstories",
+   "utc": "2027-01-01T16:00:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
+   "source": "MarketWatch",
+   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
+   "utc": "2027-01-01T15:45:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "D.E. Shaw’s Multistrategy Hedge Funds Soar Up to 35.5% in 2026",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/d-e-shaw-s-multistrategy-hedge-funds-soar-up-to-35-5-in-2026",
+   "utc": "2027-01-01T15:16:47Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Gold had a terrible year in 2026. What the Street expects in 2027",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/gold-had-a-terrible-year-in-2026-what-the-street-expects-in-2027.html",
+   "utc": "2027-01-01T14:12:09Z",
+   "tag": "GOLD",
+   "breaking": false
+  },
+  {
+   "title": "Odd Lots: What's One Topic That Needs A Deep Dive?",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-01/odd-lots-what-s-one-topic-that-needs-a-deep-dive",
+   "utc": "2027-01-01T14:00:17Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Ghana Picks Chinese Firm to Build $3 Billion Expressway",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/ghana-picks-chinese-firm-to-build-3-billion-expressway",
+   "utc": "2027-01-01T13:44:10Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Indian Companies Raise $33.9 Billion Under RBI’s Swap Window",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/indian-companies-raise-33-9-billion-under-rbi-s-swap-window",
+   "utc": "2027-01-01T12:04:56Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "India Deploys Rescue Helicopters in Kashmir Avalanche",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-01/india-deploys-rescue-helicopters-in-kashmir-avalanche-video",
+   "utc": "2027-01-01T11:32:47Z",
+   "tag": "MARKETS",
+   "breaking": false
   },
   {
    "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
@@ -26,150 +170,6 @@
    "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
    "utc": "2027-01-01T10:53:21Z",
    "tag": "CHINA",
-   "breaking": true
-  },
-  {
-   "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
-   "utc": "2027-01-01T10:27:14Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "Indonesia Launches New Export System to Boost Trade Oversight",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
-   "utc": "2027-01-01T10:06:54Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
-   "utc": "2027-01-01T10:01:24Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
-   "utc": "2027-01-01T09:59:13Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Pope warns against 'worship of power' in New Year homily",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
-   "utc": "2027-01-01T09:51:43Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Russia kills six in violation of ceasefire, Ukraine says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-   "utc": "2027-01-01T09:38:02Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
-   "utc": "2027-01-01T09:34:05Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWN3VEVZUE1xQmFDZGRkaWRoZWJIV24xbFh0elhqRzFoRGwwT3Y4RnJPbWh1MjR2SmxHbWE4VlV1dUFsd0hFU0JDRXducUZMOC1tcDdNZUlWWnhLbl9HalNlLVM3UjNIMXlNVW1RclkwdVJaZ0t3elBFbjFEbzFQR01zUFl4UGMwdV9jNmZmQ2x5TFh3M3hWVnFOLVpoSDRaaTQwckRhdmt5QlFWSEt2MkR0ckpqWFB5TWNjdS1XVQ?oc=5",
-   "utc": "2027-01-01T09:32:00Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "The Odd Lots 2026 AMA Episode",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
-   "utc": "2027-01-01T09:00:17Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "China vows countermeasures over US law banning Chinese cars",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
-   "utc": "2027-01-01T08:40:18Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "Walmart faces critical year in India with new Flipkart leadership",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNE94MC1fcDhKOUs5bjhOTlBrR25CaW5qbVBpYzkyTGFUbTNyUDBDQXgzOERWYi1kaG5FWmoxZUZFRlI1UXRhSnVyblFyZGRzWlJFUm1lWVpablNVM2xQTGFiTWhOOUFra3VtVlJIRkpqa2lyd3ZZRjFMc2hNNVdtYXBiRjJUeFBmZUZPTnNXWjJQc1YxWWxUeUNBVjQyT2tfbE5VcTNPdjU?oc=5",
-   "utc": "2027-01-01T08:30:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
-   "utc": "2027-01-01T08:06:14Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
-   "utc": "2027-01-01T08:05:30Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "Some loyal Gucci customers shun brand as company stands by CEO",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
-   "utc": "2027-01-01T08:01:25Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "World welcomes 2027 with fireworks and hopes for peace",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-   "utc": "2027-01-01T07:58:53Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
-   "utc": "2027-01-01T07:41:43Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
-   "utc": "2027-01-01T06:19:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
-   "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
-   "utc": "2027-01-01T06:15:00Z",
-   "tag": "AI",
    "breaking": false
   }
  ]

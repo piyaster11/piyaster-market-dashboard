@@ -7,8 +7,8 @@
   "shares_outstanding": 12294000000,
   "shares_outstanding_date": "2026-09-30",
   "shares_outstanding_source": "SEC EDGAR companyfacts us-gaap:CommonStockSharesOutstanding",
-  "asof": "2026-12-31T18:48:29Z",
-  "asof_bangkok": "2027-01-01T01:48:29+07:00",
+  "asof": "2027-01-01T18:55:41Z",
+  "asof_bangkok": "2027-01-02T01:55:41+07:00",
   "available": true,
   "source_note": "Current holders combine 5%+ beneficial owners from SC 13D/13G with insider positions from the latest Form 4 for each reported person. This is not a complete 13F institutional cap table; funds below the 5% Schedule 13 threshold are not included.",
   "holders": [
@@ -168,14 +168,14 @@
     },
     {
       "name": "ARNOLD FRANCES",
-      "position": 20117.0,
-      "latest_chg": 3.4,
-      "file_dt": "2026-12-17",
-      "tx_dt": "2026-12-14",
+      "position": 20178.0,
+      "latest_chg": -82.0,
+      "file_dt": "2026-12-31",
+      "tx_dt": "2026-12-31",
       "source": "Form 4",
       "type": "insider",
       "role": "Director",
-      "pct": 0.0001636326663413047
+      "pct": 0.00016412884333821375
     },
     {
       "name": "CHAVEZ R. MARTIN",
@@ -190,6 +190,20 @@
     }
   ],
   "insider_transactions": [
+    {
+      "date": "2026-12-31",
+      "filed": "2026-12-31",
+      "insider": "ARNOLD FRANCES",
+      "role": "Director",
+      "code": "S",
+      "side": "Sell",
+      "shares": 82.0,
+      "price": 277.24,
+      "value": 22733.68,
+      "held_after": 19319.0,
+      "security": "Class C Capital Stock",
+      "accession": "0001193125-26-516472"
+    },
     {
       "date": "2026-12-25",
       "filed": "2026-12-29",
@@ -2975,26 +2989,12 @@
       "held_after": 9538.0,
       "security": "Class C Google Stock Units",
       "accession": "0001193125-26-408019"
-    },
-    {
-      "date": "2026-09-25",
-      "filed": "2026-09-29",
-      "insider": "WALKER JOHN KENT",
-      "role": "Officer, President, Global Affairs, CLO",
-      "code": "C",
-      "side": "Conversion",
-      "shares": 4258.0,
-      "price": 0.0,
-      "value": 0.0,
-      "held_after": 47080.0,
-      "security": "Class C Google Stock Units",
-      "accession": "0001193125-26-408019"
     }
   ],
   "summary": {
     "insider_count": 13,
-    "insider_shares": 28919336.0,
-    "insider_pct": 0.2352312998210509,
+    "insider_shares": 28919397.0,
+    "insider_pct": 0.23523179599804783,
     "institutional_13g_count": 2,
     "institutional_13g_shares": 484835992.0,
     "institutional_13g_pct": 3.9436797787538636,

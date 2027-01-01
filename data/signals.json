@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:49:00Z",
+ "updated": "2027-01-01T11:18:30Z",
  "level": 50,
  "band": "Alert",
  "components": [
@@ -12,21 +12,21 @@
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   29,
+   59,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   10,
+   8,
    15,
    15,
    "3 pts each"
   ],
   [
    "Military aircraft over Gulf vs 7-day baseline",
-   1,
+   0,
    0,
    10,
    "10 pts per +100% above baseline"
@@ -63,6 +63,39 @@
  ],
  "headlines": [
   {
+   "title": "Trump said that the US is working to evacuate Americans from Cuba",
+   "source": "Українські Національні Новини (УНН)",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcWxYWVJ6ZXlfT0VvNmVxenEtaVNHcHR3QmptVXJJUC1wLTVkekEtNU5TT3RTT1FPV1ItS1BDYmFiSGlYNlhNQlZtZmpzMUhDZWFUaEwzRWdxVlo0RnVZaHhXV0x2UnQ2b24tUGpJTi1MeHlaeUhZVWxSRGJoR2VMS3ZRRUVyUlRUblZxU3ZNcEFMQdIBkAFBVV95cUxNYjBPZUlOeWR3WmhTZjBtdzhyUmlPeVJlOF9uTmxPVmdmZlRNVmJlME5IYlcwc001M25oamRUQ0toVDZGclRXbDZRb05oNXJETXlNTGlZNmVzVjc1d29RYkY5dER0VjgzZlBQYjBqWnZTcnM0RWZoUEFwMW51aWlqQ3hkdEZSTVhPSmowMU9CWDM?oc=5",
+   "utc": "2027-01-01T10:30:48Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Gurez avalanche: Helicopters take off from Bandipora to evacuate stranded people",
+   "source": "Rediff.com",
+   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb0g1ZUs0cy1oMnN3a3hRcWVCNE5kVmJESHgtOU84VjRsd0NOci10THhkZk5KWmJqbUZ0MF9kdHIyM0xxVGJMcFI3OXNieUxRUjNTSDFTakU2bV9IOFlFT19lMkpZV25uZlZtX3JTOXRvUnA1U0d6Wk8yQlRZaDkxYUFPT29GSmRteEp4YUR1SW1RSmplcVNUWUNsSWRlTGdRMzNnY0ZJelBMUmMyRUQ1U0ZfY1V0RzlrRmdKaDFxWnZiV1Q3ck5ZUTNnYzZ6TEdrcmlWZnZ3MkdnQkdEbHhJa19EU1paR2U4Umd4dDFwREt0YmE2YWc?oc=5",
+   "utc": "2027-01-01T05:15:27Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "A year of hardball diplomacy and mass evacuations. Poland’s foreign policy in 2026",
+   "source": "Defence24.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFpHeFNHMUpvZlZ1UjFNSlFROFJ2TlpWM1g3cEtTS2FVa1hndFFtV0l1Q3RobG1Mc1NPbUt2R0x4UDhNeEZNUXlnR0hEYnlkVDZuWjc3ZzNVQmhlZ2R6YTREaGZvcHItbHU4NXdQa0FtLVN1UTRGX3FSbFVRVi04cDBMcUtjWWVGMUhKSGZQaXFiVnpoM3hRdy11WHRwSFh4dEtsMnR6QWNyb2ZtUnFWQUZYRnI?oc=5",
+   "utc": "2027-01-01T05:00:04Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
    "title": "US-Cuba on the verge of a new escalation? Trump confirms plan to evacuate thousands of Americans from the island",
    "source": "Gazeta Express",
    "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPV2hMcUh1N3Mtek44Vi1mMWpiOFFXa0FXb3VFb080RUxLc1BMakpzY2kyYnE4UmR3ZjYxRWJxMFJHNXY3LWVPSXlibk42YVlxamgxQ18wNlVvaHdOcGxiNHIzUTdTektGUE5mM3Npc3A2Mkw0d0xvaHo3UUhpSzNqcDNGeGNvUGhGeEZNTmJQSXB6cEhIcUtLdS1xTDRJMHllS2pPaDJfU1ZIOXFQQWRGTEFscnRGelc4dGNEX2tQS3pWTzhFMV8zYlJRbkc0blRpd1ZyLUZyVlkyQ0JKTEZZTkt1dw?oc=5",
@@ -70,7 +103,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -81,7 +114,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.4,
    "airspace": false
   },
   {
@@ -92,7 +125,18 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
+   "score": 5.3,
+   "airspace": false
+  },
+  {
+   "title": "Adnoc’s LNG Tankers Go Dark to Get Gas Shipments Through Hormuz",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPVmFPa0lfN3RsUWJncGtGQk5iOWNpdVg0N25wdWE0NGV6U05IR3VmemVnb2JQTUFTQXdwNUJ4WXprNXc1NG83dHgyV1N4YXhuMl9yaThwMWhyWk4zaU5Xd3AtWklHRXhKQUVEazZiQ2V2anNTRHlzNUtfMmdtaFRnZ3IxbWdlaTJVOVdQUG13eFJTaU4xdTJUTg?oc=5",
+   "utc": "2026-12-31T18:16:29Z",
+   "tags": [
+    "HORMUZ"
+   ],
+   "score": 5.3,
    "airspace": false
   },
   {
@@ -103,86 +147,38 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "US issues Cuba evacuation warning with 12,000 Americans feared trapped on island",
-   "source": "The Sun",
-   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxOWF8zMmpKMFpna1ZfTl9BWVZkY3lXa3BGc0t1QlIzNWo4cW15MnhFUEk5RWg5UVpUQTdxbEt3VXl1QzBVN25JZmZWTk1sQjVUMVFjMVBpV2stZjBmdWwwTUVjV2RGTExzMFEyeFlSSkhfSHZEbVlPbnBJQmNxamtmTjI4Y2NfWEhFM0NF?oc=5",
-   "utc": "2026-12-31T09:52:29Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.3,
-   "airspace": false
-  },
-  {
-   "title": "U.S. Tanker and Fighter Jet Activity Reported Near Cuba as FAA Extends Airspace Restrictions",
-   "source": "CubaHeadlines",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5vQUJSN0FjTU5ZRVlTNlEybVJqeFlzenFPMjludkltS1hLSU5BNEJrMUNzWHJiNEFWUXo0T3FWOFh0MTRvZ3doeFNtdjh3OTVpQ2E1aXVNQmo?oc=5",
-   "utc": "2026-12-31T09:04:38Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 5.3,
-   "airspace": true
-  },
-  {
-   "title": "Is Cuba's Airspace Closed? Flight Alerts and Restrictions Explained",
-   "source": "CubaHeadlines",
-   "link": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1DMXBiRmlSa2VEbGxsTzY0NUNBRm5VWDJmcDNXaXJEMVhhakNqaDhmeXhFbnQ2UVFqdE1Tem1SYlh6azFuYmVLWHlGTUZmUnpwZFdDckROekc?oc=5",
-   "utc": "2026-12-31T04:04:32Z",
-   "tags": [
-    "AIRSPACE"
-   ],
    "score": 5.1,
-   "airspace": true
-  },
-  {
-   "title": "Russia Restricts Airspace Around Khrabrovo Airport in Kaliningrad Oblast via NOTAM",
-   "source": "Avi-Go",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBpR2c1emU0TkJxLXJkaW5xUXRNTTQ3T1ZOcC02T2hacEh4Wm5xb3BFQUFfeUpGdmp5RjNVRWdqcWsyWnZfMEkxWnR4Vld3UzloaG8xWWg2RE1rSEtrb09mMHIzS3lOaWcxZGRZb0pHUU5jQkk?oc=5",
-   "utc": "2026-12-31T00:08:23Z",
-   "tags": [
-    "AIRSPACE"
-   ],
-   "score": 4.9,
-   "airspace": true
-  },
-  {
-   "title": "Twenty Jamaican students refuse to be evacuated from Cuba after being warned that they would fail an exam",
-   "source": "CiberCuba",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNnk1NUI1QXV4TkJHX3B4Z3NCOWtWQ01IYUNGdDVSV0FkeUpzd1NBWUpEVEZWM3d2N1lsSnJFZFpnSVNmOGF5THNwQWhaUzROXzB0TERPcUJhTmxzaUZuMENiazk5NE1JLUVnb0xoNU00QUNqQVJDUFU1SUd4UUJWUmVzNUNlbURsbE9XZUdJVFpmRE5iY1JJaDhRak9lWkpnWXRMN2haTndlMzZLS1dnVXVLZHo5OVhkMnhLcDhvcXNfUTQ?oc=5",
-   "utc": "2026-12-30T22:33:37Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 4.8,
    "airspace": false
   },
   {
-   "title": "This Is Not Going to End Well’: Bill Ackman Calls for ‘DEFCON 1’ Response to ‘Massive’ AI Cybersecurity Threat, Urges Security Execs to Unite Against Hackers",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxQQXZOdklaM1V0Y3ZHOW9nX0dMTjV1NGxhS1Z3UUJRNHpWVnhPbTQwQUw4Sk1oRV9XSE5wVHhyOUpqUUV4UHo3bVlGZU9SN3V0NVdEbERoMDl5ZjhUNmNmb2dGcmo2d2poQlcyVEgyWWJQTkliZ2FpRU1lMTBLV25kRVRzc0E1Sy1xSnZ2MHhQLXFFWGdmaWs3X01RZWNQZGFRY3ByaXY2MHFQVVdHNS0xakFNWTdySnVEWFpGdlFMRnE3S1pnSEhJdGI5OTYweGtTb1huSmJyMmI3Qm5obFpUenA0STZhamhvQ1ZhRjV6SllDWVZ4aTV3YjhnZ09tYUlIblR4RzN2S3ZRWWlXaXFIZVpxdWplSlBmZnFaQ1Fyd3VxRGhkT1lpMG5oNzdhYjljTmsw?oc=5",
-   "utc": "2026-12-30T11:51:01Z",
+   "title": "IEA Slashes 2026 Oil Demand Forecast on Hormuz Disruptions",
+   "source": "وكالة الانباء الاردنية",
+   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lcEdmQXBOek0wYkdudzYxc1NBX1FKX0RmTEMzeFgyNnI3S2JKeVhNc2NGX3JNb1dROHIwRkd6c0RiU01hcDR2SFVBTVlrOEZqRzRvWFk3dU42T09MTzc2TE84ZThPYVFwQWc?oc=5",
+   "utc": "2026-12-31T10:39:41Z",
    "tags": [
-    "NUKE"
+    "HORMUZ"
    ],
-   "score": 5.4,
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
+   "utc": "2026-12-31T04:21:40Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 7.7,
    "airspace": false
   }
  ],
  "mil": {
-  "count": 1,
-  "global": 41,
-  "baseline": 1.9,
+  "count": 0,
+  "global": 48,
+  "baseline": 1.7,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-18T23:48:14Z",
-    0
-   ],
    [
     "2026-11-19T03:37:11Z",
     1
@@ -850,6 +846,10 @@
    [
     "2027-01-01T02:49:00Z",
     1
+   ],
+   [
+    "2027-01-01T11:18:30Z",
+    0
    ]
   ],
   "box": [
@@ -862,10 +862,7 @@
  "sources": {
   "US State Dept advisories": "ok",
   "UK FCDO travel advice": "ok",
-  "Google News errors": [
-   "Hormuz closure OR \"close the Strait of Hormuz\": HTTP Error 429: Too Many Requests"
-  ],
-  "Google News RSS": "ok (9/10 searches)",
+  "Google News RSS": "ok (10/10 searches)",
   "adsb.lol military aircraft": "ok"
  }
 }

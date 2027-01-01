@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T02:48:40Z",
+ "updated": "2027-01-01T11:18:15Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
@@ -9,46 +9,110 @@
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (22)"
+  "Nikkei Asia": "ok (18)"
  },
  "items": [
   {
-   "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2027-01-01T02:21:01Z",
-   "tag": "MARKETS",
-   "breaking": true
-  },
-  {
-   "title": "World welcomes 2027 with fireworks and hopes for peace",
+   "title": "Victims of devastating Swiss bar fire gather to remember dead, one year on",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
-   "utc": "2027-01-01T02:10:27Z",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPYWU2TFNHbGR4VjkxNU9JcXdyaXJtSjhXQXduQmZBcDJ6RDJhblh6akxyVW5iVlNKYXpwM2N4T2NzNnRvUUNKckVjZ3h4Sm1hcEpac1BsTUM2ZldVdkItaGYxRlA0SklFaDRUS0tZRktpWHotMTZiQVNtOG9scjliZ1V6NEIxckR3Qnl1SFNkVHdMRjhSandEWkxGTllPb2Uta0N4U2FCUTQ3UXREZjRONUNwNA?oc=5",
+   "utc": "2027-01-01T11:01:02Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Asian chain restaurants in Germany see room for growth",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUW5pQVdud3F4Q0FDNTN5aExfSU5jV2NHeXhaeWJyZXMyTXdWVkRqby01T2dPY20zM0xQWXZXWVBUSi00bE1OQUhfWTFuWE1LQmE0ZXgwVmp4amRvWXVnaGlZNXdNcmg0eVFjMXd5Qm9pMTJkLVUtN2JOSWJIT2JfdEtadlNCcUNXZ2t3TFdZc0lNSzNkSFpVTllpQkhTMWNZYV9BUWVn?oc=5",
-   "utc": "2027-01-01T01:55:00Z",
+   "title": "China's BYD posts weakest sales growth in six years as competition intensifies",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/chinas-byd-weak-sales-growth-as-competition-intensifies.html",
+   "utc": "2027-01-01T10:53:21Z",
+   "tag": "CHINA",
+   "breaking": true
+  },
+  {
+   "title": "Four dead, 14 missing after flash flood in Indonesia's Central Sulawesi",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb2M2Njc3NHJpMXcxLWJDMkQ4a3JrR3BSeERhYjNmbHI1TVgtRDNoMl9tYUxQWUZZQXJWSVNvVUE0NFZfTmdPdGFuQnhKTHJRTlVGcTVQTHlMUGxEY3BPYlpaQ2ZvakJ0ekxUT1JWcDBVdlpMZUJMWEotc0swUlJHZzUwX01IcnFVZ3ZCQXMwNnVLZ1g3a3NhLWRJamNRYjJiR3RRLVRWN1lkSkdRVkJtZVBPd3RFdnllWEpJeWRBSnY?oc=5",
+   "utc": "2027-01-01T10:27:14Z",
    "tag": "MARKETS",
    "breaking": true
   },
   {
-   "title": "Editor's Choice: My predictions for Asia in 2027",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORWIzTzJQcVEyT1BvT2lLN0c2SWdDTmw1dkxCcm92aHQzTTJmQ3dGQkhfc0ExNF9xMktBNlpaOVVDNzNkcUduS3BjdFlsMW1tTzdPSnRaSHItQnowM0hKRXh4NEhZOTR1V1k2TFRYY3oxbXEyNjdtLTJYNTlQeVE1MkxNWXp4MnQyYk1FVUtlQUN0V2lIeXNXV0hjaF9kVmd4SmFFQm9scjc2UzlCRFA4?oc=5",
-   "utc": "2027-01-01T01:29:00Z",
+   "title": "Indonesia Launches New Export System to Boost Trade Oversight",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/indonesia-launches-new-export-system-to-boost-trade-oversight",
+   "utc": "2027-01-01T10:06:54Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Ricardo Martinelli, Ex-President of Panama, Convicted in Odebrecht Graft Case",
+   "title": "Britain becomes first in Europe to enforce generational tobacco sales ban",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQSmt3ODRoUnVUUzJDVDY3SDNMa1daZWUwcEJHb292RS0tcnctU3JpNGZNLThsbWhLcGNYaW92dmM5a2RmLTJBNWtRMTFBUW51Z0piMlg5eUxRSEszZGRFclZZN05GRHlabkpDX3ZQWi05X25BYjhMMFVpQzFmUkhVVlhaTTRnLWNJVS1KdUJNWWlqUVQ2czFJMUdQamdDanZ6MkktUHZMTDA5dWpaWmp2VVM4MEdnSGw4Z3hKdU1UekZQSldKeXJ0WVFVU2c5eVZSZkJ6bDdn?oc=5",
+   "utc": "2027-01-01T10:01:24Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Deep snow, bad weather hamper rescue efforts at Indian Kashmir avalanche site",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPZVRtcTdfSUk1a05pMkNXa0dJbWdUSVJvWm5VRk53dXBZbC1Oc0ctV2YtdGRiOGxKdHN1d0tDSnl5bWlkU2JwMDl1QTFLeDhwMWlzNTNySEJRbTY2bUdveGo5aGI1TmNXcGI4bEVaUHJkczZ2MXYycTNsY2ZjVjE5em41ZGFUMkUwQ2JHRHF0bTBTS01rUk9NWFJPelR3VFJEeE1sZ2p3Rm9YUldkQzJDeE1uUHlydWJSRENkbFpOcVotLVZQWVhHSkJR?oc=5",
+   "utc": "2027-01-01T09:59:13Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Pope warns against 'worship of power' in New Year homily",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORkRSWE12NnZJQVpiWkFtcXdaU1UzZ0pzeXY2M1ZTZFk5UGhackVIREYxWk9Gejl2MXJhSS11YWpRajJKTFp3VHBsTkd0eVlEbW56TGVxSVdYVHBXZlEzamgyWFRobHZvaG55VmZTX1g5SkxFVHNtMUdsMFJ6UkVhWUFGd0phMlc5M2NBWkhZRGRzM0Z2?oc=5",
+   "utc": "2027-01-01T09:51:43Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Russia kills six in violation of ceasefire, Ukraine says",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
+   "utc": "2027-01-01T09:38:02Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Israeli strikes kill 12 people in Gaza, Palestinian officials say",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQNUg5LWRvZk1tajhWN3FOblNoTExhVkRkUmwzZE5BeWtoajRMSExUTmlFd01uSy1ZX3hHQl9pQXZBQTdVbnlzaWVWRjBjMEQtbnhMMzFTR1JpbmlEOTRNR2tvUjhPR1F6b1lSemhTU2Z6cG5DcTgxZ0pJaUVHTFh6UTBMWW5Ib2tKTXZoaGdqRVNPbXJmU2tzNF9sTUk4a0dqcUhsNkxEcm9wMDBUTWJJV0xrQmdDcUdK?oc=5",
+   "utc": "2027-01-01T09:34:05Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "CVC Capital expects Japan's private equity market to grow up to 10% a year",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPNWN3VEVZUE1xQmFDZGRkaWRoZWJIV24xbFh0elhqRzFoRGwwT3Y4RnJPbWh1MjR2SmxHbWE4VlV1dUFsd0hFU0JDRXducUZMOC1tcDdNZUlWWnhLbl9HalNlLVM3UjNIMXlNVW1RclkwdVJaZ0t3elBFbjFEbzFQR01zUFl4UGMwdV9jNmZmQ2x5TFh3M3hWVnFOLVpoSDRaaTQwckRhdmt5QlFWSEt2MkR0ckpqWFB5TWNjdS1XVQ?oc=5",
+   "utc": "2027-01-01T09:32:00Z",
+   "tag": "STOCKS",
+   "breaking": false
+  },
+  {
+   "title": "The Odd Lots 2026 AMA Episode",
    "source": "Bloomberg",
-   "link": "https://www.bloomberg.com/news/articles/2027-01-01/ricardo-martinelli-ex-president-of-panama-convicted-odebrecht-graft-case",
-   "utc": "2027-01-01T01:23:40Z",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/the-odd-lots-2026-ama-episode",
+   "utc": "2027-01-01T09:00:17Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "China vows countermeasures over US law banning Chinese cars",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR3JBQXFQTm9Cd1JvemdobEpzV05vQnZqdzZhN2J3T0I1Wkw3VTBSQmQ2UHNvY01VcVJOVU5VTFhiUmRiTnRKLVBNcEtsTWs5OTlXU2pnelN4RGZCbHhzQXpINFZBYUtab2htbERVd3h5YVI2Yk9HdkhvakZZUkkxcmxVdVM2andEa3NVeWJ6NEtXTHRVVy1pVDNidGdVMkNqaUlsYUU1Vl9VUUk?oc=5",
+   "utc": "2027-01-01T08:40:18Z",
+   "tag": "CHINA",
+   "breaking": false
+  },
+  {
+   "title": "Walmart faces critical year in India with new Flipkart leadership",
+   "source": "Nikkei Asia",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQNE94MC1fcDhKOUs5bjhOTlBrR25CaW5qbVBpYzkyTGFUbTNyUDBDQXgzOERWYi1kaG5FWmoxZUZFRlI1UXRhSnVyblFyZGRzWlJFUm1lWVpablNVM2xQTGFiTWhOOUFra3VtVlJIRkpqa2lyd3ZZRjFMc2hNNVdtYXBiRjJUeFBmZUZPTnNXWjJQc1YxWWxUeUNBVjQyT2tfbE5VcTNPdjU?oc=5",
+   "utc": "2027-01-01T08:30:00Z",
    "tag": "MARKETS",
    "breaking": false
   },
@@ -56,120 +120,56 @@
    "title": "North Korean leader Kim attends New Year's celebration ceremony, KCNA reports",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQa3NDT3dEVVhZOXEyVG9xdkNDR0xaYVExc1RDcVdlTE82VTQ3VmF1UWlialVqSGtteWlHSlo3U3IwQ1BFRDhEOGx4VWVyaUJBNTJGM3JPRmFnWWozc0pkSTRuQkVGT0Vaa0IteUhLTnJKN2FWMjEwUy1XZXdmRXA0d1o1ekl4V3VCMTBLR2lRUG9yUkJfRVVYNnJtVGJIbUx0cjBQeEZuVDV5MlB2eG9VRXBWQlhTX0JpUUN3SC1Nei1paWVnbi01Sl93?oc=5",
-   "utc": "2027-01-01T00:48:50Z",
+   "utc": "2027-01-01T08:06:14Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Trump urges federal probes using Cold War-era law that outlawed Communist Party",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQMEhaWXRYdHVSUVJCSUZmb3RkSXZTR0xlakdaaVZ6dWN6ODd6SVBiV2VKTUxLdUhGUWNpZkFJTldBSnVLUFQzXzUtN18tSV95bEVqWjZtYnJNTlI1cldWclJqLXJlVWZ1Q2hXeVRWUWs0LWRkTkliNnVUYURvekRWWEpYNXhQb3AtQ196eDY1bVhDbmExeDNuWi1kb3A3RHNOSWlYYWN3YktUc1JCREREY2k1RTdKbDhLczFj?oc=5",
-   "utc": "2027-01-01T00:47:09Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "US stocks stumble to end 2026, down for fourth straight day",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPRmtUc0VsQ25MdGJUTkFKSGVWWTVZUS1lVkFDWjVFMF95ekFhSV90cGJKZUtrcmZsSDlzLVF5V2h3ZHF1STRCeEU0WS1teU9WR0I2cTd1RUNnS2NkUUdWS09BazdMTjdxUnRhWWZiTVhNTnlIcjE0azBrdW1xNDRINDE4TzVwbUkzUjNWTGZXci1OdU1ERHBJdTNiUDE4ZVlMcEJNMUtqYXJEZ3A5UXYzRi1fd2tLdTg?oc=5",
-   "utc": "2027-01-01T00:46:57Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Russia, Ukraine mark the New Year after trading accusations of breaking their truce",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNUHQ5YnQ0MUxpdTU2azRjMk1XcjJhT0NSN0M1S1JYQjZsdUxQUHFXT2cyQlFRNF9maGN6Zlg2TnJBVFRNRXVVU0NiR0VBQS1pRjd6ZUZhWG9xekFNRkloYXNVUGhrcnlsSllMckpLTjhhaE84MzhPRzF0U29tOHNRM0xwRFE2TC1lOU5VdnZRYUNZYjFHeFRzUW5pSXNaT0tVQ2pKRTRJVnhZNmxLa29JZndfTTl2cGNXdWl3?oc=5",
-   "utc": "2027-01-01T00:31:08Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "China's Xi calls for peaceful Taiwan ties as Trump remarks stir concern",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZjdKdVY4eDhpTDBDam9FQ3ljWXF1SWEySS0yVGxLZ2JLVmsyWElCLV9IQ3dGZTJORWhUc0FjQ25xSHE2bGUtcHZSTm9iVVNiTEhFSlRxaUR2NVU4bXY1QmgybTl0d2lkajBRdW9MbmNZZXpsZnhQdkstQnVjYWtKMXFibDNtUGpPV2dnOEdvclpfOGkwcndENjNkQmtEU1hfZGVyeUFGU2hPLUV3amtsOHBkdw?oc=5",
-   "utc": "2027-01-01T00:15:14Z",
-   "tag": "CHINA",
-   "breaking": false
-  },
-  {
-   "title": "New wealth",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380330/new-wealth",
-   "utc": "2027-01-01T00:13:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Sovereign funds cut US investments as Asia and AI attract more capital",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPUnRtOUMwSzJHNVBoLUU0ZVVzdUt6c0psNmpGVGNBTjdJbDRqajNWWlVrc2NJMTFYT3VxTTBCSndFT1NXZkU4a0ZhbDNySjVfcTlNRWZvNm5nOTFsV004M3N3MzlzNnFiVUpScXU2VG9YN3oyX29JTDdKdGh5TU1abzZ1ZXVYd1BkTUlwV3Y2Z1BJTzlacGVwalFBVnNDVE81bEsxdzExeGlGcXZSMmpFeQ?oc=5",
-   "utc": "2027-01-01T00:05:03Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Climate shock and El Niño",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380339/climate-shock-and-el-niño",
-   "utc": "2027-01-01T00:04:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Libya’s Oil Revival Faces a Crisis of Confidence",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html",
-   "utc": "2027-01-01T00:00:00Z",
-   "tag": "OIL",
-   "breaking": false
-  },
-  {
-   "title": "Geopolitical risks and tech-driven geoeconomics",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380342/geopolitical-risks-and-techdriven-geoeconomics",
-   "utc": "2026-12-31T23:56:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Planning commission approves Trump's DC golf course project despite overwhelming public opposition",
+   "title": "Will the Iran war end in 2027? Why experts see a prolonged standoff",
    "source": "CNBC",
-   "link": "https://www.cnbc.com/2026/12/31/planning-commission-approves-trumps-dc-golf-course-despite-opposition.html",
-   "utc": "2026-12-31T23:47:54Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "S&P 500 advances for 2026 despite losses in final four months",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNU3ZyTDhjSXQ3UmVoR01JcjA0SXBLdVNrd0FrSWtTQUpCUU1qWHpBV05vT1ZpZlpjQUM3aDNkYUdfVUl2Q0lOcldSVU5PLXdHeVpWVFA5NWh6bWUtQl9mUUxwUGJKN1R5eE5DbUQ3M1A1NE4wa0ctQTNDcjRWUUxYX1dOTEV6Ml92TUUxaWdXb2lGN2ZXSHpiYS1rUDVudzQ?oc=5",
-   "utc": "2026-12-31T23:47:38Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Retirees fear their 401(k)s will run dry. So why do the rest of us treat our paychecks as infinite?",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/we-fear-our-401-k-will-run-out-so-why-do-we-treat-our-paychecks-as-infinite-77c7751f?mod=mw_rss_topstories",
-   "utc": "2026-12-31T23:45:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "The year’s most popular Moneyist letter came from a Walmart worker in his 70s",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/the-most-popular-moneyist-column-of-2026-came-from-a-man-in-his-70s-working-at-walmart-f471edcb?mod=mw_rss_topstories",
-   "utc": "2026-12-31T23:31:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Cyber-attacks",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380336/cyberattacks",
-   "utc": "2026-12-31T23:28:00Z",
+   "link": "https://www.cnbc.com/2027/01/01/will-the-iran-war-end-in-2027.html",
+   "utc": "2027-01-01T08:05:30Z",
    "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Some loyal Gucci customers shun brand as company stands by CEO",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQdmE3eGRpZHFvWXVoNVUwam1mc0pyLTlyVjdjQ1FBbkJudXNZMHdHOG5SaVNyUlh1ZWcyQnJWT0QyTDdlVUVkRW5iSndTV25razdHOXY5TU5zcm1ZUHRNdld2Ym54UzMtRnBRUDRsaWZld3VhYnNUS3RCS25vUTdmR2tHcEN5T0NYN3FuWkV6R3U3bEFOZjB4VkdQNm8xSXk5NFlUZ0ZhemtSWDdMTW80UUYwd2Foc0Fjal9hSw?oc=5",
+   "utc": "2027-01-01T08:01:25Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "World welcomes 2027 with fireworks and hopes for peace",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOc0RpUWRZQnFYUTN5ckNGdElDWGREaFFYUy1KZnJiS1JCTlBpSlJoR2Z0MUpaU2FiQnloMjFYZ0FZY2ZZbkVPQ1RfQmJOdmU0NU1SWjRibXR1a3pJYXNLYVdNcHdrZXk2amMwWWJTVXFWUmZGVS1FczRKWG1wSGowNkhXRkY3NzI5UldxVThwM0s5cVV5ajFfeA?oc=5",
+   "utc": "2027-01-01T07:58:53Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Zelenskiy tells Ukrainians to take pride in wartime accomplishments",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOa0RRNmV6RWszaUNodTR2QnBHR0ItWVV6aHZBWjJzYVIyYW5zSkI4Sk1Dd1pkdzEtcGxLNlg2SmhTVzZkNGxJYzJHMkRCc1N2NFB3Mi1qVDYzeENRNzNGeERVbUZHN2xvdWJyLWxQTVNLdjFtanVYVlVSWWIxX3VwWnAyZGYycWhIaHRNSE9PanlUZ2FJRjZMR2YzUDZVamlvSlpFUm5n?oc=5",
+   "utc": "2027-01-01T07:41:43Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "TotalEnergies to invest another $166 million in JV with India's Adani Green",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQQlZ2SDRRMEo3OHo4dFV2N0N4MFZqLW0tUnhKclNPZ0w4bmMzT25MY0Jwd0xONTEtREJrTEhyM1J5bG1acmZHNTZnbzIyVUk4OTRNQXVYMk1aV2RRLTg2OU1NV2NiMVV3UnFFMHpYaHZ3c3owd0xmX0xkOE9KNFVrbEt6d0RLeHVjV1pyV0pCYUt4czBhMmN2aW9OdUV3TVR2d3BwTlFtS2JKaTNLa2xfSW1ZWHIxOFh4Y09n?oc=5",
+   "utc": "2027-01-01T06:19:00Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "Wall Street’s 2027 Risks to Watch Span AI Chaos to Debt Crisis",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-01/wall-street-2027-risks-span-ai-oil-debt-bonds-trump",
+   "utc": "2027-01-01T06:15:00Z",
+   "tag": "AI",
    "breaking": false
   }
  ]

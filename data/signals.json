@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-01T23:55:20Z",
+ "updated": "2027-01-02T01:15:01Z",
  "level": 90,
  "band": "Critical",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   7,
+   13,
    40,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   49,
+   50,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   6,
+   7,
    15,
    15,
    "3 pts each"
@@ -153,29 +153,49 @@
   },
   {
    "src": "US State",
-   "country": "Haiti",
+   "country": "Jordan",
    "level": 4,
    "ordered": false,
    "authorized": false,
-   "date": "2026-12-01T00:00:00Z",
-   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
+   "date": "2027-01-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.jor.html"
   },
   {
    "src": "US State",
-   "country": "Afghanistan",
+   "country": "Oman",
    "level": 4,
    "ordered": false,
    "authorized": false,
-   "date": "2026-11-24T00:00:00Z",
-   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html"
+   "date": "2027-01-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.omn.html"
+  },
+  {
+   "src": "US State",
+   "country": "Saudi Arabia",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2027-01-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
   }
  ],
  "headlines": [
   {
-   "title": "Israel closes airspace, suspends flights as sirens sound nationwide amid Iran strikes",
-   "source": "The Jerusalem Post",
-   "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE93dGRReld1Q3FVNVVSLVR2X3JKWkZSTmFqaGFjd2taTmRLUGI4YkhLUzZtalJnUHVVNGhLWmQydjJubW1abHppRlhjbklXczF4Q1dUY0VlWGsxUHRq?oc=5",
-   "utc": "2027-01-01T23:19:02Z",
+   "title": "US UAE Level 4 Do Not Travel: Israel Flights Suspended",
+   "source": "Howl.link",
+   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtWHhmdkhwZzRhaExZajBSZUlDa1pJNjJodDV4UE00YkY2RTJ5NFlQbm85bWpuZ19sT21Z?oc=5",
+   "utc": "2027-01-02T01:10:00Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.0,
+   "airspace": true
+  },
+  {
+   "title": "All flights suspended at Tehran’s international airport",
+   "source": "Apa.az",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaXAwM2FCQ0w2LXFXRm05YzJGQUxGYTdyNG5jZFQyUW9KM0gwb2ZIbF9oNk1qdlVVT0J0NkFDS2FlMXJ5ZmRoTjNtZk02VDE4UDNmakFyUG1ZaWpMVFcxSVVvcTVDX3BZZnlKZW05U0k4QnltVUx2ZGt1U016TkRqTlRLRURFNlpEaEZrbQ?oc=5",
+   "utc": "2027-01-02T00:34:00Z",
    "tags": [
     "AIRSPACE"
    ],
@@ -201,7 +221,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -212,7 +232,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -223,7 +243,7 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.8,
+   "score": 5.7,
    "airspace": false
   },
   {
@@ -234,7 +254,7 @@
    "tags": [
     "HORMUZ"
    ],
-   "score": 5.6,
+   "score": 5.5,
    "airspace": false
   },
   {
@@ -269,29 +289,14 @@
    ],
    "score": 5.4,
    "airspace": false
-  },
-  {
-   "title": "US struggles to evacuate American personnel from facilities under fire in Iraq: Officials",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ2xXd2hHS1U1dzZkQmtROFo0RktSVDJVX1d2ZktEYzkxU291Z1ZoLW1ORDVGUTFSaDNRdm9JZDlIa1BaZEZoVHJkU01pVWlRZmRTYUdsclpFaUpWQWlYUU8xS2FiSlk2TEVFaUZ6dHU1ZzFEN2tDbDd3NHd6alNWdnNVRlgzLTN3SkZ6dkVldU1QcGtaWVJhZl9TdDV0TXR3MDNpXzlfVGNJblRsc29NNDQ4dXfSAboBQVVfeXFMTWFydS1pLTR0TEhnN1VndnRfZTJVazNlbnVpaGpZZFBLb3IycVhzUVdxQkJ6akozMXdRc3N6V0pnOW5GYVNoRDJJbkY3c0RpTDRYdU8yd0FES1gyREM4eG83R3lLQlZTRFktUFBJUG5hR184clg0OHFrVTY4UW1rTWgxX3E3RXcyTWR0V1E0aE9pajdJaEtVN0IzZDhmRkVFc3VzanViNGppdnZFZEl2eFY3N2VXc0FkZjBn?oc=5",
-   "utc": "2026-12-31T04:21:40Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 7.2,
-   "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 64,
+  "global": 47,
   "baseline": 1.5,
   "samples": 32,
   "hist": [
-   [
-    "2026-11-19T22:13:51Z",
-    1
-   ],
    [
     "2026-11-19T23:49:14Z",
     0
@@ -958,6 +963,10 @@
    ],
    [
     "2027-01-01T23:55:20Z",
+    0
+   ],
+   [
+    "2027-01-02T01:15:01Z",
     0
    ]
   ],

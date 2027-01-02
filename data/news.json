@@ -1,86 +1,150 @@
 {
- "updated": "2027-01-02T01:14:47Z",
+ "updated": "2027-01-02T07:51:33Z",
  "feeds": {
   "CNBC": "ok (30)",
   "CNBC Markets": "ok (30)",
   "Reuters": "ok (100)",
-  "Bloomberg": "ok (10)",
+  "Bloomberg": "ok (15)",
   "MarketWatch": "ok (10)",
   "CoinDesk": "fail: HTTP Error 429: Too Many Requests",
   "OilPrice": "ok (15)",
   "Bangkok Post": "ok (10)",
-  "Nikkei Asia": "ok (16)"
+  "Nikkei Asia": "ok (18)"
  },
  "items": [
   {
-   "title": "Trump says the U.S. has launched airstrikes against Iran",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
-   "utc": "2027-01-02T01:10:11Z",
+   "title": "With strikes on Cuba and Iran Trump looks past risks to his legacy",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQdzZIemdQR0c3TGhkcmlCV1EyVVhRX2QzeTJDakVyaThjVXZHSE11RjZLcFZ6bWZ1VkFMamNEV2U0WUYzZHhaNjFqYkljM2lHXzN1NXlBSmp5MDc4M2M3WEtVNW1vbWdVbFN5MHRZMWkyVVg1NWhQUGJhaHJMVzBBcTlRM1ItZDFHUXZxUElnNXFZS2QzWW9rNjJpRzRGZmVSNC04?oc=5",
+   "utc": "2027-01-02T07:47:03Z",
    "tag": "WAR",
    "breaking": true
   },
   {
-   "title": "Oil prices climb, bitcoin slides as U.S. and Israel launch new strikes on Iran",
-   "source": "MarketWatch",
-   "link": "https://www.marketwatch.com/story/oil-prices-climb-bitcoin-slides-as-u-s-and-israel-launch-new-strikes-on-iran-21184e67?mod=mw_rss_topstories",
-   "utc": "2027-01-02T00:57:00Z",
+   "title": "Trump says the U.S. has launched new airstrikes against Iran, as Tehran retaliates",
+   "source": "CNBC",
+   "link": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html",
+   "utc": "2027-01-02T07:45:15Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "US, Israel strike Iran in major escalation of 10-month-old war",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
+   "utc": "2027-01-02T07:40:54Z",
+   "tag": "WAR",
+   "breaking": true
+  },
+  {
+   "title": "Renewed attacks on Iran put fresh upward pressure on oil prices",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPaGpXZmlheEV0VWFmZjBKR25fSTAxYTlmRmVpZFZnX3VxN1pQUTRMWjMzcV90ckRnZnY2djNjM1AzVG5uTVNOdVpoUVpUekpWT0dZdXd5UC05VHN6SFVWN2s4OG9TRjcxaU11UzFXNzduaVVQT1ZaTlNCdUlybVZCZHctbmcwWjc2LUJXX0dsR2ZLaWxnbHNDcnBwUHYzeGc2YmFtRERtcmRJUERUMlE?oc=5",
+   "utc": "2027-01-02T07:02:00Z",
    "tag": "OIL",
    "breaking": true
   },
   {
-   "title": "Japan's Hakone Ekiden is a New Year's family affair",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZzNjcDNMQ041SkJsdlQxMndRZTBsay1nWFRhUkJXWHVqb3ByOXpMZlFtcmJ5Q1g1M1IwUVZPZlluSUdxNGpPMGRQcWxZa3BYNVhzRTJQRFBTQWgzeE1CeEFzeGFaTVQwaHNlZ2tOY0N6ZVg1aGV1My1GTFlkc2NxWFJtX0NJMWFyRjFEVzNTYThPdWlXSVpDb1FkRDFieVIzX05Z?oc=5",
-   "utc": "2027-01-02T00:40:00Z",
+   "title": "US Intelligence chiefs say Iran accelerating chemical-weapons development",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPeUFlQlpHRGpUTmNsQ0otSW0xT2Z4R2g2TmxXLTlFbmNaS293Xzk2c1dXY2ZoNWN6UGZfSllsbmkzOUh2SC1tdVJkNkVOVVdNc3ItYlZkeFYwT1V0QkRsSWVkanJDNHpHMm9JanZsLUFjZFQ4c0VvNlg2TG1zUG12MWhmZWQyUnVSc0N4SlZpd0xpVVlFVnRFLTVVZnRYWmhiT1puZ1BVVVdEMVNJbUlVNm1iR2I0RldzQWN0M01ZdWhpOEdDanc?oc=5",
+   "utc": "2027-01-02T06:37:43Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Abu Dhabi reports one person hurt by falling debris on building",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOM3h1VnpkdUhMeWV6NDJyeXVzeDlyYWQ3VjltYjNzWk1iQTRyNXNJMTZ0ano4b2s2S3dNdVAwYkgyV2haekFQRzJoRGJKRkZVNVVCakNRUGpVVzB3MGtjV1lnOEI2TEhEMTBJNXREbUE3dlZsNUpjYWVOVDV4bGR1bjRDWlhsanN6cU92Z3o3ZGNkUHZCUkg3RlFQTDVRRkpXZjdxZEpWUHhfUXh2Z1l6TTF1bTI?oc=5",
+   "utc": "2027-01-02T06:34:24Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
    "title": "Nikkei Asia - Business, Politics, Economy and Tech News & Analysis",
    "source": "Nikkei Asia",
    "link": "https://news.google.com/rss/articles/CBMiPEFVX3lxTFAwdncxTzZBX2g1Z0FvN2RUZjZUR2oxZEd3QnVKYjM3SlhLb1ppM0prQTJzWUxDREh6VWhVRg?oc=5",
-   "utc": "2027-01-02T00:23:42Z",
+   "utc": "2027-01-02T06:27:12Z",
    "tag": "MARKETS",
-   "breaking": true
+   "breaking": false
   },
   {
-   "title": "US and Israel resume strikes on Iran after months-long lull",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQYnd4X0NERkdRcXNFXzJPZ3BEOUQ0Nks5TDBXVkRfbTlDQjF0SW94cU1RZm5OdkRVbG9TYm40UVZFZUs0ZGhUUWdLVVZfdVZUcWYyNVJGNDBORC14c3B2bUxGWFFJNGptb2huY0gzZGNmZDhfWE1OakNacTc1NlFoT0tiOXZENnRYZUo3TmhpWUZtYm01MTNNR3R5UmU1eE5xNDNuVERodlJXSnBHMmhialRhVlMwMkU?oc=5",
-   "utc": "2027-01-02T00:02:00Z",
+   "title": "UN watchdog IAEA seeks nuclear safety information from Iran",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPNTMtMThERjdSTVAtVVVUR1EyWVFHNHAzVFBrUjMyNXFCa2RrZlNyWVozWEpDOWVYOWdSamxRdGV2SmphWkEyd2lhcWZ2WHdCYkFTdjhLVmVpVGowbmIzMTBzenhSTnVFazY4N3dtOGtUaFY5QlVEUGlVWjJKdEUxckRfYW4yOW9mVXJ6UjVMZkRoVHBWb2gySnNDc3VIWTNqQUpGbjMtZ2JpLV9u?oc=5",
+   "utc": "2027-01-02T06:17:46Z",
    "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Saudi Arabia says it intercepts seven missiles launched from Iran, reserves right to respond",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPRlNQSWt6clZrMFlFSl9yQUZsRmU3VGtrRV9TNDljcUlQT0pxZS1ZczV0UFJ1LVV6UVVXeUFWUGZ0OGxmQWJBdzEtWHgwZjhvQ29uaHdmV2RmVmZ5Q2dqMklOQk1qVHAxQ09SNnY4SzRWWkFqYlRWa09VRzlsLVg5THVKQ3NST19VRk44Qks2Y1E1Y1EwX3Z5WHI5WjRqTkd5QWg2N2wxcDc2d01jcnNnRVF1M2tlVldPRW9jQTRYaVpFTER1eEtv?oc=5",
+   "utc": "2027-01-02T06:16:43Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "US, Israel Reignite Iran Conflict: What We Know So Far",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/videos/2027-01-02/us-israel-reignite-iran-conflict-what-we-know-so-far-video",
+   "utc": "2027-01-02T05:54:27Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Indonesia’s Prabowo to Visit Ambani’s Refinery for Fuel Talks",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-02/indonesia-s-prabowo-to-visit-ambani-s-refinery-for-fuel-talks",
+   "utc": "2027-01-02T05:54:12Z",
+   "tag": "MARKETS",
+   "breaking": false
+  },
+  {
+   "title": "US restricts China's access to AI chips following Nvidia scandal",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
+   "utc": "2027-01-02T05:49:06Z",
+   "tag": "AI",
+   "breaking": false
+  },
+  {
+   "title": "UAE Partially Closes Airspace After Iran Conflict Flares Up",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-02/uae-partially-closes-airspace-as-fresh-iran-conflict-breaks-out",
+   "utc": "2027-01-02T05:41:13Z",
+   "tag": "WAR",
+   "breaking": false
+  },
+  {
+   "title": "Iran Threatens Gulf Oil Ports After Renewed US-Israel Attack",
+   "source": "Bloomberg",
+   "link": "https://www.bloomberg.com/news/articles/2027-01-02/iran-says-will-target-gulf-oil-terminals-if-ship-dock-after-5pm",
+   "utc": "2027-01-02T05:25:12Z",
+   "tag": "OIL",
    "breaking": false
   },
   {
    "title": "JetBlue flight lands in Florida with nose gear up",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/01/jetblue-flight-lands-in-florida-with-nose-gear-up-us-faa-says.html",
-   "utc": "2027-01-02T00:01:54Z",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPWkF5bHdoMXR0a2VpU0liYnYxaU84eElzdEVvRWVWT25rOXA4dHg0UlAyT241VnBPWTZ2S3FLZzlfcThnQTJZUS1CZC1Da2c4b1Z2OUkxUGEzbmZCQ0lpOVdUUjVfbEtiU3dvSmRhY0pvQVNjWjc2UVpYRHFJdHk2Y2lWRF9WbjhtTV9ZbFIzREVrTTdSNzV3eTZ4MkdjYk54VDFxSjZVT0VYZzlUNXc?oc=5",
+   "utc": "2027-01-02T05:22:05Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "US, Israel launch new airstrikes against Iran after months-long lull in fighting",
+   "title": "At least 10 killed in strikes on Iraq's Popular Mobilisation Forces",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZV9BSjkwOG1SWG8zZVExRVg0U0N1Mk1TSGN5cGJGREFnWFBWQzlqclNOUFR0YXNQTUVIQWMtYnBSckJ3a2VqOHNaOEFDN0dEb2J6bFIyMUhWclk0NEl0V3p2bDVxNXhseTFqNTRWSkxRUndtaTg5VVlFVFRQc2VzSDlLN0ZPQjhoZHh0c0lTT0dWSVRVQkd4b0xJMmlYREMxZlpIR2d4OXJXNUE?oc=5",
-   "utc": "2027-01-01T23:51:43Z",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQdmE3anJIeE44UDdrUklfcDZfM2dtczhSeE1abVc5SVpxMklNazl4aElnV2Z0ZXcwZ0JGYktLSDJXVEpWV1RBZlEtMGN1TGZBVkt6WFBOb1JrdUpnNEE3TEU3Y1NNQWVTSXJUV2otWFFCeFZRelkyWHdjeXY1aXJleFdQTzNsNC1sVkk1NzA1UHFsT0l5bTloU2NvOWw3akpHSzB1aDZBNEl3MzVCZXh6NHJZdkZtdVpLVTVwMmRrR0ZTcG1Z?oc=5",
+   "utc": "2027-01-02T05:14:49Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "MPR.AUX - | Stock Price & Latest News",
+   "title": "Iran's effort to weaponize fentanyl started after February US-Israeli attacks, sources say",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPWGdUU0FPRjZkczFCV0pYY3B1U2NJY3l3b0pwbExTV2RZMGhLejhrOXQ3MXdFa2NjZU15WE83ZXFtX2x2SVFIb0VzX0JtYTFMeFV0blVTT2JoUTF1WllEQlJwUVJxTWpWUXF0czZ0WmZhVmlkYlM1b0plT0tPQXRreE54aE03QkJy?oc=5",
-   "utc": "2027-01-01T23:35:20Z",
-   "tag": "STOCKS",
-   "breaking": false
-  },
-  {
-   "title": "Trump says US struck Iran in missile, aerial and drone attack",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
-   "utc": "2027-01-01T23:31:43Z",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTTVsZVlKbzlUVFkwRWJNOVlEU0xDOFVJblp3MG9yRldnRThvZTRlbnZCd3hZQVhCVFh4aUpBTWJuaVUyM3VLdXUycU1sM3lhdVVPR3gwQkp6RVhGbnd0MWtjalJKMFdZZ0F0N3BuRnBrWjZaSUpYY3lVY1RQYW1NUWU2UHlCTUg4Um4zeHFnQ1FhYXBDZ0J4VWQ1VVhpZkJoQ1JiaFBfbWJvNlBSS29QTzNXQlRpUFhYTk8zMFByNmNHd0hXYmc?oc=5",
+   "utc": "2027-01-02T04:59:34Z",
    "tag": "WAR",
    "breaking": false
   },
@@ -88,87 +152,23 @@
    "title": "Israel tried to assassinate Iran supreme leader Mojtaba Khamenei, Axios reports",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOZE5uOS1JR3pEdTFNUlpHUEZsWTY3ejBteW1YYzJCUkdwMTZySFlORU1iSEw4U2VXS2c3WHFWTmZETGVtQzI2WkpON2Y4NVdtRy1mNnoxT1lJbjNuSU41WXVKbUhhRGkwdEdLRTZnbGhHX0tidkc4dTBQSm92YWpabEhKUEVwbVMxSXdXUHpxLUx1eEJhZDdiZHFLaHNndTYzZk43QVZJWldfUGswRGZKbW9kNjdWXzZseXRFYzMwRGRoMkJZbWM3YQ?oc=5",
-   "utc": "2027-01-01T23:19:46Z",
+   "utc": "2027-01-02T04:55:10Z",
    "tag": "WAR",
    "breaking": false
   },
   {
-   "title": "A South Korean coal mine finds new life as a museum",
-   "source": "Nikkei Asia",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxORmZWbDNNTWhuX2w4Z2pyMGEzT2RtU0E1bVlqemlnNkJYM21ycHlsaVZtamJ1NzhKUlRxN1ZkX2FOT0ZFVkNKbkZzSlo4QUVtUnRkSUhBcHNEN1lGNlgwTjBpZFJ4WnNRSHphRU5fcnkyNXljSnhBN19SWWFyUWtqcFg2NEpiSkRFM1ZoMlp1UVpSYUZm?oc=5",
-   "utc": "2027-01-01T23:18:00Z",
+   "title": "Dubai airport says some flights are delayed or cancelled",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNR1VEVXhYQ0pFa1E2aDVfa3FCVHVobUZzZl9LMjRYLXYzcXFvcHJtV2RpakZDYW9CR1ZtWUl5X0xaelAwY084UndGMktQQjZ0U3hONm84amI3bGI2Q1ZmXy1tQUxTSExYSDktUmJEdFRHWE1ZczRSaFhMdXBwMjI4OFVUSUZkN01BWlJaaDlhRUpBb2tJRUtNQlZLNlBHNjZRNzliYkdEV0FtdExTMHk0?oc=5",
+   "utc": "2027-01-02T04:54:19Z",
    "tag": "MARKETS",
    "breaking": false
   },
   {
-   "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
-   "source": "CNBC",
-   "link": "https://www.cnbc.com/2027/01/01/iranian-state-media-reports-explosions-in-tehran-and-other-cities-as-us-iran-tensions-ratchet-up.html",
-   "utc": "2027-01-01T23:13:07Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "At least 31 members of Colombian armed group killed in bombing, president says",
+   "title": "Israel says Iran assault will take time",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1ZnT1Y0ZkNVT1R5YXZzWTdZN0F5cE5fWUZ6S0JENXN4V0p3Q0w5YllEN2k2THJhVE9MWlFaVzQ0YWJQWEo2ZzFfMjgwcVJteHUwQ2gydFducjBPYVRJc0IwNXZhS01lcXpPNzQxT09CWlFHZnlmaW5GNWFlQmhmZWJiejMyRzJ6SzNaNF9RTksyeTZEaGZCUm1vczJrckwwdVFHVW02dHR2OG15NDY1WF9sSWxKMDltVFE?oc=5",
-   "utc": "2027-01-01T23:12:08Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Hungarians hold candlelit vigil for slain Roma girl",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOUFpabjl2MWtKemRFMW5mZm5yMXdZUDR6NTlQYUQyRFpNeVFOdmZRaVMtLUxxX004Z2t4VTFPOGx5Ykpoa21pTnhwQkRvU1ZiT2ctLU1UOUs0V3pVTWpGaXRJcXMtYm5hMEg4S1NPWjhvMnJKenNSSG91dzN1REV4YmZ5MXRWQkc1Snk5WDdpa3FuTU0?oc=5",
-   "utc": "2027-01-01T23:10:12Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Cuba’s Critical Minerals Come Under Scrutiny After U.S. Strike",
-   "source": "OilPrice",
-   "link": "https://oilprice.com/Energy/Energy-General/Cubas-Critical-Minerals-Come-Under-Scrutiny-After-US-Strike.html",
-   "utc": "2027-01-01T23:00:00Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "The rise of the machines in 2027",
-   "source": "Bangkok Post",
-   "link": "https://www.bangkokpost.com/business/general/3380579/the-rise-of-the-machines-in-2027",
-   "utc": "2027-01-01T23:00:00Z",
-   "tag": "MARKETS",
-   "breaking": false
-  },
-  {
-   "title": "Yemen's Houthi-run Al Masirah TV says 11 killed in Saudi airstrike north of Sanaa",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPZEdoN1o0VzVhVWRNbXg3eHhBQzExbGtqcGZ6bFBCZkRDWmZUNGM2YW9DamdIc0FsMDQ2b0NSUXFtVW0zbmVmZ2tESEE4UjYtVW03YjlrUVp6RFF2QXo3ejhtUy1PVWlhVlZCWVlwVk05THlXS1ViSjlIUm9PQkNTLWFYSXdVRjRyUUkwMVZEMDVHYndsMWFtbHlDUzNEajk4WmZnWU5tNDc1RU1jLU4tdzhnT1J4Qnp6NlVUc19IV0pXTm9YSmww?oc=5",
-   "utc": "2027-01-01T22:56:14Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "US, Israel launch fresh strikes on Iran, Axios reporter says",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOSUZ1d09FUDZCTFVfNzUyaTFoTkZNeWVoQ0Rhd1pjVE1Gc2dLbXBlOWlmb0VwcU9ic254TXkzaWpvTUJHYURNYzF5ZUtSbUlzVnZ0Y0N2bk1kRG5oajJtMlNnUk1xSnFYLTdhc0Y2RVdKMnlVcEhzdXVLdC1yS21DLWRQWEpISkdEZkNrU2w5cGs0eEt3Ym85TTRGa0k3djNVeHlmcnpiUy1rbS1HSXc?oc=5",
-   "utc": "2027-01-01T22:48:41Z",
-   "tag": "WAR",
-   "breaking": false
-  },
-  {
-   "title": "US chip curbs on China set to become law, risking renewed trade tensions",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPUGkxZzlfdE9kQkx0d01taGduM05ZVU9vS1M3QkloeldPVGVUNmNPMjd5VTR1LVd4ZVFUS2NtajFENnV6YXFUcXdYT1FFV000bmFiRGx1MlJJRFZFc3FJejg4SHRpdjhiVmxkVGtqcUpGUkNERlExSlNfcDFaVmlJZU92Y3JyUWpiTTZtODlVRW9Ed1RFQy1VUjFzanEtZnpPYXBIWWE3dEpZSmJ5VGtKN3NjczJPVFhQMEE?oc=5",
-   "utc": "2027-01-01T22:45:17Z",
-   "tag": "AI",
-   "breaking": false
-  },
-  {
-   "title": "Russia, Ukraine accuse each other of thousands of violations before New Year truce expires",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMTZQQ1FOQzZCZkFzTHFBNUI1bGxWX0l2NEliMGVXa1VsRkZvdy1pY2tIN2hyWjNtc1JxWkJBT09iVWMwZGszbVNjT3JpeXpKVzZ3REFZbkx0b3NSeVBzUmdXTDd0Rmg1cjA5dWJRSGNXQlJXUWt6OHZxdVBFMk5KeDVwM21mNnNqNTZGdG1ja0k1bVhkUmh1LTZEVmNYdFU?oc=5",
-   "utc": "2027-01-01T22:42:59Z",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNZEk0SnQtZ2ZTS0hmU28yNUxsaC1PTTVFenhhaG8tQ1RidUNPX3BLd0Jzd3dKNUJRSWRkbkUwWHVnU2FZQS1ZMnVxbXZpblk2N3pqLW42RjFPaVlIb3NIRHRMVW85X01laE1zZVQwTDJLLS1fSHBRN19JN0VyXzJQMWNTaWJQUUhvQ0RkVHp5Sk1Ga0YxTlBVMmROYkFzMXBBQ1BhbQ?oc=5",
+   "utc": "2027-01-02T04:11:11Z",
    "tag": "WAR",
    "breaking": false
   }

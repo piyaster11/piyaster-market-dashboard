@@ -1,25 +1,25 @@
 {
- "updated": "2027-01-02T01:15:01Z",
+ "updated": "2027-01-02T07:51:46Z",
  "level": 90,
  "band": "Critical",
  "components": [
   [
    "Official Level-4 / departure advisories, last 72h",
-   13,
+   8,
    40,
    40,
    "20 per ordered/authorized departure, 12 per other Level 4"
   ],
   [
    "Signal headlines, last 48h (deduped)",
-   50,
+   56,
    35,
    35,
    "1.5 pts per headline"
   ],
   [
    "Airspace-closure / flight-suspension headlines",
-   7,
+   15,
    15,
    15,
    "3 pts each"
@@ -41,96 +41,6 @@
    "authorized": false,
    "date": "2025-12-29T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.blr.html"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Palestine",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:15:03Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/palestine",
-   "note": "FCDO now advises against all but essential travel to Palestine and continues to advise against all travel to parts of Palestine. Information about renewed milit"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Israel",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:14:42Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/israel",
-   "note": "FCDO now advises against all but essential travel to Israel and continues to advise against all travel to parts of Israel. Information about renewed military st"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Jordan",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:14:15Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/jordan",
-   "note": "FCDO now advises against all but essential travel to Jordan and continues to advise against all travel to parts of Jordan. Information about renewed military st"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Qatar",
-   "level": 3,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:13:47Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/qatar",
-   "note": "FCDO now advises against all but essential travel to Qatar. Information about renewed military strikes, the risk of further regional escalation and potential tr"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Bahrain",
-   "level": 3,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:13:25Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/bahrain",
-   "note": "FCDO now advises against all but essential travel to Bahrain. Information about renewed military strikes, the risk of further regional escalation and potential "
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Kuwait",
-   "level": 3,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:12:55Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/kuwait",
-   "note": "FCDO now advises against all but essential travel to Kuwait. Information about renewed military strikes, the risk of further regional escalation and potential t"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "United Arab Emirates",
-   "level": 3,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:11:14Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/united-arab-emirates",
-   "note": "FCDO now advises against all but essential travel to UAE. Information about renewed military strikes, the risk of further regional escalation and potential trav"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Saudi Arabia",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:10:09Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/saudi-arabia",
-   "note": "Information about renewed military strikes, the risk of further regional escalation and potential travel disruption. The FCDO continues to advise against all bu"
-  },
-  {
-   "src": "UK FCDO",
-   "country": "Lebanon",
-   "level": 4,
-   "ordered": false,
-   "authorized": false,
-   "date": "2027-01-01T23:09:43Z",
-   "link": "https://www.gov.uk/foreign-travel-advice/lebanon",
-   "note": "FCDO now advises against all but essential travel to parts of Lebanon and continues to advise against all travel to parts of Lebanon. Information about renewed "
   },
   {
    "src": "UK FCDO",
@@ -177,29 +87,140 @@
    "authorized": false,
    "date": "2027-01-01T00:00:00Z",
    "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.sau.html"
+  },
+  {
+   "src": "US State",
+   "country": "Kuwait",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2027-01-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.kwt.html"
+  },
+  {
+   "src": "US State",
+   "country": "United Arab Emirates",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2027-01-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.are.html"
+  },
+  {
+   "src": "US State",
+   "country": "Qatar",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2027-01-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.qat.html"
+  },
+  {
+   "src": "US State",
+   "country": "Haiti",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-12-01T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.hti.html"
+  },
+  {
+   "src": "US State",
+   "country": "Afghanistan",
+   "level": 4,
+   "ordered": false,
+   "authorized": false,
+   "date": "2026-11-24T00:00:00Z",
+   "link": "https://travel.state.gov/content/tsg_aem/us/en/home/international-travel/travel-advisories/destination.afg.html"
   }
  ],
  "headlines": [
   {
-   "title": "US UAE Level 4 Do Not Travel: Israel Flights Suspended",
-   "source": "Howl.link",
-   "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTFAtWHhmdkhwZzRhaExZajBSZUlDa1pJNjJodDV4UE00YkY2RTJ5NFlQbm85bWpuZ19sT21Z?oc=5",
-   "utc": "2027-01-02T01:10:00Z",
+   "title": "J&K avalanche: Army plans evacuation of 2,164 people as death toll reaches 73",
+   "source": "The Assam Tribune",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQOGNVZV9LSWlBTzNGZnRqRFVnR1ZMYkJSNWdUQVZlVTZOeWtrQWQ3WTlONEhyT09tdXF2RURZeUJyUXFvcWxYQlNpSjJvalZTSFFFU0otdmNNTVFuM0ZGNzRkNk9FMzlHaU02T1lKc0Q1YmhReHdlSlhZUXVaYUE0aTA0b1VhQ2NzQkR1UWxieDYyd3ZSRmZuVmhrXzBtVnBOT3dwYVI3Y1pSTnh0N0JyX3U0WWVXQ0HSAbwBQVVfeXFMTlk3TlFYa1AxUmZUMTA0SnNQQ2xKZ25xRlRwcm1xaFduTWxIVjFSZklzMTdKbUFleUR6OGRxeWZiNHhRcUppUjJPekk0eXNuOWZxSmpSU3hadmNxZTFTWTlSU1QxNWxOWk94MGdBODQzT0dfT084UHdhZ1Q4Y3hPZTh4VUVfSTdmSWs5LVN0dkVIcjlaSzIwTmRQaTFEQUtvMlZ0STN2RXNiRTc4RVZyQUZ0S0ZpLXRWYWZBV1I?oc=5",
+   "utc": "2027-01-02T07:29:54Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 6.0,
+   "airspace": false
+  },
+  {
+   "title": "Middle East Airspace Standoff: Dubai Airspace Closed; 10+ Air India Long-Haul Flights Diverted, IndiGo Warns of Cancellations as Airlines Face Major Disruption",
+   "source": "Live From A Lounge",
+   "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQQ2tzVzY0S1VmZTRrN2NLV29xXzRPdU5nanZhRkxqelhZTGpsTUl3MlYzV19ud0tXeW9wd1dXaTdHUmVacHFETjlaMDg2YmpSMTFWZGhwd0c4d0pHMHltR0NtSGtmV1Etc0FSV3diNE8xa3AzRjI4cDdTWGZETjZoVGlsSUd6c2Jyd1JPdFZFWThDWEFBRjZkanZwd0FvSEp0dVFPQUNaMzNpNG5YV1hRcGl3M2t3UFJZVEUzaU15MmdVcFVzanViY1labDRwWTNDS0dQOUNDTDh6OFRrZmJjN2d2Wk1hUXVVTUlpcXFGZnZyVTNLWHRReXc5dVhRN2loMEprUTJaUS1sakZJRTZUT2Rn?oc=5",
+   "utc": "2027-01-02T06:20:54Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.0,
+   "score": 5.9,
    "airspace": true
   },
   {
-   "title": "All flights suspended at Tehran’s international airport",
-   "source": "Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQaXAwM2FCQ0w2LXFXRm05YzJGQUxGYTdyNG5jZFQyUW9KM0gwb2ZIbF9oNk1qdlVVT0J0NkFDS2FlMXJ5ZmRoTjNtZk02VDE4UDNmakFyUG1ZaWpMVFcxSVVvcTVDX3BZZnlKZW05U0k4QnltVUx2ZGt1U016TkRqTlRLRURFNlpEaEZrbQ?oc=5",
-   "utc": "2027-01-02T00:34:00Z",
+   "title": "Flight cancellations explained: Refunds, rebooking and rescue flights",
+   "source": "Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1jQ0ZFMzZUQjZEZTNFdmhVYVJUemVuWnBlTm1oZllXcjBxbFM0bC1CYllaZE9ZLUFDZWROOE54UnZ1Yk4wX0V1Y29iV05jVy0ySWgzRUFXNDgzX0hINmhF?oc=5",
+   "utc": "2027-01-02T05:26:32Z",
    "tags": [
     "AIRSPACE"
    ],
-   "score": 5.0,
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "Iran Closes Airspace, Declares All US, Israeli Assets Targets",
+   "source": "Tempo.co English",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQNnBQV1pDVk0yT0RQWHE3UUptbVVBYjZTNGdpQnd5MUIyVUNWNDI4d2ZaVGVrbEwtMnVhNmZPcHg5Y041UjZzRnlkSFRFZEQ0TU1waUlYN1lWaHZ0bUFaQjVMeW1uV1cxdXlzRE1qbGhiczRUVE1VcG9tMG5xZmd1YlZPOV80enkzSWota1ZRV0Q0S08xckE?oc=5",
+   "utc": "2027-01-02T04:29:29Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "'Exercise utmost caution, airspace closed': India issues advisory for Israel, Iran amid escalating West Asia conflict",
+   "source": "Business Today",
+   "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQR1hEY09zRVhzNGZ1T3JLWi1HbWVyemloZjFVVkpEMEU0cGdtNXRwTnRCRlVnQndsNnozOHVqcHM2ZmVheExWZklmdHlwTXJYMTdWelVjR00yb1A3MnJvNDRPVGo5MVZkQXpMSEZwVDM1NWtDc3FPSi1SU2l1azVXaEhDeEFfbHB5cFBvRFpOcVF1SzFaelZWdU9GOHBuU1lJc21GVHp0aUxXVkh5UlM4MlJJU0ZwOEhPaDBUVDRTeUdYdS1WeVpTdVd6aHczUjhvakxzRmJCbTR1NDVLVFNNNVl0U056SG5ON3FJNGZEaUJvcWprbG10VWIzdXF1QWti0gGGAkFVX3lxTFBhaEJxTlpUZHdVdEJVWFFXYjVyUHJkUE4xRVRWOGNiU1dudDlXREVQN0dhT2FDMW5YOXR2Z0o4TmhVTmp6dF9IU25XNHVsa1FzMnFxUDhNbUI5ck5XLWU5bGZzeW5mUHVmOG5Fb05nX2JMM2pFM3AxdUozR21LMkJ6YlRDa3ltTFZydWVZU29wV2g2aE9zQWtjLU9WQVI4WG1JVXVOZ29JQ1l5ZFllaXNaUmRxcDgyMm1tR0NyQndiOWUySGx5QmYyOXAxcHdKejFPbUJhaFk2Z3BNbVhuWjFDUV92Q0I4SDBycDZ4eTNpWXdHNjA1ZWdlSDhwT1lJYy1GTWlDOEE?oc=5",
+   "utc": "2027-01-02T04:20:11Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.9,
+   "airspace": true
+  },
+  {
+   "title": "Dubai Flights Divert as Crews Told UAE Airspace Is Closed",
+   "source": "The Aviation Hub",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOZTVIV0c3MzJTLVpENV9JZUlCSTN5VXNwVFlVRWF5YXF6VWpvZ2thNk9hVUdaM2o1Y3p6RVZNVVlRVUM0N3oyYnhYZVREU0d1MnBRMG5lTFJENFRHcXpHYzdXS2VMZnkzbm83aXkwcnN5eVRwWXRidjFYY3IzN3JHZFRSc282ZHc?oc=5",
+   "utc": "2027-01-02T01:18:59Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.7,
+   "airspace": true
+  },
+  {
+   "title": "19 Indians stranded in Yemen after missile attack: Gorakhpur man among crew seeking evacuation, says belong...",
+   "source": "Bhaskar English",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZjN3dGVrazZ5aThKVW9OU2NzUnJrR0FLWXQtT0lYbjNXbFN4RjR2R24xaHVfLV8xVUoxSWlEQW5FUi15WmxGbm1zMHg2WE41R3p2dVhycmtmZ0phanZMTTlBYUNWaUlYRlZGeDNwVUcyTVFHN2JqN1pKUXlfVzV4UTJrUjhXMXdnSFE2MkJlNmlnT1BuR3BfNWNWNXppMW1VVG5vTnkySXZGT2tKWWhKQ3o3TElzaTdFUmt6d3BkNHd4NElLQml6TWdTVFZXaHl5VmdGQjBpZ1pBSUhi0gHiAUFVX3lxTE5NSmJzTGpJcXl6bVIxZy05ZWdLZWI1bHk1ZmZoLWhRbkpEbEY1OVNQWVlqVmNsTlp6cVhSVUtjVUFGeHFHUjlzNnRoTGpKWFkzTGRHbFkxemVMTDh5OExvVHRQQV9tWXAyTVJ0VkM0TWozc1JZOG9kWGoweUJaOGdseV9jQjNqWjJHWnMxZFpaRnBrWU9MbjB4WDBRdzJQNElDMW9ZTUM4OExzc2Y1YjQ2QjVud1hreElxcEt3WWxpYU1iLW5tcy1sY1F3UWxGdDk3VjRqMWxtNjhpTTJBLW5rTEE?oc=5",
+   "utc": "2027-01-02T01:13:38Z",
+   "tags": [
+    "EVAC"
+   ],
+   "score": 5.7,
+   "airspace": false
+  },
+  {
+   "title": "Iran Airspace Closed January 2: What Dubai and Doha Flyers Need",
+   "source": "https://deeparrival.com/",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNMFRfZy1mM0YtQWNBS0hFN1MzV1dnM2lWSGpYcS00bXFPam9WZnRoaHpVM0RHaWlUdVo3VFgyam1lZ2Vja2xSLS1YNzBtb0lEWkdwNnNob2NGeXY2R2pDRGg4VEtvWXlxZS05bm5ubWE2VVNGcDV4SWZiaXh4TEk3OTV0czNvRnl5LUVUcA?oc=5",
+   "utc": "2027-01-02T01:12:07Z",
+   "tags": [
+    "AIRSPACE"
+   ],
+   "score": 5.7,
    "airspace": true
   },
   {
@@ -210,97 +231,27 @@
    "tags": [
     "EVAC"
    ],
-   "score": 5.9,
+   "score": 5.6,
    "airspace": false
   },
   {
-   "title": "UK evacuates its embassy staff from Iran",
-   "source": "Apa.az",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5iZFBzUGZlSlh2U3pDM0lGeHFtTXhmalR0QjI0c2ZxMGFiaXFlQmdweXFvbFp5RXlrdm1OZEFEWV94UHdUbDVXcnRfSFZ4TXAzODhIUnFDT1AtRmtFbklwX1ZTQWE3cUtZMUJNWng2UVczczNZaTdCa18tS1A?oc=5",
-   "utc": "2027-01-01T18:49:00Z",
+   "title": "U.S. issues Cuba evacuation warning with 12,000 Americans feared trapped",
+   "source": "NewsBreak: Local News & Alerts",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNVVF4SGJPaFVaRE1uWUxmLUxzeDJkaEJ0cHhlcmdNUUtsLWtOWVZZYkJZN3BzWE5FWjFMWE80ZjVMUXE0eUczZ296blRrM1BFekFmMjVEZFdTSmd3Z2tFenVZZm84MmFsYndtaUJaMjYyLXJjWGVfcmtmUjZHM1Z4MFVzcnluSm5tcnl0RzFPYm9MQ3ppUW00N3haTDdnRHZzamZWeGNnSzdlVl9OaE90Zjg3cjhJRnctSXcyYnlTcS0xelphLW1kdmdWNlItQQ?oc=5",
+   "utc": "2026-12-31T20:00:40Z",
    "tags": [
     "EVAC"
    ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Britain evacuates staff from Iran",
-   "source": "Egyptian Gazette",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE05SDZwMElHVU1aTzd3MmlvTnJHcFNKU3gzUGl5SEtHV05vZkplOG1BR2p1dUNleDBmQUdOVW96cGVVZ2JZNmlaTmJVb0RMOGJrNzZvUUlheEExNVQ2TU01OEJ4dGs4RDZ5X05NQ1dwX0dGS3NPUm5Fcw?oc=5",
-   "utc": "2027-01-01T18:30:50Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Andy Burnham holds meeting with senior officials over Iran after British diplomats were evacuated from the country",
-   "source": "Daily Mail",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNN2RKTzdSaDd4RmFxTGRFVzhGRjJEQ3pDZTJSREd3bXNvTGJ4VElMUjhtNUtNYkt6OXFpanlka2FOUzEwMGkwWmdGTXlpUzZ0UmMyQnkyVTVjQjhud0RpUzhNUTBnRFkwQmVGMlNqVzVSZl82cG1VSXZLaVhGdklENGdOenc5dzFiNHNnVjIya2ItSWx0R3lLWnptVXBidndnNlpLRDhXVnQ0aEl3MDJremRR?oc=5",
-   "utc": "2027-01-01T18:23:04Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.7,
-   "airspace": false
-  },
-  {
-   "title": "Chinese-Owned Oil Tanker Hit Near Hormuz as US Pauses Ship-Protection Plan, Report Says",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTlRucG8yb2pMNHB4bHpSOFR4cGVaSF9yMGpoNGtvdDZEUXBpSktYYTl2blJrcWk5RFdhUndoay1vT0F4bjJGWXVkQTJpWTU5b05oZVgzNWNEd0NZMWxXZ3RsREZycVRhZHplaXhIS0lqRjB0ZDJQMlVKYW8tWEtZcTVZT0Z5bnc2UE9uWDlBZEJQYzN6LVQ4VXpobllLU01VMkZQcVlzVXV6anp1SE1YMnlEbVFLRVhu?oc=5",
-   "utc": "2027-01-01T14:00:11Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.5,
-   "airspace": false
-  },
-  {
-   "title": "Gurez avalanche: Helicopters take off from Bandipora to evacuate stranded people",
-   "source": "Rediff.com",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQb0g1ZUs0cy1oMnN3a3hRcWVCNE5kVmJESHgtOU84VjRsd0NOci10THhkZk5KWmJqbUZ0MF9kdHIyM0xxVGJMcFI3OXNieUxRUjNTSDFTakU2bV9IOFlFT19lMkpZV25uZlZtX3JTOXRvUnA1U0d6Wk8yQlRZaDkxYUFPT29GSmRteEp4YUR1SW1RSmplcVNUWUNsSWRlTGdRMzNnY0ZJelBMUmMyRUQ1U0ZfY1V0RzlrRmdKaDFxWnZiV1Q3ck5ZUTNnYzZ6TEdrcmlWZnZ3MkdnQkdEbHhJa19EU1paR2U4Umd4dDFwREt0YmE2YWc?oc=5",
-   "utc": "2027-01-01T05:15:27Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.2,
-   "airspace": false
-  },
-  {
-   "title": "A year of hardball diplomacy and mass evacuations. Poland’s foreign policy in 2026",
-   "source": "Defence24.com",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFpHeFNHMUpvZlZ1UjFNSlFROFJ2TlpWM1g3cEtTS2FVa1hndFFtV0l1Q3RobG1Mc1NPbUt2R0x4UDhNeEZNUXlnR0hEYnlkVDZuWjc3ZzNVQmhlZ2R6YTREaGZvcHItbHU4NXdQa0FtLVN1UTRGX3FSbFVRVi04cDBMcUtjWWVGMUhKSGZQaXFiVnpoM3hRdy11WHRwSFh4dEtsMnR6QWNyb2ZtUnFWQUZYRnI?oc=5",
-   "utc": "2027-01-01T05:00:04Z",
-   "tags": [
-    "EVAC"
-   ],
-   "score": 5.2,
-   "airspace": false
-  },
-  {
-   "title": "IEA Slashes 2026 Oil Demand Forecast on Hormuz Disruptions",
-   "source": "وكالة الانباء الاردنية",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1lcEdmQXBOek0wYkdudzYxc1NBX1FKX0RmTEMzeFgyNnI3S2JKeVhNc2NGX3JNb1dROHIwRkd6c0RiU01hcDR2SFVBTVlrOEZqRzRvWFk3dU42T09MTzc2TE84ZThPYVFwQWc?oc=5",
-   "utc": "2026-12-31T10:39:41Z",
-   "tags": [
-    "HORMUZ"
-   ],
-   "score": 5.4,
+   "score": 7.5,
    "airspace": false
   }
  ],
  "mil": {
   "count": 0,
-  "global": 47,
-  "baseline": 1.5,
-  "samples": 32,
+  "global": 58,
+  "baseline": 1.4,
+  "samples": 31,
   "hist": [
-   [
-    "2026-11-19T23:49:14Z",
-    0
-   ],
    [
     "2026-11-20T03:29:34Z",
     4
@@ -967,6 +918,10 @@
    ],
    [
     "2027-01-02T01:15:01Z",
+    0
+   ],
+   [
+    "2027-01-02T07:51:46Z",
     0
    ]
   ],
